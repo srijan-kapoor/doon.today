@@ -1,5 +1,176 @@
 [
   {
+    "id": "52ec83369102ee3b",
+    "slug": "sunday-sunrise-hike-khedasuri-temple-trail",
+    "title": "Sunday Sunrise Hike: Khedasuri Temple Trail",
+    "description": "Hello everyone We are going back to Khedasuri Temple Trail after a year. Last time, we visited this place in September. We have explored this trail with our group before and have visited it 4–5 times. As we usually do, we plan to visit this trail once a year. The total hike will be around 8–10 km. Meeting Point: Maharana Pratap Chowk, Maldevta Meeting Time: 5:30 AM From there, we will drive around 6 km to the hike starting point. We will park our vehicles there and start the hike. We should be back by 10–11 AM. It will be a short and quick morning hike. The trail will be a mix of easy and moderate sections. Anyone can join, but please make sure you are physically active and don't have any knee, joint or BP-related issues. See you all on the trail. Let's have another good Sunday mo\n\nOrganized by @the5amclub.in. How to join: Meet at Maharana Pratap Chowk, Maldevta at 5:30 AM; own vehicle, parking available at hike start",
+    "startAt": "2026-11-29T05:30:00+05:30",
+    "endAt": "2026-11-29T11:00:00+05:30",
+    "venue": {
+      "name": "Maharana Pratap Chowk, Maldevta (meeting point); Khedasuri Temple Trail",
+      "city": "Dehradun",
+      "area": "Maldevta"
+    },
+    "categories": [
+      "Outdoors",
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgMNIP_z6L8",
+        "checkedAt": "2026-11-27T03:02:35.260Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgMNIP_z6L8",
+        "checkedAt": "2026-11-27T02:30:56.615Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-11-27T03:02:35.260Z",
+    "lastSeenAt": "2026-11-27T03:02:35.260Z",
+    "lastCheckedAt": "2026-11-27T03:02:35.260Z"
+  },
+  {
+    "id": "58ea9fc74a68de7b",
+    "slug": "run-for-trees-marathon",
+    "title": "Run for Trees | Marathon",
+    "description": "Organised by Sanyukt Sainik Samaj Seva Samiti, in collaboration with The Next Level Events & Production and in association with Doon University, Run For Trees Marathon 2026 is a sports and environmental awareness initiative that promotes fitness, sustainability, and a greener future. With 3K, 5K, and 10K race categories, the marathon welcomes running enthusiasts, fitness lovers, students, and community members to come together for a meaningful cause. The event encourages participants of all fitness levels to embrace an active lifestyle while spreading awareness about tree plantation, nature conservation, and climate change. Driven by the message “Greener Steps, Brighter Tomorrow,” Run For Trees aims to inspire collective action towards a healthier planet. Every stride is a step towards cleaner air, greener surroundings, and a more sustainable future.",
+    "startAt": "2026-11-29T00:00:00.000Z",
+    "endAt": "2026-11-29T04:30:00.000Z",
+    "venue": {
+      "name": "Doon University, Dehradun Uttarakhand",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "area": "Kedarpur",
+      "geo": {
+        "lat": 30.2696,
+        "lng": 78.0435
+      }
+    },
+    "categories": [
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 499,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/run-for-trees-marathon-nov29-2026-buy-tickets",
+        "checkedAt": "2026-11-15T00:08:29.008Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/run-for-trees/4100030939067213",
+        "checkedAt": "2026-11-29T02:28:14.609Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-10-29T08:29:27.470Z",
+    "lastSeenAt": "2026-11-29T02:28:14.609Z",
+    "lastCheckedAt": "2026-11-29T02:28:14.609Z"
+  },
+  {
+    "id": "af07a9a86d90eee7",
+    "slug": "run-santos",
+    "title": "Run Santos",
+    "description": "",
+    "startAt": "2026-11-29T07:00:00+05:30",
+    "endAt": "2026-11-29T09:00:00+05:30",
+    "venue": {
+      "name": "D9, Dehradun",
+      "address": "",
+      "city": "Dehradun",
+      "area": "Sudhowala"
+    },
+    "categories": [
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 149,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/run-santos-nov-29-2026",
+        "externalId": "6b084e5ad791917a6e8cdfb1",
+        "checkedAt": "2026-11-29T02:30:00.683Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-11-27T02:30:56.484Z",
+    "lastSeenAt": "2026-11-29T02:30:00.683Z",
+    "lastCheckedAt": "2026-11-29T02:30:00.683Z"
+  },
+  {
+    "id": "63c2f6d91258d50b",
+    "slug": "gyanada-marathon-2026",
+    "title": "Gyanada Marathon 2026",
+    "description": "GYANADA MARATHON 2026 - RUN FOR FIT INDIA The Gyanada International School presents Gyanada Marathon 2026, a community fitness event bringing together children, parents, students, fitness enthusiasts and runners from across Dehradun. This is more than just a marathon. It is an initiative to encourage an active lifestyle, promote outdoor activities and inspire children and adults to make fitness a part of everyday life. Join us as we run together for a healthier community and a fitter India. CHOOSE YOUR RUN CATEGORY: 5 KM - Open Category 10 KM - Experienced Runners EVENT DETAILS: Date: 29 November 2026 (Sunday) Reporting Time: 5:30 AM Venue: The Gyanada International School, Arcadia Grant, Badowala, Shimla Bypass, Dehradun - 248007 Landmark: Behind Bhandari Wedding Point REGISTRATION FEES: General Participants: Rs. 99 Gyanada Students: FREE Gyanada Parents: FREE Children Below 14 Years: FREE OPTIONAL PARTICIPATION KIT: Rs. 199 Participants can optionally purchase a kit that includes: Finisher Medal Participation Certificate WHO CAN PARTICIPATE? This event is open to all age groups. Whether you are a beginner, a regular runner, a parent, a student or a fitness enthusiast, there is a place for you at Gyanada Marathon 2026. Bring your family, friends, neighbours and colleagues. Encourage your children to step outdoors, stay active and experience the joy of running.",
+    "startAt": "2026-11-29T05:00:00+05:30",
+    "endAt": "2026-11-29T06:30:00+05:30",
+    "venue": {
+      "name": "Gyanada International School, Badowala: Dehradun",
+      "address": "Prakash Lok Colony, Arcadia Grant, Bandowala, Dehradun, Uttarakhand 248007, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3077,
+        "lng": 77.9596
+      }
+    },
+    "categories": [
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 99,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/gyanada-marathon-2026/3900031133010955",
+        "checkedAt": "2026-11-29T02:28:14.609Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-11-26T02:27:21.204Z",
+    "lastSeenAt": "2026-11-29T02:28:14.609Z",
+    "lastCheckedAt": "2026-11-29T02:28:14.609Z"
+  },
+  {
     "id": "3f9f1c69bd648526",
     "slug": "the-prom-night",
     "title": "THE PROM NIGHT",
@@ -5346,82 +5517,5 @@
     "firstSeenAt": "2026-10-19T03:52:50.746Z",
     "lastSeenAt": "2026-10-30T18:25:51.880Z",
     "lastCheckedAt": "2026-10-30T18:25:51.880Z"
-  },
-  {
-    "id": "4c6b28a82b3104b0",
-    "slug": "diwali-diwas-hangout",
-    "title": "Diwali Diwas Hangout",
-    "description": "🪔✨ DEHRADUN, DIWALI DIWAS IS HERE! 🎇 Iss Diwali ghar pe nahi, apne naye friends ke saath celebrate karne ka plan banao! ❤️🪔 Get ready for an evening full of patakhe, masti, games, food & new friendships! 🥳 🎉 What’s waiting for you? 🧨 Patakhe & festive vibes 🌿 Mehndi stall 🍧 Gol Gappe stall 🔮 Tarot Reading 🎲 Fun games — Human Ludo, Jenga & more! 📅 Date: Friday, 30th October ⏰ Time: 7 PM onwards 📍 Venue: Kytes Rooftop Cafe, Doon Square Mall 💸 Entry Fee: DM us for pricing & registration details! ✨ Don’t spend this Diwali scrolling through stories — be the story! 👇 Comment “DIWALI” to get your registration link! #DehradunHangout #DiwaliDiwas #DehradunEvents #DiwaliParty #DehradunDiwali SEO Keywords: Diwali event in Dehradun, Diwali party Dehradun 2026, things to do in De\n\nOrganized by @dehradun_hangouts. How to join: Comment \"DIWALI\" to get the registration link, or DM for pricing and registration details",
-    "startAt": "2026-10-30T19:00:00+05:30",
-    "venue": {
-      "name": "Kytes Rooftop Cafe, Doon Square Mall",
-      "city": "Dehradun",
-      "area": "Sahastradhara"
-    },
-    "categories": [
-      "Books",
-      "Food"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://www.instagram.com/p/DfCWCmFp5uk",
-        "checkedAt": "2026-10-29T08:40:09.643Z",
-        "confidence": 1
-      },
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DfCWCmFp5uk",
-        "checkedAt": "2026-10-29T08:24:24.456Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 5
-    },
-    "firstSeenAt": "2026-10-29T08:40:09.643Z",
-    "lastSeenAt": "2026-10-29T08:40:09.643Z",
-    "lastCheckedAt": "2026-10-29T08:40:09.643Z"
-  },
-  {
-    "id": "6088172797b0a631",
-    "slug": "diwali-drama",
-    "title": "Diwali drama",
-    "description": "🪔 DIWALI DRAMA 🎆\nDehradun’s Ultimate Diwali Party!\n\n✨ Patake, gol gappa stall, mehndi, festive shopping, loads of games, music & more!\n\n📅 30th October 2026\n📍 KYTES Rooftop, Dehradun\n\n🎟️ Pass: ₹599\n💸 DH Community Special: Use code DDH100 for ₹100 OFF!\n\n🍽️ Enjoy 50% of your pass amount redeemable on food & drinks!\n\nOrganized by Dehradun Hangouts. How to join: https://sortmyscene.com/event/diwali-drama-kytes-kitchen-airbar-dehradun-oct-30-2026",
-    "startAt": "2026-10-30T19:00:00+05:30",
-    "venue": {
-      "name": "Kytes Rooftop",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Meetups"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 499,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://sortmyscene.com/event/diwali-drama-kytes-kitchen-airbar-dehradun-oct-30-2026",
-        "checkedAt": "2026-10-28T17:58:00.031Z",
-        "confidence": 1
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 5
-    },
-    "firstSeenAt": "2026-10-28T17:58:00.031Z",
-    "lastSeenAt": "2026-10-28T17:58:00.031Z",
-    "lastCheckedAt": "2026-10-28T17:58:00.031Z"
   }
 ]
