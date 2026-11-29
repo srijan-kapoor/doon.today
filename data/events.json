@@ -1,1528 +1,5 @@
 [
   {
-    "id": "809c9f869a253782",
-    "slug": "dehradun-literature-festival",
-    "title": "Dehradun Literature Festival",
-    "description": "The Dehradun Literature Festival returns for its 8th edition, bringing together celebrated authors, poets, thinkers, artists, and readers for inspiring conversations on literature, culture, art, and contemporary ideas. This year’s theme, “Life. Literature. Legacy.”, celebrates the stories we inherit, the lives we shape, and the ideas and works we leave behind. Set in the beautiful Doon Valley, the festival features engaging discussions, book sessions, poetry, music, theatre, and workshops. Join us for a celebration of words, ideas, and enduring legacies.",
-    "startAt": "2026-11-28T04:30:00.000Z",
-    "endAt": "2026-11-29T15:30:00.000Z",
-    "venue": {
-      "name": "Doon International School",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "area": "Dalanwala",
-      "geo": {
-        "lat": 30.3129,
-        "lng": 78.0534
-      }
-    },
-    "categories": [
-      "Books",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/dehradun-literature-festival-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.193Z",
-        "confidence": 0.95
-      },
-      {
-        "provider": "literaturefestival",
-        "url": "https://www.dehradunliteraturefestival.com/",
-        "checkedAt": "2026-11-28T14:23:32.296Z",
-        "confidence": 0.9
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-10-18T07:29:45.461Z",
-    "lastSeenAt": "2026-11-28T14:23:32.296Z",
-    "lastCheckedAt": "2026-11-28T14:23:32.296Z",
-    "sequence": 1,
-    "modifiedAt": "2026-11-28T00:09:18.445Z"
-  },
-  {
-    "id": "041860007e1a4f5c",
-    "slug": "henna-tote-bag",
-    "title": "Henna Tote Bag",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/henna-tote-bag/ET00521008",
-        "externalId": "ET00521008",
-        "checkedAt": "2026-11-28T02:29:26.119Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-28T02:29:26.119Z",
-    "lastSeenAt": "2026-11-28T02:29:26.119Z",
-    "lastCheckedAt": "2026-11-28T02:29:26.119Z"
-  },
-  {
-    "id": "07800bf75cbf45e1",
-    "slug": "destroy-to-create",
-    "title": "Destroy To Create",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/destroy-to-create/ET00512530",
-        "externalId": "ET00512530",
-        "checkedAt": "2026-11-28T02:29:18.942Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-28T02:29:18.942Z",
-    "lastSeenAt": "2026-11-28T02:29:18.942Z",
-    "lastCheckedAt": "2026-11-28T02:29:18.942Z"
-  },
-  {
-    "id": "34a88240b47fb2f7",
-    "slug": "texture-garden",
-    "title": "Texture Garden",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/texture-garden/ET00520891",
-        "externalId": "ET00520891",
-        "checkedAt": "2026-11-28T02:28:46.428Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-28T02:28:46.428Z",
-    "lastSeenAt": "2026-11-28T02:28:46.428Z",
-    "lastCheckedAt": "2026-11-28T02:28:46.428Z"
-  },
-  {
-    "id": "38ffb0797dca43c0",
-    "slug": "closed-terrarium-making",
-    "title": "Closed Terrarium Making",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/closed-terrarium-making/ET00512598",
-        "externalId": "ET00512598",
-        "checkedAt": "2026-11-28T02:29:23.469Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-27T02:29:49.697Z",
-    "lastSeenAt": "2026-11-28T02:29:23.469Z",
-    "lastCheckedAt": "2026-11-28T02:29:23.469Z"
-  },
-  {
-    "id": "3b377b99757837d0",
-    "slug": "dreamy-glass-flower",
-    "title": "Dreamy Glass Flower",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 699,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/dream-glass-flower/ET00514317",
-        "externalId": "ET00514317",
-        "checkedAt": "2026-11-27T14:26:37.822Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-25T14:26:42.452Z",
-    "lastSeenAt": "2026-11-27T14:26:37.822Z",
-    "lastCheckedAt": "2026-11-27T14:26:37.822Z"
-  },
-  {
-    "id": "3bde92758949996d",
-    "slug": "diwali-glow-lab",
-    "title": "Diwali Glow Lab",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 999,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/diwali-glow-lab/ET00520893",
-        "externalId": "ET00520893",
-        "checkedAt": "2026-11-26T14:26:46.189Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T14:26:46.189Z",
-    "lastSeenAt": "2026-11-26T14:26:46.189Z",
-    "lastCheckedAt": "2026-11-26T14:26:46.189Z"
-  },
-  {
-    "id": "41db1b577d7fdc31",
-    "slug": "build-your-own-tiny-world",
-    "title": "Build Your Own Tiny World",
-    "description": "Build Your Own Tiny World What would your little world look like if you could build it inside a tiny box? In this hands on workshop, you get a little space to create a world of your own. It could be your dream bedroom, a cosy cafe, a rainy street, a place you have always wanted to visit, a childhood memory or simply a tiny version of a world you have imagined. Choose the colours, objects and little details that feel right to you and slowly watch your idea come to life. There is no fixed design to follow and no right or wrong way to make it. The fun is in deciding what belongs in your world and bringing all those little details together. It is a quiet, creative experience where you can take a break, make something personal and leave with a tiny world that is completely yours. All materials required for the workshop will be provided. No prior art or craft experience is required.",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/build-your-own-tiny-world/ET00513995",
-        "externalId": "ET00513995",
-        "checkedAt": "2026-11-27T02:30:53.158Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-25T11:29:00.947Z",
-    "lastSeenAt": "2026-11-27T02:30:53.158Z",
-    "lastCheckedAt": "2026-11-27T02:30:53.158Z"
-  },
-  {
-    "id": "4ad2528210d64d9e",
-    "slug": "tiny-food-pottery",
-    "title": "Tiny Food Pottery",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Food"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 599,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/tiny-food-pottery/ET00520896",
-        "externalId": "ET00520896",
-        "checkedAt": "2026-11-28T02:28:45.059Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-27T14:26:51.913Z",
-    "lastSeenAt": "2026-11-28T02:28:45.059Z",
-    "lastCheckedAt": "2026-11-28T02:28:45.059Z"
-  },
-  {
-    "id": "585a668fcc32485f",
-    "slug": "dinosaur-dig-pottery",
-    "title": "Dinosaur Dig Pottery",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/dinosaur-dig-pottery/ET00519969",
-        "externalId": "ET00519969",
-        "checkedAt": "2026-11-27T02:30:51.668Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-27T02:30:51.668Z",
-    "lastSeenAt": "2026-11-27T02:30:51.668Z",
-    "lastCheckedAt": "2026-11-27T02:30:51.668Z"
-  },
-  {
-    "id": "67659a359b59ef3a",
-    "slug": "clay-planet",
-    "title": "Clay Planet",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/clay-planet/ET00518661",
-        "externalId": "ET00518661",
-        "checkedAt": "2026-11-27T14:27:01.362Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-27T14:27:01.362Z",
-    "lastSeenAt": "2026-11-27T14:27:01.362Z",
-    "lastCheckedAt": "2026-11-27T14:27:01.362Z"
-  },
-  {
-    "id": "6d6391831c4c7368",
-    "slug": "coil-pottery",
-    "title": "Coil pottery",
-    "description": "There is something incredibly satisfying about creating a piece of pottery with nothing more than your hands and a block of clay. Discover the timeless art of Coil Pottery as you shape long coils of clay and slowly transform them into a beautiful handmade piece. Every layer adds character, making the process just as rewarding as the final creation. This workshop is all about slowing down, getting your hands dirty and enjoying the simple joy of making something from scratch. Whether you choose a bowl, vase, planter or an abstract piece, your creation will be completely unique. Our host will guide you through each step, from rolling and joining the clay to shaping and refining your design. No experience is needed, just bring your curiosity and creativity. What you can look forward to: Learn the traditional art of coil pottery. Create your own handmade ceramic piece. Explore simple pottery techniques in a beginner-friendly setting. Enjoy a relaxing and mindful creative experience. Meet like-minded people and spend quality time creating together. Take home a one-of-a-kind pottery piece made entirely by you. Perfect for date nights, weekend outings, solo experiences, friends, families and anyone looking to try something different. Every masterpiece begins with a single coil. Join us for an experience where creativity takes shape one layer at a time, and leave with a piece that is uniquely yours.",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/coil-pottery/ET00466290",
-        "externalId": "ET00466290",
-        "checkedAt": "2026-11-26T02:29:15.894Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T02:29:15.894Z",
-    "lastSeenAt": "2026-11-26T02:29:15.894Z",
-    "lastCheckedAt": "2026-11-26T02:29:15.894Z"
-  },
-  {
-    "id": "70ac0eac8c203783",
-    "slug": "resin-ice-cube-art",
-    "title": "Resin Ice Cube Art",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 1299,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/resin-ice-cube-art/ET00518658",
-        "externalId": "ET00518658",
-        "checkedAt": "2026-11-28T02:29:00.939Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-28T02:29:00.939Z",
-    "lastSeenAt": "2026-11-28T02:29:00.939Z",
-    "lastCheckedAt": "2026-11-28T02:29:00.939Z"
-  },
-  {
-    "id": "7eee2cfcb8367622",
-    "slug": "galaxy-resin-art-workshop",
-    "title": "Galaxy Resin Art Workshop",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 849,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/galaxy-resin-art-workshop/ET00512132",
-        "externalId": "ET00512132",
-        "checkedAt": "2026-11-27T14:26:25.593Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-27T02:30:14.419Z",
-    "lastSeenAt": "2026-11-27T14:26:25.593Z",
-    "lastCheckedAt": "2026-11-27T14:26:25.593Z"
-  },
-  {
-    "id": "8965550129ab14e7",
-    "slug": "crochet-parandi",
-    "title": "Crochet Parandi",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:30:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/crochet-parandi/ET00521005",
-        "externalId": "ET00521005",
-        "checkedAt": "2026-11-26T14:26:51.299Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T14:26:51.299Z",
-    "lastSeenAt": "2026-11-26T14:26:51.299Z",
-    "lastCheckedAt": "2026-11-26T14:26:51.299Z"
-  },
-  {
-    "id": "8e705432d02072fb",
-    "slug": "japanese-kintsugi",
-    "title": "Japanese Kintsugi",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 649,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/japanese-kintsugi/ET00464856",
-        "externalId": "ET00464856",
-        "checkedAt": "2026-11-24T23:32:54.373Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-24T12:40:08.612Z",
-    "lastSeenAt": "2026-11-24T23:32:54.373Z",
-    "lastCheckedAt": "2026-11-24T23:32:54.373Z"
-  },
-  {
-    "id": "95b32b1af518ac2c",
-    "slug": "resin-glass-chain",
-    "title": "Resin Glass Chain",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 999,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/resin-glass-chain/ET00521899",
-        "externalId": "ET00521899",
-        "checkedAt": "2026-11-27T14:26:32.363Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T14:26:56.682Z",
-    "lastSeenAt": "2026-11-27T14:26:32.363Z",
-    "lastCheckedAt": "2026-11-27T14:26:32.363Z"
-  },
-  {
-    "id": "95d351686a4f3dbc",
-    "slug": "clay-art-workshop",
-    "title": "Clay Art Workshop",
-    "description": "Clay Art Workshop. Shape. Create. Express. Get creative with clay and discover the joy of turning a simple piece of clay into something unique. Learn basic clay shaping and modelling techniques. Experiment with forms. Textures. And details. And create your own handmade artwork. This hands on workshop is a fun way to explore creativity. Improve fine motor skills. And enjoy the process of making something with your own hands. No prior experience is required. Just bring your imagination and let the clay take shape. Shape your ideas. Create with your hands. Take home your masterpiece.",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/clay-art-workshop/ET00512134",
-        "externalId": "ET00512134",
-        "checkedAt": "2026-11-28T02:28:38.711Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T14:27:26.101Z",
-    "lastSeenAt": "2026-11-28T02:28:38.711Z",
-    "lastCheckedAt": "2026-11-28T02:28:38.711Z"
-  },
-  {
-    "id": "962717c93c493c3a",
-    "slug": "glass-terrarium-making",
-    "title": "Glass Terrarium Making",
-    "description": "Glass Terrarium Making Workshop. Plant. Arrange. Create. Discover the art of creating a beautiful miniature garden inside glass. Learn how to layer natural materials. Choose suitable plants. Arrange greenery. And add decorative elements to create your own unique glass terrarium. Explore simple plant care techniques and understand how to maintain your miniature garden so it stays fresh and beautiful. This hands on workshop is perfect for beginners. Plant lovers. And anyone who enjoys creative activities. Create your own little world. Bring nature indoors. Take home a beautiful living creation.",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/glass-terrarium-making/ET00512261",
-        "externalId": "ET00512261",
-        "checkedAt": "2026-11-28T02:28:51.985Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-25T14:26:49.945Z",
-    "lastSeenAt": "2026-11-28T02:28:51.985Z",
-    "lastCheckedAt": "2026-11-28T02:28:51.985Z"
-  },
-  {
-    "id": "9e75e915d38e5516",
-    "slug": "succulent-terrarium-workshop",
-    "title": "Succulent Terrarium Workshop",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:01:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/succulent-terrarium-workshop/ET00512185",
-        "externalId": "ET00512185",
-        "checkedAt": "2026-11-27T02:30:55.234Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-27T02:30:55.234Z",
-    "lastSeenAt": "2026-11-27T02:30:55.234Z",
-    "lastCheckedAt": "2026-11-27T02:30:55.234Z"
-  },
-  {
-    "id": "a25930c79d20df14",
-    "slug": "mosaic-pottery",
-    "title": "Mosaic Pottery",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:30:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/mosaic-pottery/ET00524864",
-        "externalId": "ET00524864",
-        "checkedAt": "2026-11-27T14:26:35.405Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-27T02:30:38.908Z",
-    "lastSeenAt": "2026-11-27T14:26:35.405Z",
-    "lastCheckedAt": "2026-11-27T14:26:35.405Z"
-  },
-  {
-    "id": "ab6357d1814a5de9",
-    "slug": "sculpt-your-own-bedazzled-alien",
-    "title": "Sculpt Your Own Bedazzled Alien",
-    "description": "Get ready to bring your own little creature from another galaxy to life! In this quirky and imaginative workshop, sculpt a one-of-a-kind alien with unusual shapes, funny features and plenty of personality. Let your creativity take over as you build your alien's body, experiment with its expressions and add unique details that make it truly yours. But the fun doesn't stop at sculpting! Give your extraterrestrial creation a glamorous twist with sparkling embellishments. Add crystals, gems and decorative accents to make your alien shine with an out-of-this-world personality. Whether you imagine a cute little space creature, a funky alien with multiple eyes or a completely unusual character, there are no rules. Every creation can be different, colourful and wonderfully imperfect. No prior sculpting or art experience is needed. All materials will be provided, and you will be guided through the creative process. Take home your very own handmade Bedazzled Alien - a quirky little sculpture that is sure to stand out wherever you display it. Come create, sculpt and add a little sparkle from another planet!",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/sculpt-your-own-bedazzled-alien/3900031106480939",
-        "checkedAt": "2026-11-28T14:23:06.274Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-11-24T01:43:48.504Z",
-    "lastSeenAt": "2026-11-28T14:23:06.274Z",
-    "lastCheckedAt": "2026-11-28T14:23:06.274Z"
-  },
-  {
-    "id": "bcb2a32de00c9f08",
-    "slug": "scented-candle-making",
-    "title": "Scented candle Making",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/scented-candles/ET00466295",
-        "externalId": "ET00466295",
-        "checkedAt": "2026-11-26T14:27:32.128Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T14:27:32.128Z",
-    "lastSeenAt": "2026-11-26T14:27:32.128Z",
-    "lastCheckedAt": "2026-11-26T14:27:32.128Z"
-  },
-  {
-    "id": "bf0d50aaf18b5a25",
-    "slug": "relief-art-workshop",
-    "title": "Relief Art Workshop",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/relief-art-workshop/ET00512402",
-        "externalId": "ET00512402",
-        "checkedAt": "2026-11-26T14:27:37.688Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T14:27:37.688Z",
-    "lastSeenAt": "2026-11-26T14:27:37.688Z",
-    "lastCheckedAt": "2026-11-26T14:27:37.688Z"
-  },
-  {
-    "id": "c14053e00c8bbf4c",
-    "slug": "make-your-own-clay-buddy",
-    "title": "Make Your Own Clay Buddy",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 699,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/make-your-own-clay-buddy/ET00520905",
-        "externalId": "ET00520905",
-        "checkedAt": "2026-11-26T14:26:37.879Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T14:26:37.879Z",
-    "lastSeenAt": "2026-11-26T14:26:37.879Z",
-    "lastCheckedAt": "2026-11-26T14:26:37.879Z"
-  },
-  {
-    "id": "c4a2fad2aaf306f4",
-    "slug": "hand-build-pottery",
-    "title": "Hand Build Pottery",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/hand-building-pottery/ET00512183",
-        "externalId": "ET00512183",
-        "checkedAt": "2026-11-28T02:28:35.113Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-27T02:30:16.606Z",
-    "lastSeenAt": "2026-11-28T02:28:35.113Z",
-    "lastCheckedAt": "2026-11-28T02:28:35.113Z"
-  },
-  {
-    "id": "c88a372d615a8344",
-    "slug": "smell-like-you",
-    "title": "Smell like you",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/smell-like-you/ET00512070",
-        "externalId": "ET00512070",
-        "checkedAt": "2026-11-28T02:28:59.238Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-28T02:28:59.238Z",
-    "lastSeenAt": "2026-11-28T02:28:59.238Z",
-    "lastCheckedAt": "2026-11-28T02:28:59.238Z"
-  },
-  {
-    "id": "ca1f985777ac19e9",
-    "slug": "3d-texture-painting",
-    "title": "3D Texture Painting",
-    "description": "3D Texture Painting Workshop. Create. Texture. Imagine. Explore the exciting world of 3D texture painting and bring your artwork to life. Learn how to create raised textures. Patterns. Shapes. And unique surface effects using creative painting techniques. Experiment with layers and textures while turning a simple canvas into a beautiful piece of art. This hands on workshop encourages creativity. Patience. Experimentation. And self expression. Create something that you can see. Feel. And proudly take home. Add texture. Add depth. Add your imagination.",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/3d-texture-painting/ET00512066",
-        "externalId": "ET00512066",
-        "checkedAt": "2026-11-28T02:28:55.423Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-28T02:28:55.423Z",
-    "lastSeenAt": "2026-11-28T02:28:55.423Z",
-    "lastCheckedAt": "2026-11-28T02:28:55.423Z"
-  },
-  {
-    "id": "cba71bec2601375a",
-    "slug": "ceramic-pottery-making",
-    "title": "Ceramic Pottery Making",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 799,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/ceramic-pottery-making/ET00512628",
-        "externalId": "ET00512628",
-        "checkedAt": "2026-11-27T14:26:56.539Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-25T14:27:39.201Z",
-    "lastSeenAt": "2026-11-27T14:26:56.539Z",
-    "lastCheckedAt": "2026-11-27T14:26:56.539Z"
-  },
-  {
-    "id": "e51a09cb4cad3740",
-    "slug": "open-terrarium-workshop",
-    "title": "Open Terrarium Workshop",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/open-terrarium-workshop/ET00512636",
-        "externalId": "ET00512636",
-        "checkedAt": "2026-11-27T14:26:48.104Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T14:28:00.528Z",
-    "lastSeenAt": "2026-11-27T14:26:48.104Z",
-    "lastCheckedAt": "2026-11-27T14:26:48.104Z"
-  },
-  {
-    "id": "f9bdbee4dc2acebb",
-    "slug": "moon-phase-pottery",
-    "title": "Moon Phase Pottery",
-    "description": "",
-    "startAt": "2026-11-28T15:00:00+05:30",
-    "endAt": "2026-11-28T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 649,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/moon-phase-pottery/ET00520890",
-        "externalId": "ET00520890",
-        "checkedAt": "2026-11-27T14:26:23.158Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-27T14:26:23.158Z",
-    "lastSeenAt": "2026-11-27T14:26:23.158Z",
-    "lastCheckedAt": "2026-11-27T14:26:23.158Z"
-  },
-  {
-    "id": "9da3b4babac260ec",
-    "slug": "stories-in-starlight-stargazing-at-vow",
-    "title": "Stories in Starlight: Stargazing at VoW",
-    "description": "🌌✨ Stories in Starlight | Stargazing at VoW Every star has a story, and the night sky is a book waiting to be read! On Day 2 of Valley of Words DASHAM 2026, embark on a celestial journey with the Dehradun Astronomy Club. Explore the wonders of the night sky through telescopes, unravel celestial fables and discover the fascinating world of astronomy in an immersive stargazing experience. An evening of science, storytelling and wonder awaits under the stars! 📅 Saturday, 28 November 2026 🕕 6 PM onwards 📍 ITC Madhuban, Dehradun 🎟️ Entry Free! Stargazing is subject to weather and sky visibility.\n\nOrganized by @dehradun_astronomy_club.",
-    "startAt": "2026-11-28T18:00:00+05:30",
-    "venue": {
-      "name": "ITC Madhuban, Dehradun",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Outdoors"
-    ],
-    "pricing": {
-      "type": "free",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://www.instagram.com/p/DgH9jfkTSQf",
-        "checkedAt": "2026-11-25T14:18:50.757Z",
-        "confidence": 1
-      },
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DgH9jfkTSQf",
-        "checkedAt": "2026-11-25T11:29:16.114Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 5
-    },
-    "firstSeenAt": "2026-11-25T14:18:50.757Z",
-    "lastSeenAt": "2026-11-25T14:18:50.757Z",
-    "lastCheckedAt": "2026-11-25T14:18:50.757Z"
-  },
-  {
-    "id": "3703c9176a375eeb",
-    "slug": "garhwali-night",
-    "title": "Garhwali Night",
-    "description": "",
-    "startAt": "2026-11-28T19:00:00+05:30",
-    "endAt": "2026-11-28T22:00:00+05:30",
-    "venue": {
-      "name": "Rumours",
-      "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3673,
-        "lng": 78.0718
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 149,
-      "maxPrice": 449,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/garhwali-night/ET00146886",
-        "externalId": "ET00146886",
-        "checkedAt": "2026-11-28T02:28:28.625Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-15T19:51:05.962Z",
-    "lastSeenAt": "2026-11-28T02:28:28.625Z",
-    "lastCheckedAt": "2026-11-28T02:28:28.625Z",
-    "sequence": 1,
-    "modifiedAt": "2026-11-19T22:18:03.913Z"
-  },
-  {
-    "id": "3f9f1c69bd648526",
-    "slug": "the-prom-night",
-    "title": "THE PROM NIGHT",
-    "description": "",
-    "startAt": "2026-11-28T19:00:00+05:30",
-    "endAt": "2026-11-28T23:30:00+05:30",
-    "venue": {
-      "name": "Basque",
-      "address": "",
-      "city": "Dehradun",
-      "area": "Malsi"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 1199,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/the-prom-night-nov-28-2026",
-        "externalId": "6af5f244addc867d3b6e056e",
-        "checkedAt": "2026-11-28T02:29:27.475Z",
-        "confidence": 0.85
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-11-12T21:31:16.931Z",
-    "lastSeenAt": "2026-11-28T02:29:27.475Z",
-    "lastCheckedAt": "2026-11-28T02:29:27.475Z",
-    "missedRuns": 1
-  },
-  {
-    "id": "27b1fa02ff629cb7",
-    "slug": "naalayak",
-    "title": "Naalayak",
-    "description": "Hailing from Chandigarh, Naalayak is an indie-rock powerhouse led by frontman Sahil Samuel, celebrated across the country for blending the raw grit of rock with soulful Hindi-Urdu poetry. Over the last decade, they have carved out a fierce following through strictly original music and deeply personal anthems like Zakir, Baawra, and tracks from their album Marammat. Known for a voice that breaks, burns, and rises in the same breath, their lyrics cut straight to the bone, turning themes of heartbreak, chaos, and healing into unforgettable live moments. Paired with October’s electric nightlife atmosphere, the evening promises heavy guitar riffs, booming drums, and hundreds of voices screaming every word back at the stage. Whether you’re nursing a heartbreak, chasing an adrenaline rush, or just looking to lose your voice with friends over great food and drinks, this is the kind of raw, unfiltered indie night Dehradun talks about long after the last chord fades.",
-    "startAt": "2026-11-28T14:30:00.000Z",
-    "endAt": "2026-11-28T17:15:00.000Z",
-    "venue": {
-      "name": "October Dehradun",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.3774,
-        "lng": 78.0896
-      }
-    },
-    "categories": [
-      "Music",
-      "Books",
-      "Food"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 999,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/naalayak-nov28-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.194Z",
-        "confidence": 0.95
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/naalayak/4100031139740327",
-        "checkedAt": "2026-11-28T14:23:06.272Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-24T00:08:44.420Z",
-    "lastSeenAt": "2026-11-28T14:23:06.272Z",
-    "lastCheckedAt": "2026-11-28T14:23:06.272Z"
-  },
-  {
     "id": "63c2f6d91258d50b",
     "slug": "gyanada-marathon-2026",
     "title": "Gyanada Marathon 2026",
@@ -1695,6 +172,56 @@
     "lastCheckedAt": "2026-11-28T14:25:07.410Z"
   },
   {
+    "id": "809c9f869a253782",
+    "slug": "dehradun-literature-festival",
+    "title": "Dehradun Literature Festival",
+    "description": "The Dehradun Literature Festival returns for its 8th edition, bringing together celebrated authors, poets, thinkers, artists, and readers for inspiring conversations on literature, culture, art, and contemporary ideas. This year’s theme, “Life. Literature. Legacy.”, celebrates the stories we inherit, the lives we shape, and the ideas and works we leave behind. Set in the beautiful Doon Valley, the festival features engaging discussions, book sessions, poetry, music, theatre, and workshops. Join us for a celebration of words, ideas, and enduring legacies.",
+    "startAt": "2026-11-29T04:30:00.000Z",
+    "endAt": "2026-11-29T15:30:00.000Z",
+    "venue": {
+      "name": "Doon International School",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "area": "Dalanwala",
+      "geo": {
+        "lat": 30.3129,
+        "lng": 78.0534
+      }
+    },
+    "categories": [
+      "Books",
+      "Culture"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/dehradun-literature-festival-2026-buy-tickets",
+        "checkedAt": "2026-11-29T00:09:13.902Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "literaturefestival",
+        "url": "https://www.dehradunliteraturefestival.com/",
+        "checkedAt": "2026-11-28T14:23:32.296Z",
+        "confidence": 0.9
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-10-18T07:29:45.461Z",
+    "lastSeenAt": "2026-11-29T00:09:13.902Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.902Z",
+    "sequence": 2,
+    "modifiedAt": "2026-11-29T00:09:19.486Z"
+  },
+  {
     "id": "9a0f92a2f6f91dc9",
     "slug": "where-did-we-come-from-what-s-our-genesis",
     "title": "Where did we come from? What's our genesis?",
@@ -1773,48 +300,6 @@
     "firstSeenAt": "2026-11-14T19:15:18.187Z",
     "lastSeenAt": "2026-11-14T19:15:18.187Z",
     "lastCheckedAt": "2026-11-14T19:15:18.187Z"
-  },
-  {
-    "id": "7375042e471850ac",
-    "slug": "man-i-love-frappe-tour-dehradun-frappe-ash",
-    "title": "Man I Love Frappe Tour | Dehradun | Frappe Ash",
-    "description": "Frappe Ash brings the MILF Tour (Man I Love Frappe) to Dehradun and this one's going to be extra special. Coming back to the hills with the Ghati Boys, expect a night that brings together fresh music, hometown energy and a whole lot of madness. Fresh off the release of Late Night in April and his latest album MILF in October, Frappe is ready to bring his newest sounds to the stage. From the infectious “Chinta Nahi” featuring Bollywood legend Kumar Sanu, and the new-age disco sounds of “Dil Dooba” featuring Calm, to his viral hit “Sharmeeli” and the entire Ice Cream Frappe catalogue, expect a set packed with new music and fan favourites. And making this Dehradun stop even more special, Ghati Boys join Frappe Ash on stage for a Devbhoomi link-up! Hills, are you ready? Man I Love Frappe. Come show some love.",
-    "startAt": "2026-11-29T13:30:00.000Z",
-    "endAt": "2026-11-29T18:29:00.000Z",
-    "venue": {
-      "name": "Playboy Beer Garden",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "area": "Jakhan",
-      "geo": {
-        "lat": 30.3624,
-        "lng": 78.0685
-      }
-    },
-    "categories": [
-      "Live shows"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 549,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.193Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-11-28T00:09:13.193Z",
-    "lastCheckedAt": "2026-11-28T00:09:13.193Z"
   },
   {
     "id": "f698989035ae2ed6",
@@ -2320,7 +805,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.191Z",
+        "checkedAt": "2026-11-29T00:09:13.903Z",
         "confidence": 0.95
       },
       {
@@ -2337,8 +822,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-11-28T00:09:13.191Z",
-    "lastCheckedAt": "2026-11-28T00:09:13.191Z",
+    "lastSeenAt": "2026-11-29T00:09:13.903Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.903Z",
     "occurrences": [
       "2026-12-06T10:30:00.000Z",
       "2026-12-20T10:30:00.000Z"
@@ -2508,7 +993,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/screening-of-abu-dhabi-gp-lights-out-social-community-meetup-dec6-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.193Z",
+        "checkedAt": "2026-11-29T00:09:13.904Z",
         "confidence": 0.95
       }
     ],
@@ -2518,8 +1003,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-27T00:08:37.060Z",
-    "lastSeenAt": "2026-11-28T00:09:13.193Z",
-    "lastCheckedAt": "2026-11-28T00:09:13.193Z"
+    "lastSeenAt": "2026-11-29T00:09:13.904Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.904Z"
   },
   {
     "id": "e466e09b8c9739f4",
@@ -2696,7 +1181,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naam-sujal-india-tour-dehradun-dec11-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.193Z",
+        "checkedAt": "2026-11-29T00:09:13.903Z",
         "confidence": 0.95
       }
     ],
@@ -2706,8 +1191,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T00:08:44.417Z",
-    "lastSeenAt": "2026-11-28T00:09:13.193Z",
-    "lastCheckedAt": "2026-11-28T00:09:13.193Z"
+    "lastSeenAt": "2026-11-29T00:09:13.903Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.903Z"
   },
   {
     "id": "1ff1bdee8c7328bb",
@@ -2871,7 +1356,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-moto-fest-2026-dec20-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.194Z",
+        "checkedAt": "2026-11-29T00:09:13.904Z",
         "confidence": 0.95
       },
       {
@@ -2887,8 +1372,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-31T00:10:41.499Z",
-    "lastSeenAt": "2026-11-28T14:23:06.272Z",
-    "lastCheckedAt": "2026-11-28T14:23:06.272Z"
+    "lastSeenAt": "2026-11-29T00:09:13.904Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.904Z"
   },
   {
     "id": "2b6e7260a9346d9b",
@@ -2918,7 +1403,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-bel-awards-2026-dec20-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.193Z",
+        "checkedAt": "2026-11-29T00:09:13.904Z",
         "confidence": 0.95
       },
       {
@@ -2940,8 +1425,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-05T09:37:22.961Z",
-    "lastSeenAt": "2026-11-28T14:23:06.273Z",
-    "lastCheckedAt": "2026-11-28T14:23:06.273Z",
+    "lastSeenAt": "2026-11-29T00:09:13.904Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.904Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.093Z"
   },
@@ -3016,7 +1501,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.193Z",
+        "checkedAt": "2026-11-29T00:09:13.903Z",
         "confidence": 0.95
       }
     ],
@@ -3026,8 +1511,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-11-28T00:09:13.193Z",
-    "lastCheckedAt": "2026-11-28T00:09:13.193Z"
+    "lastSeenAt": "2026-11-29T00:09:13.903Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.903Z"
   },
   {
     "id": "13607c0b679d89e4",
@@ -3202,7 +1687,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.193Z",
+        "checkedAt": "2026-11-29T00:09:13.904Z",
         "confidence": 0.95
       },
       {
@@ -3231,8 +1716,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-13T00:08:36.792Z",
-    "lastSeenAt": "2026-11-28T14:23:06.273Z",
-    "lastCheckedAt": "2026-11-28T14:23:06.273Z"
+    "lastSeenAt": "2026-11-29T00:09:13.904Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.904Z"
   },
   {
     "id": "4ddbc7bfa13bac09",
@@ -3263,7 +1748,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/nye-edit-2027-the-ultimate-new-year-eve-at-gostops-mussoorie-clock-tower-dec31-2026-buy-tickets",
-        "checkedAt": "2026-11-26T00:08:58.844Z",
+        "checkedAt": "2026-11-29T00:09:13.904Z",
         "confidence": 0.95
       }
     ],
@@ -3273,9 +1758,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-14T00:08:36.688Z",
-    "lastSeenAt": "2026-11-26T00:08:58.844Z",
-    "lastCheckedAt": "2026-11-26T00:08:58.844Z",
-    "missedRuns": 2
+    "lastSeenAt": "2026-11-29T00:09:13.904Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.904Z"
   },
   {
     "id": "b59dab4202710ff2",
@@ -3455,7 +1939,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.193Z",
+        "checkedAt": "2026-11-29T00:09:13.904Z",
         "confidence": 0.95
       },
       {
@@ -3471,8 +1955,52 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-11-28T14:23:06.273Z",
-    "lastCheckedAt": "2026-11-28T14:23:06.273Z"
+    "lastSeenAt": "2026-11-29T00:09:13.904Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.904Z"
+  },
+  {
+    "id": "7375042e471850ac",
+    "slug": "man-i-love-frappe-tour-dehradun-frappe-ash",
+    "title": "Man I Love Frappe Tour | Dehradun | Frappe Ash",
+    "description": "Frappe Ash brings the MILF Tour (Man I Love Frappe) to Dehradun and this one's going to be extra special. Coming back to the hills with the Ghati Boys, expect a night that brings together fresh music, hometown energy and a whole lot of madness. Fresh off the release of Late Night in April and his latest album MILF in October, Frappe is ready to bring his newest sounds to the stage. From the infectious “Chinta Nahi” featuring Bollywood legend Kumar Sanu, and the new-age disco sounds of “Dil Dooba” featuring Calm, to his viral hit “Sharmeeli” and the entire Ice Cream Frappe catalogue, expect a set packed with new music and fan favourites. And making this Dehradun stop even more special, Ghati Boys join Frappe Ash on stage for a Devbhoomi link-up! Hills, are you ready? Man I Love Frappe. Come show some love.",
+    "startAt": "2027-01-15T01:30:00.000Z",
+    "endAt": "2027-01-15T18:29:00.000Z",
+    "venue": {
+      "name": "Playboy Beer Garden",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "area": "Jakhan",
+      "geo": {
+        "lat": 30.3624,
+        "lng": 78.0685
+      }
+    },
+    "categories": [
+      "Live shows"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
+        "checkedAt": "2026-11-29T00:09:13.904Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-26T00:08:58.842Z",
+    "lastSeenAt": "2026-11-29T00:09:13.904Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.904Z",
+    "sequence": 1,
+    "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
   {
     "id": "4e90e288934b77c1",
@@ -3556,7 +2084,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-11-28T00:09:13.189Z",
+        "checkedAt": "2026-11-29T00:09:13.899Z",
         "confidence": 0.95
       },
       {
@@ -3572,8 +2100,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-11-28T14:23:06.274Z",
-    "lastCheckedAt": "2026-11-28T14:23:06.274Z",
+    "lastSeenAt": "2026-11-29T00:09:13.899Z",
+    "lastCheckedAt": "2026-11-29T00:09:13.899Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
