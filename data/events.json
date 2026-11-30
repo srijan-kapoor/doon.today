@@ -26,7 +26,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/global-study-abroad-expo-tickets/80002701049698",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -36,8 +36,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z"
   },
   {
     "id": "e293ea217540b15a",
@@ -81,7 +81,7 @@
     "firstSeenAt": "2026-11-26T14:25:06.587Z",
     "lastSeenAt": "2026-11-29T02:28:45.139Z",
     "lastCheckedAt": "2026-11-29T02:28:45.139Z",
-    "missedRuns": 1
+    "missedRuns": 2
   },
   {
     "id": "d043a020d990b771",
@@ -148,13 +148,13 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-kunwar-yoga/100002002423319051",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/300-hour-advanced-yoga-teacher-training-in-dehradun-kunwar-yoga/100002002423579831",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -164,8 +164,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z"
   },
   {
     "id": "0d368cf55a3359e2",
@@ -256,6 +256,49 @@
     "lastCheckedAt": "2026-11-29T14:25:12.607Z"
   },
   {
+    "id": "771d833c459b3509",
+    "slug": "pottery-date-workshop",
+    "title": "Pottery Date Workshop",
+    "description": "",
+    "startAt": "2026-12-05T13:15:00+05:30",
+    "endAt": "2026-12-05T14:45:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 699,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-date-workshop/ET00505526",
+        "externalId": "ET00505526",
+        "checkedAt": "2026-11-30T02:32:14.761Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-30T02:32:14.761Z",
+    "lastSeenAt": "2026-11-30T02:32:14.761Z",
+    "lastCheckedAt": "2026-11-30T02:32:14.761Z"
+  },
+  {
     "id": "b542297ce2694d9d",
     "slug": "hand-built-pottery-workshop",
     "title": "Hand Built Pottery Workshop",
@@ -287,7 +330,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/handbuilt-pottery-workshop/ET00472623",
         "externalId": "ET00472623",
-        "checkedAt": "2026-11-29T02:29:59.202Z",
+        "checkedAt": "2026-11-30T02:32:22.288Z",
         "confidence": 0.95
       }
     ],
@@ -297,8 +340,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T14:26:57.589Z",
-    "lastSeenAt": "2026-11-29T02:29:59.202Z",
-    "lastCheckedAt": "2026-11-29T02:29:59.202Z"
+    "lastSeenAt": "2026-11-30T02:32:22.288Z",
+    "lastCheckedAt": "2026-11-30T02:32:22.288Z"
   },
   {
     "id": "e29e4928933a2bc5",
@@ -386,7 +429,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/events/temple-of-darkness-teaser-dec-05-2026",
         "externalId": "6b06e75186056726751bcffa",
-        "checkedAt": "2026-11-29T14:25:25.769Z",
+        "checkedAt": "2026-11-30T02:32:34.250Z",
         "confidence": 0.85
       }
     ],
@@ -396,8 +439,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-11-25T14:27:46.374Z",
-    "lastSeenAt": "2026-11-29T14:25:25.769Z",
-    "lastCheckedAt": "2026-11-29T14:25:25.769Z"
+    "lastSeenAt": "2026-11-30T02:32:34.250Z",
+    "lastCheckedAt": "2026-11-30T02:32:34.250Z"
   },
   {
     "id": "1fd7b640a5577e84",
@@ -426,7 +469,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/children-fetebal-mela/200031159934554",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -436,8 +479,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-28T14:23:06.274Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z"
   },
   {
     "id": "4a9d3e284a24ecf9",
@@ -470,7 +513,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/paint-with-puppies/4100031145384222",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -480,8 +523,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-27T14:24:00.038Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z"
   },
   {
     "id": "9c6337b759a5bb0a",
@@ -567,7 +610,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/d9-presents-boom-box-pizza-making/3900031143983736",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.179Z",
         "confidence": 0.75
       }
     ],
@@ -577,8 +620,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-27T02:28:00.310Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T02:29:54.179Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.179Z"
   },
   {
     "id": "37149b72433966df",
@@ -617,7 +660,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/daru-badnaam-a-comedy-show-by-inder-sahani/3900030972909835",
-        "checkedAt": "2026-11-29T14:23:25.486Z",
+        "checkedAt": "2026-11-30T02:29:54.176Z",
         "confidence": 0.75
       }
     ],
@@ -627,8 +670,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-02T09:30:16.455Z",
-    "lastSeenAt": "2026-11-29T14:23:25.486Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.486Z"
+    "lastSeenAt": "2026-11-30T02:29:54.176Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.176Z"
   },
   {
     "id": "65de228cded6aeb1",
@@ -659,7 +702,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/centrio-comedy-night/3900031051689313",
-        "checkedAt": "2026-11-29T14:23:25.488Z",
+        "checkedAt": "2026-11-30T02:29:54.178Z",
         "confidence": 0.75
       }
     ],
@@ -669,8 +712,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-15T19:49:34.930Z",
-    "lastSeenAt": "2026-11-29T14:23:25.488Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.488Z"
+    "lastSeenAt": "2026-11-30T02:29:54.178Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.178Z"
   },
   {
     "id": "d55895d47b3ab100",
@@ -742,13 +785,13 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-tickets/80001338361028",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-tickets/80003663823602",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       },
       {
@@ -764,8 +807,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-14T19:14:05.402Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z",
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z",
     "sequence": 3,
     "modifiedAt": "2026-11-20T10:12:11.025Z"
   },
@@ -794,7 +837,7 @@
         "provider": "meetup",
         "url": "https://www.meetup.com/aws-sbg-at-uttaranchal-university/events/317582281/",
         "externalId": "317582281",
-        "checkedAt": "2026-11-29T14:23:55.206Z",
+        "checkedAt": "2026-11-30T02:30:24.521Z",
         "confidence": 0.9
       }
     ],
@@ -804,8 +847,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-11-26T14:25:06.587Z",
-    "lastSeenAt": "2026-11-29T14:23:55.206Z",
-    "lastCheckedAt": "2026-11-29T14:23:55.206Z"
+    "lastSeenAt": "2026-11-30T02:30:24.521Z",
+    "lastCheckedAt": "2026-11-30T02:30:24.521Z"
   },
   {
     "id": "d092613afd25636e",
@@ -844,7 +887,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/level-up-play-fest-centrio-mall-dehradun/3900030931951226",
-        "checkedAt": "2026-11-29T14:23:25.491Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -854,8 +897,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-28T21:09:08.578Z",
-    "lastSeenAt": "2026-11-29T14:23:25.491Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.491Z",
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.865Z"
   },
@@ -982,7 +1025,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lath-dhara-bhittar-by-amit-mahrana/3900031065155707",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.179Z",
         "confidence": 0.75
       }
     ],
@@ -992,8 +1035,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-20T21:52:17.180Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T02:29:54.179Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.179Z"
   },
   {
     "id": "b667fd3ef837c94d",
@@ -1020,7 +1063,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/events/christmas-market-dec-20-2026",
         "externalId": "6b06c40126c4fc25ee27b36a",
-        "checkedAt": "2026-11-29T14:25:25.769Z",
+        "checkedAt": "2026-11-30T02:32:34.250Z",
         "confidence": 0.85
       }
     ],
@@ -1030,8 +1073,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-11-25T11:29:16.087Z",
-    "lastSeenAt": "2026-11-29T14:25:25.769Z",
-    "lastCheckedAt": "2026-11-29T14:25:25.769Z"
+    "lastSeenAt": "2026-11-30T02:32:34.250Z",
+    "lastCheckedAt": "2026-11-30T02:32:34.250Z"
   },
   {
     "id": "0ad74b3663c3e847",
@@ -1069,7 +1112,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dehradun-moto-fest-2026/4100030972198428",
-        "checkedAt": "2026-11-29T14:23:25.489Z",
+        "checkedAt": "2026-11-30T02:29:54.179Z",
         "confidence": 0.75
       }
     ],
@@ -1079,8 +1122,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-31T00:10:41.499Z",
-    "lastSeenAt": "2026-11-30T00:08:41.807Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
+    "lastSeenAt": "2026-11-30T02:29:54.179Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.179Z"
   },
   {
     "id": "2b6e7260a9346d9b",
@@ -1122,7 +1165,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/the-bel-awards-2026/4100031159914848",
-        "checkedAt": "2026-11-29T14:23:25.491Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -1132,8 +1175,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-05T09:37:22.961Z",
-    "lastSeenAt": "2026-11-30T00:08:41.807Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.807Z",
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.093Z"
   },
@@ -1166,7 +1209,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/christmas-jingle-night-with-dj-sehra/3900031065643920",
-        "checkedAt": "2026-11-29T14:23:25.489Z",
+        "checkedAt": "2026-11-30T02:29:54.179Z",
         "confidence": 0.75
       }
     ],
@@ -1176,8 +1219,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-17T22:28:58.976Z",
-    "lastSeenAt": "2026-11-29T14:23:25.489Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.489Z"
+    "lastSeenAt": "2026-11-30T02:29:54.179Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.179Z"
   },
   {
     "id": "a2ad6ec0c7a35048",
@@ -1249,7 +1292,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/closer-a-stand-up-comedy-show-by-vivek-kapruwan/3900031154195650",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -1259,8 +1302,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-28T02:27:09.419Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z"
   },
   {
     "id": "5a0be2a175cd6a49",
@@ -1293,13 +1336,13 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/halki-halki-fati-by-vikas-kush-sharma/ET00407605",
         "externalId": "ET00407605",
-        "checkedAt": "2026-11-29T14:25:04.128Z",
+        "checkedAt": "2026-11-30T02:32:09.532Z",
         "confidence": 0.95
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/halki-halki-fati-by-vikas-kush-sharma/3900030845664301",
-        "checkedAt": "2026-11-29T14:23:25.491Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -1309,8 +1352,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-11-29T14:25:04.128Z",
-    "lastCheckedAt": "2026-11-29T14:25:04.128Z",
+    "lastSeenAt": "2026-11-30T02:32:09.532Z",
+    "lastCheckedAt": "2026-11-30T02:32:09.532Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.865Z"
   },
@@ -1352,7 +1395,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-2027/3900030973684426",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -1362,8 +1405,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-02T09:30:21.827Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z"
   },
   {
     "id": "1060b7262192c6b8",
@@ -1401,7 +1444,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/new-year-party-in-dehradun/ET00474194",
         "externalId": "ET00474194",
-        "checkedAt": "2026-11-24T12:39:49.844Z",
+        "checkedAt": "2026-11-30T02:32:30.486Z",
         "confidence": 0.95
       },
       {
@@ -1413,7 +1456,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-party-in-dehradun/3900031076503438",
-        "checkedAt": "2026-11-29T14:23:25.489Z",
+        "checkedAt": "2026-11-30T02:29:54.179Z",
         "confidence": 0.75
       }
     ],
@@ -1423,8 +1466,51 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-13T00:08:36.792Z",
-    "lastSeenAt": "2026-11-30T00:08:41.807Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
+    "lastSeenAt": "2026-11-30T02:32:30.486Z",
+    "lastCheckedAt": "2026-11-30T02:32:30.486Z"
+  },
+  {
+    "id": "a106392fadf2f965",
+    "slug": "new-year-s-eve",
+    "title": "New Year's Eve",
+    "description": "Step into a dazzling night of glamour, music, and high-energy celebration as we present New Year’s Eve 2026.Get ready for an electrifying countdown where immersive visuals, pulsating beats, and spectacular performances come together to welcome the New Year in unforgettable style.Dance the night away to a virtual DJ set and multiple artist DJs playing back-to-back, keeping the energy soaring till midnight and beyond. As the clock strikes twelve, witness a thrilling countdown celebration amplified by surprise acts and a breathtaking fire show that lights up the night.With an opulent ambience, vibrant crowd, and non-stop entertainment, this is not just a party—it’s a statement celebration. Ring in 2026, where every moment sparkles and every beat counts.",
+    "startAt": "2026-12-31T19:00:00+05:30",
+    "endAt": "2027-01-01T01:00:00+05:30",
+    "venue": {
+      "name": "Rumours | Jakhan, Dehradun",
+      "address": "Jakhan, Dehradun Dehradun",
+      "city": "Dehradun",
+      "area": "Jakhan",
+      "geo": {
+        "lat": 30.3673,
+        "lng": 78.0718
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 299,
+      "maxPrice": 999,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/new-years-eve/4100031054343037",
+        "checkedAt": "2026-11-30T02:29:54.179Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-11-30T02:29:54.179Z",
+    "lastSeenAt": "2026-11-30T02:29:54.179Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.179Z"
   },
   {
     "id": "4ddbc7bfa13bac09",
@@ -1506,7 +1592,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-party-2027-dehradun-nye-eve-maya-farm/3900031000482049",
-        "checkedAt": "2026-11-29T14:23:25.489Z",
+        "checkedAt": "2026-11-30T02:29:54.179Z",
         "confidence": 0.75
       }
     ],
@@ -1516,8 +1602,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-06T09:31:35.001Z",
-    "lastSeenAt": "2026-11-29T14:23:25.489Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.489Z"
+    "lastSeenAt": "2026-11-30T02:29:54.179Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.179Z"
   },
   {
     "id": "562de29d0166cb06",
@@ -1561,8 +1647,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-10-18T03:32:24.115Z",
-    "lastSeenAt": "2026-11-29T14:23:25.492Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.492Z",
+    "lastSeenAt": "2026-11-30T02:29:54.181Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.181Z",
     "sequence": 2,
     "modifiedAt": "2026-10-26T15:15:59.951Z"
   },
@@ -1602,7 +1688,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/chikka-on-roll/3900030703853405",
-        "checkedAt": "2026-11-29T14:23:25.491Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -1612,8 +1698,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-11-29T14:23:25.491Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.491Z",
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.866Z"
   },
@@ -1652,7 +1738,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lohri-vibes-bhangra-night/4100031140981507",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -1662,8 +1748,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-11-30T00:08:41.807Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z"
   },
   {
     "id": "7375042e471850ac",
@@ -1747,7 +1833,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lakhwinder-wadali-india-tour-dehradun/3900030624689839",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -1757,8 +1843,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z",
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.863Z"
   },
@@ -1797,7 +1883,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/healthon-half-marathon-dehradun/3900031055362652",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -1807,8 +1893,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-11-30T00:08:41.807Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.807Z",
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -1839,7 +1925,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/arz-kiya-hai/3900031117189008",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       }
     ],
@@ -1849,8 +1935,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-24T23:31:02.906Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T02:29:54.180Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.180Z"
   },
   {
     "id": "d5f6a21b7e497e9f",
@@ -1935,8 +2021,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-10-23T02:43:57.432Z",
-    "lastSeenAt": "2026-11-29T14:23:25.492Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.492Z",
+    "lastSeenAt": "2026-11-30T02:29:54.181Z",
+    "lastCheckedAt": "2026-11-30T02:29:54.181Z",
     "sequence": 2,
     "modifiedAt": "2026-10-27T05:13:41.816Z"
   },
@@ -1944,7 +2030,7 @@
     "id": "4adc16d3d6234306",
     "slug": "dehradun-ultra-run-2027-4th-edition",
     "title": "Dehradun Ultra Run 2027 (4th Edition)",
-    "description": "Dehradun Ultra Run 2027 (4th Edition) | 50 KM, 25 KM, 10 KM & 5 KM | Dehradun | Thrill Zone | Route-Kimadi Road, Dehradun | Biggest Ultra run in Uttarakhand | Organized by Thrill Zone Dehradun Ultra Run 2027 (4th Edition) Welcome to the Dehradun Ultra Run 2027, a thrilling adventure that invites you to immerse yourself in the captivating beauty of Uttarakhand's landscapes while conquering challenging roads. Organized by Thrill Zone, a passionate advocate for promoting running as a serious sport, this event is a celebration of endurance, determination, and the spirit of exploration. Event Details: Event:- Dehradun Ultra Run 2027 (4th Edition) Date: 14th March 2027 (Sunday) Venue: Hotel JSR Inn, Parking area, Kimadi Road, Dehradun, Uttarakhand Distances: 50 KM Ultra Run, 25 KM, 10 KM & 5 KM Register at: https://sportifi.in/event/ddnUltraRun Each participant receives: T-Shirt Participation Medal Timing Certificate Refreshments Hydration Support BIB with Timing Chip Registration Fees: 50 KM: ₹4000/- 25 KM: ₹2500/- 10 KM: ₹1500/- 5 KM:- ₹1000/- Cut-off Timings: 50 KM: 8.5 Hours 25 KM: 5 Hours 10 KM: 2 Hours 5 KM: 1 Hr Age Categories (50 KM & 25 KM): 18 to 30 Years 31 to 40 Years 41 to 50 Years 51+ Years No Age Categories in 10 KM - Only Trophies for Winners Route Information: Route (50Km)- Strava Link - activity on Strava: https://strava.app.link/pg8DlsVDgxb Thrill Zone: Thrill Zone is dedicated to establishing running as a serious sport through marathons and extensive training. Having conducted 130+ Running events across India, our mission is to promote a healthy lifestyle within the running community. Contact Information: For queries, call/WhatsApp: 8630446801 or email us at Y29udGFjdCB8IHRocmlsbHpvbmUgISBpbg== Website - www.thrillzone.in Join us at Dehradun Ultra Run 2027 , where every step is a testament to your determination and every trail conquered leaves behind unforgettable memories. Embrace the challenge, register now, and let the adventure begin! BIB Expo for Dehradun Ultra Run BIB Expo Date - 13th March 2027 Time - 4 PM to 6 PM BIB Expo Venue - Hotel JSR Inn, Parking area, Kimadi Road, Dehradun, Uttarakhand Points to remember:- To get customized BIB register at least 20 days before the event date. BIB Expo will be on 1 day before the event at Venue only, there is no BIB Expo on event day. If anyone is collecting other's bibs he/she should have a consent letter along with a ticket from the participants then we will hand over the BIB. There is no on-spot registration. Exchange: Participants are not allowed to exchange their Timing BIBs with other participants. The BIB number assigned to each participant is unique and must be used only by that participant only, if anyone is found putting on another's bib he/she will be disqualified from the event. Put on BIB on Chest, it should be visible, if anyone is found with BIB on the back he/she will be disqualified from the winner's list. All the updates related to the event will be shared on the registered email ID. The timing certificate and timing will be available on the same day, timing message will be sent to a registered number. All photos will be available within 24 Hr Facilities during the event:- Baggage Counter at the venue. Ambulance on the route. Physio and medical team at Venue and on Route at multiple points. Hydration point at every 2-5 km. Washroom at Start/Finish and on route. Route Marking: The route will be marked with arrows and other markers to guide participants on the correct path during the half marathon. Pre-Event Zumba and post-run cooldown session for runners by Zumba instructors. Volunteers will be en route to guide runners and at Hydration points. The medal will be given to all the participants post-completion of the run. WAIVER & RELEASE FROM LIABILITY I know that running or volunteering for a road race is potentially hazardous activity, which could cause injury or death. I will not enter and participate unless I am medically able and properly trained, and by my signature, I certify that I am medically able to perform this event, and am in good health, and I am properly trained. I agree to abide by any decision of a race official relative to any aspect of my participation in this event, including the right of any official to deny or suspend my participation for any reason whatsoever. I attest that I have read the rules of the race and agree to abide by them. I assume all risks associated with running in this event, including but not limited to falls, contact with other participants, the effects of the weather, including high heat and/or humidity, traffic, and the conditions of the road, all such risks being known and appreciated by me. I understand that bicycles, skateboards, baby joggers, roller skates or roller blades, animals, and personal music players are not allowed in the race and I will abide by all race rules. Having read this waiver and knowing these facts and in consideration of your accepting my entry, I, for myself and anyone entitled to act on my behalf, waive and release the Thrill Zone, the group of Runners of India, all event sponsors, their representatives and successors from all claims or liabilities of any kind arising out of my participation in this event, even though that liability may arise out of negligence or carelessness on the part of the persons named in this waiver. I grant permission to all of the foregoing to use my photographs, motion pictures, recordings, or any other record of this event for any race purpose.",
+    "description": "Dehradun Ultra Run 2027 is the 4th edition of the event and organised by Thrill Zone on 14 March 2027 at Hotel JSR Inn, Kimadi Road, Dehradun. It features four distances – 5K, 10K, 25K and 50K with the 50K category designed for ultra-distance runners. Get ready to challenge your endurance on the scenic and demanding roads of Dehradun. Dehradun Ultra Run 2027 promises a memorable running experience amid the beautiful landscapes of Uttarakhand. Dehradun Ultra Run 2027 brings together runners of different experience levels, offering four race categories ranging from a 5K Fun Run to a challenging 50K Ultra Run. Run Beyond Limits. Experience the Beauty of Dehradun. Dehradun Ultra Run Date and Time Date: Sunday, 14 March 2027 Event Start: 4:00 AM Dehradun Ultra Run Venue Venue: Hotel JSR Inn, Parking Area, Kimadi Road, Dehradun, Uttarakhand Dehradun Ultra Run Race Categories Dehradun Ultra Run offers the following race categories: 5Km Fun Run 10Km Timed Run 25Km Timed Run 50Km Timed Run Dehradun Ultra Run Deliverables Dehradun Ultra Run participants can expect the following event deliverables and facilities: T-shirt Medal Bib Certificate Refreshments Hydration You may also like the following events from RunnersDuniya.com : This Saturday, 5th December, 04:30 am, SUMMIT RUN Lurntsu Circuit 2026 in Rishikesh This Saturday, 5th December, 04:00 pm, Bengaluru Midnight Marathon 2026 in Bangalore This Sunday, 6th December, 12:00 am, Sankalp Suraksha Run 2026 Also check out other Sports events in Dehradun , Contests in Dehradun .",
     "startAt": "2027-03-14T04:00:00+05:30",
     "venue": {
       "name": "Hotel JSR Inn, Parking Area, Kimadi Road, Dehradun, Uttarakhand",
@@ -1968,19 +2054,19 @@
       {
         "provider": "thrillzone",
         "url": "https://www.sportifiindia.com/events/ddn-ultra-run",
-        "checkedAt": "2026-11-29T14:23:53.269Z",
+        "checkedAt": "2026-11-30T02:30:22.632Z",
         "confidence": 0.9
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dehradun-ultra-run-2027-4th-edition-tickets/80001080698758",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "checkedAt": "2026-11-30T02:29:54.180Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dehradun-ultra-run-2027-4th-edition/200031158547850",
-        "checkedAt": "2026-11-29T14:23:25.491Z",
+        "checkedAt": "2026-11-30T02:29:54.181Z",
         "confidence": 0.75
       }
     ],
@@ -1990,8 +2076,8 @@
       "score": 7
     },
     "firstSeenAt": "2026-10-18T03:32:24.114Z",
-    "lastSeenAt": "2026-11-29T14:23:53.269Z",
-    "lastCheckedAt": "2026-11-29T14:23:53.269Z",
+    "lastSeenAt": "2026-11-30T02:30:22.632Z",
+    "lastCheckedAt": "2026-11-30T02:30:22.632Z",
     "sequence": 3,
     "modifiedAt": "2026-11-28T14:25:22.588Z"
   },
@@ -2017,7 +2103,7 @@
       {
         "provider": "thrillzone",
         "url": "https://sportifiindia.com/events/dhm-2027",
-        "checkedAt": "2026-11-29T14:23:53.269Z",
+        "checkedAt": "2026-11-30T02:30:22.632Z",
         "confidence": 0.9
       }
     ],
@@ -2027,7 +2113,7 @@
       "score": 7
     },
     "firstSeenAt": "2026-11-08T09:08:48.927Z",
-    "lastSeenAt": "2026-11-29T14:23:53.269Z",
-    "lastCheckedAt": "2026-11-29T14:23:53.269Z"
+    "lastSeenAt": "2026-11-30T02:30:22.632Z",
+    "lastCheckedAt": "2026-11-30T02:30:22.632Z"
   }
 ]

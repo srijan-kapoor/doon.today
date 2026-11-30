@@ -1,9 +1,10 @@
 {
   "accounts": {
     "0ebeddf3e523": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
+        "4040444161999955472",
         "4034464138947676986",
         "4028871112589365727",
         "4024947697315827239",
@@ -15,15 +16,13 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": {
-        "id": "sd_mx1xlk442gemrheo1t",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "3494a3d5e69d": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
+        "4040917013416224381",
         "4038246797301623825",
         "4036645756805947906",
         "4035284508084792706",
@@ -47,15 +46,13 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": {
-        "id": "sd_mx1xlka7v5bh3l2em",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "e040d23c04b2": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
+        "4040244691403931659",
         "4034543307333211467",
         "4033277778772236642",
         "4029253700943185976",
@@ -66,13 +63,10 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": {
-        "id": "sd_mx1xlkfe1ztte1qk3r",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "1bdf78e536a6": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4037321627481928423",
@@ -106,25 +100,19 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": {
-        "id": "sd_mx1xlklh6inidkl1q",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "d86fbe036a59": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": {
-        "id": "sd_mx1xlkqp1fc1lt5f1l",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "43d40805e62b": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4037466310874833951",
@@ -141,13 +129,10 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": {
-        "id": "sd_mx1xlkwk36q4r6yb8",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "e1613347e983": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4038041542949880435",
@@ -203,15 +188,13 @@
         "4013686581177002847",
         "4012967059113605876"
       ],
-      "snapshot": {
-        "id": "sd_mx1xll21ehb6ofcdc",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "20ae9c76aa25": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
+        "4040823236400436254",
         "4039685168926570157",
         "4036833027493012406",
         "4036178079692525392",
@@ -236,15 +219,13 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": {
-        "id": "sd_mx1xll7bug8zn26qy",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "7173ecff1e8a": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
+        "4040857875156981311",
         "4039505456724139459",
         "4022742430386372413",
         "4020714418233067781",
@@ -254,13 +235,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": {
-        "id": "sd_mx1xllct14u2nl8r14",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "5e87e463fb91": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4035351937360035503",
@@ -284,15 +262,13 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": {
-        "id": "sd_mx1xllig3znxf0vte",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "29511b8ce420": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
+        "4041098597575191170",
         "4035244859014920237",
         "4030947294526512635",
         "4027319624311986841",
@@ -308,13 +284,10 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": {
-        "id": "sd_mx1xllnu1hqux6mlaw",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "e1953a317e5d": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4039638894810653913",
@@ -346,13 +319,10 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": {
-        "id": "sd_mx1xllstnjjq6976y",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "06ad4fb7617a": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4039033563092870022",
@@ -387,31 +357,23 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": {
-        "id": "sd_mx1xllxq2bq35f7ikh",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "63e26dcd561c": {
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": {
-        "id": "sd_mx1xlm2t2narkjz0cb",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      }
+      "snapshot": null
     },
     "cc84aaf7bef0": {
-      "snapshot": {
-        "id": "sd_mx1xlm8b2lxnti7u32",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      },
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
+        "4040967058942201530",
         "4035871784477545651",
         "4035890003314365073",
         "4036057637556043558",
@@ -450,11 +412,8 @@
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": {
-        "id": "sd_mx1xlmds1iyotby9cg",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      },
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4032267921506168040",
@@ -466,11 +425,8 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": {
-        "id": "sd_mx1xlmj01a8altue2u",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      },
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4033934386931724059",
@@ -479,11 +435,8 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": {
-        "id": "sd_mx1xlmo32jobim4wb3",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      },
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4038223025576374349",
@@ -500,11 +453,8 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": {
-        "id": "sd_mx1xlmtssewu73sox",
-        "startedAt": "2026-11-29T14:25:25.919Z"
-      },
-      "lastFetchedAt": "2026-11-28T14:25:07.512Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-11-30T02:32:34.357Z",
       "lastError": "",
       "seen": [
         "4015635783746875731",
@@ -523,98 +473,6 @@
     }
   },
   "collected": [
-    {
-      "id": "sd_mww1jyy4lvdh5nrhy",
-      "at": "2026-11-25T14:27:46.408Z"
-    },
-    {
-      "id": "sd_mww1jz1z26o8lbgoph",
-      "at": "2026-11-25T14:27:46.408Z"
-    },
-    {
-      "id": "sd_mww1jz6e1cx0ihj3fh",
-      "at": "2026-11-25T14:27:46.408Z"
-    },
-    {
-      "id": "sd_mww1jz9x2enpnrboqw",
-      "at": "2026-11-25T14:27:46.408Z"
-    },
-    {
-      "id": "sd_mwxndkpjxou3ck087",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndkuc15hsqxjcss",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndkz91k9vffmfeo",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndl5636rerxy0c",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndl9n1ra6szz5d0",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndlf42himm6ab5g",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndlk71niehp09o1",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndlpm4aa4ushg6",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndlu9aii4os3oh",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndlz11cy3hnz8lz",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndm381b03cxedrs",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndm8rrcnd5e996",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndmd0133n3kb04e",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndmhm1m25jwbfiy",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndn4aku0okgv9z",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndna02qylgfpli6",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndnf719p984h6qn",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndnl41p51ad19u4",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "sd_mwxndnqlsvwzu7o7b",
-      "at": "2026-11-27T02:30:56.615Z"
-    },
     {
       "id": "sd_mwzskyad23ji14pkk6",
       "at": "2026-11-28T14:25:07.512Z"
@@ -690,18 +548,94 @@
     {
       "id": "sd_mwzsl0mc1ce1mfekkw",
       "at": "2026-11-28T14:25:07.512Z"
+    },
+    {
+      "id": "sd_mx1xlk442gemrheo1t",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlka7v5bh3l2em",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlkfe1ztte1qk3r",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlklh6inidkl1q",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlkqp1fc1lt5f1l",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlkwk36q4r6yb8",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xll21ehb6ofcdc",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xll7bug8zn26qy",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xllct14u2nl8r14",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xllig3znxf0vte",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xllnu1hqux6mlaw",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xllstnjjq6976y",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xllxq2bq35f7ikh",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlm2t2narkjz0cb",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlm8b2lxnti7u32",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlmds1iyotby9cg",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlmj01a8altue2u",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlmo32jobim4wb3",
+      "at": "2026-11-30T02:32:34.357Z"
+    },
+    {
+      "id": "sd_mx1xlmtssewu73sox",
+      "at": "2026-11-30T02:32:34.357Z"
     }
   ],
   "candidates": [
     {
-      "id": "afcf56f33b257ec6",
-      "slug": "sunday-sunrise-hike-khedasuri-temple-trail",
-      "title": "Sunday Sunrise Hike: Khedasuri Temple Trail",
-      "description": "Hello everyone\n\nWe are going back to Khedasuri Temple Trail after a year. Last time, we visited this place in September.\n\nWe have explored this trail with our group before and have visited it 4–5 times. As we usually do, we plan to visit this trail once a year.\n\nThe total hike will be around 8–10 km.\n\nMeeting Point: Maharana Pratap Chowk, Maldevta\nMeeting Time: 5:30 AM\n\nFrom there, we will drive around 6 km to the hike starting point. We will park our vehicles there and start the hike.\n\nWe should be back by 10–11 AM. It will be a short and quick morning hike.\n\nThe trail will be a mix of easy and moderate sections.\n\nAnyone can join, but please make sure you are physically active and don't have any knee, joint or BP-related issues.\n\nSee you all on the trail. Let's have another good Sunday mo",
-      "startAt": "2026-11-29T05:30:00+05:30",
-      "endAt": "2026-11-29T11:00:00+05:30",
+      "id": "444806de8d2904cb",
+      "slug": "chapter-45-dhyan-dhareshwar-mahadev-trail-matogi",
+      "title": "Chapter 45: Dhyan Dhareshwar Mahadev Trail, Matogi",
+      "description": "🌿 Some mornings are meant to be spent in the mountains.\n\nThis December, we’re heading towards Dhyan Dhareshwar Mahadev, Matogi — through winding mountain roads, a peaceful temple setting and a trail surrounded by nature.\n\nA little exploration, a little adventure, and a morning away from the usual routine. 🏔️\n\n📍 Dhyan Dhareshwar Mahadev, Matogi\n📅 6 December 2026 | Sunday\n⏰ Reporting: 6:00 AM\n🥾 Trail: Approx. 6 KM (to & fro)\n\n🚙 Own vehicle mandatory.\n\n📝 Registrations are now open.\nRegister through the link in bio.\n\nCome for the trail. Stay for the conversations. Leave with a story.\n\nDOON WALKERS\nCommunity • Commitment • Movement\n\n DehradunDiaries Uttarakhand ExploreUttarakhand MountainTrails TempleTrail HikingIndia WeekendGetaway ExploreWithDoonWalkers",
+      "startAt": "2026-12-06T06:15:00+05:30",
+      "endAt": "2026-12-06T12:00:00+05:30",
       "venue": {
-        "name": "Maharana Pratap Chowk, Maldevta (meeting point); Khedasuri Temple Trail",
+        "name": "Dhyan Dhareshwar Mahadev, Matogi",
         "city": "Dehradun"
       },
       "categories": [
@@ -712,10 +646,10 @@
         "type": "unknown",
         "currency": "INR"
       },
-      "howToJoin": "Meet at Maharana Pratap Chowk, Maldevta at 5:30 AM; own vehicle, parking available at hike start",
-      "organizer": "the5amclub.in",
+      "howToJoin": "Registration link in bio",
+      "organizer": "doon_walkers",
       "posts": [
-        "https://www.instagram.com/p/DgMNIP_z6L8"
+        "https://www.instagram.com/p/DgT41MFytQe"
       ],
       "reading": {
         "detailsFrom": "both",
@@ -724,8 +658,8 @@
       "sources": [
         {
           "provider": "instagram",
-          "url": "https://www.instagram.com/p/DgMNIP_z6L8",
-          "checkedAt": "2026-11-27T02:30:56.615Z",
+          "url": "https://www.instagram.com/p/DgT41MFytQe",
+          "checkedAt": "2026-11-30T02:32:34.357Z",
           "confidence": 0.5
         }
       ],
@@ -734,53 +668,9 @@
         "status": "review",
         "score": 3
       },
-      "firstSeenAt": "2026-11-27T02:30:56.615Z",
-      "lastSeenAt": "2026-11-27T02:30:56.615Z",
-      "lastCheckedAt": "2026-11-27T02:30:56.615Z"
-    },
-    {
-      "id": "c14841830558b326",
-      "slug": "maggie-hike",
-      "title": "Maggie Hike",
-      "description": "A short hike, some yoga and hot Maggie with a view! 🍜🌿\n\nJoin Doon Outdoors Club for our Maggie Hike this Sunday.\n\n📅 29 November 2026\n📍 Destination: Dwara\n⏰ Meetup: 6:15 AM\n📌 Maharana Pratap Chowk, Raipur\n🥾 Distance: 1.5 km each way — 3 km total\n\nWe’ll meet at the chowk, drive together to the starting point, then hike up for yoga and Maggie. Please arrange your own transport to the trailhead.\n\nEach person should bring:\n• 1 packet of Maggie\n• 500 ml of sealed drinking water for cooking\n• Your own disposable bowl/plate and spoon\n• Extra water for drinking\n\nThe DOC team will bring the stove and cook for everyone. Wear comfortable shoes and carry a warm layer for the morning.\n\nWe’ll bring every wrapper and used utensil back with us. Let’s leave the place clean. 🌱\n\nComing along? See you S",
-      "startAt": "2026-11-29T06:15:00+05:30",
-      "venue": {
-        "name": "Maharana Pratap Chowk, Raipur (meetup); Dwara hike starting point",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Outdoors",
-        "Fitness"
-      ],
-      "pricing": {
-        "type": "unknown",
-        "currency": "INR"
-      },
-      "howToJoin": "Meet at Maharana Pratap Chowk, Raipur at 6:15 AM; arrange own transport to the trailhead",
-      "organizer": "doonoutdoorsclub",
-      "posts": [
-        "https://www.instagram.com/p/DgPNM-IS13D"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/DgPNM-IS13D",
-          "checkedAt": "2026-11-28T14:25:07.512Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-11-28T14:25:07.512Z",
-      "lastSeenAt": "2026-11-28T14:25:07.512Z",
-      "lastCheckedAt": "2026-11-28T14:25:07.512Z"
+      "firstSeenAt": "2026-11-30T02:32:34.357Z",
+      "lastSeenAt": "2026-11-30T02:32:34.357Z",
+      "lastCheckedAt": "2026-11-30T02:32:34.357Z"
     }
   ]
 }
