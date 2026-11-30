@@ -1915,5 +1915,47 @@
     "firstSeenAt": "2026-11-28T14:48:17.176Z",
     "lastSeenAt": "2026-11-28T14:48:17.176Z",
     "lastCheckedAt": "2026-11-28T14:48:17.176Z"
+  },
+  {
+    "id": "a2a3d31e539d3424",
+    "slug": "chapter-45-dhyan-dhareshwar-mahadev-trail-matogi",
+    "title": "Chapter 45: Dhyan Dhareshwar Mahadev Trail, Matogi",
+    "description": "🌿 Some mornings are meant to be spent in the mountains. This December, we’re heading towards Dhyan Dhareshwar Mahadev, Matogi — through winding mountain roads, a peaceful temple setting and a trail surrounded by nature. A little exploration, a little adventure, and a morning away from the usual routine. 🏔️ 📍 Dhyan Dhareshwar Mahadev, Matogi 📅 6 December 2026 | Sunday ⏰ Reporting: 6:00 AM 🥾 Trail: Approx. 6 KM (to & fro) 🚙 Own vehicle mandatory. 📝 Registrations are now open. Register through the link in bio. Come for the trail. Stay for the conversations. Leave with a story. DOON WALKERS Community • Commitment • Movement DehradunDiaries Uttarakhand ExploreUttarakhand MountainTrails TempleTrail HikingIndia WeekendGetaway ExploreWithDoonWalkers\n\nOrganized by @doon_walkers. How to join: Registration link in bio",
+    "startAt": "2026-12-06T06:15:00+05:30",
+    "endAt": "2026-12-06T12:00:00+05:30",
+    "venue": {
+      "name": "Dhyan Dhareshwar Mahadev, Matogi",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgT41MFytQe",
+        "checkedAt": "2026-11-30T04:27:44.415Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgT41MFytQe",
+        "checkedAt": "2026-11-30T02:32:34.357Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-11-30T04:27:44.415Z",
+    "lastSeenAt": "2026-11-30T04:27:44.415Z",
+    "lastCheckedAt": "2026-11-30T04:27:44.415Z"
   }
 ]
