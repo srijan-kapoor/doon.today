@@ -1,436 +1,5 @@
 [
   {
-    "id": "809c9f869a253782",
-    "slug": "dehradun-literature-festival",
-    "title": "Dehradun Literature Festival",
-    "description": "The Dehradun Literature Festival returns for its 8th edition, bringing together celebrated authors, poets, thinkers, artists, and readers for inspiring conversations on literature, culture, art, and contemporary ideas. This year’s theme, “Life. Literature. Legacy.”, celebrates the stories we inherit, the lives we shape, and the ideas and works we leave behind. Set in the beautiful Doon Valley, the festival features engaging discussions, book sessions, poetry, music, theatre, and workshops. Join us for a celebration of words, ideas, and enduring legacies.",
-    "startAt": "2026-11-29T04:30:00.000Z",
-    "endAt": "2026-11-29T15:30:00.000Z",
-    "venue": {
-      "name": "Doon International School",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "area": "Dalanwala",
-      "geo": {
-        "lat": 30.3129,
-        "lng": 78.0534
-      }
-    },
-    "categories": [
-      "Books",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/dehradun-literature-festival-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.902Z",
-        "confidence": 0.95
-      },
-      {
-        "provider": "literaturefestival",
-        "url": "https://www.dehradunliteraturefestival.com/",
-        "checkedAt": "2026-11-29T14:23:53.425Z",
-        "confidence": 0.9
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-10-18T07:29:45.461Z",
-    "lastSeenAt": "2026-11-29T14:23:53.425Z",
-    "lastCheckedAt": "2026-11-29T14:23:53.425Z",
-    "sequence": 2,
-    "modifiedAt": "2026-11-29T00:09:19.486Z"
-  },
-  {
-    "id": "0857224a668956ef",
-    "slug": "moon-phase-pottery-2026-11-29",
-    "title": "Moon Phase Pottery",
-    "description": "",
-    "startAt": "2026-11-29T15:00:00+05:30",
-    "endAt": "2026-11-29T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 649,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/moon-phase-pottery/ET00520890",
-        "externalId": "ET00520890",
-        "checkedAt": "2026-11-29T02:29:44.102Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-29T02:29:44.102Z",
-    "lastSeenAt": "2026-11-29T02:29:44.102Z",
-    "lastCheckedAt": "2026-11-29T02:29:44.102Z"
-  },
-  {
-    "id": "63d32197d5c9b705",
-    "slug": "closed-terrarium-making-2026-11-29",
-    "title": "Closed Terrarium Making",
-    "description": "",
-    "startAt": "2026-11-29T15:00:00+05:30",
-    "endAt": "2026-11-29T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/closed-terrarium-making/ET00512598",
-        "externalId": "ET00512598",
-        "checkedAt": "2026-11-29T02:29:47.310Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-29T02:29:47.310Z",
-    "lastSeenAt": "2026-11-29T02:29:47.310Z",
-    "lastCheckedAt": "2026-11-29T02:29:47.310Z"
-  },
-  {
-    "id": "9ddf459c1036b3c3",
-    "slug": "open-terrarium-workshop-2026-11-29",
-    "title": "Open Terrarium Workshop",
-    "description": "",
-    "startAt": "2026-11-29T15:00:00+05:30",
-    "endAt": "2026-11-29T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/open-terrarium-workshop/ET00512636",
-        "externalId": "ET00512636",
-        "checkedAt": "2026-11-29T02:29:54.422Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-29T02:29:54.422Z",
-    "lastSeenAt": "2026-11-29T02:29:54.422Z",
-    "lastCheckedAt": "2026-11-29T02:29:54.422Z"
-  },
-  {
-    "id": "c182eb9d65bb11c8",
-    "slug": "ceramic-lucky-charm",
-    "title": "Ceramic Lucky Charm",
-    "description": "",
-    "startAt": "2026-11-29T15:00:00+05:30",
-    "endAt": "2026-11-29T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 599,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/ceramic-lucky-charm/ET00520901",
-        "externalId": "ET00520901",
-        "checkedAt": "2026-11-29T02:29:57.423Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-29T02:29:57.423Z",
-    "lastSeenAt": "2026-11-29T02:29:57.423Z",
-    "lastCheckedAt": "2026-11-29T02:29:57.423Z"
-  },
-  {
-    "id": "c602bc97b9a444ed",
-    "slug": "build-your-own-tiny-world-2026-11-29",
-    "title": "Build Your Own Tiny World",
-    "description": "",
-    "startAt": "2026-11-29T15:00:00+05:30",
-    "endAt": "2026-11-29T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 899,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/build-your-own-tiny-world/ET00513995",
-        "externalId": "ET00513995",
-        "checkedAt": "2026-11-29T02:29:42.137Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-29T02:29:42.137Z",
-    "lastSeenAt": "2026-11-29T02:29:42.137Z",
-    "lastCheckedAt": "2026-11-29T02:29:42.137Z"
-  },
-  {
-    "id": "d48ec173916fa644",
-    "slug": "galaxy-resin-art-workshop-2026-11-29",
-    "title": "Galaxy Resin Art Workshop",
-    "description": "",
-    "startAt": "2026-11-29T15:00:00+05:30",
-    "endAt": "2026-11-29T16:00:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 849,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/galaxy-resin-art-workshop/ET00512132",
-        "externalId": "ET00512132",
-        "checkedAt": "2026-11-29T02:29:48.894Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-29T02:29:48.894Z",
-    "lastSeenAt": "2026-11-29T02:29:48.894Z",
-    "lastCheckedAt": "2026-11-29T02:29:48.894Z"
-  },
-  {
-    "id": "9a0f92a2f6f91dc9",
-    "slug": "where-did-we-come-from-what-s-our-genesis",
-    "title": "Where did we come from? What's our genesis?",
-    "description": "Meetup event in Dehradun. Check the organizer page for the latest details.",
-    "startAt": "2026-11-29T11:30:00.000Z",
-    "endAt": "2026-11-29T13:30:00.000Z",
-    "venue": {
-      "name": "Y Cafe & Restaurant",
-      "address": "Hotel White House, 15/7, Subhash Rd, behind St. Joseph's Academy School, Irigation Colony, Karanpur, Dehradun, Uttarakhand 24800, Dehradun, UK",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "meetup",
-        "url": "https://www.meetup.com/dehra-dun-creating-community-meetup-group/events/317602631/",
-        "externalId": "317602631",
-        "checkedAt": "2026-11-29T02:28:45.139Z",
-        "confidence": 0.9
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-11-28T14:23:34.038Z",
-    "lastSeenAt": "2026-11-29T02:28:45.139Z",
-    "lastCheckedAt": "2026-11-29T02:28:45.139Z",
-    "missedRuns": 1
-  },
-  {
-    "id": "b36082addcdc9932",
-    "slug": "closer-standup-comedy-show-by-vivek-kapruwan",
-    "title": "\"Closer\" Standup Comedy Show by Vivek Kapruwan",
-    "description": "Just a witty stuff of vivek that will make you laugh :)",
-    "startAt": "2026-11-29T18:30:00+05:30",
-    "endAt": "2026-11-29T19:30:00+05:30",
-    "venue": {
-      "name": "Cafe Laata,Jakhan",
-      "address": "Cafe Laata, Top Floor Chopra Complex,Jakhan,Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Jakhan",
-      "geo": {
-        "lat": 30.3636,
-        "lng": 78.068
-      }
-    },
-    "categories": [
-      "Comedy"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 399,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/kya-karna-hai-firr/ET00338460",
-        "externalId": "ET00338460",
-        "checkedAt": "2026-11-14T19:15:18.187Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-14T19:15:18.187Z",
-    "lastSeenAt": "2026-11-14T19:15:18.187Z",
-    "lastCheckedAt": "2026-11-14T19:15:18.187Z"
-  },
-  {
-    "id": "f698989035ae2ed6",
-    "slug": "mukul-sharma-live-a-poetry-storytelling-show",
-    "title": "Mukul Sharma Live - A Poetry & Storytelling Show",
-    "description": "Arz Kiya Hai by Mukul Sharma Arz Kiya Hai is a live poetry and storytelling show by Mukul Sharma. Through heartfelt words and relatable stories, Mukul explores love, heartbreak, relationships and the emotions of everyday life. Join us for an intimate evening of poetry, stories and meaningful conversations.",
-    "startAt": "2026-11-29T19:00:00+05:30",
-    "endAt": "2026-11-29T20:15:00+05:30",
-    "venue": {
-      "name": "Venue To Be Announced: Dehradun",
-      "address": "Dehradun, Uttarakhand India Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.31649,
-        "lng": 78.03219
-      }
-    },
-    "categories": [
-      "Books"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/mukul-sharma-live-a-poetry-and-storytelling-show/3900030974543518",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-11-05T09:37:22.961Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
-  },
-  {
     "id": "18c10e36589b0118",
     "slug": "global-study-abroad-expo",
     "title": "Global Study Abroad Expo",
@@ -943,7 +512,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.903Z",
+        "checkedAt": "2026-11-30T00:08:41.803Z",
         "confidence": 0.95
       },
       {
@@ -960,8 +529,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-11-29T14:25:06.492Z",
-    "lastCheckedAt": "2026-11-29T14:25:06.492Z",
+    "lastSeenAt": "2026-11-30T00:08:41.803Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.803Z",
     "occurrences": [
       "2026-12-06T10:30:00.000Z",
       "2026-12-20T10:30:00.000Z"
@@ -1131,7 +700,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/screening-of-abu-dhabi-gp-lights-out-social-community-meetup-dec6-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.904Z",
+        "checkedAt": "2026-11-30T00:08:41.807Z",
         "confidence": 0.95
       }
     ],
@@ -1141,8 +710,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-27T00:08:37.060Z",
-    "lastSeenAt": "2026-11-29T00:09:13.904Z",
-    "lastCheckedAt": "2026-11-29T00:09:13.904Z"
+    "lastSeenAt": "2026-11-30T00:08:41.807Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
   },
   {
     "id": "e466e09b8c9739f4",
@@ -1319,7 +888,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naam-sujal-india-tour-dehradun-dec11-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.903Z",
+        "checkedAt": "2026-11-30T00:08:41.806Z",
         "confidence": 0.95
       }
     ],
@@ -1329,8 +898,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T00:08:44.417Z",
-    "lastSeenAt": "2026-11-29T00:09:13.903Z",
-    "lastCheckedAt": "2026-11-29T00:09:13.903Z"
+    "lastSeenAt": "2026-11-30T00:08:41.806Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.806Z"
   },
   {
     "id": "1ff1bdee8c7328bb",
@@ -1494,7 +1063,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-moto-fest-2026-dec20-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.904Z",
+        "checkedAt": "2026-11-30T00:08:41.807Z",
         "confidence": 0.95
       },
       {
@@ -1510,8 +1079,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-31T00:10:41.499Z",
-    "lastSeenAt": "2026-11-29T14:23:25.489Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.489Z"
+    "lastSeenAt": "2026-11-30T00:08:41.807Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
   },
   {
     "id": "2b6e7260a9346d9b",
@@ -1541,7 +1110,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-bel-awards-2026-dec20-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.904Z",
+        "checkedAt": "2026-11-30T00:08:41.807Z",
         "confidence": 0.95
       },
       {
@@ -1563,8 +1132,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-05T09:37:22.961Z",
-    "lastSeenAt": "2026-11-29T14:23:25.491Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.491Z",
+    "lastSeenAt": "2026-11-30T00:08:41.807Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.807Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.093Z"
   },
@@ -1639,7 +1208,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.903Z",
+        "checkedAt": "2026-11-30T00:08:41.807Z",
         "confidence": 0.95
       }
     ],
@@ -1649,8 +1218,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-11-29T00:09:13.903Z",
-    "lastCheckedAt": "2026-11-29T00:09:13.903Z"
+    "lastSeenAt": "2026-11-30T00:08:41.807Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
   },
   {
     "id": "13607c0b679d89e4",
@@ -1825,7 +1394,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.904Z",
+        "checkedAt": "2026-11-30T00:08:41.807Z",
         "confidence": 0.95
       },
       {
@@ -1854,51 +1423,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-13T00:08:36.792Z",
-    "lastSeenAt": "2026-11-29T14:23:25.489Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.489Z"
-  },
-  {
-    "id": "a106392fadf2f965",
-    "slug": "new-year-s-eve",
-    "title": "New Year's Eve",
-    "description": "Step into a dazzling night of glamour, music, and high-energy celebration as we present New Year’s Eve 2026.Get ready for an electrifying countdown where immersive visuals, pulsating beats, and spectacular performances come together to welcome the New Year in unforgettable style.Dance the night away to a virtual DJ set and multiple artist DJs playing back-to-back, keeping the energy soaring till midnight and beyond. As the clock strikes twelve, witness a thrilling countdown celebration amplified by surprise acts and a breathtaking fire show that lights up the night.With an opulent ambience, vibrant crowd, and non-stop entertainment, this is not just a party—it’s a statement celebration. Ring in 2026, where every moment sparkles and every beat counts.",
-    "startAt": "2026-12-31T19:00:00+05:30",
-    "endAt": "2027-01-01T01:00:00+05:30",
-    "venue": {
-      "name": "Rumours | Jakhan, Dehradun",
-      "address": "Jakhan, Dehradun Dehradun",
-      "city": "Dehradun",
-      "area": "Jakhan",
-      "geo": {
-        "lat": 30.3673,
-        "lng": 78.0718
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 299,
-      "maxPrice": 999,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/new-years-eve/4100031054343037",
-        "checkedAt": "2026-11-29T14:23:25.490Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-11-29T02:28:14.610Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T00:08:41.807Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
   },
   {
     "id": "4ddbc7bfa13bac09",
@@ -1929,7 +1455,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/nye-edit-2027-the-ultimate-new-year-eve-at-gostops-mussoorie-clock-tower-dec31-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.904Z",
+        "checkedAt": "2026-11-30T00:08:41.808Z",
         "confidence": 0.95
       }
     ],
@@ -1939,8 +1465,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-14T00:08:36.688Z",
-    "lastSeenAt": "2026-11-29T00:09:13.904Z",
-    "lastCheckedAt": "2026-11-29T00:09:13.904Z"
+    "lastSeenAt": "2026-11-30T00:08:41.808Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.808Z"
   },
   {
     "id": "b59dab4202710ff2",
@@ -2120,7 +1646,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.904Z",
+        "checkedAt": "2026-11-30T00:08:41.807Z",
         "confidence": 0.95
       },
       {
@@ -2136,8 +1662,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+    "lastSeenAt": "2026-11-30T00:08:41.807Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
   },
   {
     "id": "7375042e471850ac",
@@ -2168,7 +1694,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.904Z",
+        "checkedAt": "2026-11-30T00:08:41.807Z",
         "confidence": 0.95
       }
     ],
@@ -2178,8 +1704,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-11-29T00:09:13.904Z",
-    "lastCheckedAt": "2026-11-29T00:09:13.904Z",
+    "lastSeenAt": "2026-11-30T00:08:41.807Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.807Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2265,7 +1791,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-11-29T00:09:13.899Z",
+        "checkedAt": "2026-11-30T00:08:41.807Z",
         "confidence": 0.95
       },
       {
@@ -2281,8 +1807,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-11-29T14:23:25.490Z",
-    "lastCheckedAt": "2026-11-29T14:23:25.490Z",
+    "lastSeenAt": "2026-11-30T00:08:41.807Z",
+    "lastCheckedAt": "2026-11-30T00:08:41.807Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },

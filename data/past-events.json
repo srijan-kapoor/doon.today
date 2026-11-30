@@ -1,5 +1,436 @@
 [
   {
+    "id": "809c9f869a253782",
+    "slug": "dehradun-literature-festival",
+    "title": "Dehradun Literature Festival",
+    "description": "The Dehradun Literature Festival returns for its 8th edition, bringing together celebrated authors, poets, thinkers, artists, and readers for inspiring conversations on literature, culture, art, and contemporary ideas. This year’s theme, “Life. Literature. Legacy.”, celebrates the stories we inherit, the lives we shape, and the ideas and works we leave behind. Set in the beautiful Doon Valley, the festival features engaging discussions, book sessions, poetry, music, theatre, and workshops. Join us for a celebration of words, ideas, and enduring legacies.",
+    "startAt": "2026-11-29T04:30:00.000Z",
+    "endAt": "2026-11-29T15:30:00.000Z",
+    "venue": {
+      "name": "Doon International School",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "area": "Dalanwala",
+      "geo": {
+        "lat": 30.3129,
+        "lng": 78.0534
+      }
+    },
+    "categories": [
+      "Books",
+      "Culture"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/dehradun-literature-festival-2026-buy-tickets",
+        "checkedAt": "2026-11-29T00:09:13.902Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "literaturefestival",
+        "url": "https://www.dehradunliteraturefestival.com/",
+        "checkedAt": "2026-11-29T14:23:53.425Z",
+        "confidence": 0.9
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-10-18T07:29:45.461Z",
+    "lastSeenAt": "2026-11-29T14:23:53.425Z",
+    "lastCheckedAt": "2026-11-29T14:23:53.425Z",
+    "sequence": 2,
+    "modifiedAt": "2026-11-29T00:09:19.486Z"
+  },
+  {
+    "id": "f698989035ae2ed6",
+    "slug": "mukul-sharma-live-a-poetry-storytelling-show",
+    "title": "Mukul Sharma Live - A Poetry & Storytelling Show",
+    "description": "Arz Kiya Hai by Mukul Sharma Arz Kiya Hai is a live poetry and storytelling show by Mukul Sharma. Through heartfelt words and relatable stories, Mukul explores love, heartbreak, relationships and the emotions of everyday life. Join us for an intimate evening of poetry, stories and meaningful conversations.",
+    "startAt": "2026-11-29T19:00:00+05:30",
+    "endAt": "2026-11-29T20:15:00+05:30",
+    "venue": {
+      "name": "Venue To Be Announced: Dehradun",
+      "address": "Dehradun, Uttarakhand India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.31649,
+        "lng": 78.03219
+      }
+    },
+    "categories": [
+      "Books"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/mukul-sharma-live-a-poetry-and-storytelling-show/3900030974543518",
+        "checkedAt": "2026-11-29T14:23:25.490Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-11-05T09:37:22.961Z",
+    "lastSeenAt": "2026-11-29T14:23:25.490Z",
+    "lastCheckedAt": "2026-11-29T14:23:25.490Z"
+  },
+  {
+    "id": "b36082addcdc9932",
+    "slug": "closer-standup-comedy-show-by-vivek-kapruwan",
+    "title": "\"Closer\" Standup Comedy Show by Vivek Kapruwan",
+    "description": "Just a witty stuff of vivek that will make you laugh :)",
+    "startAt": "2026-11-29T18:30:00+05:30",
+    "endAt": "2026-11-29T19:30:00+05:30",
+    "venue": {
+      "name": "Cafe Laata,Jakhan",
+      "address": "Cafe Laata, Top Floor Chopra Complex,Jakhan,Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Jakhan",
+      "geo": {
+        "lat": 30.3636,
+        "lng": 78.068
+      }
+    },
+    "categories": [
+      "Comedy"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/kya-karna-hai-firr/ET00338460",
+        "externalId": "ET00338460",
+        "checkedAt": "2026-11-14T19:15:18.187Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-14T19:15:18.187Z",
+    "lastSeenAt": "2026-11-14T19:15:18.187Z",
+    "lastCheckedAt": "2026-11-14T19:15:18.187Z"
+  },
+  {
+    "id": "9a0f92a2f6f91dc9",
+    "slug": "where-did-we-come-from-what-s-our-genesis",
+    "title": "Where did we come from? What's our genesis?",
+    "description": "Meetup event in Dehradun. Check the organizer page for the latest details.",
+    "startAt": "2026-11-29T11:30:00.000Z",
+    "endAt": "2026-11-29T13:30:00.000Z",
+    "venue": {
+      "name": "Y Cafe & Restaurant",
+      "address": "Hotel White House, 15/7, Subhash Rd, behind St. Joseph's Academy School, Irigation Colony, Karanpur, Dehradun, Uttarakhand 24800, Dehradun, UK",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "meetup",
+        "url": "https://www.meetup.com/dehra-dun-creating-community-meetup-group/events/317602631/",
+        "externalId": "317602631",
+        "checkedAt": "2026-11-29T02:28:45.139Z",
+        "confidence": 0.9
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-11-28T14:23:34.038Z",
+    "lastSeenAt": "2026-11-29T02:28:45.139Z",
+    "lastCheckedAt": "2026-11-29T02:28:45.139Z",
+    "missedRuns": 1
+  },
+  {
+    "id": "c602bc97b9a444ed",
+    "slug": "build-your-own-tiny-world-2026-11-29",
+    "title": "Build Your Own Tiny World",
+    "description": "",
+    "startAt": "2026-11-29T15:00:00+05:30",
+    "endAt": "2026-11-29T16:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 899,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/build-your-own-tiny-world/ET00513995",
+        "externalId": "ET00513995",
+        "checkedAt": "2026-11-29T02:29:42.137Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-29T02:29:42.137Z",
+    "lastSeenAt": "2026-11-29T02:29:42.137Z",
+    "lastCheckedAt": "2026-11-29T02:29:42.137Z"
+  },
+  {
+    "id": "c182eb9d65bb11c8",
+    "slug": "ceramic-lucky-charm",
+    "title": "Ceramic Lucky Charm",
+    "description": "",
+    "startAt": "2026-11-29T15:00:00+05:30",
+    "endAt": "2026-11-29T16:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 599,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/ceramic-lucky-charm/ET00520901",
+        "externalId": "ET00520901",
+        "checkedAt": "2026-11-29T02:29:57.423Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-29T02:29:57.423Z",
+    "lastSeenAt": "2026-11-29T02:29:57.423Z",
+    "lastCheckedAt": "2026-11-29T02:29:57.423Z"
+  },
+  {
+    "id": "63d32197d5c9b705",
+    "slug": "closed-terrarium-making-2026-11-29",
+    "title": "Closed Terrarium Making",
+    "description": "",
+    "startAt": "2026-11-29T15:00:00+05:30",
+    "endAt": "2026-11-29T16:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 899,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/closed-terrarium-making/ET00512598",
+        "externalId": "ET00512598",
+        "checkedAt": "2026-11-29T02:29:47.310Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-29T02:29:47.310Z",
+    "lastSeenAt": "2026-11-29T02:29:47.310Z",
+    "lastCheckedAt": "2026-11-29T02:29:47.310Z"
+  },
+  {
+    "id": "d48ec173916fa644",
+    "slug": "galaxy-resin-art-workshop-2026-11-29",
+    "title": "Galaxy Resin Art Workshop",
+    "description": "",
+    "startAt": "2026-11-29T15:00:00+05:30",
+    "endAt": "2026-11-29T16:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 849,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/galaxy-resin-art-workshop/ET00512132",
+        "externalId": "ET00512132",
+        "checkedAt": "2026-11-29T02:29:48.894Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-29T02:29:48.894Z",
+    "lastSeenAt": "2026-11-29T02:29:48.894Z",
+    "lastCheckedAt": "2026-11-29T02:29:48.894Z"
+  },
+  {
+    "id": "0857224a668956ef",
+    "slug": "moon-phase-pottery-2026-11-29",
+    "title": "Moon Phase Pottery",
+    "description": "",
+    "startAt": "2026-11-29T15:00:00+05:30",
+    "endAt": "2026-11-29T16:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 649,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/moon-phase-pottery/ET00520890",
+        "externalId": "ET00520890",
+        "checkedAt": "2026-11-29T02:29:44.102Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-29T02:29:44.102Z",
+    "lastSeenAt": "2026-11-29T02:29:44.102Z",
+    "lastCheckedAt": "2026-11-29T02:29:44.102Z"
+  },
+  {
+    "id": "9ddf459c1036b3c3",
+    "slug": "open-terrarium-workshop-2026-11-29",
+    "title": "Open Terrarium Workshop",
+    "description": "",
+    "startAt": "2026-11-29T15:00:00+05:30",
+    "endAt": "2026-11-29T16:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 899,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/open-terrarium-workshop/ET00512636",
+        "externalId": "ET00512636",
+        "checkedAt": "2026-11-29T02:29:54.422Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-29T02:29:54.422Z",
+    "lastSeenAt": "2026-11-29T02:29:54.422Z",
+    "lastCheckedAt": "2026-11-29T02:29:54.422Z"
+  },
+  {
     "id": "52ec83369102ee3b",
     "slug": "sunday-sunrise-hike-khedasuri-temple-trail",
     "title": "Sunday Sunrise Hike: Khedasuri Temple Trail",
@@ -5387,135 +5818,5 @@
     "firstSeenAt": "2026-10-29T08:49:55.011Z",
     "lastSeenAt": "2026-10-29T08:49:55.011Z",
     "lastCheckedAt": "2026-10-29T08:49:55.011Z"
-  },
-  {
-    "id": "e7b921ae8508fd72",
-    "slug": "dark-side-of-basque-og-shez-katch-jerry",
-    "title": "Dark Side of Basque - OG SHEZ | Katch & Jerry",
-    "description": "",
-    "startAt": "2026-10-30T14:30:00.000Z",
-    "endAt": "2026-10-30T19:30:00.000Z",
-    "venue": {
-      "name": "Basque | Malsi, Dehradun",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "area": "Malsi",
-      "geo": {
-        "lat": 30.3911,
-        "lng": 78.0713
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 599,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/dark-side-of-basque-og-shez-katch-jerry-oct30-2026-buy-tickets",
-        "checkedAt": "2026-10-30T09:16:21.862Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-10-30T09:16:21.862Z",
-    "lastCheckedAt": "2026-10-30T09:16:21.862Z"
-  },
-  {
-    "id": "84b798a1be8f1db3",
-    "slug": "virasat-2026-indian-ocean-live",
-    "title": "Virasat 2026: Indian Ocean LIVE",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-10-30T20:00:00+05:30",
-    "endAt": "2026-10-30T22:00:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-8",
-        "externalId": "2026-8-indian-ocean-live",
-        "checkedAt": "2026-10-30T18:25:51.880Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T14:48:02.685Z",
-    "lastSeenAt": "2026-10-30T18:25:51.880Z",
-    "lastCheckedAt": "2026-10-30T18:25:51.880Z"
-  },
-  {
-    "id": "064d632cbcd64e99",
-    "slug": "virasat-2026-sitar-recital-by-dhruv-bedi",
-    "title": "Virasat 2026: Sitar recital by Dhruv Bedi",
-    "description": "Ticketed instrumental performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-10-30T19:00:00+05:30",
-    "endAt": "2026-10-30T20:00:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-8",
-        "externalId": "2026-8-sitar-recital-by-dhruv-bedi",
-        "checkedAt": "2026-10-30T18:25:51.880Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T03:52:50.746Z",
-    "lastSeenAt": "2026-10-30T18:25:51.880Z",
-    "lastCheckedAt": "2026-10-30T18:25:51.880Z"
   }
 ]
