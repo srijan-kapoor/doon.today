@@ -1,5 +1,49 @@
 [
   {
+    "id": "e293ea217540b15a",
+    "slug": "cloud-unplugged-2026",
+    "title": "Cloud Unplugged 2026",
+    "description": "Meetup event in Dehradun. Check the organizer page for the latest details.",
+    "startAt": "2026-11-30T05:30:00.000Z",
+    "endAt": "2026-11-30T11:30:00.000Z",
+    "venue": {
+      "name": "Graphic Era Deemed to be University",
+      "address": "566/6, Bell Road, Society Area, Clement Town, Dehradun, Uttarakhand 248002, India, Dehradun, UK",
+      "city": "Dehradun",
+      "area": "Clement Town",
+      "geo": {
+        "lat": 30.26802,
+        "lng": 77.99612
+      },
+      "geoFrom": "table"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "meetup",
+        "url": "https://www.meetup.com/aws-sbg-at-graphic-era-deemed-to-be-university/events/317578439/",
+        "externalId": "317578439",
+        "checkedAt": "2026-11-29T02:28:45.139Z",
+        "confidence": 0.9
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-11-26T14:25:06.587Z",
+    "lastSeenAt": "2026-11-29T02:28:45.139Z",
+    "lastCheckedAt": "2026-11-29T02:28:45.139Z",
+    "missedRuns": 2
+  },
+  {
     "id": "809c9f869a253782",
     "slug": "dehradun-literature-festival",
     "title": "Dehradun Literature Festival",
@@ -5610,171 +5654,5 @@
     "lastSeenAt": "2026-10-21T20:13:18.307Z",
     "lastCheckedAt": "2026-10-21T20:13:18.307Z",
     "missedRuns": 2
-  },
-  {
-    "id": "96297d668f206584",
-    "slug": "rajat-chauhan-live-a-solo-standup-comedy-show",
-    "title": "Rajat Chauhan Live : A Solo Standup Comedy Show",
-    "description": "Get ready for an evening of sharp, effortless and feel-good comedy as rajat chauhan takes the stage with a lineup of exciting acts! Catch him live at Hideout Comedy Club along with some of the finest comics in the scene, bringing fresh stories, quick wit, and the kind of relatable humour that keeps you hooked from start to finish. A perfect plan for a chill night out good vibes, great jokes, and a show that promises plenty of laughs. Book your seats now!",
-    "startAt": "2026-10-31T17:00:00+05:30",
-    "endAt": "2026-10-31T18:30:00+05:30",
-    "venue": {
-      "name": "Diablo Dehradun: Dehradun",
-      "address": "5th Floor, Municipal No. 205, The Stallion, Rajpur Road, IAS Officers Colony, Rajpur, Dehradun, Uttarakhand 248009, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3844,
-        "lng": 78.0906
-      }
-    },
-    "categories": [
-      "Comedy"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/rajat-chauhan-live-a-solo-standup-comedy-show/3900030824167154",
-        "checkedAt": "2026-10-31T14:34:44.953Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-10-26T15:15:28.890Z",
-    "lastSeenAt": "2026-10-31T14:34:44.953Z",
-    "lastCheckedAt": "2026-10-31T14:34:44.953Z"
-  },
-  {
-    "id": "8033fa76e24f930a",
-    "slug": "tla-unscripted",
-    "title": "TLA Unscripted",
-    "description": "TLA Unscripted is a social experience designed to bring people together through fun activities, engaging icebreakers, and meaningful conversations. Whether you’re looking to meet new people, discover shared interests, or simply enjoy a great evening in good company, the event offers a relaxed and welcoming space to connect beyond your usual circle and build genuine connections.",
-    "startAt": "2026-10-31T11:30:00.000Z",
-    "endAt": "2026-10-31T13:00:00.000Z",
-    "venue": {
-      "name": "Cafe Brew Casa",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.372,
-        "lng": 78.0788
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 299,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/tla-unscripted-oct31-2026-buy-tickets",
-        "checkedAt": "2026-10-31T00:10:41.498Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-10-31T00:10:41.498Z",
-    "lastCheckedAt": "2026-10-31T00:10:41.498Z"
-  },
-  {
-    "id": "1326f36e49ca9a74",
-    "slug": "aws-student-community-day-dehradun-2026",
-    "title": "AWS Student Community Day Dehradun 2026",
-    "description": "Meetup event in Dehradun. Check the organizer page for the latest details.",
-    "startAt": "2026-10-31T02:30:00.000Z",
-    "endAt": "2026-10-31T11:30:00.000Z",
-    "venue": {
-      "name": "Graphic Era Deemed to be University",
-      "address": "566/6, Bell Road, Society Area, Clement Town, Dehradun, Uttarakhand 248002, India, Dehradun, UK",
-      "city": "Dehradun",
-      "area": "Clement Town",
-      "geo": {
-        "lat": 30.26802,
-        "lng": 77.99612
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Meetups"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "meetup",
-        "url": "https://www.meetup.com/aws-sbg-at-graphic-era-deemed-to-be-university/events/316766651/",
-        "externalId": "316766651",
-        "checkedAt": "2026-10-30T20:52:44.532Z",
-        "confidence": 0.9
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-10-18T07:29:54.460Z",
-    "lastSeenAt": "2026-10-30T20:52:44.532Z",
-    "lastCheckedAt": "2026-10-30T20:52:44.532Z"
-  },
-  {
-    "id": "d4d9fc92cd652a4a",
-    "slug": "deathtoll-hillbomb",
-    "title": "DEATHTOLL HILLBOMB",
-    "description": "DEATHTOLL HILLBOMB • Date: Saturday, Oct 31 • Time: 4:00 PM Sharp • Meet: Mussoorie Diversion (opposite Sosuru) Plan: 1. Park at Diversion 2. Head up to Old Rajpur Market (walk/Vikram/lift) 3. Downhill bomb back to Diversion 4. Game of SKATE back at Sosuru Notes: 1. No permits. Open roads. Bomb at your own risk. 2. Spooky fits, face paint, or costumes welcome. 3. Non-skaters welcome to pull up and watch.\n\nOrganized by @dooncult. How to join: Walk-in at Mussoorie Diversion, opposite Sosuru; non-skaters welcome to watch",
-    "startAt": "2026-10-31T16:00:00+05:30",
-    "venue": {
-      "name": "Mussoorie Diversion (opposite Sosuru)",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Outdoors",
-      "Fitness"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://www.instagram.com/p/DfFYl6Eyz-R",
-        "checkedAt": "2026-10-30T18:13:40.629Z",
-        "confidence": 1
-      },
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DfFYl6Eyz-R",
-        "checkedAt": "2026-10-30T15:05:56.192Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 5
-    },
-    "firstSeenAt": "2026-10-30T18:13:40.629Z",
-    "lastSeenAt": "2026-10-30T18:13:40.629Z",
-    "lastCheckedAt": "2026-10-30T18:13:40.629Z"
   }
 ]
