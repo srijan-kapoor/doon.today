@@ -5,7 +5,7 @@ import { ingestStatus } from '../../../data/status';
 import { googleDateRange, toInstant } from '../../../lib/ics.mjs';
 import { occurrencesOf, istTime } from '../../../lib/dates.mjs';
 import { eventJsonLd, eventPageTitle, eventSummary } from '../../../lib/seo.mjs';
-import { cardWhen, cardWhere } from '../../../lib/og.mjs';
+import { cardWhen, relatedWhere } from '../../../lib/og.mjs';
 import { relatedEvents } from '../../../lib/related.mjs';
 import { sourceLabel, detailsLinkLabel, priceLabel } from '../../../lib/sources.mjs';
 import { eventAbout } from '../../../lib/feedback.mjs';
@@ -105,7 +105,7 @@ const detailsLabel = detailsLinkLabel(primarySource);
         <h2 id="related-heading">More in Dehradun</h2>
         <ul>
           {upcoming.map((e) => (
-            <li><a href={`/events/${e.slug}/`}>{e.title}</a><span>{cardWhen(e)} · {cardWhere(e).replace(/ · Dehradun$/, '')}</span></li>
+            <li><a href={`/events/${e.slug}/`}>{e.title}</a><span>{[cardWhen(e), relatedWhere(e)].filter(Boolean).join(' · ')}</span></li>
           ))}
         </ul>
       </section>

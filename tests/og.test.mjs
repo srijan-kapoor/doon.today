@@ -16,6 +16,15 @@ test('a venue named after the city does not repeat it', async () => {
   const { cardWhere } = await import('../src/lib/og.mjs');
   assert.equal(cardWhere(event({ venue: { name: 'Law Prep Tutorial : Dehradun', area: 'Garhi Cantt' } })), 'Law Prep Tutorial · Garhi Cantt · Dehradun');
   assert.equal(cardWhere(event({ venue: { name: 'Rumours | Jakhan', area: 'Jakhan' } })), 'Rumours | Jakhan · Dehradun', 'an area the venue name already says is not said twice');
+  assert.equal(cardWhere(event({ venue: { name: 'Rajpuri Kitchen', area: 'Rajpur' } })), 'Rajpuri Kitchen · Rajpur · Dehradun', 'only a whole word counts as the venue saying the area');
+});
+
+test('the line under a related event has no city, and no stand-in venue', async () => {
+  const { relatedWhere } = await import('../src/lib/og.mjs');
+  assert.equal(relatedWhere(event({ venue: { name: 'Law Prep Tutorial : Dehradun', area: 'Garhi Cantt' } })), 'Law Prep Tutorial · Garhi Cantt');
+  assert.equal(relatedWhere(event({ venue: { name: 'Venue To Be Announced' } })), '', 'a stand-in says nothing');
+  assert.equal(relatedWhere(event({ venue: { name: 'Venue TBA', area: 'Rajpur' } })), 'Rajpur');
+  assert.equal(relatedWhere(event({ venue: { name: 'Rumours | Jakhan', area: 'Jakhan' } })), 'Rumours | Jakhan');
 });
 
 test('the card is a 1200 by 630 PNG, even for a very long title', async () => {

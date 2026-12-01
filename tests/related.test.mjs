@@ -34,6 +34,15 @@ test('related events: no more than two from one venue, and events with nothing t
   assert.deepEqual(slugs(relatedEvents(ev('m', '2026-12-10T10:00:00+05:30', ['Music']), same, { now })), ['a', 'b', 'd'], 'a third event at the same cafe is skipped');
 });
 
+test('related events: spelling variants of one venue count as one venue for the cap', () => {
+  const at = (slug, startAt, venue) => ({ ...ev(slug, startAt, ['Music']), venue: { name: venue, city: 'Dehradun' } });
+  const list = [
+    at('a', '2026-12-12T10:00:00+05:30', 'Ministry of Sound: Dehradun'), at('b', '2026-12-13T10:00:00+05:30', 'Ministry of Sound Dehradun'),
+    at('c', '2026-12-14T10:00:00+05:30', 'Ministry of Sound'), at('d', '2026-12-20T10:00:00+05:30', 'Hall')
+  ];
+  assert.deepEqual(slugs(relatedEvents(ev('m', '2026-12-10T10:00:00+05:30', ['Music']), list, { now })), ['a', 'b', 'd']);
+});
+
 test('related events: the event itself is left out, the list is capped, and a short or empty pool is fine', () => {
   const me = ev('me', '2026-12-10T19:00:00+05:30', ['Music']);
   const pool = ['a', 'b', 'c', 'd', 'e'].map((s, i) => ev(s, `2026-12-1${i}T19:00:00+05:30`, ['Music']));

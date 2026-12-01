@@ -7,6 +7,7 @@ import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import { nextOccurrence, DATE_ONLY, toInstant } from './dates.mjs';
 import { priceLabel } from './sources.mjs';
+import { wordMatcher, isPlaceholderVenue } from '../../ingest/lib/utils.mjs';
 
 const require = createRequire(import.meta.url);
 const font = (pkg, file) => fs.readFileSync(require.resolve(`${pkg}/files/${file}`));
@@ -32,12 +33,20 @@ export function cardWhen(e) {
   return text;
 }
 
+/** The venue's name without the city ("IRDT Auditorium: Dehradun" is "IRDT Auditorium"). */
+const venueName = (e) => String(e.venue?.name || '').replace(/\s*[:,-]\s*dehradun$/i, '');
+/** The area, unless the venue's name already says it ("Rumours | Jakhan"). Whole words: "Rajpuri Kitchen" doesn't say Rajpur. */
+const areaToAdd = (e) => (e.venue?.area && !wordMatcher([e.venue.area]).test(venueName(e)) ? e.venue.area : '');
+
 /** Venue, area and city. Listing sites often end a venue's name with the city ("IRDT Auditorium: Dehradun"); it's said once. */
 export function cardWhere(e) {
-  const venue = String(e.venue?.name || '').replace(/\s*[:,-]\s*dehradun$/i, '');
-  // The area is left out when the venue's name already says it ("Rumours | Jakhan").
-  const area = e.venue?.area && !venue.toLowerCase().includes(e.venue.area.toLowerCase()) ? e.venue.area : '';
-  return clip([venue, area, 'Dehradun'].filter(Boolean).join(' · '), 70);
+  return clip([venueName(e), areaToAdd(e), 'Dehradun'].filter(Boolean).join(' \u00b7 '), 70);
+}
+
+/** Where, for a list of events under a "More in Dehradun" heading: no city, and no venue while it is only a stand-in. */
+export function relatedWhere(e) {
+  const venue = isPlaceholderVenue(e.venue?.name) ? '' : venueName(e);
+  return clip([venue, areaToAdd(e)].filter(Boolean).join(' \u00b7 '), 70);
 }
 
 /** A smaller title for a longer name, so it fits in three lines. */

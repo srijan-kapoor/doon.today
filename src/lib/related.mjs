@@ -7,6 +7,8 @@ const MAX_PER_VENUE = 2;
 
 const startMs = (e, now) => toInstant(nextOccurrence(e, now)).getTime();
 // "Other" says nothing about what an event is, so two events that are both only "Other" are not alike.
+// One venue under its spelling variants ("Ministry of Sound: Dehradun", "Ministry of Sound Dehradun").
+const venueKey = (e) => String(e.venue?.name || e.slug).toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\s*dehradun$/, '').trim();
 const kinds = (e) => (e.categories || []).filter((c) => c !== 'Other');
 
 /**
@@ -38,7 +40,7 @@ export function relatedEvents(event, candidates, { limit = RELATED_LIMIT, now = 
   const perVenue = new Map();
   const out = [];
   for (const { e } of ranked) {
-    const venue = String(e.venue?.name || e.slug).toLowerCase();
+    const venue = venueKey(e);
     if ((perVenue.get(venue) || 0) >= MAX_PER_VENUE) continue;
     perVenue.set(venue, (perVenue.get(venue) || 0) + 1);
     out.push(e);
