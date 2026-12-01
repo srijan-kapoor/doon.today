@@ -575,6 +575,47 @@
     "lastCheckedAt": "2026-12-01T07:46:42.269Z"
   },
   {
+    "id": "112efddf1cfc0f38",
+    "slug": "sunday-winterline-hike",
+    "title": "Sunday Winterline Hike",
+    "description": "Hey everyone This Sunday, we changed the plot Wake up at your own time, but spend your evening with us. Because this Sunday, we are going for an Evening Sunset Hike! Sounds different, right? This time, we are going to witness the most famous Winterline of Mussoorie. We have seen enough sunrises, now let's experience the evening too. And on our way back, we will also experience a Dark Hike. That means — Beauty with Thrill So, who all are excited? Details will be shared on Wednesday in our WhatsApp group Thank you\n\nOrganized by @the5amclub.in. How to join: Details will be shared on Wednesday in the WhatsApp group",
+    "startAt": "2026-12-06T15:30:00+05:30",
+    "endAt": "2026-12-06T19:00:00+05:30",
+    "venue": {
+      "name": "Shahnshahi Shreya Tea Point, Barlowganj via Jharipani",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgW-m3CTzyH",
+        "checkedAt": "2026-12-01T08:11:25.339Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgW-m3CTzyH",
+        "checkedAt": "2026-12-01T07:49:56.633Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-01T08:11:25.339Z",
+    "lastSeenAt": "2026-12-01T08:11:25.339Z",
+    "lastCheckedAt": "2026-12-01T08:11:25.339Z"
+  },
+  {
     "id": "9c6337b759a5bb0a",
     "slug": "ghar-an-open-mic-for-words-by-tape-a-tale-dehradun",
     "title": "Ghar: An Open Mic for Words by Tape A Tale | Dehradun",
@@ -1704,54 +1745,6 @@
     "lastSeenAt": "2026-11-30T00:08:41.808Z",
     "lastCheckedAt": "2026-11-30T00:08:41.808Z",
     "missedRuns": 1
-  },
-  {
-    "id": "562de29d0166cb06",
-    "slug": "blessed-bible-verses",
-    "title": "Blessed bible verses",
-    "description": "Thanks to lord Almighty",
-    "startAt": "2027-01-02T13:30:00+05:30",
-    "venue": {
-      "name": "Triple aar school campus Kainchiwala saheshpur, Dehra Dun, Uttarakhand, India",
-      "address": "Rama Hearing & Speech Clinic, Gujrada, Dehradun 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Saheshpur",
-      "geo": {
-        "lat": 30.35082,
-        "lng": 78.08038
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://allevents.in/dehradun/blessed-bible-verses/200030774982732",
-        "checkedAt": "2026-10-25T15:26:38.238Z",
-        "confidence": 1
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/blessed-bible-verses/200030774982732",
-        "checkedAt": "2026-12-01T07:46:42.271Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 5
-    },
-    "firstSeenAt": "2026-10-18T03:32:24.115Z",
-    "lastSeenAt": "2026-12-01T07:46:42.271Z",
-    "lastCheckedAt": "2026-12-01T07:46:42.271Z",
-    "sequence": 3,
-    "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
   {
     "id": "4951f0fb07c7567b",
