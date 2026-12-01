@@ -106,7 +106,8 @@ test('a venue named only in the address takes the area of the venue the address 
   const { mergeAndWrite } = await import('../ingest/merge.mjs');
   await inTempDir(t);
   await fs.writeFile('data/venues.json', JSON.stringify([
-    { name: 'Centrio Mall', match: ['centrio mall'], area: 'Vijay Colony', source: 'https://example.test/' },
+    { name: 'Centrio Mall', match: ['centrio mall'], area: 'Vijay Colony', contains: true, source: 'https://example.test/' },
+    { name: 'Doon University', match: ['doon university'], area: 'Kedarpur', source: 'https://example.test/' },
     { name: 'Draft Plaza', match: ['draft plaza'], unchecked: true, suggestedArea: 'Rajpur', note: 'to check' }
   ]));
   const ev = (id, venue) => ({ id, slug: id, title: `Night ${id}`, startAt: '2030-11-01T19:00:00+05:30', venue: { city: 'Dehradun', ...venue },
@@ -116,6 +117,7 @@ test('a venue named only in the address takes the area of the venue the address 
     ev('mos', { name: 'Ministry of Sound: Dehradun', address: 'Level 6, Centrio Mall, Ministry of Sound, New Cantonment Road' }),
     ev('own', { name: 'Rooftop Bar', address: 'Centrio Mall, New Cantonment Road', area: 'Rajpur' }),
     ev('draft', { name: 'Bar Nine', address: 'Draft Plaza, New Cantonment Road' }),
+    ev('campus', { name: 'Hotel Nine', address: 'Parking Area, Doon University Road, Dehradun' }),
     ev('none', { name: 'Somewhere New', address: 'Dehradun' })
   ] }]);
   const out = Object.fromEntries(JSON.parse(await fs.readFile('data/events.json', 'utf8')).map((e) => [e.id, e.venue]));
@@ -123,6 +125,7 @@ test('a venue named only in the address takes the area of the venue the address 
   assert.equal(out.mos.geo, undefined, 'the building\'s pin is not the venue\'s');
   assert.equal(out.own.area, 'Rajpur', 'an area the source gave is kept');
   assert.equal(out.draft.area, undefined, 'a draft row is ignored here too');
+  assert.equal(out.campus.area, undefined, 'a landmark in the address is not a building that contains the venue');
   assert.equal(out.none.area, undefined);
 });
 

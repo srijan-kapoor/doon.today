@@ -66,7 +66,8 @@
     "name": "Centrio Mall",
     "match": ["centrio mall"],
     "area": "Vijay Colony",
-    "source": "https://www.openstreetmap.org/node/12119801701"
+    "source": "https://www.openstreetmap.org/node/12119801701",
+    "contains": true
   },
   {
     "name": "D9",
@@ -101,46 +102,44 @@
   {
     "name": "Maya Farm",
     "match": ["maya farm"],
-    "unchecked": true,
-    "suggestedArea": "Majra",
-    "note": "BookMyShow's listing gives the address \"701, W Canal Road, Near Sai Niwas Guest House, Gangotri Vihar, Majra\"; District's gives only \"Dehradun\". Confirm Majra."
+    "area": "Majra",
+    "source": "https://in.bookmyshow.com/events/new-year-party-2027-dehradun-nye-eve-maya-farm/ET00525062"
   },
   {
     "name": "Gorakhpur Chowk, Baniyawala",
     "match": ["gorakhpur chowk"],
-    "unchecked": true,
-    "suggestedArea": "Baniyawala",
-    "note": "The listing's address names Baniyawala (\"New Suraj Band, Gorakhpur Road, Baniyawala, Arcadia Grant\"). Confirm it is the area people use."
+    "area": "Baniyawala",
+    "source": "https://allevents.in/dehradun/children-fetebal-mela/200031159934554"
   },
   {
     "name": "Dhyan Dhareshwar Mahadev, Matogi",
     "match": ["dhyan dhareshwar mahadev"],
     "unchecked": true,
     "suggestedArea": "Matogi",
-    "note": "From the venue name; an Instagram lead. Confirm Matogi, and that it is inside the area the site covers."
+    "note": "Not found by a web search. Matogi is a hill village about 50 km from Dehradun, off Chakrata Road (Langha Road), so this may be outside the area the site covers. Confirm the area, or whether to keep the event."
   },
   {
     "name": "Gateway Dehradun",
     "match": ["gateway dehradun"],
-    "unchecked": true,
-    "note": "No suggestion. District and AllEvents give only \"Dehradun\" as the address."
+    "area": "Niranjanpur",
+    "source": "https://maps.google.com/?cid=7477374700623837822"
   },
   {
     "name": "Club Ignite",
     "match": ["club ignite"],
-    "unchecked": true,
-    "note": "No suggestion. SortMyScene lists no address or coordinates."
+    "area": "Rajpur",
+    "source": "https://maps.google.com/?cid=5260343011494722502"
   },
   {
     "name": "Kytes Kitchen, Airbar",
     "match": ["kytes kitchen"],
-    "unchecked": true,
-    "note": "No suggestion. SortMyScene lists no address or coordinates."
+    "area": "IT Park",
+    "source": "https://maps.google.com/?cid=15031909018072806802"
   },
   {
     "name": "Fluid - Rooftop Bar Lounge",
     "match": ["fluid rooftop bar lounge"],
-    "unchecked": true,
-    "note": "No suggestion. The address (\"Body Guard, 30/1, Canal Road, Saundhon wali, Chironwali\") names no area people use."
+    "area": "Chironwali",
+    "source": "https://www.eazydiner.com/dehradun/fluid-sky-lounge-and-bar-chironwali-dehradun-705079"
   }
 ]

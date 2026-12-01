@@ -137,9 +137,11 @@ function withKnownVenue(e, venues) {
   const fromTable = e.venue?.geoFrom === 'table';
   if (e.venue?.geo && !fromTable && e.venue?.area) return e;
   const known = knownVenueFor(e.venue, venues);
-  // A venue named only in the address ("Ministry of Sound", "Level 6, Centrio Mall, ...") is inside the venue the
+  // A venue named only in the address ("Ministry of Sound", "Level 6, Centrio Mall, ...") is inside the building the
   // address names, so it takes that venue's area. Only the area: the pin of the building isn't the pin of a venue in it.
-  const inside = !known && !e.venue?.area && e.venue?.address ? knownVenueFor({ name: e.venue.address }, venues) : undefined;
+  // Only rows marked `contains` (a mall, a market): an address that merely mentions a campus or a landmark says
+  // nothing about where the venue is.
+  const inside = !known && !e.venue?.area && e.venue?.address ? knownVenueFor({ name: e.venue.address }, venues.filter(v => v?.contains)) : undefined;
   if (!known && !fromTable && !inside?.area) return e;
   const venue = { ...e.venue };
   if (fromTable) { delete venue.geo; delete venue.geoFrom; }
