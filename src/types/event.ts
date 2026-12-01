@@ -40,6 +40,8 @@ export interface EventRecord {
     geo?: { lat: number; lng: number };
     // 'table' when the coordinates came from data/venues.json rather than the source; re-derived on every run.
     geoFrom?: 'table';
+    // How the area was worked out when a source gave none: 'table' (data/venues.json) or 'text' (read from the address or name). Re-derived on every run.
+    areaFrom?: 'table' | 'text';
   };
   categories: string[];
   // Read from the end of the description by src/data/events.ts, for hand-checked events.
