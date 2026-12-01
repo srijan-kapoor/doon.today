@@ -24,10 +24,11 @@
     "eventId": "bb41f2e45351d70a"
   },
   "562de29d0166cb06": {
-    "decision": "approved",
+    "decision": "rejected",
     "title": "Blessed bible verses",
-    "at": "2026-10-25T15:26:38.239Z",
-    "eventId": "5d05d86981addceb"
+    "at": "2026-12-01T00:00:00.000Z",
+    "sourceUrl": "https://allevents.in/dehradun/blessed-bible-verses/200030774982732",
+    "note": "dropped: no details to check (#191)"
   },
   "922ab00eace53e4a": {
     "decision": "rejected",
