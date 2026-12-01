@@ -25,7 +25,7 @@ sources it ran and keeps the other sources' entries in `data/ingest-status.json`
 1. Repo **Settings → Actions → Runners → New self-hosted runner**, pick your OS, and run the commands
    GitHub shows. When `./config.sh` asks for extra labels, enter `doon-primary`.
 2. Install it as a service so it survives restarts: `./svc.sh install && ./svc.sh start` (macOS and Linux).
-3. Needs Node 22+ (`.nvmrc`) and git on that machine. The machine has to be on around 05:37, 13:37 and
+3. Needs Node 22.23.4 or newer (`.nvmrc`) and git on that machine; an older 22.x only prints engine warnings from `npm ci`, as ingest doesn't build the site. The machine has to be on around 05:37, 13:37 and
    21:37 IST; a job queued while the runner is offline waits, blocks the hosted refresh behind it, and is dropped after 24 hours.
 4. Trigger it once from **Actions → Refresh primary sources → Run workflow** and check the log.
 5. Then restore the `schedule:` block in `.github/workflows/refresh-primary.yml` (the commented lines near the top).
