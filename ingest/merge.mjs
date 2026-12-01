@@ -334,6 +334,15 @@ export async function mergeAndWrite(sourceResults) {
 
   previous = previous.filter(eventPassesGeo);
 
+  // A stored event keeps the `manual` source it got when it was approved. Once its entry is gone from the curated
+  // list (dropped on purpose), that source no longer says a person checked it: left in, it would keep the event
+  // hand-checked for good, and a rejection could never take it off the site.
+  const curatedUrls=new Set(curated.flatMap(c => (c.sources||[]).map(s => normalizeUrl(s.url))));
+  previous = previous.map(e => {
+    const sources=(e.sources||[]).filter(s => s.provider !== 'manual' || curatedUrls.has(normalizeUrl(s.url)));
+    return sources.length === (e.sources||[]).length ? e : { ...e, sources };
+  });
+
   const current=[];
   for (const r of results) {
     for (const incoming of r.events || []) {

@@ -474,3 +474,33 @@ test('an address is not replaced by another listing\'s when it already says wher
   assert.equal(one.venue.address, '12 Rajpur Road', 'an address that says where is kept');
   assert.equal(one.venue.area, 'Rajpur', 'and its own area is read from it, not borrowed');
 });
+
+test('an event no longer in the curated list stops counting as hand-checked, so a rejection can remove it', async t => {
+  await inTempDir(t);
+  const url = 'https://example.test/ae/1';
+  const stored = ev({ id: 'st1', slug: 'thin', title: 'Thin Listing', startAt: '2030-12-05T19:00:00+05:30',
+    sources: [{ provider: 'manual', url }, { provider: 'allevents', url }] });
+  await fs.writeFile('data/events.json', JSON.stringify([stored]));
+  await fs.mkdir('data/review', { recursive: true });
+  await fs.writeFile('data/review/decisions.json', JSON.stringify({ lead1: { decision: 'rejected', title: 'Thin Listing', at: '2030-01-01T00:00:00Z', sourceUrl: url } }));
+  await fs.writeFile('data/curated-events.json', '[]');
+  const listing = ev({ id: 'in1', slug: 'thin', title: 'Thin Listing', startAt: '2030-12-05T19:00:00+05:30', sources: [{ provider: 'allevents', url }] });
+  await mergeAndWrite([{ source: 'allevents', events: [listing] }]);
+  assert.deepEqual(JSON.parse(await fs.readFile('data/events.json', 'utf8')), [], 'the rejected listing is gone');
+});
+
+test('an event still in the curated list keeps its manual source and stays, whatever is rejected', async t => {
+  await inTempDir(t);
+  const url = 'https://example.test/ae/2';
+  const curated = ev({ id: 'cu1', slug: 'kept', title: 'Kept Event', startAt: '2030-12-05T19:00:00+05:30', sources: [{ provider: 'manual', url }] });
+  const stored = ev({ id: 'st2', slug: 'kept', title: 'Kept Event', startAt: '2030-12-05T19:00:00+05:30', sources: [{ provider: 'manual', url }, { provider: 'allevents', url }] });
+  await fs.writeFile('data/events.json', JSON.stringify([stored]));
+  await fs.mkdir('data/review', { recursive: true });
+  await fs.writeFile('data/review/decisions.json', JSON.stringify({ lead2: { decision: 'rejected', title: 'Kept Event', at: '2030-01-01T00:00:00Z', sourceUrl: url } }));
+  await fs.writeFile('data/curated-events.json', JSON.stringify([curated]));
+  const listing = ev({ id: 'in2', slug: 'kept', title: 'Kept Event', startAt: '2030-12-05T19:00:00+05:30', sources: [{ provider: 'allevents', url }] });
+  await mergeAndWrite([{ source: 'allevents', events: [listing] }]);
+  const out = JSON.parse(await fs.readFile('data/events.json', 'utf8'));
+  assert.equal(out.length, 1);
+  assert.ok(out[0].sources.some((s) => s.provider === 'manual'), 'a hand-checked event is never removed by a rejected link');
+});
