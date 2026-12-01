@@ -412,3 +412,41 @@ test('two incoming events that both match one stored event do not share its id',
   assert.equal(new Set(out.map(e=>e.id)).size,2,'every event has its own id');
   assert.equal(new Set(out.map(e=>e.slug)).size,2,'and its own slug');
 });
+
+test('one event with no shared title words, copied description and starts an hour apart is one event', async () => {
+  const { sameEvent } = await import('../ingest/merge.mjs');
+  const text = 'Say goodbye to 2026 in style SS Entertainment presents the New Years Eve Gala 2027 a night of great food music and celebration at the open air Maya Farm GMS Road Dehradun. Enjoy an all inclusive evening';
+  const district = ev({ title: 'New Year Eve', startAt: '2026-12-31T14:00:00.000Z', endAt: '2026-12-31T18:15:00.000Z', description: text, venue: { name: 'Maya Farm', address: 'Dehradun', city: 'Dehradun' } });
+  const bms = ev({ title: 'New Year Party 2027 Dehradun - NYE EVE MAYA FARM', startAt: '2026-12-31T20:30:00+05:30', endAt: '2027-01-01T00:30:00+05:30', description: text.replace('Dehradun.', 'Dehradun'), venue: { name: 'Maya Farm', city: 'Dehradun' } });
+  assert.equal(sameEvent(district, bms), true);
+  assert.equal(sameEvent(district, { ...bms, startAt: '2026-12-31T22:00:00+05:30' }), false, 'two hours apart is a different session');
+  assert.equal(sameEvent(district, { ...bms, description: 'A short blurb.' }), false, 'a short or different description proves nothing');
+  assert.equal(sameEvent(district, { ...bms, venue: { name: 'Rumours', city: 'Dehradun' } }), false, 'another venue');
+  assert.equal(sameEvent({ ...district, title: 'Gala 2026' }, { ...bms, title: 'Gala 2027' }), false, 'titles with different numbers');
+  // Same-day workshops at one venue stay separate: their descriptions differ.
+  const workshop = (title, description) => ev({ title, startAt: '2026-12-05T13:15:00+05:30', description, venue: { name: 'Third Wave Coffee, Rajpur Road', city: 'Dehradun' } });
+  assert.equal(sameEvent(workshop('Pottery Workshop', 'Play With Clay: hands-on hand-building experience. This event offers a relaxed session for beginners and friends.'), workshop('Perfume Making Workshop', 'Perfume Making Workshop: craft your signature scent. Dive into the world of fragrance and blend a bottle to take home.')), false);
+});
+
+test('ends a minute either side of midnight do not count as different days', async () => {
+  const { sameEvent } = await import('../ingest/merge.mjs');
+  const mos = (title, endAt) => ev({ title, startAt: '2026-12-25T19:00:00+05:30', endAt, venue: { name: 'Ministry of Sound Dehradun', city: 'Dehradun' } });
+  assert.equal(sameEvent(mos('Vandana Ki Sufi Baithak, Christmas Special at MOS', '2026-12-26T00:00:00+05:30'), mos('Vandana Ki Sufi Baithak – Christmas Special at Ministry of Sound', '2026-12-25T23:59:00+05:30')), true);
+  const course = (title, endAt) => ev({ title, startAt: '2026-11-02T07:00:00+05:30', endAt, venue: { name: 'Kunwar Yoga Classes', city: 'Dehradun' } });
+  assert.equal(sameEvent(course('Kunwar Yoga 100-Hour course in Dehradun', '2026-11-13T20:00:00+05:30'), course('Kunwar Yoga Hour course Dehradun intake', '2026-11-14T08:00:00+05:30')), false, 'ends twelve hours apart on different days');
+});
+
+test('two incoming listings that both match one stored event, and start together at one venue, join it as one event', async t => {
+  await inTempDir(t);
+  const venue = { name: 'Rumours', city: 'Dehradun' };
+  const stored = ev({ id: 'ee11', slug: 'nye-rumours', title: "New Year's Eve | Rumours | Dehradun", startAt: '2030-12-31T19:00:00+05:30', venue,
+    sources: [{ provider: 'allevents', url: 'https://example.test/ae/1' }, { provider: 'allevents', url: 'https://example.test/ae/2' }] });
+  await fs.writeFile('data/events.json', JSON.stringify([stored]));
+  const first = ev({ id: 'x1', slug: 'nye', title: "New Year's Eve", startAt: '2030-12-31T19:00:00+05:30', venue, sources: [{ provider: 'allevents', url: 'https://example.test/ae/1' }] });
+  const second = ev({ id: 'x2', slug: 'nye-party', title: 'New Year Party in Dehradun', startAt: '2030-12-31T19:00:00+05:30', venue, sources: [{ provider: 'allevents', url: 'https://example.test/ae/2' }] });
+  await mergeAndWrite([{ source: 'allevents', events: [first, second] }]);
+  const out = JSON.parse(await fs.readFile('data/events.json', 'utf8'));
+  assert.equal(out.length, 1);
+  assert.equal(out[0].id, 'ee11', 'it keeps the stored id');
+  assert.equal(out[0].sources.length, 2);
+});

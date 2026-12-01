@@ -84,8 +84,28 @@ export function sameEvent(a,b) {
   // Memories" and "Melophile - Daft Punk Random Access Memories Album Listening Meet"). Starting at the same
   // minute at the same venue, half the words and at least three of them in common is enough, unless they end on
   // different days or their titles name different numbers (a 100-hour and a 200-hour course).
-  return venueScore >= 0.5 && sameMinute(a.startAt,b.startAt) && titleScore >= 0.5 && commonWords(a.title,b.title) >= 3
-    && !(a.endAt && b.endAt && istDay(a.endAt) !== istDay(b.endAt)) && !conflictingNumbers(a.title,b.title);
+  if (venueScore >= 0.5 && sameMinute(a.startAt,b.startAt) && titleScore >= 0.5 && commonWords(a.title,b.title) >= 3
+    && !endsOnDifferentDays(a,b) && !conflictingNumbers(a.title,b.title)) return true;
+  // Two sources can title one event with no word in common ("New Year Eve" and "New Year Party 2027 Dehradun -
+  // NYE EVE MAYA FARM") and start it an hour apart, yet copy the organizer's description. Starting within an hour
+  // at the same venue with the same first 100 characters of a description is one event.
+  return venueScore >= 0.5 && startsWithin(a.startAt,b.startAt,SAME_DESCRIPTION_WINDOW_MIN) && sameDescription(a.description,b.description)
+    && !conflictingNumbers(a.title,b.title);
+}
+const SAME_DESCRIPTION_WINDOW_MIN=60;
+const DESCRIPTION_PREFIX=100;
+function sameDescription(a='',b='') {
+  const A=norm(a), B=norm(b);
+  return A.length >= DESCRIPTION_PREFIX && B.length >= DESCRIPTION_PREFIX && A.slice(0,DESCRIPTION_PREFIX) === B.slice(0,DESCRIPTION_PREFIX);
+}
+function startsWithin(a,b,minutes) {
+  return /T\d/.test(a) && /T\d/.test(b) && Math.abs(toInstant(a).getTime()-toInstant(b).getTime()) <= minutes*60000;
+}
+// Ending on different days, unless the ends are within 90 minutes of each other: one source writes midnight as
+// 00:00 on the next day, another as 23:59.
+function endsOnDifferentDays(a,b) {
+  if (!a.endAt || !b.endAt || istDay(a.endAt) === istDay(b.endAt)) return false;
+  return Math.abs(toInstant(a.endAt).getTime()-toInstant(b.endAt).getTime()) >= 90*60000;
 }
 const sameMinute=(a,b)=>/T\d/.test(a) && /T\d/.test(b) && Math.floor(toInstant(a).getTime()/60000) === Math.floor(toInstant(b).getTime()/60000);
 function commonWords(a='',b='') { const B=tokens(b); let n=0; for (const t of tokens(a)) if (B.has(t)) n++; return n; }
@@ -318,6 +338,20 @@ export async function mergeAndWrite(sourceResults) {
   // matched by both of them once they disagree on the day (each still shares a link with it); if both took
   // its id, events.json would hold two events with one id. The incoming event that already has that id wins,
   // otherwise the first one does, and the others are new events with their own ids.
+  // Two sources can each describe one stored event in their own words and both still match it. Each would then
+  // claim it in turn and the second would list as an extra event. When they also start in the same minute at the
+  // same venue they are one event, so they are joined before anything is claimed.
+  for (let i=0; i<current.length; i++) {
+    for (let j=i+1; j<current.length; j++) {
+      const a=current[i], b=current[j];
+      if (!sameMinute(a.startAt,b.startAt) || venueSimilarity(a.venue?.name,b.venue?.name) < 0.5) continue;
+      if (!previous.some(e => same(e,a) && same(e,b))) continue;
+      current[i]=mergePair(a,b,{combinePrices:true});
+      current.splice(j,1);
+      j--;
+    }
+  }
+
   const claimed=new Set();
   const storedFor=new Map();
   const claim=(incoming,accept) => {
