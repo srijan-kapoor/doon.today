@@ -4,7 +4,7 @@ import { events, pastEvents } from '../../../data/events';
 import { ingestStatus } from '../../../data/status';
 import { googleDateRange, toInstant } from '../../../lib/ics.mjs';
 import { occurrencesOf, istTime } from '../../../lib/dates.mjs';
-import { eventJsonLd, eventPageTitle, eventSummary } from '../../../lib/seo.mjs';
+import { eventJsonLd, eventTitleTag, eventSummary } from '../../../lib/seo.mjs';
 import { cardWhen, relatedWhere } from '../../../lib/og.mjs';
 import { relatedEvents } from '../../../lib/related.mjs';
 import { sourceLabel, detailsLinkLabel, priceLabel } from '../../../lib/sources.mjs';
@@ -55,7 +55,7 @@ const primarySource = event.sources?.[0];
 const detailsLabel = detailsLinkLabel(primarySource);
 ---
 <BaseLayout
-  title={eventPageTitle(event.title)}
+  title={eventTitleTag(event)}
   description={summary}
   image={imageUrl}
   imageAlt={ended ? undefined : `${event.title}: ${cardWhen(event)}, ${event.venue.name}`}
