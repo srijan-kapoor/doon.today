@@ -4,8 +4,16 @@ import { occurrencesOf, nextOccurrence, DATE_ONLY, HAS_ZONE } from './dates.mjs'
 import { priceLabel } from './sources.mjs';
 
 
-// schema.org wants an offset on date-times; a bare local time is Dehradun time.
-const schemaDate = (value) => (DATE_ONLY.test(value) || HAS_ZONE.test(value) ? value : `${value}+05:30`);
+// schema.org wants an offset on date-times. The event's own time zone is Dehradun's, so an instant is written as
+// Dehradun time with +05:30 ("2026-12-31T19:30:00+05:30", not "...14:00:00.000Z"); a bare local time already is.
+const IST_OFFSET_MS = 5.5 * 3600_000;
+const schemaDate = (value) => {
+  if (DATE_ONLY.test(value)) return value;
+  if (!HAS_ZONE.test(value)) return `${value}+05:30`;
+  const ms = toInstant(value).getTime();
+  // An unreadable date is passed through: one bad value must not stop the build for every page.
+  return Number.isFinite(ms) ? `${new Date(ms + IST_OFFSET_MS).toISOString().slice(0, 19)}+05:30` : value;
+};
 
 const clip = (text, max) => (text.length <= max ? text : `${text.slice(0, max - 1).replace(/\s+\S*$/, '')}…`);
 
@@ -18,9 +26,24 @@ const clipSentence = (text, max, keep) => {
 
 const SITE_SUFFIX = ' — doon.today';
 
-/** The page title, with the event name shortened so the whole title fits what search results show (about 60 characters). */
-export function eventPageTitle(name, max = 60) {
-  return `${clip(name, max - SITE_SUFFIX.length)}${SITE_SUFFIX}`;
+// Towns near Dehradun that events are listed from, which the site covers as venues but which are not Dehradun.
+const OTHER_PLACES = /\b(mussoorie|landour|matogi|dhanaulti|chakrata|rishikesh|haridwar|kempty)\b/i;
+const titleDay = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
+
+/**
+ * The title tag for an event's page: "New Year Eve in Dehradun · 31 Dec — doon.today". The date always fits (the
+ * name is shortened to leave room for it); "in Dehradun" is added when the name doesn't say a place and there is
+ * still room. People search for an event with its city and its day, and search results show about 60 characters.
+ */
+export function eventTitleTag(e, max = 60) {
+  const budget = max - SITE_SUFFIX.length;
+  const start = nextOccurrence(e);
+  const day = ` \u00b7 ${titleDay.format(DATE_ONLY.test(start) ? new Date(`${start}T12:00:00+05:30`) : toInstant(start))}`;
+  const name = clip(e.title, budget - day.length);
+  // Not for an event held in another town (Mussoorie, Matogi ...): the title would name the wrong place.
+  const elsewhere = OTHER_PLACES.test(`${e.title} ${e.venue?.name || ''} ${e.venue?.address || ''} ${e.venue?.area || ''}`);
+  const city = elsewhere || /\b(dehradun|dehra dun|doon)\b/i.test(e.title) ? '' : ' in Dehradun';
+  return `${name}${name.length + city.length + day.length <= budget ? city : ''}${day}${SITE_SUFFIX}`;
 }
 
 /** schema.org Event for Google's event rich results. */

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {eventJsonLd,eventPageTitle,eventSummary} from '../src/lib/seo.mjs';
+import {eventJsonLd,eventTitleTag,eventSummary} from '../src/lib/seo.mjs';
 import {sourceLabel} from '../src/lib/sources.mjs';
 
 const ev=(over={})=>({
@@ -13,7 +13,7 @@ test('Event JSON-LD has what Google needs for a rich result',()=>{
   const ld=eventJsonLd(ev(),opts);
   assert.equal(ld['@type'],'Event');
   assert.equal(ld.name,'Doon Music Night');
-  assert.equal(ld.startDate,'2026-10-18T09:30:00.000Z');
+  assert.equal(ld.startDate,'2026-10-18T15:00:00+05:30','an instant is written as Dehradun time, with its offset');
   assert.equal(ld.location.name,'Rajpur Road Hall');
   assert.equal(ld.location.address.addressLocality,'Dehradun');
   assert.equal(ld.location.address.addressCountry,'IN');
@@ -25,6 +25,12 @@ test('dates: offset-less times become IST, date-only stays a date',()=>{
   assert.equal(eventJsonLd(ev({startAt:'2026-10-18T15:00:00'}),opts).startDate,'2026-10-18T15:00:00+05:30');
   assert.equal(eventJsonLd(ev({startAt:'2026-10-21'}),opts).startDate,'2026-10-21');
   assert.equal(eventJsonLd(ev({endAt:'2026-10-18T12:00:00+05:30'}),opts).endDate,'2026-10-18T12:00:00+05:30');
+  assert.equal(eventJsonLd(ev({endAt:'2026-10-18T18:15:00.000Z'}),opts).endDate,'2026-10-18T23:45:00+05:30','the end too');
+  assert.equal(eventJsonLd(ev({startAt:'2026-12-31T20:30:00.000Z'}),opts).startDate,'2027-01-01T02:00:00+05:30','across midnight');
+});
+
+test('an unreadable date is passed through, not thrown on',()=>{
+  assert.equal(eventJsonLd(ev({endAt:'2026-13-40T10:00:00Z'}),opts).endDate,'2026-13-40T10:00:00Z');
 });
 
 test('free and unknown prices',()=>{
@@ -75,9 +81,19 @@ test('an event on specific dates offers its next session, not the span as one ru
   assert.equal(eventJsonLd(ev({endAt:'2026-10-18T12:00:00+05:30'}),opts).endDate,'2026-10-18T12:00:00+05:30');
 });
 
-test('the page title keeps the site name and fits in 60 characters',()=>{
-  assert.equal(eventPageTitle('Doon Music Night'),'Doon Music Night — doon.today');
-  const title=eventPageTitle('Virasat 2026: A very long programme title that goes on and on and on for far too long');
-  assert.ok(title.length<=60);
-  assert.ok(title.endsWith('… — doon.today'));
+test('the title tag has the day and the city, and always fits in 60 characters',()=>{
+  assert.equal(eventTitleTag(ev({title:'New Year Eve',startAt:'2026-12-31T14:00:00.000Z'})),'New Year Eve in Dehradun · 31 Dec — doon.today');
+  assert.equal(eventTitleTag(ev({title:'Doon Music Night'})),'Doon Music Night · 18 Oct — doon.today','the name already says Doon');
+  assert.equal(eventTitleTag(ev({title:'Rajpur Nature Festival Dehradun'})),'Rajpur Nature Festival Dehradun · 18 Oct — doon.today','no second city');
+  assert.equal(eventTitleTag(ev({title:'Open Mic',startAt:'2026-10-21'})),'Open Mic in Dehradun · 21 Oct — doon.today','a date-only event');
+  assert.equal(eventTitleTag(ev({title:'Open Mic',startAt:'2026-12-31T20:30:00.000Z'})),'Open Mic in Dehradun · 1 Jan — doon.today','the day in Dehradun, not in UTC');
+  const long=eventTitleTag(ev({title:'Virasat 2026: A very long programme title that goes on and on and on for far too long'}));
+  assert.ok(long.length<=60);
+  assert.match(long,/… · 18 Oct — doon\.today$/,'the name is cut, the day stays');
+  const near=eventTitleTag(ev({title:'A title of exactly the right length for it'}));
+  assert.ok(near.length<=60&&near.includes(' · 18 Oct')&&!near.includes('in Dehradun'),'the city is left out when it does not fit');
+  assert.equal(eventTitleTag(ev({title:'NYE Edit at goSTOPS',venue:{name:'goSTOPS Mussoorie, Clock Tower',address:'Mussoorie',city:'Dehradun'}})),'NYE Edit at goSTOPS · 18 Oct — doon.today','an event in Mussoorie is not placed in Dehradun');
+  assert.equal(eventTitleTag(ev({title:'Trail walk',venue:{name:'Trail',area:'Matogi',city:'Dehradun'}})),'Trail walk · 18 Oct — doon.today');
+  const series=eventTitleTag(ev({title:'Quiz Night',startAt:'2026-10-01T09:30:00.000Z',endAt:'2026-12-20T12:30:00.000Z',occurrences:['2026-10-01T09:30:00.000Z','2099-11-22T10:30:00.000Z']}),60);
+  assert.match(series,/ · 22 Nov — doon\.today$/,'a multi-session event shows its next session');
 });
