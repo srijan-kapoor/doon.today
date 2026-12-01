@@ -1,7 +1,16 @@
 {
-  "ranAt": "2026-12-01T00:08:39.661Z",
+  "ranAt": "2026-12-01T02:37:01.761Z",
   "ran": [
-    "district"
+    "allevents",
+    "virasat",
+    "thrillzone",
+    "literaturefestival",
+    "meetup",
+    "gdg",
+    "bookmyshow",
+    "sortmyscene",
+    "reddit",
+    "instagram"
   ],
   "sources": {
     "district": {
@@ -25,44 +34,33 @@
     },
     "allevents": {
       "status": "ok",
-      "events": 30,
+      "events": 29,
       "review": 1,
       "diagnostics": {
-        "candidates": 30,
+        "candidates": 29,
         "flaggedForReview": 1,
-        "eventPagesFetched": 30,
-        "pricesFound": 2,
-        "timesFound": 28,
+        "eventPagesFetched": 29,
+        "pricesFound": 1,
+        "timesFound": 29,
         "eventPagesFailed": 0
       },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
-      "lastSuccessAt": "2026-11-30T14:26:20.377Z",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
+      "lastSuccessAt": "2026-12-01T02:37:01.761Z",
       "consecutiveFailures": 0
     },
     "virasat": {
-      "status": "ok",
-      "events": 31,
-      "review": 0,
-      "diagnostics": {
-        "dayBlocks": 15,
-        "headlineCandidates": 31,
-        "eventsParsed": 31
-      },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
+      "status": "failed",
+      "error": "TypeError: fetch failed\n    at node:internal/deps/undici/undici:15456:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchText (file:///home/runner/work/doon.today/doon.today/ingest/lib/http.mjs:14:13)\n    at async fetchVirasat (file:///home/runner/work/doon.today/doon.today/ingest/sources/virasat.mjs:84:32)\n    at async file:///home/runner/work/doon.today/doon.today/ingest/run.mjs:38:13",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
       "lastSuccessAt": "2026-11-30T14:26:20.377Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     "thrillzone": {
-      "status": "ok",
-      "events": 2,
-      "review": 0,
-      "diagnostics": {
-        "cards": 12,
-        "eventsParsed": 2
-      },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
+      "status": "failed",
+      "error": "TypeError: fetch failed\n    at node:internal/deps/undici/undici:15456:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchText (file:///home/runner/work/doon.today/doon.today/ingest/lib/http.mjs:14:13)\n    at async fetchThrillZone (file:///home/runner/work/doon.today/doon.today/ingest/sources/thrillzone.mjs:36:66)\n    at async file:///home/runner/work/doon.today/doon.today/ingest/run.mjs:38:13",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
       "lastSuccessAt": "2026-11-30T14:26:20.377Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     "literaturefestival": {
       "status": "ok",
@@ -72,8 +70,8 @@
         "festivalDates": "2026-11-27/2026-11-29",
         "sessionsParsed": 0
       },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
-      "lastSuccessAt": "2026-11-30T14:26:20.377Z",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
+      "lastSuccessAt": "2026-12-01T02:37:01.761Z",
       "consecutiveFailures": 0
     },
     "meetup": {
@@ -81,11 +79,11 @@
       "events": 1,
       "review": 0,
       "diagnostics": {
-        "candidates": 2,
+        "candidates": 3,
         "eventsParsed": 1
       },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
-      "lastSuccessAt": "2026-11-30T14:26:20.377Z",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
+      "lastSuccessAt": "2026-12-01T02:37:01.761Z",
       "consecutiveFailures": 0
     },
     "reddit": {
@@ -100,9 +98,9 @@
         "cacheStatus": null,
         "retryAfter": null
       },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
       "lastSuccessAt": "2026-11-17T10:50:03.324Z",
-      "consecutiveFailures": 27
+      "consecutiveFailures": 28
     },
     "gdg": {
       "status": "ok",
@@ -113,8 +111,8 @@
         "listed": 0,
         "eventsParsed": 0
       },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
-      "lastSuccessAt": "2026-11-30T14:26:20.377Z",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
+      "lastSuccessAt": "2026-12-01T02:37:01.761Z",
       "consecutiveFailures": 0
     },
     "instagram": {
@@ -124,7 +122,7 @@
       "diagnostics": {
         "handles": 19,
         "collected": 0,
-        "started": 0,
+        "started": 19,
         "abandoned": 0,
         "read": 0,
         "announcements": 0,
@@ -139,23 +137,23 @@
           "model": "claude-haiku-5-5"
         }
       },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
-      "lastSuccessAt": "2026-11-30T14:26:20.377Z",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
+      "lastSuccessAt": "2026-12-01T02:37:01.761Z",
       "consecutiveFailures": 0
     },
     "bookmyshow": {
       "status": "ok",
-      "events": 11,
+      "events": 8,
       "review": 0,
       "diagnostics": {
         "cards": 31,
         "dehradunLinks": 15,
         "eventPagesFailed": 0,
         "eventPagesSkipped": 0,
-        "eventsParsed": 11
+        "eventsParsed": 8
       },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
-      "lastSuccessAt": "2026-11-30T14:26:20.377Z",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
+      "lastSuccessAt": "2026-12-01T02:37:01.761Z",
       "consecutiveFailures": 0
     },
     "sortmyscene": {
@@ -167,13 +165,13 @@
         "listed": 3,
         "eventsParsed": 3
       },
-      "lastAttemptAt": "2026-11-30T14:26:20.377Z",
-      "lastSuccessAt": "2026-11-30T14:26:20.377Z",
+      "lastAttemptAt": "2026-12-01T02:37:01.761Z",
+      "lastSuccessAt": "2026-12-01T02:37:01.761Z",
       "consecutiveFailures": 0
     }
   },
   "output": {
-    "published": 48,
+    "published": 51,
     "review": 0,
     "dropped": 0
   },
@@ -187,7 +185,7 @@
   "primarySources": {
     "district": {
       "lastSuccessAt": "2026-12-01T00:08:39.661Z",
-      "ageHours": 0,
+      "ageHours": 2.5,
       "fresh": true
     }
   }
