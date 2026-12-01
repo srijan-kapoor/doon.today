@@ -146,14 +146,14 @@ function withKnownVenue(e, venues) {
   const venue = { ...e.venue };
   if (fromTable) { delete venue.geo; delete venue.geoFrom; }
   if (!venue.geo && known?.geo) { venue.geo = known.geo; venue.geoFrom = 'table'; }
-  if (!venue.area && (known?.area || inside?.area)) venue.area = known?.area || inside.area;
+  if (!venue.area && (known?.area || inside?.area)) { venue.area = known?.area || inside.area; venue.areaFrom = 'table'; }
   return { ...e, venue };
 }
 
 // Venue keys are written in one order, whichever step added them. Without this, a run that re-derives an
 // event's table coordinates writes area before geo and a run that adds them fresh writes geo first, so
 // events.json changed on every refresh with no change to any event.
-const VENUE_KEYS = ['name', 'address', 'city', 'area', 'geo', 'geoFrom'];
+const VENUE_KEYS = ['name', 'address', 'city', 'area', 'areaFrom', 'geo', 'geoFrom'];
 function withOrderedVenue(e) {
   if (!e.venue) return e;
   const venue = {};
@@ -173,7 +173,7 @@ const isHandChecked = (e) => (e.sources || []).some((s) => s.provider === 'manua
 function withArea(e) {
   if (e.venue?.area) return e;
   const area=areaFromText(`${e.venue?.address||''} ${e.venue?.name||''}`);
-  return area ? {...e, venue:{...e.venue, area}} : e;
+  return area ? {...e, venue:{...e.venue, area, areaFrom:'text'}} : e;
 }
 
 /**
@@ -338,6 +338,21 @@ export async function mergeAndWrite(sourceResults) {
   // list (dropped on purpose), that source no longer says a person checked it: left in, it would keep the event
   // hand-checked for good, and a rejection could never take it off the site.
   const curatedUrls=new Set(curated.flatMap(c => (c.sources||[]).map(s => normalizeUrl(s.url))));
+  // An area the ingest worked out (venue.areaFrom) is worked out again on every run, so a corrected venue row or
+  // area list takes effect; left stored, it would count as a source's own and the new rule would never apply.
+  // Events stored before the mark existed have no areaFrom: an area equal to what the rules or the table give today
+  // is taken as worked out too (taking it out and working it out again changes nothing for it).
+  previous = previous.map(e => {
+    const area = e.venue?.area;
+    if (!area) return e;
+    const worked = e.venue.areaFrom
+      || areaFromText(`${e.venue.address || ''} ${e.venue.name || ''}`) === area
+      || knownVenueFor(e.venue, venues)?.area === area
+      || (e.venue.address && knownVenueFor({ name: e.venue.address }, venues.filter(v => v?.contains))?.area === area);
+    if (!worked) return e;
+    const { area: _area, areaFrom: _areaFrom, ...venue } = e.venue;
+    return { ...e, venue };
+  });
   previous = previous.map(e => {
     const sources=(e.sources||[]).filter(s => s.provider !== 'manual' || curatedUrls.has(normalizeUrl(s.url)));
     return sources.length === (e.sources||[]).length ? e : { ...e, sources };

@@ -365,7 +365,7 @@ test('a District-only run and a full run write the same file when no event chang
   assert.equal(await file(),afterFull,'and the next full run changes nothing either');
   const [first,second]=JSON.parse(afterFull);
   assert.equal(first.id,'d','events at the same time are ordered by id');
-  assert.deepEqual(Object.keys(second.venue),['name','address','city','area','geo','geoFrom']);
+  assert.deepEqual(Object.keys(second.venue),['name','address','city','area','areaFrom','geo','geoFrom']);
 });
 
 test('two hand-written copies of one event match on exact times and a shared word in title and venue', async () => {
@@ -503,4 +503,49 @@ test('an event still in the curated list keeps its manual source and stays, what
   const out = JSON.parse(await fs.readFile('data/events.json', 'utf8'));
   assert.equal(out.length, 1);
   assert.ok(out[0].sources.some((s) => s.provider === 'manual'), 'a hand-checked event is never removed by a rejected link');
+});
+
+test('an area the ingest worked out is worked out again, so a corrected or removed venue row applies to stored events', async t => {
+  await inTempDir(t);
+  const incoming = () => ev({ id: 'g1', slug: 'g', title: 'NYE', startAt: '2030-12-31T19:00:00+05:30', venue: { name: 'goSTOPS Mussoorie, Clock Tower', address: 'Mussoorie', city: 'Dehradun', geo: { lat: 30.45, lng: 78.08 } }, sources: [{ provider: 'district', url: 'https://example.test/g' }] });
+  const run = async (table) => {
+    await fs.writeFile('data/venues.json', JSON.stringify(table));
+    await mergeAndWrite([{ source: 'district', events: [incoming()] }]);
+    return JSON.parse(await fs.readFile('data/events.json', 'utf8'))[0].venue;
+  };
+  const first = await run([]);
+  assert.deepEqual([first.area, first.areaFrom], ['Clock Tower', 'text'], 'read from the name until a row says otherwise');
+  const fixed = await run([{ name: 'goSTOPS Mussoorie', match: ['gostops mussoorie'], area: 'Mussoorie', source: 'https://example.test/' }]);
+  assert.deepEqual([fixed.area, fixed.areaFrom], ['Mussoorie', 'table'], 'a new row corrects the stored area');
+  const changed = await run([{ name: 'goSTOPS Mussoorie', match: ['gostops mussoorie'], area: 'Landour', source: 'https://example.test/' }]);
+  assert.equal(changed.area, 'Landour', 'and a corrected row corrects it again');
+  const removed = await run([]);
+  assert.deepEqual([removed.area, removed.areaFrom], ['Clock Tower', 'text'], 'a removed row goes back to the rule');
+});
+
+test('an area a source gave stays, whatever the venue table says', async t => {
+  await inTempDir(t);
+  await fs.writeFile('data/venues.json', JSON.stringify([{ name: 'Maya Farm', match: ['maya farm'], area: 'Elsewhere', source: 'https://example.test/' }]));
+  const incoming = ev({ id: 's1', slug: 's', title: 'Gala', startAt: '2030-12-31T19:00:00+05:30', venue: { name: 'Maya Farm', address: 'Canal Road, Majra', area: 'Majra', city: 'Dehradun', geo: { lat: 30.28, lng: 77.99 } }, sources: [{ provider: 'bookmyshow', url: 'https://example.test/s' }] });
+  await mergeAndWrite([{ source: 'bookmyshow', events: [structuredClone(incoming)] }]);
+  await mergeAndWrite([{ source: 'bookmyshow', events: [structuredClone(incoming)] }]);
+  const [one] = JSON.parse(await fs.readFile('data/events.json', 'utf8'));
+  assert.deepEqual([one.venue.area, one.venue.areaFrom], ['Majra', undefined]);
+});
+
+test('an area stored before the areaFrom mark that the rules would give again is worked out again', async t => {
+  await inTempDir(t);
+  await fs.writeFile('data/venues.json', JSON.stringify([{ name: 'goSTOPS Mussoorie', match: ['gostops mussoorie'], area: 'Mussoorie', source: 'https://example.test/' }]));
+  const venue = { name: 'goSTOPS Mussoorie, Clock Tower', address: 'Mussoorie', area: 'Clock Tower', city: 'Dehradun', geo: { lat: 30.45, lng: 78.08 } };
+  const stored = ev({ id: 'g2', slug: 'g2', title: 'NYE', startAt: '2030-12-31T19:00:00+05:30', venue, sources: [{ provider: 'district', url: 'https://example.test/g2' }] });
+  await fs.writeFile('data/events.json', JSON.stringify([stored]));
+  await mergeAndWrite([{ source: 'district', events: [{ ...stored, venue: { ...venue, area: undefined } }] }]);
+  const [one] = JSON.parse(await fs.readFile('data/events.json', 'utf8'));
+  assert.equal(one.venue.area, 'Mussoorie');
+  // A stored area nothing in the rules explains (a source's own) is kept.
+  const source = ev({ id: 'g3', slug: 'g3', title: 'Show', startAt: '2030-12-30T19:00:00+05:30', venue: { name: 'Hall Nine', address: 'Dehradun', area: 'Selaqui', city: 'Dehradun' }, sources: [{ provider: 'district', url: 'https://example.test/g3' }] });
+  await fs.writeFile('data/events.json', JSON.stringify([source]));
+  await mergeAndWrite([{ source: 'district', events: [{ ...source, venue: { ...source.venue, area: undefined } }] }]);
+  const two = JSON.parse(await fs.readFile('data/events.json', 'utf8')).find((e) => e.id === 'g3');
+  assert.equal(two.venue.area, 'Selaqui', 'kept: nothing derives it');
 });
