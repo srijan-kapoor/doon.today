@@ -97,5 +97,50 @@
     "match": ["atulyammm resort"],
     "area": "Tilwari",
     "source": "https://github.com/srijan-kapoor/doon.today/issues/165"
+  },
+  {
+    "name": "Maya Farm",
+    "match": ["maya farm"],
+    "unchecked": true,
+    "suggestedArea": "Majra",
+    "note": "BookMyShow's listing gives the address \"701, W Canal Road, Near Sai Niwas Guest House, Gangotri Vihar, Majra\"; District's gives only \"Dehradun\". Confirm Majra."
+  },
+  {
+    "name": "Gorakhpur Chowk, Baniyawala",
+    "match": ["gorakhpur chowk"],
+    "unchecked": true,
+    "suggestedArea": "Baniyawala",
+    "note": "The listing's address names Baniyawala (\"New Suraj Band, Gorakhpur Road, Baniyawala, Arcadia Grant\"). Confirm it is the area people use."
+  },
+  {
+    "name": "Dhyan Dhareshwar Mahadev, Matogi",
+    "match": ["dhyan dhareshwar mahadev"],
+    "unchecked": true,
+    "suggestedArea": "Matogi",
+    "note": "From the venue name; an Instagram lead. Confirm Matogi, and that it is inside the area the site covers."
+  },
+  {
+    "name": "Gateway Dehradun",
+    "match": ["gateway dehradun"],
+    "unchecked": true,
+    "note": "No suggestion. District and AllEvents give only \"Dehradun\" as the address."
+  },
+  {
+    "name": "Club Ignite",
+    "match": ["club ignite"],
+    "unchecked": true,
+    "note": "No suggestion. SortMyScene lists no address or coordinates."
+  },
+  {
+    "name": "Kytes Kitchen, Airbar",
+    "match": ["kytes kitchen"],
+    "unchecked": true,
+    "note": "No suggestion. SortMyScene lists no address or coordinates."
+  },
+  {
+    "name": "Fluid - Rooftop Bar Lounge",
+    "match": ["fluid rooftop bar lounge"],
+    "unchecked": true,
+    "note": "No suggestion. The address (\"Body Guard, 30/1, Canal Road, Saundhon wali, Chironwali\") names no area people use."
   }
 ]

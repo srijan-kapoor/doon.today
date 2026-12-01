@@ -450,3 +450,27 @@ test('two incoming listings that both match one stored event, and start together
   assert.equal(out[0].id, 'ee11', 'it keeps the stored id');
   assert.equal(out[0].sources.length, 2);
 });
+
+test('a listing with only a city for an address takes the address and area of another listing of the same venue', async t => {
+  await inTempDir(t);
+  const base = { title: 'New Year Gala', startAt: '2030-12-31T19:30:00+05:30', endAt: '2030-12-31T23:45:00+05:30' };
+  const district = ev({ ...base, id: 'd1', slug: 'nye', venue: { name: 'Maya Farm', address: 'Dehradun', city: 'Dehradun' }, sources: [{ provider: 'district', url: 'https://example.test/d' }] });
+  const bms = ev({ ...base, id: 'b1', slug: 'nye-2', venue: { name: 'Maya Farm', address: '701, W Canal Road, Gangotri Vihar, Majra, Dehradun, Uttarakhand 248002, India', area: 'Majra', city: 'Dehradun' }, sources: [{ provider: 'bookmyshow', url: 'https://example.test/b' }] });
+  await mergeAndWrite([{ source: 'district', events: [district] }, { source: 'bookmyshow', events: [bms] }]);
+  const out = JSON.parse(await fs.readFile('data/events.json', 'utf8'));
+  assert.equal(out.length, 1);
+  assert.equal(out[0].sources.length, 2);
+  assert.equal(out[0].venue.area, 'Majra');
+  assert.match(out[0].venue.address, /Gangotri Vihar, Majra/);
+});
+
+test('an address is not replaced by another listing\'s when it already says where, and a different venue lends nothing', async t => {
+  await inTempDir(t);
+  const base = { title: 'Open Mic', startAt: '2030-12-05T19:00:00+05:30' };
+  const a = ev({ ...base, id: 'a1', slug: 'mic-a', venue: { name: 'Cafe Ivy', address: '12 Rajpur Road', city: 'Dehradun' }, sources: [{ provider: 'district', url: 'https://example.test/a' }] });
+  const b = ev({ ...base, id: 'b2', slug: 'mic-b', venue: { name: 'Cafe Ivy', address: '99 Other Road, Malsi', area: 'Malsi', city: 'Dehradun' }, sources: [{ provider: 'allevents', url: 'https://example.test/b' }] });
+  await mergeAndWrite([{ source: 'district', events: [a] }, { source: 'allevents', events: [b] }]);
+  const [one] = JSON.parse(await fs.readFile('data/events.json', 'utf8'));
+  assert.equal(one.venue.address, '12 Rajpur Road', 'an address that says where is kept');
+  assert.equal(one.venue.area, 'Rajpur', 'and its own area is read from it, not borrowed');
+});

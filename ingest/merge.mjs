@@ -137,11 +137,14 @@ function withKnownVenue(e, venues) {
   const fromTable = e.venue?.geoFrom === 'table';
   if (e.venue?.geo && !fromTable && e.venue?.area) return e;
   const known = knownVenueFor(e.venue, venues);
-  if (!known && !fromTable) return e;
+  // A venue named only in the address ("Ministry of Sound", "Level 6, Centrio Mall, ...") is inside the venue the
+  // address names, so it takes that venue's area. Only the area: the pin of the building isn't the pin of a venue in it.
+  const inside = !known && !e.venue?.area && e.venue?.address ? knownVenueFor({ name: e.venue.address }, venues) : undefined;
+  if (!known && !fromTable && !inside?.area) return e;
   const venue = { ...e.venue };
   if (fromTable) { delete venue.geo; delete venue.geoFrom; }
   if (!venue.geo && known?.geo) { venue.geo = known.geo; venue.geoFrom = 'table'; }
-  if (!venue.area && known?.area) venue.area = known.area;
+  if (!venue.area && (known?.area || inside?.area)) venue.area = known?.area || inside.area;
   return { ...e, venue };
 }
 
@@ -260,11 +263,23 @@ function timing(preferred, secondary) {
 // Coordinates come from whichever copy has them, so a run or a source without them doesn't drop a known
 // location; but only from a copy at the same venue, so an event that moved never keeps the old pin. Coordinates
 // the venue table filled in are never carried over: the table step works them out again.
+// An address that only names the city ("Dehradun", "Dehradun, Uttarakhand India") says nothing about where.
+const cityOnlyAddress = (address = '') => !String(address).trim() || /^(?:dehradun|dehra dun)(?:[\s,]+(?:uttarakhand|india))*$/i.test(String(address).trim());
 function venueOf(preferred, secondary) {
   const venue = isPlaceholderVenue(preferred.venue?.name) && !isPlaceholderVenue(secondary.venue?.name) ? secondary.venue : preferred.venue;
   const sameVenue = (other) => other === venue || venueSimilarity(other?.name, venue?.name) >= 0.5;
   const geo = venue?.geo || [preferred.venue, secondary.venue].find((other) => other?.geo && other.geoFrom !== 'table' && sameVenue(other))?.geo;
-  return geo && venue ? { ...venue, geo } : venue;
+  // The preferred listing can lack what another listing of the same venue has: District lists Maya Farm at
+  // "Dehradun", BookMyShow with the full address and its area.
+  const other = [preferred.venue, secondary.venue].find((v) => v && v !== venue && sameVenue(v));
+  const filled = { ...venue };
+  if (geo && venue) filled.geo = geo;
+  if (other && !isPlaceholderVenue(other.name)) {
+    // Only when its own address doesn't already say (withArea reads it later); then the other listing's is borrowed.
+    if (!filled.area && other.area && !areaFromText(`${filled.address || ''} ${filled.name || ''}`)) filled.area = other.area;
+    if (cityOnlyAddress(filled.address) && !cityOnlyAddress(other.address)) filled.address = other.address;
+  }
+  return venue ? filled : venue;
 }
 // The dates an event runs on come from the preferred copy. A copy without them (a run where the source's event
 // page could not be read) does not take them off, but only the other copy's list with the same span is kept:
