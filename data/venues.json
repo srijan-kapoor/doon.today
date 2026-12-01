@@ -146,5 +146,11 @@
     "match": ["hotel jsr inn"],
     "area": "Garhi Cantt",
     "source": "https://www.adanione.com/india-hotels/hotel-jsr-inn-garhi-cantt-dehradun-726661"
+  },
+  {
+    "name": "goSTOPS Mussoorie",
+    "match": ["gostops mussoorie"],
+    "area": "Mussoorie",
+    "source": "https://www.district.in/events/nye-edit-2027-the-ultimate-new-year-eve-at-gostops-mussoorie-clock-tower-dec31-2026-buy-tickets"
   }
 ]

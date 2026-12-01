@@ -60,6 +60,8 @@ test('known venues fill in coordinates and area only where a source gave none', 
   assert.equal(named('Graphic Era Hill University'), undefined, 'a different campus');
   assert.equal(named('BLAAZE - Mall of Dehradun'), 'Mall of Dehradun');
   assert.equal(named('Smallmall of Dehradunia'), undefined, 'whole words only');
+  assert.equal(venues.find((v) => v.name === 'goSTOPS Mussoorie')?.area, 'Mussoorie');
+  assert.equal(named('goSTOPS Mussoorie, Clock Tower'), 'goSTOPS Mussoorie', 'a Mussoorie venue is not read as Dehradun\'s Clock Tower');
 
   await inTempDir(t);
   await fs.writeFile('data/venues.json', JSON.stringify(venues));
