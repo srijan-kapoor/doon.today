@@ -1,0 +1,27 @@
+name: Probe Reddit
+# One-off diagnosis for #188: r/Dehradun's feed answers 404 to the ingest from GitHub's runners. Run it by hand
+# (Actions > Probe Reddit > Run workflow); it requests the candidate feed URLs the way the ingest does and prints a
+# table of what each one returned. It changes nothing in the repository. Keep the trigger to workflow_dispatch.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Request the candidate URLs
+        run: |
+          node scripts/probe-feed.mjs \
+            https://www.reddit.com/r/Dehradun/new/.rss \
+            https://www.reddit.com/r/Dehradun/new.rss \
+            https://www.reddit.com/r/Dehradun/.rss \
+            https://www.reddit.com/r/dehradun/new/.rss \
+            https://old.reddit.com/r/Dehradun/new/.rss \
+            "https://www.reddit.com/r/Dehradun/new.json?limit=5" \
+            https://www.reddit.com/r/Dehradun/about.json

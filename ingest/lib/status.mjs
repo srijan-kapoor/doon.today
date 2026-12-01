@@ -66,6 +66,17 @@ export function primaryFreshness(sources, { now, maxAgeHours = DEFAULT_MAX_AGE_H
   return out;
 }
 
+// Sources other than the primary ones that have failed this many runs in a row (two a day: five days). A failing
+// community source doesn't fail the refresh, so without this a dead one goes unnoticed (r/Dehradun failed 28 runs
+// before anyone looked).
+export const STUCK_FAILURES = 10;
+export function stuckSources(sources = {}, { threshold = STUCK_FAILURES, primary = PRIMARY_SOURCES } = {}) {
+  return Object.entries(sources)
+    .filter(([name, s]) => !primary.includes(name) && s?.status === 'failed' && (s.consecutiveFailures || 0) >= threshold)
+    .map(([name, s]) => ({ name, consecutiveFailures: s.consecutiveFailures, lastSuccessAt: s.lastSuccessAt ?? null, error: String(s.error || '').split('\n')[0] }))
+    .sort((a, b) => b.consecutiveFailures - a.consecutiveFailures || a.name.localeCompare(b.name));
+}
+
 export function computeHealth(sources, { now, published, maxAgeHours = DEFAULT_MAX_AGE_HOURS, primary = PRIMARY_SOURCES }) {
   const primarySources = primaryFreshness(sources, { now, maxAgeHours, primary });
   const fresh = primary.filter((name) => primarySources[name].fresh);

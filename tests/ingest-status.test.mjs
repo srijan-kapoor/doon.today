@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {adapterName,selectAdapters,knownSources,recordAttempt,computeHealth,primaryFreshness} from '../ingest/lib/status.mjs';
+import {adapterName,selectAdapters,knownSources,recordAttempt,computeHealth,primaryFreshness,stuckSources} from '../ingest/lib/status.mjs';
 
 async function fetchDistrict(){}
 async function fetchMeetup(){}
@@ -80,4 +80,21 @@ test('a source listed as primary by the caller is honoured',()=>{
   const sources={district:{status:'ok',lastSuccessAt:hoursAgo(1)},meetup:{status:'ok',lastSuccessAt:hoursAgo(50)}};
   const result=computeHealth(sources,{now,published:5,primary:['district','meetup']});
   assert.equal(result.health,'degraded');
+});
+
+test('stuckSources lists non-primary sources that failed many runs in a row, worst first',()=>{
+  const sources={
+    district:{status:'failed',consecutiveFailures:30,error:'403'},
+    reddit:{status:'failed',consecutiveFailures:28,lastSuccessAt:'2026-11-17T10:50:03.324Z',error:'Error: 404 Not Found from https://www.reddit.com/r/Dehradun/new/.rss\n    at fetchText (file:///x.mjs:1:1)'},
+    gdg:{status:'failed',consecutiveFailures:10,error:'boom'},
+    virasat:{status:'failed',consecutiveFailures:1,error:'fetch failed'},
+    allevents:{status:'ok',consecutiveFailures:0}
+  };
+  assert.deepEqual(stuckSources(sources),[
+    {name:'reddit',consecutiveFailures:28,lastSuccessAt:'2026-11-17T10:50:03.324Z',error:'Error: 404 Not Found from https://www.reddit.com/r/Dehradun/new/.rss'},
+    {name:'gdg',consecutiveFailures:10,lastSuccessAt:null,error:'boom'}
+  ],'the primary source is left to the freshness check, and one failure is not stuck');
+  assert.deepEqual(stuckSources(sources,{threshold:29}),[]);
+  assert.deepEqual(stuckSources(undefined),[]);
+  assert.deepEqual(stuckSources({reddit:{status:'ok',consecutiveFailures:12}}),[],'a source that works again is not stuck');
 });
