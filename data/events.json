@@ -1,47 +1,5 @@
 [
   {
-    "id": "18c10e36589b0118",
-    "slug": "global-study-abroad-expo",
-    "title": "Global Study Abroad Expo",
-    "description": "✨ Join us for the Global Study Abroad Expo, where dreams take flight! ✨ This is your chance to dive into a world of opportunities, explore study options beyond borders, and connect with experts who",
-    "startAt": "2026-11-30T10:00:00.000Z",
-    "endAt": "2026-11-30T13:00:00.000Z",
-    "venue": {
-      "name": "The IELTS Avenue - Study Abroad Consultants | Visa Services, General Mahadev Singh Road, Engineers Enclave, Tri Junction, Dehradun, Uttarakhand, India",
-      "address": "The IELTS Avenue - Study Abroad Consultants | Visa Services, General Mahadev Singh Road, Engineers Enclave, Tri Junction, Dehradun, Uttarakhand, India Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.31649,
-        "lng": 78.03219
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "free",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/global-study-abroad-expo-tickets/80002701049698",
-        "checkedAt": "2026-11-30T14:26:20.822Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-11-30T14:26:20.822Z",
-    "lastCheckedAt": "2026-11-30T14:26:20.822Z",
-    "sequence": 1,
-    "modifiedAt": "2026-11-30T14:28:56.999Z"
-  },
-  {
     "id": "d043a020d990b771",
     "slug": "indian-miniature-painting-workshop",
     "title": "Indian miniature painting workshop",
@@ -556,7 +514,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.803Z",
+        "checkedAt": "2026-12-01T00:08:41.221Z",
         "confidence": 0.95
       },
       {
@@ -573,8 +531,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-11-30T14:28:31.203Z",
-    "lastCheckedAt": "2026-11-30T14:28:31.203Z",
+    "lastSeenAt": "2026-12-01T00:08:41.221Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.221Z",
     "occurrences": [
       "2026-12-06T10:30:00.000Z",
       "2026-12-20T10:30:00.000Z"
@@ -744,7 +702,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/screening-of-abu-dhabi-gp-lights-out-social-community-meetup-dec6-2026-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.807Z",
+        "checkedAt": "2026-12-01T00:08:41.217Z",
         "confidence": 0.95
       }
     ],
@@ -754,8 +712,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-27T00:08:37.060Z",
-    "lastSeenAt": "2026-11-30T00:08:41.807Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
+    "lastSeenAt": "2026-12-01T00:08:41.217Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.217Z"
   },
   {
     "id": "5e283227587e8ea8",
@@ -969,7 +927,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naam-sujal-india-tour-dehradun-dec11-2026-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.806Z",
+        "checkedAt": "2026-12-01T00:08:41.220Z",
         "confidence": 0.95
       }
     ],
@@ -979,8 +937,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T00:08:44.417Z",
-    "lastSeenAt": "2026-11-30T00:08:41.806Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.806Z"
+    "lastSeenAt": "2026-12-01T00:08:41.220Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.220Z"
   },
   {
     "id": "7908213d02899dec",
@@ -1188,7 +1146,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-moto-fest-2026-dec20-2026-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.807Z",
+        "checkedAt": "2026-12-01T00:08:41.223Z",
         "confidence": 0.95
       },
       {
@@ -1204,8 +1162,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-31T00:10:41.499Z",
-    "lastSeenAt": "2026-11-30T14:26:20.821Z",
-    "lastCheckedAt": "2026-11-30T14:26:20.821Z"
+    "lastSeenAt": "2026-12-01T00:08:41.223Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.223Z"
   },
   {
     "id": "2b6e7260a9346d9b",
@@ -1235,7 +1193,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-bel-awards-2026-dec20-2026-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.807Z",
+        "checkedAt": "2026-12-01T00:08:41.223Z",
         "confidence": 0.95
       },
       {
@@ -1257,8 +1215,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-05T09:37:22.961Z",
-    "lastSeenAt": "2026-11-30T14:26:20.822Z",
-    "lastCheckedAt": "2026-11-30T14:26:20.822Z",
+    "lastSeenAt": "2026-12-01T00:08:41.223Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.223Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.093Z"
   },
@@ -1305,6 +1263,47 @@
     "lastCheckedAt": "2026-11-30T14:26:20.821Z"
   },
   {
+    "id": "b9f85ab0aef8a6a0",
+    "slug": "vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound",
+    "title": "Vandana Ki Sufi Baithak – Christmas Special at Ministry of Sound",
+    "description": "Celebrate the magic of Christmas with an evening of soulful music, mesmerising melodies and festive vibes at Ministry of Sound, Dehradun. ❤️✨Experience the beautiful charm of Sufi music with Vandana Ki Sufi Baithak, bringing together soulful performances and the warmth of the festive season for an unforgettable Christmas celebration.🎤 Featuring: Vandana Ki Sufi Baithak✨ Event Highlights:Live Sufi music and soulful melodiesSpecial Christmas celebrationMesmerising musical performancesA festive evening filled with music and good vibesCelebrate Christmas with soulful music, festive cheer and an evening to remember!",
+    "startAt": "2026-12-25T13:30:00.000Z",
+    "endAt": "2026-12-25T18:29:00.000Z",
+    "venue": {
+      "name": "Ministry of Sound Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 3000,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
+        "checkedAt": "2026-12-01T00:08:41.222Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-01T00:08:41.222Z",
+    "lastSeenAt": "2026-12-01T00:08:41.222Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.222Z"
+  },
+  {
     "id": "a2ad6ec0c7a35048",
     "slug": "vvvv-india-tour-dehradun",
     "title": "VVVV India Tour | Dehradun",
@@ -1333,7 +1332,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.807Z",
+        "checkedAt": "2026-12-01T00:08:41.221Z",
         "confidence": 0.95
       }
     ],
@@ -1343,8 +1342,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-11-30T00:08:41.807Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.807Z"
+    "lastSeenAt": "2026-12-01T00:08:41.221Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.221Z"
   },
   {
     "id": "13607c0b679d89e4",
@@ -1519,7 +1518,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.807Z",
+        "checkedAt": "2026-12-01T00:08:41.221Z",
         "confidence": 0.95
       },
       {
@@ -1548,51 +1547,49 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-13T00:08:36.792Z",
-    "lastSeenAt": "2026-11-30T14:28:47.278Z",
-    "lastCheckedAt": "2026-11-30T14:28:47.278Z"
+    "lastSeenAt": "2026-12-01T00:08:41.221Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.221Z"
   },
   {
-    "id": "a106392fadf2f965",
-    "slug": "new-year-s-eve",
-    "title": "New Year's Eve",
-    "description": "Step into a dazzling night of glamour, music, and high-energy celebration as we present New Year’s Eve 2026.Get ready for an electrifying countdown where immersive visuals, pulsating beats, and spectacular performances come together to welcome the New Year in unforgettable style.Dance the night away to a virtual DJ set and multiple artist DJs playing back-to-back, keeping the energy soaring till midnight and beyond. As the clock strikes twelve, witness a thrilling countdown celebration amplified by surprise acts and a breathtaking fire show that lights up the night.With an opulent ambience, vibrant crowd, and non-stop entertainment, this is not just a party—it’s a statement celebration. Ring in 2026, where every moment sparkles and every beat counts.",
-    "startAt": "2026-12-31T19:00:00+05:30",
-    "endAt": "2027-01-01T01:00:00+05:30",
+    "id": "612017ec985698f8",
+    "slug": "new-year-eve",
+    "title": "New Year Eve",
+    "description": "Say goodbye to 2026 in style SS Entertainment presents the New Years Eve Gala 2027 a night of great food music and celebration at the open air Maya Farm GMS Road Dehradun. Enjoy an all inclusive evening with unlimited food and drinks a live singer a high energy DJ night and plenty of fun games and activities as we count down to midnight together. Whether you are coming with your partner friends family or your office team this is Dehradun place to welcome 2027Event Highlights:Unlimited food and drinksBouncers as per DemandLive singer performanceDJ night and dance floorFun games and activitiesMidnight countdown celebrationOpen-air farm venuePremium Party AmbienceSpecial corporate group rates",
+    "startAt": "2026-12-31T14:00:00.000Z",
+    "endAt": "2026-12-31T18:15:00.000Z",
     "venue": {
-      "name": "Rumours | Jakhan, Dehradun",
-      "address": "Jakhan, Dehradun Dehradun",
+      "name": "Maya Farm",
+      "address": "Dehradun",
       "city": "Dehradun",
-      "area": "Jakhan",
       "geo": {
-        "lat": 30.3673,
-        "lng": 78.0718
+        "lat": 30.2892,
+        "lng": 77.9939
       }
     },
     "categories": [
-      "Music"
+      "Other"
     ],
     "pricing": {
       "type": "paid",
-      "minPrice": 299,
-      "maxPrice": 999,
+      "minPrice": 3800,
       "currency": "INR"
     },
     "sources": [
       {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/new-years-eve/4100031054343037",
-        "checkedAt": "2026-11-30T14:26:20.821Z",
-        "confidence": 0.75
+        "provider": "district",
+        "url": "https://www.district.in/events/new-year-eve-dec31-2026-buy-tickets",
+        "checkedAt": "2026-12-01T00:08:41.223Z",
+        "confidence": 0.95
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
-      "score": 4
+      "score": 8
     },
-    "firstSeenAt": "2026-11-30T14:26:20.821Z",
-    "lastSeenAt": "2026-11-30T14:26:20.821Z",
-    "lastCheckedAt": "2026-11-30T14:26:20.821Z"
+    "firstSeenAt": "2026-12-01T00:08:41.223Z",
+    "lastSeenAt": "2026-12-01T00:08:41.223Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.223Z"
   },
   {
     "id": "4ddbc7bfa13bac09",
@@ -1634,7 +1631,8 @@
     },
     "firstSeenAt": "2026-11-14T00:08:36.688Z",
     "lastSeenAt": "2026-11-30T00:08:41.808Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.808Z"
+    "lastCheckedAt": "2026-11-30T00:08:41.808Z",
+    "missedRuns": 1
   },
   {
     "id": "b59dab4202710ff2",
@@ -1814,7 +1812,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.807Z",
+        "checkedAt": "2026-12-01T00:08:41.223Z",
         "confidence": 0.95
       },
       {
@@ -1830,8 +1828,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-11-30T14:26:20.822Z",
-    "lastCheckedAt": "2026-11-30T14:26:20.822Z"
+    "lastSeenAt": "2026-12-01T00:08:41.223Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.223Z"
   },
   {
     "id": "7375042e471850ac",
@@ -1862,7 +1860,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.807Z",
+        "checkedAt": "2026-12-01T00:08:41.221Z",
         "confidence": 0.95
       }
     ],
@@ -1872,8 +1870,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-11-30T00:08:41.807Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.807Z",
+    "lastSeenAt": "2026-12-01T00:08:41.221Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.221Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -1959,7 +1957,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.807Z",
+        "checkedAt": "2026-12-01T00:08:41.221Z",
         "confidence": 0.95
       },
       {
@@ -1975,8 +1973,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-11-30T14:26:20.822Z",
-    "lastCheckedAt": "2026-11-30T14:26:20.822Z",
+    "lastSeenAt": "2026-12-01T00:08:41.221Z",
+    "lastCheckedAt": "2026-12-01T00:08:41.221Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
