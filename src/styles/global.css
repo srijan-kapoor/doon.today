@@ -124,6 +124,13 @@ dl div { display: grid; grid-template-columns: 100px 1fr; padding: 16px 0; borde
 dt { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
 dd { margin: 0; }
 .source-block { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--line); }
+.related { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--line); }
+.related h2 { font-family: Georgia, serif; }
+.related ul { list-style: none; margin: 0; padding: 0; }
+.related li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.related li:last-child { border-bottom: 0; }
+.related a { font-weight: 600; }
+.related span { display: block; margin-top: 2px; color: var(--muted); font-size: .875rem; }
 .source-block h2, .calendar-grid h2 { font-family: Georgia, serif; }
 .notice { background: var(--community); padding: 12px; border-radius: 6px; }
 .calendar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; margin-top: 44px; }
