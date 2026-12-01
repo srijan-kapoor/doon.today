@@ -59,7 +59,7 @@ jobs:
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push
       - name: Sync the review queue with GitHub issues
-        # Opens an issue for each new Reddit lead and closes issues already decided with npm run review.
+        # Opens an issue for each new queued lead and closes issues already decided with npm run review.
         # A GitHub API hiccup here should not fail the refresh.
         continue-on-error: true
         env:

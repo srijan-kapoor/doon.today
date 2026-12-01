@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-01", "tag": "Removed", "text": "r/Dehradun as a source: Reddit ended its feeds on 13 November." },
   { "date": "2026-12-01", "tag": "Fixed", "text": "The same event is no longer listed twice when two sources describe it with different titles or times." },
   { "date": "2026-11-17", "tag": "Improved", "text": "More events show their neighbourhood, so the area filter finds them." },
   { "date": "2026-11-09", "tag": "Fixed", "text": "Shows with the same name on different dates or at different venues each get their own page." },
