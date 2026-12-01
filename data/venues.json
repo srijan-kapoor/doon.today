@@ -114,9 +114,8 @@
   {
     "name": "Dhyan Dhareshwar Mahadev, Matogi",
     "match": ["dhyan dhareshwar mahadev"],
-    "unchecked": true,
-    "suggestedArea": "Matogi",
-    "note": "Not found by a web search. Matogi is a hill village about 50 km from Dehradun, off Chakrata Road (Langha Road), so this may be outside the area the site covers. Confirm the area, or whether to keep the event."
+    "area": "Matogi",
+    "source": "https://www.instagram.com/p/DgT41MFytQe"
   },
   {
     "name": "Gateway Dehradun",
@@ -141,5 +140,11 @@
     "match": ["fluid rooftop bar lounge"],
     "area": "Chironwali",
     "source": "https://www.eazydiner.com/dehradun/fluid-sky-lounge-and-bar-chironwali-dehradun-705079"
+  },
+  {
+    "name": "Hotel JSR Inn",
+    "match": ["hotel jsr inn"],
+    "area": "Garhi Cantt",
+    "source": "https://www.adanione.com/india-hotels/hotel-jsr-inn-garhi-cantt-dehradun-726661"
   }
 ]
