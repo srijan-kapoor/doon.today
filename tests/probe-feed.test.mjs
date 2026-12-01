@@ -14,7 +14,7 @@ test('probe reports status, type, size and the start of the answer, and never th
 
   const feed = await probe('https://example.test/feed', { fetchImpl: answer('<feed><entry/></feed>', { status: 200, headers: { 'content-type': 'application/atom+xml' } }) });
   assert.equal(feed.ok, true);
-  assert.equal(feed.bytes, 20);
+  assert.equal(feed.bytes, '<feed><entry/></feed>'.length);
 
   const down = await probe('https://example.test/down', { fetchImpl: async () => { throw Object.assign(new TypeError('fetch failed'), { cause: { code: 'ECONNRESET' } }); } });
   assert.equal(down.status, null);
