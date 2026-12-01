@@ -35,7 +35,9 @@ export function cardWhen(e) {
 /** Venue, area and city. Listing sites often end a venue's name with the city ("IRDT Auditorium: Dehradun"); it's said once. */
 export function cardWhere(e) {
   const venue = String(e.venue?.name || '').replace(/\s*[:,-]\s*dehradun$/i, '');
-  return clip([venue, e.venue?.area, 'Dehradun'].filter(Boolean).join(' · '), 70);
+  // The area is left out when the venue's name already says it ("Rumours | Jakhan").
+  const area = e.venue?.area && !venue.toLowerCase().includes(e.venue.area.toLowerCase()) ? e.venue.area : '';
+  return clip([venue, area, 'Dehradun'].filter(Boolean).join(' · '), 70);
 }
 
 /** A smaller title for a longer name, so it fits in three lines. */

@@ -15,6 +15,7 @@ test('the card says when: day and time, or the day alone', () => {
 test('a venue named after the city does not repeat it', async () => {
   const { cardWhere } = await import('../src/lib/og.mjs');
   assert.equal(cardWhere(event({ venue: { name: 'Law Prep Tutorial : Dehradun', area: 'Garhi Cantt' } })), 'Law Prep Tutorial · Garhi Cantt · Dehradun');
+  assert.equal(cardWhere(event({ venue: { name: 'Rumours | Jakhan', area: 'Jakhan' } })), 'Rumours | Jakhan · Dehradun', 'an area the venue name already says is not said twice');
 });
 
 test('the card is a 1200 by 630 PNG, even for a very long title', async () => {

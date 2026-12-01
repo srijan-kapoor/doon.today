@@ -5,21 +5,19 @@ import { ingestStatus } from '../../../data/status';
 import { googleDateRange, toInstant } from '../../../lib/ics.mjs';
 import { occurrencesOf, istTime } from '../../../lib/dates.mjs';
 import { eventJsonLd, eventPageTitle, eventSummary } from '../../../lib/seo.mjs';
-import { cardWhen } from '../../../lib/og.mjs';
+import { cardWhen, cardWhere } from '../../../lib/og.mjs';
+import { relatedEvents } from '../../../lib/related.mjs';
 import { sourceLabel, detailsLinkLabel, priceLabel } from '../../../lib/sources.mjs';
 import { eventAbout } from '../../../lib/feedback.mjs';
 import { descriptionParagraphs } from '../../../lib/details.mjs';
 
 export function getStaticPaths() {
   const listed = events.filter(e => e.curation.status === 'published');
-  // An ended event keeps its page, so links to it don't break; it points to what's on next.
-  const next = (event: (typeof pastEvents)[number]) => {
-    const shared = listed.filter((e) => e.categories.some((c) => event.categories.includes(c)));
-    return (shared.length ? shared : listed).slice(0, 3);
-  };
+  // Every event page points to a few upcoming ones (see src/lib/related.mjs). An ended event's page says it has
+  // ended and shows them in its notice, so links to it don't end there.
   return [
-    ...listed.map((event) => ({ params: { slug: event.slug }, props: { event, ended: false, upcoming: [] } })),
-    ...pastEvents.map((event) => ({ params: { slug: event.slug }, props: { event, ended: true, upcoming: next(event) } }))
+    ...listed.map((event) => ({ params: { slug: event.slug }, props: { event, ended: false, upcoming: relatedEvents(event, listed) } })),
+    ...pastEvents.map((event) => ({ params: { slug: event.slug }, props: { event, ended: true, upcoming: relatedEvents(event, listed, { limit: 3 }) } }))
   ];
 }
 
@@ -101,5 +99,16 @@ const detailsLabel = detailsLinkLabel(primarySource);
       {event.verificationStatus === 'community-reported' && <p class="notice">Sent in by a visitor rather than the organizer. Check with the organizer before you go.</p>}
       <p class="report"><a href="/feedback/" data-feedback data-about={eventAbout(event)} data-about-label={event.title}>Report a problem with this event</a></p>
     </div>
+
+    {!ended && upcoming.length > 0 && (
+      <section class="related" aria-labelledby="related-heading">
+        <h2 id="related-heading">More in Dehradun</h2>
+        <ul>
+          {upcoming.map((e) => (
+            <li><a href={`/events/${e.slug}/`}>{e.title}</a><span>{cardWhen(e)} · {cardWhere(e).replace(/ · Dehradun$/, '')}</span></li>
+          ))}
+        </ul>
+      </section>
+    )}
   </article>
 </BaseLayout>
