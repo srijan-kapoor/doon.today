@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-01", "tag": "Improved", "text": "A venue one source lists with only a city now takes its neighbourhood and address from another listing of the same venue." },
   { "date": "2026-12-01", "tag": "Removed", "text": "r/Dehradun as a source: Reddit ended its feeds on 13 November." },
   { "date": "2026-12-01", "tag": "Fixed", "text": "The same event is no longer listed twice when two sources describe it with different titles or times." },
   { "date": "2026-11-17", "tag": "Improved", "text": "More events show their neighbourhood, so the area filter finds them." },

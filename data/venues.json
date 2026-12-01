@@ -66,7 +66,8 @@
     "name": "Centrio Mall",
     "match": ["centrio mall"],
     "area": "Vijay Colony",
-    "source": "https://www.openstreetmap.org/node/12119801701"
+    "source": "https://www.openstreetmap.org/node/12119801701",
+    "contains": true
   },
   {
     "name": "D9",
@@ -97,5 +98,53 @@
     "match": ["atulyammm resort"],
     "area": "Tilwari",
     "source": "https://github.com/srijan-kapoor/doon.today/issues/165"
+  },
+  {
+    "name": "Maya Farm",
+    "match": ["maya farm"],
+    "area": "Majra",
+    "source": "https://in.bookmyshow.com/events/new-year-party-2027-dehradun-nye-eve-maya-farm/ET00525062"
+  },
+  {
+    "name": "Gorakhpur Chowk, Baniyawala",
+    "match": ["gorakhpur chowk"],
+    "area": "Baniyawala",
+    "source": "https://allevents.in/dehradun/children-fetebal-mela/200031159934554"
+  },
+  {
+    "name": "Dhyan Dhareshwar Mahadev, Matogi",
+    "match": ["dhyan dhareshwar mahadev"],
+    "area": "Matogi",
+    "source": "https://www.instagram.com/p/DgT41MFytQe"
+  },
+  {
+    "name": "Gateway Dehradun",
+    "match": ["gateway dehradun"],
+    "area": "Niranjanpur",
+    "source": "https://maps.google.com/?cid=7477374700623837822"
+  },
+  {
+    "name": "Club Ignite",
+    "match": ["club ignite"],
+    "area": "Rajpur",
+    "source": "https://maps.google.com/?cid=5260343011494722502"
+  },
+  {
+    "name": "Kytes Kitchen, Airbar",
+    "match": ["kytes kitchen"],
+    "area": "IT Park",
+    "source": "https://maps.google.com/?cid=15031909018072806802"
+  },
+  {
+    "name": "Fluid - Rooftop Bar Lounge",
+    "match": ["fluid rooftop bar lounge"],
+    "area": "Chironwali",
+    "source": "https://www.eazydiner.com/dehradun/fluid-sky-lounge-and-bar-chironwali-dehradun-705079"
+  },
+  {
+    "name": "Hotel JSR Inn",
+    "match": ["hotel jsr inn"],
+    "area": "Garhi Cantt",
+    "source": "https://www.adanione.com/india-hotels/hotel-jsr-inn-garhi-cantt-dehradun-726661"
   }
 ]

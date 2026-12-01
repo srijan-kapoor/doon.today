@@ -101,6 +101,34 @@ test('a draft venue row is ignored, and a row with only an area fills in the are
   assert.equal(out.b.geo, undefined, 'no coordinates are made up');
 });
 
+test('a venue named only in the address takes the area of the venue the address names, and nothing else', async (t) => {
+  const { default: fs } = await import('node:fs/promises');
+  const { mergeAndWrite } = await import('../ingest/merge.mjs');
+  await inTempDir(t);
+  await fs.writeFile('data/venues.json', JSON.stringify([
+    { name: 'Centrio Mall', match: ['centrio mall'], area: 'Vijay Colony', contains: true, source: 'https://example.test/' },
+    { name: 'Doon University', match: ['doon university'], area: 'Kedarpur', source: 'https://example.test/' },
+    { name: 'Draft Plaza', match: ['draft plaza'], unchecked: true, suggestedArea: 'Rajpur', note: 'to check' }
+  ]));
+  const ev = (id, venue) => ({ id, slug: id, title: `Night ${id}`, startAt: '2030-11-01T19:00:00+05:30', venue: { city: 'Dehradun', ...venue },
+    categories: ['Music'], pricing: { type: 'unknown', currency: 'INR' }, sources: [{ provider: 'allevents', url: `https://example.test/${id}` }],
+    curation: { status: 'published', score: 8 }, firstSeenAt: '2030-01-01T00:00:00Z', lastSeenAt: '2030-01-01T00:00:00Z', lastCheckedAt: '2030-01-01T00:00:00Z' });
+  await mergeAndWrite([{ source: 'allevents', events: [
+    ev('mos', { name: 'Ministry of Sound: Dehradun', address: 'Level 6, Centrio Mall, Ministry of Sound, New Cantonment Road' }),
+    ev('own', { name: 'Rooftop Bar', address: 'Centrio Mall, New Cantonment Road', area: 'Rajpur' }),
+    ev('draft', { name: 'Bar Nine', address: 'Draft Plaza, New Cantonment Road' }),
+    ev('campus', { name: 'Hotel Nine', address: 'Parking Area, Doon University Road, Dehradun' }),
+    ev('none', { name: 'Somewhere New', address: 'Dehradun' })
+  ] }]);
+  const out = Object.fromEntries(JSON.parse(await fs.readFile('data/events.json', 'utf8')).map((e) => [e.id, e.venue]));
+  assert.equal(out.mos.area, 'Vijay Colony');
+  assert.equal(out.mos.geo, undefined, 'the building\'s pin is not the venue\'s');
+  assert.equal(out.own.area, 'Rajpur', 'an area the source gave is kept');
+  assert.equal(out.draft.area, undefined, 'a draft row is ignored here too');
+  assert.equal(out.campus.area, undefined, 'a landmark in the address is not a building that contains the venue');
+  assert.equal(out.none.area, undefined);
+});
+
 test('a corrected or removed venue-table entry takes effect on events already stored', async (t) => {
   const { default: fs } = await import('node:fs/promises');
   const { default: os } = await import('node:os');
