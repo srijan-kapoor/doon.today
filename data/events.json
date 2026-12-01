@@ -82,7 +82,7 @@
     "firstSeenAt": "2026-11-29T14:23:25.490Z",
     "lastSeenAt": "2026-11-30T14:26:20.822Z",
     "lastCheckedAt": "2026-11-30T14:26:20.822Z",
-    "missedRuns": 1
+    "missedRuns": 2
   },
   {
     "id": "0d368cf55a3359e2",
@@ -114,7 +114,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/japanese-kintsugi-art/ET00477641",
         "externalId": "ET00477641",
-        "checkedAt": "2026-11-29T14:25:01.915Z",
+        "checkedAt": "2026-12-01T07:49:25.875Z",
         "confidence": 0.95
       }
     ],
@@ -124,8 +124,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T23:32:16.184Z",
-    "lastSeenAt": "2026-11-29T14:25:01.915Z",
-    "lastCheckedAt": "2026-11-29T14:25:01.915Z"
+    "lastSeenAt": "2026-12-01T07:49:25.875Z",
+    "lastCheckedAt": "2026-12-01T07:49:25.875Z"
   },
   {
     "id": "55086e71aaee341e",
@@ -159,7 +159,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/perfume-making-workshop/ET00475021",
         "externalId": "ET00475021",
-        "checkedAt": "2026-11-30T14:28:36.011Z",
+        "checkedAt": "2026-12-01T07:49:30.363Z",
         "confidence": 0.95
       }
     ],
@@ -169,8 +169,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T23:32:18.386Z",
-    "lastSeenAt": "2026-11-30T14:28:36.011Z",
-    "lastCheckedAt": "2026-11-30T14:28:36.011Z"
+    "lastSeenAt": "2026-12-01T07:49:30.363Z",
+    "lastCheckedAt": "2026-12-01T07:49:30.363Z"
   },
   {
     "id": "771d833c459b3509",
@@ -202,7 +202,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/pottery-date-workshop/ET00505526",
         "externalId": "ET00505526",
-        "checkedAt": "2026-11-30T14:28:26.995Z",
+        "checkedAt": "2026-12-01T07:49:20.408Z",
         "confidence": 0.95
       }
     ],
@@ -212,8 +212,52 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-30T02:32:14.761Z",
-    "lastSeenAt": "2026-11-30T14:28:26.995Z",
-    "lastCheckedAt": "2026-11-30T14:28:26.995Z"
+    "lastSeenAt": "2026-12-01T07:49:20.408Z",
+    "lastCheckedAt": "2026-12-01T07:49:20.408Z"
+  },
+  {
+    "id": "a7970a4ff3a79712",
+    "slug": "pottery",
+    "title": "Pottery",
+    "description": "A Hands-On Pottery Experience Take a break from the usual and get your hands dirty at Play With Clay -a relaxed and creative event where you can explore pottery your way. It`s perfect for anyone, whether you`re a total beginner or just want to play with clay in a fun, no-pressure space. What to Expect: Do-Your-Own-Thing Pottery: No instructions, no rules- just you and the clay. Shape, mold, and build whatever comes to mind using your hands, tools, and brushes. It`s all about experimenting and letting your imagination take the lead. Everything`s Provided: We`ve got you covered with all the materials-top-quality clay, sculpting tools, and brushes. Just bring your creativity and curiosity! A Fun, Relaxing Escape: Whether you`re trying something new, need a break from your routine, or just want a peaceful day of creating, Clay Play Day is the perfect way to unplug and enjoy some hands-on fun. Note: This isn`t a wheel pottery class-it`s all hand- building. \"WHEEL POTTERY IS NOT INCLUDED\" \"Customers are required to pay an additional ₹500 Per Person at the venue, which will be redeemable as a food coupon on their order.\"",
+    "startAt": "2026-12-05T13:15:00+05:30",
+    "endAt": "2026-12-05T15:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00450040",
+        "externalId": "ET00450040",
+        "checkedAt": "2026-12-01T07:49:53.235Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-01T07:49:53.235Z",
+    "lastSeenAt": "2026-12-01T07:49:53.235Z",
+    "lastCheckedAt": "2026-12-01T07:49:53.235Z"
   },
   {
     "id": "b542297ce2694d9d",
@@ -247,7 +291,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/handbuilt-pottery-workshop/ET00472623",
         "externalId": "ET00472623",
-        "checkedAt": "2026-12-01T02:38:55.808Z",
+        "checkedAt": "2026-12-01T07:49:22.451Z",
         "confidence": 0.95
       }
     ],
@@ -257,8 +301,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T14:26:57.589Z",
-    "lastSeenAt": "2026-12-01T02:38:55.808Z",
-    "lastCheckedAt": "2026-12-01T02:38:55.808Z"
+    "lastSeenAt": "2026-12-01T07:49:22.451Z",
+    "lastCheckedAt": "2026-12-01T07:49:22.451Z"
   },
   {
     "id": "e29e4928933a2bc5",
@@ -266,7 +310,7 @@
     "title": "Pottery Workshop",
     "description": "🎨 Play With Clay: Hands-On Hand-Building Experience This event offers a relaxed, no-pressure creative escape for everyone, from beginners to experienced creators. It focuses exclusively on hand-building pottery, allowing participants to shape, mold, and design whatever they wish without formal instructions—it`s do-your-own-thing pottery. Key Features: Creative Freedom: No rules or instructions; pure experimentation. All-Inclusive: Top-quality clay, tools, and brushes are provided. Relaxing Escape: A perfect way to unplug, unwind, and enjoy hands-on fun. Exclusion: WHEEL POTTERY IS NOT INCLUDED. Important Note on Booking: An additional mandatory fee of ₹500 per person must be paid at the venue. This fee is fully redeemable as a food coupon for orders at the venue",
     "startAt": "2026-12-05T13:15:00+05:30",
-    "endAt": "2026-12-05T15:15:00+05:30",
+    "endAt": "2026-12-05T14:15:00+05:30",
     "venue": {
       "name": "Third Wave Coffee, Rajpur Road",
       "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
@@ -279,8 +323,7 @@
     },
     "categories": [
       "Art",
-      "Workshop",
-      "Food"
+      "Workshop"
     ],
     "pricing": {
       "type": "paid",
@@ -293,14 +336,14 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00472621",
         "externalId": "ET00472621",
-        "checkedAt": "2026-12-01T02:39:08.326Z",
+        "checkedAt": "2026-12-01T07:49:18.589Z",
         "confidence": 0.95
       },
       {
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00495265",
         "externalId": "ET00495265",
-        "checkedAt": "2026-12-01T02:38:07.704Z",
+        "checkedAt": "2026-12-01T07:49:46.206Z",
         "confidence": 0.95
       },
       {
@@ -317,10 +360,10 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T23:32:23.167Z",
-    "lastSeenAt": "2026-12-01T02:39:08.326Z",
-    "lastCheckedAt": "2026-12-01T02:39:08.326Z",
-    "sequence": 5,
-    "modifiedAt": "2026-12-01T02:39:17.340Z"
+    "lastSeenAt": "2026-12-01T07:49:46.206Z",
+    "lastCheckedAt": "2026-12-01T07:49:46.206Z",
+    "sequence": 6,
+    "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
   {
     "id": "007cfd1bd4982f30",
@@ -351,7 +394,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/live-singing-flute-nicht/3900031176755849",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -361,8 +404,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z"
   },
   {
     "id": "8b06b5560da13c41",
@@ -374,7 +417,8 @@
     "venue": {
       "name": "Club Ignite",
       "address": "",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Rajpur"
     },
     "categories": [
       "Music"
@@ -389,7 +433,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/events/temple-of-darkness-teaser-dec-05-2026",
         "externalId": "6b06e75186056726751bcffa",
-        "checkedAt": "2026-12-01T02:39:12.776Z",
+        "checkedAt": "2026-12-01T07:49:56.632Z",
         "confidence": 0.85
       }
     ],
@@ -399,8 +443,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-11-25T14:27:46.374Z",
-    "lastSeenAt": "2026-12-01T02:39:12.776Z",
-    "lastCheckedAt": "2026-12-01T02:39:12.776Z"
+    "lastSeenAt": "2026-12-01T07:49:56.632Z",
+    "lastCheckedAt": "2026-12-01T07:49:56.632Z"
   },
   {
     "id": "a2a3d31e539d3424",
@@ -411,7 +455,8 @@
     "endAt": "2026-12-06T12:00:00+05:30",
     "venue": {
       "name": "Dhyan Dhareshwar Mahadev, Matogi",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Matogi"
     },
     "categories": [
       "Outdoors",
@@ -455,6 +500,7 @@
       "name": "Gorakhpur Chowk, Baniyawala, Dehra Dun, Uttarakhand, India",
       "address": "New Suraj Band, Gorakhpur Road, Baniyawala, Arcadia Grant, Dehradun 248007, India Dehradun",
       "city": "Dehradun",
+      "area": "Baniyawala",
       "geo": {
         "lat": 30.31668,
         "lng": 77.96195
@@ -471,7 +517,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/children-fetebal-mela/200031159934554",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -481,8 +527,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-28T14:23:06.274Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z"
   },
   {
     "id": "4a9d3e284a24ecf9",
@@ -515,7 +561,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/paint-with-puppies/4100031145384222",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -525,8 +571,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-27T14:24:00.038Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z"
   },
   {
     "id": "9c6337b759a5bb0a",
@@ -537,7 +583,7 @@
     "endAt": "2026-12-20T12:30:00.000Z",
     "venue": {
       "name": "Tapri - The Teafe",
-      "address": "Dehradun",
+      "address": "5th Floor, MJ Tower, 55,Rajpur Road, Opposite St Joseph Academy, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Rajpur",
       "geo": {
@@ -564,7 +610,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/ghar-an-open-mic-for-words-by-tape-a-tale/ET00377836",
         "externalId": "ET00377836",
-        "checkedAt": "2026-12-01T02:38:10.505Z",
+        "checkedAt": "2026-12-01T07:49:38.835Z",
         "confidence": 0.95
       }
     ],
@@ -574,14 +620,14 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-01T02:38:10.505Z",
-    "lastCheckedAt": "2026-12-01T02:38:10.505Z",
+    "lastSeenAt": "2026-12-01T07:49:38.835Z",
+    "lastCheckedAt": "2026-12-01T07:49:38.835Z",
     "occurrences": [
       "2026-12-06T10:30:00.000Z",
       "2026-12-20T10:30:00.000Z"
     ],
-    "sequence": 3,
-    "modifiedAt": "2026-11-24T00:08:47.705Z"
+    "sequence": 4,
+    "modifiedAt": "2026-12-01T07:50:22.853Z"
   },
   {
     "id": "eaadd38699714124",
@@ -612,7 +658,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/d9-presents-boom-box-pizza-making/3900031143983736",
-        "checkedAt": "2026-12-01T02:37:03.070Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -622,8 +668,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-27T02:28:00.310Z",
-    "lastSeenAt": "2026-12-01T02:37:03.070Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.070Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z"
   },
   {
     "id": "37149b72433966df",
@@ -662,7 +708,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/daru-badnaam-a-comedy-show-by-inder-sahani/3900030972909835",
-        "checkedAt": "2026-12-01T02:37:03.066Z",
+        "checkedAt": "2026-12-01T07:46:42.265Z",
         "confidence": 0.75
       }
     ],
@@ -672,8 +718,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-02T09:30:16.455Z",
-    "lastSeenAt": "2026-12-01T02:37:03.066Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.066Z"
+    "lastSeenAt": "2026-12-01T07:46:42.265Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.265Z"
   },
   {
     "id": "65de228cded6aeb1",
@@ -704,7 +750,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/centrio-comedy-night/3900031051689313",
-        "checkedAt": "2026-12-01T02:37:03.068Z",
+        "checkedAt": "2026-12-01T07:46:42.267Z",
         "confidence": 0.75
       }
     ],
@@ -714,8 +760,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-15T19:49:34.930Z",
-    "lastSeenAt": "2026-12-01T02:37:03.068Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.068Z"
+    "lastSeenAt": "2026-12-01T07:46:42.267Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.267Z"
   },
   {
     "id": "d55895d47b3ab100",
@@ -768,7 +814,8 @@
     "venue": {
       "name": "Kytes Kitchen, Airbar",
       "address": "",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "IT Park"
     },
     "categories": [
       "Music"
@@ -783,7 +830,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/events/all-seasons-ep-launch-event-dec-06-2026",
         "externalId": "6b0d350d487c340d306c0fd6",
-        "checkedAt": "2026-12-01T02:39:12.776Z",
+        "checkedAt": "2026-12-01T07:49:56.633Z",
         "confidence": 0.85
       }
     ],
@@ -793,8 +840,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-11-30T14:28:56.479Z",
-    "lastSeenAt": "2026-12-01T02:39:12.776Z",
-    "lastCheckedAt": "2026-12-01T02:39:12.776Z"
+    "lastSeenAt": "2026-12-01T07:49:56.633Z",
+    "lastCheckedAt": "2026-12-01T07:49:56.633Z"
   },
   {
     "id": "e466e09b8c9739f4",
@@ -825,13 +872,13 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-tickets/80001338361028",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.270Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-tickets/80003663823602",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       },
       {
@@ -847,8 +894,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-14T19:14:05.402Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z",
+    "lastSeenAt": "2026-12-01T07:46:42.270Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.270Z",
     "sequence": 3,
     "modifiedAt": "2026-11-20T10:12:11.025Z"
   },
@@ -889,7 +936,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/level-up-play-fest-centrio-mall-dehradun/3900030931951226",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.270Z",
         "confidence": 0.75
       }
     ],
@@ -899,8 +946,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-28T21:09:08.578Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z",
+    "lastSeenAt": "2026-12-01T07:46:42.270Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.270Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.865Z"
   },
@@ -991,8 +1038,8 @@
     "lastCheckedAt": "2026-11-30T14:28:54.291Z"
   },
   {
-    "id": "1ff1bdee8c7328bb",
-    "slug": "lath-dhara-bhittar-by-amit-mahrana",
+    "id": "fc289a52592864e7",
+    "slug": "lath-dhara-bhittar-by-amit-mahrana-2026-12-13",
     "title": "Amit Mahrana Live",
     "description": "Get ready for a laughter filled evening with Amit Maharana as he brings his signature desi humor to the stage. Lath Dhara Bhittar is a one of a kind stand up comedy show that captures the essence of small town India, relatable family moments, cultural quirks and everyday experiences that everyone can connect with. With a perfect blend of witty storytelling, observational comedy and spontaneous crowd work, Amit creates an engaging and interactive atmosphere that keeps the audience entertained from start to finish. His clean yet impactful humor ensures that people of all age groups can enjoy the show. Whether it is desi traditions, hilarious family situations or the charm of local culture, this one hour comedy special promises non stop laughter and unforgettable moments.",
     "startAt": "2026-12-13T19:00:00+05:30",
@@ -1021,13 +1068,13 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/lath-dhara-bhittar-by-amit-mahrana/ET00495752",
         "externalId": "ET00495752",
-        "checkedAt": "2026-12-01T02:38:04.805Z",
+        "checkedAt": "2026-12-01T07:49:51.455Z",
         "confidence": 0.95
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lath-dhara-bhittar-by-amit-mahrana/3900031065155707",
-        "checkedAt": "2026-11-20T10:09:52.795Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -1036,53 +1083,11 @@
       "status": "published",
       "score": 8
     },
-    "firstSeenAt": "2026-11-17T10:51:52.265Z",
-    "lastSeenAt": "2026-12-01T02:38:04.805Z",
-    "lastCheckedAt": "2026-12-01T02:38:04.805Z",
-    "sequence": 1,
-    "modifiedAt": "2026-11-20T21:55:45.551Z"
-  },
-  {
-    "id": "fc289a52592864e7",
-    "slug": "lath-dhara-bhittar-by-amit-mahrana-2026-12-13",
-    "title": "Lath Dhara Bhittar by Amit Mahrana",
-    "description": "Get ready for a laughter filled evening with Amit Maharana as he brings his signature desi humor to the stage. Lath Dhara Bhittar is a one of a kind stand up comedy show that captures the essence of small town India, relatable family moments, cultural quirks and everyday experiences that everyone can connect with. With a perfect blend of witty storytelling, observational comedy and spontaneous crowd work, Amit creates an engaging and interactive atmosphere that keeps the audience entertained from start to finish. His clean yet impactful humor ensures that people of all age groups can enjoy the show. Whether it is desi traditions, hilarious family situations or the charm of local culture, this one hour comedy special promises non stop laughter and unforgettable moments.",
-    "startAt": "2026-12-13T19:00:00+05:30",
-    "endAt": "2026-12-13T20:15:00+05:30",
-    "venue": {
-      "name": "Pyramid: Dehradun",
-      "address": "Khasra No, 15, Rajpur Road, Near Mussorie, Diversion, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "geo": {
-        "lat": 30.3707,
-        "lng": 78.0761
-      }
-    },
-    "categories": [
-      "Comedy",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/lath-dhara-bhittar-by-amit-mahrana/3900031065155707",
-        "checkedAt": "2026-12-01T02:37:03.070Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
     "firstSeenAt": "2026-11-20T21:52:17.180Z",
-    "lastSeenAt": "2026-12-01T02:37:03.070Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.070Z"
+    "lastSeenAt": "2026-12-01T07:49:51.455Z",
+    "lastCheckedAt": "2026-12-01T07:49:51.455Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
   {
     "id": "a986ba63c959f749",
@@ -1109,7 +1114,7 @@
         "provider": "meetup",
         "url": "https://www.meetup.com/aws-sbg-at-uttaranchal-university/events/317582281/",
         "externalId": "317582281",
-        "checkedAt": "2026-12-01T02:37:32.174Z",
+        "checkedAt": "2026-12-01T07:47:14.163Z",
         "confidence": 0.9
       }
     ],
@@ -1119,8 +1124,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-11-26T14:25:06.587Z",
-    "lastSeenAt": "2026-12-01T02:37:32.174Z",
-    "lastCheckedAt": "2026-12-01T02:37:32.174Z",
+    "lastSeenAt": "2026-12-01T07:47:14.163Z",
+    "lastCheckedAt": "2026-12-01T07:47:14.163Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T02:39:17.340Z"
   },
@@ -1149,7 +1154,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/events/christmas-market-dec-20-2026",
         "externalId": "6b06c40126c4fc25ee27b36a",
-        "checkedAt": "2026-12-01T02:39:12.776Z",
+        "checkedAt": "2026-12-01T07:49:56.633Z",
         "confidence": 0.85
       }
     ],
@@ -1159,8 +1164,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-11-25T11:29:16.087Z",
-    "lastSeenAt": "2026-12-01T02:39:12.776Z",
-    "lastCheckedAt": "2026-12-01T02:39:12.776Z"
+    "lastSeenAt": "2026-12-01T07:49:56.633Z",
+    "lastCheckedAt": "2026-12-01T07:49:56.633Z"
   },
   {
     "id": "0ad74b3663c3e847",
@@ -1198,7 +1203,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dehradun-moto-fest-2026/4100030972198428",
-        "checkedAt": "2026-12-01T02:37:03.070Z",
+        "checkedAt": "2026-12-01T07:46:42.268Z",
         "confidence": 0.75
       }
     ],
@@ -1208,8 +1213,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-31T00:10:41.499Z",
-    "lastSeenAt": "2026-12-01T02:37:03.070Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.070Z"
+    "lastSeenAt": "2026-12-01T07:46:42.268Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.268Z"
   },
   {
     "id": "2b6e7260a9346d9b",
@@ -1220,8 +1225,9 @@
     "endAt": "2026-12-20T17:30:00.000Z",
     "venue": {
       "name": "Gateway Dehradun",
-      "address": "Dehradun",
+      "address": "Khasra No. 270, Haridwar Bypass Rd, Niranjanpur, Dehradun, Uttarakhand 248171, India Dehradun",
       "city": "Dehradun",
+      "area": "Niranjanpur",
       "geo": {
         "lat": 30.2893,
         "lng": 78.0064
@@ -1251,7 +1257,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/the-bel-awards-2026/4100031159914848",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.270Z",
         "confidence": 0.75
       }
     ],
@@ -1261,10 +1267,10 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-05T09:37:22.961Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z",
-    "sequence": 1,
-    "modifiedAt": "2026-11-27T00:08:42.093Z"
+    "lastSeenAt": "2026-12-01T07:46:42.270Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.270Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
   {
     "id": "caac9b6c619821b3",
@@ -1295,7 +1301,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/christmas-jingle-night-with-dj-sehra/3900031065643920",
-        "checkedAt": "2026-12-01T02:37:03.070Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -1305,8 +1311,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-17T22:28:58.976Z",
-    "lastSeenAt": "2026-12-01T02:37:03.070Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.070Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z"
   },
   {
     "id": "65e9a1e8c34bda0a",
@@ -1319,6 +1325,7 @@
       "name": "Ministry of Sound: Dehradun",
       "address": "Level 6, Centrio Mall, Ministry of Sound, New Cantonment Road, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
+      "area": "Vijay Colony",
       "geo": {
         "lat": 30.3437,
         "lng": 78.048
@@ -1335,7 +1342,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/vandana-ki-sufi-baithak-christmas-special-at-mos/3900031176753127",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -1345,49 +1352,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z"
-  },
-  {
-    "id": "b9f85ab0aef8a6a0",
-    "slug": "vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound",
-    "title": "Vandana Ki Sufi Baithak – Christmas Special at Ministry of Sound",
-    "description": "Celebrate the magic of Christmas with an evening of soulful music, mesmerising melodies and festive vibes at Ministry of Sound, Dehradun. ❤️✨Experience the beautiful charm of Sufi music with Vandana Ki Sufi Baithak, bringing together soulful performances and the warmth of the festive season for an unforgettable Christmas celebration.🎤 Featuring: Vandana Ki Sufi Baithak✨ Event Highlights:Live Sufi music and soulful melodiesSpecial Christmas celebrationMesmerising musical performancesA festive evening filled with music and good vibesCelebrate Christmas with soulful music, festive cheer and an evening to remember!",
-    "startAt": "2026-12-25T13:30:00.000Z",
-    "endAt": "2026-12-25T18:29:00.000Z",
-    "venue": {
-      "name": "Ministry of Sound Dehradun",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.3437,
-        "lng": 78.048
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 3000,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-01T00:08:41.222Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-12-01T00:08:41.222Z",
-    "lastSeenAt": "2026-12-01T00:08:41.222Z",
-    "lastCheckedAt": "2026-12-01T00:08:41.222Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z"
   },
   {
     "id": "a2ad6ec0c7a35048",
@@ -1459,7 +1425,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/closer-a-stand-up-comedy-show-by-vivek-kapruwan/3900031154195650",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -1469,8 +1435,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-28T02:27:09.419Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z"
   },
   {
     "id": "5a0be2a175cd6a49",
@@ -1503,13 +1469,13 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/halki-halki-fati-by-vikas-kush-sharma/ET00407605",
         "externalId": "ET00407605",
-        "checkedAt": "2026-12-01T02:39:01.206Z",
+        "checkedAt": "2026-12-01T07:49:32.799Z",
         "confidence": 0.95
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/halki-halki-fati-by-vikas-kush-sharma/3900030845664301",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.270Z",
         "confidence": 0.75
       }
     ],
@@ -1519,8 +1485,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-12-01T02:39:01.206Z",
-    "lastCheckedAt": "2026-12-01T02:39:01.206Z",
+    "lastSeenAt": "2026-12-01T07:49:32.799Z",
+    "lastCheckedAt": "2026-12-01T07:49:32.799Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.865Z"
   },
@@ -1562,7 +1528,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-2027/3900030973684426",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -1572,8 +1538,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-02T09:30:21.827Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z"
   },
   {
     "id": "1060b7262192c6b8",
@@ -1584,7 +1550,7 @@
     "endAt": "2026-12-31T19:30:00.000Z",
     "venue": {
       "name": "Rumours | Jakhan, Dehradun",
-      "address": "Dehradun",
+      "address": "Jakhan, Dehradun Dehradun",
       "city": "Dehradun",
       "area": "Jakhan",
       "geo": {
@@ -1617,13 +1583,13 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve/4100031054343037",
-        "checkedAt": "2026-11-30T02:29:54.179Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-party-in-dehradun/3900031076503438",
-        "checkedAt": "2026-12-01T02:37:03.070Z",
+        "checkedAt": "2026-12-01T07:46:42.268Z",
         "confidence": 0.75
       }
     ],
@@ -1633,51 +1599,10 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-13T00:08:36.792Z",
-    "lastSeenAt": "2026-12-01T02:37:03.070Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.070Z"
-  },
-  {
-    "id": "a106392fadf2f965",
-    "slug": "new-year-s-eve",
-    "title": "New Year's Eve",
-    "description": "Step into a dazzling night of glamour, music, and high-energy celebration as we present New Year’s Eve 2026.Get ready for an electrifying countdown where immersive visuals, pulsating beats, and spectacular performances come together to welcome the New Year in unforgettable style.Dance the night away to a virtual DJ set and multiple artist DJs playing back-to-back, keeping the energy soaring till midnight and beyond. As the clock strikes twelve, witness a thrilling countdown celebration amplified by surprise acts and a breathtaking fire show that lights up the night.With an opulent ambience, vibrant crowd, and non-stop entertainment, this is not just a party—it’s a statement celebration. Ring in 2026, where every moment sparkles and every beat counts.",
-    "startAt": "2026-12-31T19:00:00+05:30",
-    "endAt": "2027-01-01T01:00:00+05:30",
-    "venue": {
-      "name": "Rumours | Jakhan, Dehradun",
-      "address": "Jakhan, Dehradun Dehradun",
-      "city": "Dehradun",
-      "area": "Jakhan",
-      "geo": {
-        "lat": 30.3673,
-        "lng": 78.0718
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 299,
-      "maxPrice": 999,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/new-years-eve/4100031054343037",
-        "checkedAt": "2026-12-01T02:37:03.070Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-01T02:37:03.070Z",
-    "lastSeenAt": "2026-12-01T02:37:03.070Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.070Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
   {
     "id": "612017ec985698f8",
@@ -1688,15 +1613,17 @@
     "endAt": "2026-12-31T18:15:00.000Z",
     "venue": {
       "name": "Maya Farm",
-      "address": "Dehradun",
+      "address": "701, W Canal Road, Near Sai Niwas Guest House, Gangotri Vihar, Majra, Sewla Khurd, Dehradun, Uttarakhand 248002, India",
       "city": "Dehradun",
+      "area": "Majra",
       "geo": {
         "lat": 30.2892,
         "lng": 77.9939
       }
     },
     "categories": [
-      "Other"
+      "Music",
+      "Food"
     ],
     "pricing": {
       "type": "paid",
@@ -1709,6 +1636,19 @@
         "url": "https://www.district.in/events/new-year-eve-dec31-2026-buy-tickets",
         "checkedAt": "2026-12-01T00:08:41.223Z",
         "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/new-year-party-2027-dehradun-nye-eve-maya-farm/ET00525062",
+        "externalId": "ET00525062",
+        "checkedAt": "2026-12-01T07:49:14.122Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/new-year-party-2027-dehradun-nye-eve-maya-farm/3900031000482049",
+        "checkedAt": "2026-12-01T07:46:42.268Z",
+        "confidence": 0.75
       }
     ],
     "verificationStatus": "verified",
@@ -1717,8 +1657,10 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T00:08:41.223Z",
-    "lastSeenAt": "2026-12-01T00:08:41.223Z",
-    "lastCheckedAt": "2026-12-01T00:08:41.223Z"
+    "lastSeenAt": "2026-12-01T07:49:14.122Z",
+    "lastCheckedAt": "2026-12-01T07:49:14.122Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
   {
     "id": "4ddbc7bfa13bac09",
@@ -1764,57 +1706,6 @@
     "missedRuns": 1
   },
   {
-    "id": "b59dab4202710ff2",
-    "slug": "new-year-party-2027-dehradun-nye-eve-maya-farm",
-    "title": "New Year Party 2027 Dehradun - NYE EVE MAYA FARM",
-    "description": "Say goodbye to 2026 in style SS Entertainment presents the New Years Eve Gala 2027 a night of great food music and celebration at the open air Maya Farm GMS Road Dehradun Enjoy an all inclusive evening with unlimited food and drinks a live singer a high energy DJ night and plenty of fun games and activities as we count down to midnight together Whether you are coming with your partner friends family or your office team this is Dehradun place to welcome 2027 Date Thursday 31st December 2026 Time 0800 PM onwards till 1200 AM Venue Maya Farm GMS Road Dehradun Event Highlights Unlimited food and drinks Valet Parking Bouncers as per Demand Live singer performance DJ night and dance floor Fun games and activities Midnight countdown celebration Open-air farm venue Premium Party Ambience Special corporate group rates",
-    "startAt": "2026-12-31T20:30:00+05:30",
-    "endAt": "2027-01-01T00:30:00+05:30",
-    "venue": {
-      "name": "Maya Farm",
-      "address": "701, W Canal Road, Near Sai Niwas Guest House, Gangotri Vihar, Majra, Sewla Khurd, Dehradun, Uttarakhand 248002, India",
-      "city": "Dehradun",
-      "area": "Majra",
-      "geo": {
-        "lat": 30.2892,
-        "lng": 77.9939
-      }
-    },
-    "categories": [
-      "Music",
-      "Food"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 3000,
-      "maxPrice": 17000,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/new-year-party-2027-dehradun-nye-eve-maya-farm/ET00525062",
-        "externalId": "ET00525062",
-        "checkedAt": "2026-11-30T14:28:20.104Z",
-        "confidence": 0.95
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/new-year-party-2027-dehradun-nye-eve-maya-farm/3900031000482049",
-        "checkedAt": "2026-12-01T02:37:03.069Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-06T09:31:35.001Z",
-    "lastSeenAt": "2026-12-01T02:37:03.069Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.069Z"
-  },
-  {
     "id": "562de29d0166cb06",
     "slug": "blessed-bible-verses",
     "title": "Blessed bible verses",
@@ -1822,6 +1713,7 @@
     "startAt": "2027-01-02T13:30:00+05:30",
     "venue": {
       "name": "Triple aar school campus Kainchiwala saheshpur, Dehra Dun, Uttarakhand, India",
+      "address": "Rama Hearing & Speech Clinic, Gujrada, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Saheshpur",
       "geo": {
@@ -1846,7 +1738,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/blessed-bible-verses/200030774982732",
-        "checkedAt": "2026-10-25T15:23:23.938Z",
+        "checkedAt": "2026-12-01T07:46:42.271Z",
         "confidence": 0.75
       }
     ],
@@ -1856,10 +1748,10 @@
       "score": 5
     },
     "firstSeenAt": "2026-10-18T03:32:24.115Z",
-    "lastSeenAt": "2026-12-01T02:37:03.073Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.073Z",
-    "sequence": 2,
-    "modifiedAt": "2026-10-26T15:15:59.951Z"
+    "lastSeenAt": "2026-12-01T07:46:42.271Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.271Z",
+    "sequence": 3,
+    "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
   {
     "id": "4951f0fb07c7567b",
@@ -1897,7 +1789,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/chikka-on-roll/3900030703853405",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.270Z",
         "confidence": 0.75
       }
     ],
@@ -1907,8 +1799,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z",
+    "lastSeenAt": "2026-12-01T07:46:42.270Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.270Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.866Z"
   },
@@ -1921,7 +1813,7 @@
     "endAt": "2027-01-13T17:30:00.000Z",
     "venue": {
       "name": "Rumours | Jakhan, Dehradun",
-      "address": "Dehradun",
+      "address": "Jakhan, Dehradun Dehradun",
       "city": "Dehradun",
       "area": "Jakhan",
       "geo": {
@@ -1947,7 +1839,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lohri-vibes-bhangra-night/4100031140981507",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -1957,8 +1849,10 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z"
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
   {
     "id": "7375042e471850ac",
@@ -2042,7 +1936,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lakhwinder-wadali-india-tour-dehradun/3900030624689839",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -2052,8 +1946,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z",
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.863Z"
   },
@@ -2092,7 +1986,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/healthon-half-marathon-dehradun/3900031055362652",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       }
     ],
@@ -2102,8 +1996,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z",
+    "lastSeenAt": "2026-12-01T07:46:42.269Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.269Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -2118,6 +2012,7 @@
       "name": "Fluid - Rooftop Bar Lounge: Dehradun",
       "address": "Body Guard, 30/1, Canal Road, Saundhon wali, Chironwali, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
+      "area": "Chironwali",
       "geo": {
         "lat": 30.3505,
         "lng": 78.0655
@@ -2134,7 +2029,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/arz-kiya-hai/3900031117189008",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.270Z",
         "confidence": 0.75
       }
     ],
@@ -2144,8 +2039,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-11-24T23:31:02.906Z",
-    "lastSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.071Z"
+    "lastSeenAt": "2026-12-01T07:46:42.270Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.270Z"
   },
   {
     "id": "d5f6a21b7e497e9f",
@@ -2173,7 +2068,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/lakhwinder-wadali-india-tour-dehradun/ET00514210",
         "externalId": "ET00514210",
-        "checkedAt": "2026-12-01T02:37:58.045Z",
+        "checkedAt": "2026-12-01T07:49:12.950Z",
         "confidence": 0.95
       }
     ],
@@ -2183,8 +2078,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-19T04:11:21.602Z",
-    "lastSeenAt": "2026-12-01T02:37:58.045Z",
-    "lastCheckedAt": "2026-12-01T02:37:58.045Z"
+    "lastSeenAt": "2026-12-01T07:49:12.950Z",
+    "lastCheckedAt": "2026-12-01T07:49:12.950Z"
   },
   {
     "id": "64e33c993e4def3d",
@@ -2230,8 +2125,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-10-23T02:43:57.432Z",
-    "lastSeenAt": "2026-12-01T02:37:03.073Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.073Z",
+    "lastSeenAt": "2026-12-01T07:46:42.271Z",
+    "lastCheckedAt": "2026-12-01T07:46:42.271Z",
     "sequence": 2,
     "modifiedAt": "2026-10-27T05:13:41.816Z"
   },
@@ -2245,6 +2140,7 @@
       "name": "Hotel JSR Inn, Parking Area, Kimadi Road, Dehradun, Uttarakhand",
       "address": "Parking Area, Doon University Road, Doon University, Kedarpuram, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
+      "area": "Garhi Cantt",
       "geo": {
         "lat": 30.26896,
         "lng": 78.04333
@@ -2263,19 +2159,19 @@
       {
         "provider": "thrillzone",
         "url": "https://www.sportifiindia.com/events/ddn-ultra-run",
-        "checkedAt": "2026-11-30T14:26:48.607Z",
+        "checkedAt": "2026-12-01T07:47:12.234Z",
         "confidence": 0.9
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dehradun-ultra-run-2027-4th-edition-tickets/80001080698758",
-        "checkedAt": "2026-12-01T02:37:03.071Z",
+        "checkedAt": "2026-12-01T07:46:42.269Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dehradun-ultra-run-2027-4th-edition/200031158547850",
-        "checkedAt": "2026-12-01T02:37:03.072Z",
+        "checkedAt": "2026-12-01T07:46:42.270Z",
         "confidence": 0.75
       }
     ],
@@ -2285,8 +2181,8 @@
       "score": 7
     },
     "firstSeenAt": "2026-10-18T03:32:24.114Z",
-    "lastSeenAt": "2026-12-01T02:37:03.072Z",
-    "lastCheckedAt": "2026-12-01T02:37:03.072Z",
+    "lastSeenAt": "2026-12-01T07:47:12.234Z",
+    "lastCheckedAt": "2026-12-01T07:47:12.234Z",
     "sequence": 3,
     "modifiedAt": "2026-11-28T14:25:22.588Z"
   },
@@ -2312,7 +2208,7 @@
       {
         "provider": "thrillzone",
         "url": "https://sportifiindia.com/events/dhm-2027",
-        "checkedAt": "2026-11-30T14:26:48.607Z",
+        "checkedAt": "2026-12-01T07:47:12.234Z",
         "confidence": 0.9
       }
     ],
@@ -2322,7 +2218,7 @@
       "score": 7
     },
     "firstSeenAt": "2026-11-08T09:08:48.927Z",
-    "lastSeenAt": "2026-11-30T14:26:48.607Z",
-    "lastCheckedAt": "2026-11-30T14:26:48.607Z"
+    "lastSeenAt": "2026-12-01T07:47:12.234Z",
+    "lastCheckedAt": "2026-12-01T07:47:12.234Z"
   }
 ]
