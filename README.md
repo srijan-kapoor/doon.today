@@ -14,7 +14,7 @@ The project is inspired by [blr.today](https://blr.today)'s calendar-first appro
 
 ## Quick start
 
-You need Node 22.19 or newer (`.nvmrc` says 22).
+You need Node 22.23.4 or newer (`.nvmrc` says 22).
 
 ```sh
 npm ci

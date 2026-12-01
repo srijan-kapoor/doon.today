@@ -6,7 +6,7 @@ Thanks for helping. Bug fixes and small improvements are welcome as pull request
 
 ## Setting up
 
-You need Node 22.19 or newer.
+You need Node 22.23.4 or newer.
 
 ```sh
 npm ci
