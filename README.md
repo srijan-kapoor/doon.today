@@ -58,7 +58,8 @@ Every event carries its sources, a verification status and when it was first see
 | Virasat, Thrill Zone, Dehradun Literature Festival, Meetup | Ticketing and organizer pages, verified | Fetched by the hosted refresh |
 | Google Developer Groups | GDG Dehradun and the UPES and Graphic Era campus chapters, from the platform's public JSON API; verified | Fetched by the hosted refresh |
 | AllEvents | Aggregator, labelled "Source reported" | Fetched by the hosted refresh |
-| r/Dehradun | Community leads for review | Fetched by the hosted refresh; never published directly |
+
+Removed on 1 Dec 2026: r/Dehradun, which fed community leads for review. Reddit ended its RSS feeds on 13 Nov 2026, so the source failed every run after 17 Nov (a feed request now returns `404 Not Found`), and its public API access is closing. Leads it already produced stay as they were decided.
 
 Removed on 28 Oct 2026: Townscript (its listings went behind a sign-in and it returned no events) and BookMyShow (Cloudflare blocked it from every connection tried, and AllEvents already carries its Dehradun listings).
 
@@ -76,7 +77,7 @@ Doon.today is not affiliated with any of the sources it reads.
 
 ## Reviewing community leads
 
-Posts on r/Dehradun that look like events are never published on their own. They wait in `data/review/reddit.json`. To work through them, run `npm run review` on `main`; `npm run review -- --list` only shows them.
+Leads (Instagram posts, thin AllEvents listings and form entries) are never published on their own. They wait in `data/review/reddit.json`, a file name left from when r/Dehradun was the only source. To work through them, run `npm run review` on `main`; `npm run review -- --list` only shows them.
 
 - **Approve** asks you to confirm the title, start time (IST), venue, price and categories, then publishes the event as verified. It is saved in `data/curated-events.json` and stays on the site until its date passes, whatever the sources say.
 - **Reject** remembers the post, so it does not come back.
@@ -87,13 +88,13 @@ Posts on r/Dehradun that look like events are never published on their own. They
 Every lead also gets a GitHub issue labelled `lead`, so you're notified when something is waiting:
 
 - **Submit form** (`/submit/`): Netlify verifies the entry and runs `netlify/functions/lead-intake.mjs`, which starts the "Open lead issue" workflow. That workflow opens the issue as github-actions[bot]. Contact details stay in Netlify Forms; issues and workflow inputs are public.
-- **r/Dehradun**: after each refresh, `scripts/sync-lead-issues.mjs` opens an issue for each new lead, and closes issues for leads already decided with `npm run review`.
+- **Queued leads** (thin AllEvents listings): after each refresh, `scripts/sync-lead-issues.mjs` opens an issue for each new lead, and closes issues for leads already decided with `npm run review`.
 - **Instagram**: `ingest/sources/instagram.mjs` fetches community accounts' recent posts through Bright Data and has Claude read each new post's caption and poster. Announcements become leads the same way. Bright Data jobs are started in one refresh and collected in a later one, so no run waits on them. It needs the `BRIGHTDATA_API_TOKEN`, `ANTHROPIC_API_KEY` and `INSTAGRAM_HANDLES` (comma-separated) repo secrets; without them it fetches nothing and keeps its queued leads. Its state is in `data/instagram-state.json`.
 
 To review on GitHub, edit the "Event details" block in the issue if anything is wrong, then:
 
 - add the `approve` label to publish it (the "Review lead" workflow writes `data/curated-events.json`, pushes to `main` and closes the issue), or
-- close the issue to reject it. A rejected Reddit post is remembered; a form entry simply isn't published.
+- close the issue to reject it. A rejected queued lead is remembered; a form entry simply isn't published.
 
 If a detail can't be read, the workflow comments with the reason, removes the label and leaves the issue open. Only the repo owner's label or close counts.
 

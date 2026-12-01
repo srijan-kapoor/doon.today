@@ -10,7 +10,7 @@ Run it once manually with **Run workflow**. It will:
 
 - fetch every source except District, which blocks GitHub's runners (see [docs/primary-sources.md](docs/primary-sources.md));
 - normalize and geofilter the results;
-- keep Reddit-only event candidates in `data/review/reddit.json`;
+- keep event candidates that wait for review (thin AllEvents listings) in `data/review/reddit.json`;
 - validate and build the site;
 - commit `data/` only when the published snapshot changed.
 

@@ -172,22 +172,6 @@ test('Reddit text arrives as plain words, not escaped HTML', async () => {
   assert.equal(lead.description, 'Hi everyone! Dates: 24–25 October', 'old queued leads are cleaned too');
 });
 
-test('the Reddit adapter decodes post HTML before it cuts the description', async () => {
-  const { fetchReddit } = await import('../ingest/sources/reddit.mjs');
-  const body = '&lt;p&gt;' + 'Open mic night in Dehradun at the club. '.repeat(20) + '&lt;/p&gt;';
-  const xml = `<feed><entry><title>Open mic on 2 November</title><published>2026-10-30T10:00:00+00:00</published><link href="https://www.reddit.com/r/Dehradun/comments/x1/"/><content type="html">${body}</content></entry></feed>`;
-  const realFetch = globalThis.fetch;
-  globalThis.fetch = async () => ({ ok: true, status: 200, text: async () => xml, headers: new Map() });
-  try {
-    const { reviewCandidates } = await fetchReddit();
-    assert.equal(reviewCandidates.length, 1);
-    assert.ok(!/&lt;|<p>/.test(reviewCandidates[0].description));
-    assert.ok(reviewCandidates[0].description.startsWith('Open mic night in Dehradun'));
-  } finally {
-    globalThis.fetch = realFetch;
-  }
-});
-
 test('a lead issue whose assignee GitHub refuses is opened without one, and other errors still fail', async (t) => {
   t.mock.method(console, 'error', () => {});
   const sent = [];
