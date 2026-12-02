@@ -1958,5 +1958,46 @@
     "firstSeenAt": "2026-12-01T08:11:25.339Z",
     "lastSeenAt": "2026-12-01T08:11:25.339Z",
     "lastCheckedAt": "2026-12-01T08:11:25.339Z"
+  },
+  {
+    "id": "5756fca0595b02bf",
+    "slug": "the-great-sakya-monlam-for-universal-peace-and-harmony",
+    "title": "The great sakya monlam for universal peace and harmony !",
+    "description": "Organized by The Great Sakya Monlam Foundation.",
+    "startAt": "2026-12-25",
+    "venue": {
+      "name": "65/66 CHHOTA KIRSALI SAHASTRADHARA RD. OM COLONY , DED, UK, INDIA, Dehra Dun, Uttarakhand, India",
+      "city": "Dehradun",
+      "area": "Sahastradhara"
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/the-great-sakya-monlam-for-universal-peace-and-harmony/200031185330626",
+        "checkedAt": "2026-12-02T13:02:20.636Z",
+        "confidence": 1
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/the-great-sakya-monlam-for-universal-peace-and-harmony/200031185330626",
+        "checkedAt": "2026-12-02T12:32:05.523Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-02T13:02:20.636Z",
+    "lastSeenAt": "2026-12-02T13:02:20.636Z",
+    "lastCheckedAt": "2026-12-02T13:02:20.636Z"
   }
 ]
