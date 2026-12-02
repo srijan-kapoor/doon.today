@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "id": "5567c2c10800cd8b",
+    "slug": "the-great-sakya-monlam-for-universal-peace-and-harmony",
+    "title": "The great sakya monlam for universal peace and harmony !",
+    "description": "",
+    "startAt": "2026-12-25",
+    "venue": {
+      "name": "65/66 CHHOTA KIRSALI SAHASTRADHARA RD. OM COLONY , DED, UK, INDIA, Dehra Dun, Uttarakhand, India",
+      "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.34084,
+        "lng": 78.07154
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/the-great-sakya-monlam-for-universal-peace-and-harmony/200031185330626",
+        "checkedAt": "2026-12-02T12:32:05.523Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "review",
+      "score": 2
+    },
+    "firstSeenAt": "2026-12-02T12:32:05.523Z",
+    "lastSeenAt": "2026-12-02T12:32:05.523Z",
+    "lastCheckedAt": "2026-12-02T12:32:05.523Z"
+  }
+]
