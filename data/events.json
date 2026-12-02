@@ -1,40 +1,83 @@
 [
   {
-    "id": "d043a020d990b771",
-    "slug": "indian-miniature-painting-workshop",
-    "title": "Indian miniature painting workshop",
-    "description": "Organized by Ayush Katiyar. How to join: DM on instagram. https://www.instagram.com/ayush._.katiyar_?bqrl=MXZtYzhnbmxzeDFnYg==",
-    "startAt": "2026-12-01T10:00:00+05:30",
-    "endAt": "2026-12-01T18:00:00+05:30",
+    "id": "32d9e0263b76be68",
+    "slug": "mehul-ki-mehfil-bollywood-sufi-dinner-show",
+    "title": "Mehul ki Mehfil: Bollywood Sufi Dinner Show",
+    "description": "Step into an evening of music, magic and fine dining at Ministry of Sound, Dehradun! Mehul ki Mehfil brings you the Bollywood Sufi Dinner Show, a live performance of soulful Sufi and your favourite Bollywood classics. Savour a delicious dinner as the music sets the mood for a perfect night out with family and friends.",
+    "startAt": "2026-12-02T14:30:00.000Z",
+    "endAt": "2026-12-02T18:29:00.000Z",
     "venue": {
-      "name": "Mahi ceramics studio",
+      "name": "Ministry of Sound Dehradun",
+      "address": "Dehradun",
       "city": "Dehradun",
-      "area": "Prem Nagar"
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
     },
     "categories": [
-      "Art"
+      "Music"
     ],
     "pricing": {
       "type": "paid",
-      "minPrice": 1699,
       "currency": "INR"
     },
     "sources": [
       {
-        "provider": "manual",
-        "url": "https://www.instagram.com/ayush._.katiyar_?bqrl=MXZtYzhnbmxzeDFnYg==",
-        "checkedAt": "2026-11-27T08:49:28.468Z",
-        "confidence": 1
+        "provider": "district",
+        "url": "https://www.district.in/events/mehul-ki-mehfil-bollywood-sufi-dinner-show-dec2-2026-buy-tickets",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "confidence": 0.95
       }
     ],
     "verificationStatus": "verified",
     "curation": {
       "status": "published",
-      "score": 5
+      "score": 8
     },
-    "firstSeenAt": "2026-11-27T08:49:28.468Z",
-    "lastSeenAt": "2026-11-27T08:49:28.468Z",
-    "lastCheckedAt": "2026-11-27T08:49:28.468Z"
+    "firstSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
+  },
+  {
+    "id": "7d91c8c00d03e826",
+    "slug": "naughty-or-nice-friday-darbuka-night",
+    "title": "Naughty or Nice: Friday Darbuka Night",
+    "description": "Ministry of Sound presents Naughty or Nice, a Friday Darbuka Night and Violent Night 2 Movie Special! Get into the festive spirit as Sujoy as Santa performs live on the darbuka, with deck duty by DJ Akki x DJ Anshul. Expect Christmas vibes, high energy beats and a night of pure fun. Whether you are on the naughty list or the nice list, this is the party you cannot miss.",
+    "startAt": "2026-12-04T13:30:00.000Z",
+    "endAt": "2026-12-04T18:29:00.000Z",
+    "venue": {
+      "name": "Ministry of Sound Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/naughty-or-nice-friday-darbuka-night-dec4-2026-buy-tickets",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
   },
   {
     "id": "0d368cf55a3359e2",
@@ -48,6 +91,7 @@
       "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3711,
         "lng": 78.0764
@@ -91,6 +135,7 @@
       "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3711,
         "lng": 78.0764
@@ -135,6 +180,7 @@
       "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3711,
         "lng": 78.0764
@@ -178,6 +224,7 @@
       "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3711,
         "lng": 78.0764
@@ -254,6 +301,7 @@
       "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3711,
         "lng": 78.0764
@@ -299,6 +347,7 @@
       "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3673,
         "lng": 78.0718
@@ -330,6 +379,46 @@
     "lastCheckedAt": "2026-12-01T08:13:40.203Z"
   },
   {
+    "id": "8190a018b4bb6b13",
+    "slug": "neon-ninja-saturday-international-ninja-day",
+    "title": "Neon Ninja Saturday: International Ninja Day",
+    "description": "Ministry of Sound presents Neon Ninja Saturday, an International Ninja Day special! Step into a neon lit night of high energy beats and festive vibes with deck duty by DJ Akki x Sujoy x DJ Anshul. Dress up, bring your crew and get ready to party like a ninja all night long.",
+    "startAt": "2026-12-05T13:30:00.000Z",
+    "endAt": "2026-12-05T18:29:00.000Z",
+    "venue": {
+      "name": "Ministry of Sound Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/neon-ninja-saturday-international-ninja-day-dec5-2026-buy-tickets",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
+  },
+  {
     "id": "8b06b5560da13c41",
     "slug": "temple-of-darkness-teaser",
     "title": "TEMPLE OF DARKNESS TEASER",
@@ -340,7 +429,8 @@
       "name": "Club Ignite",
       "address": "",
       "city": "Dehradun",
-      "area": "Rajpur"
+      "area": "Rajpur",
+      "areaFrom": "table"
     },
     "categories": [
       "Music"
@@ -378,7 +468,8 @@
     "venue": {
       "name": "Dhyan Dhareshwar Mahadev, Matogi",
       "city": "Dehradun",
-      "area": "Matogi"
+      "area": "Matogi",
+      "areaFrom": "table"
     },
     "categories": [
       "Outdoors",
@@ -423,6 +514,7 @@
       "address": "New Suraj Band, Gorakhpur Road, Baniyawala, Arcadia Grant, Dehradun 248007, India Dehradun",
       "city": "Dehradun",
       "area": "Baniyawala",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.31668,
         "lng": 77.96195
@@ -464,6 +556,7 @@
       "address": "Khasra No. 766, Chakrata Rd, opposite LP Vilas, Nanda Ki Chowki, Sudhowala, Dehradun, Uttarakhand 248015, India Dehradun",
       "city": "Dehradun",
       "area": "Sudhowala",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.34456,
         "lng": 77.94663
@@ -549,6 +642,7 @@
       "address": "5th Floor, MJ Tower, 55,Rajpur Road, Opposite St Joseph Academy, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3317,
         "lng": 78.0479
@@ -566,7 +660,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-12-01T00:08:41.221Z",
+        "checkedAt": "2026-12-02T00:08:52.365Z",
         "confidence": 0.95
       },
       {
@@ -583,8 +677,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-01T08:15:14.402Z",
-    "lastCheckedAt": "2026-12-01T08:15:14.402Z",
+    "lastSeenAt": "2026-12-02T00:08:52.365Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.365Z",
     "occurrences": [
       "2026-12-06T10:30:00.000Z",
       "2026-12-20T10:30:00.000Z"
@@ -604,6 +698,7 @@
       "address": "Khasra No. 766, Chakrata Road, Opposite LP Vilas, Nanda Ki Chowki, Sudhowala, Dehradun, Uttarakhand 248015, India Dehradun",
       "city": "Dehradun",
       "area": "Sudhowala",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3446,
         "lng": 77.9466
@@ -646,6 +741,7 @@
       "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3722,
         "lng": 78.0787
@@ -696,6 +792,7 @@
       "address": "108/84, Rabindra Nath Tagore Marg,Vijay Colony,Shakti Colony,Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Vijay Colony",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3433,
         "lng": 78.0482
@@ -738,6 +835,7 @@
       "address": "Dehradun",
       "city": "Dehradun",
       "area": "Hathibarkala",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3431,
         "lng": 78.0482
@@ -754,7 +852,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/screening-of-abu-dhabi-gp-lights-out-social-community-meetup-dec6-2026-buy-tickets",
-        "checkedAt": "2026-12-01T00:08:41.217Z",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
         "confidence": 0.95
       }
     ],
@@ -764,8 +862,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-27T00:08:37.060Z",
-    "lastSeenAt": "2026-12-01T00:08:41.217Z",
-    "lastCheckedAt": "2026-12-01T00:08:41.217Z"
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
   },
   {
     "id": "5e283227587e8ea8",
@@ -778,7 +876,8 @@
       "name": "Kytes Kitchen, Airbar",
       "address": "",
       "city": "Dehradun",
-      "area": "IT Park"
+      "area": "IT Park",
+      "areaFrom": "table"
     },
     "categories": [
       "Music"
@@ -818,6 +917,7 @@
       "address": "822X+VX2, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Dharampur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.30215,
         "lng": 78.0499
@@ -874,6 +974,7 @@
       "address": "108/84, Rabindra Nath Tagore Marg,Vijay Colony,Shakti Colony,Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Vijay Colony",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3433,
         "lng": 78.0482
@@ -926,6 +1027,7 @@
       "address": "Dehradun",
       "city": "Dehradun",
       "area": "Jakhan",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3624,
         "lng": 78.0685
@@ -943,7 +1045,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naam-sujal-india-tour-dehradun-dec11-2026-buy-tickets",
-        "checkedAt": "2026-12-01T00:08:41.220Z",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
         "confidence": 0.95
       }
     ],
@@ -953,8 +1055,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T00:08:44.417Z",
-    "lastSeenAt": "2026-12-01T00:08:41.220Z",
-    "lastCheckedAt": "2026-12-01T00:08:41.220Z"
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
   },
   {
     "id": "7908213d02899dec",
@@ -968,6 +1070,7 @@
       "address": "108/84, Rabindra Nath Tagore Marg,Vijay Colony,Shakti Colony,Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Vijay Colony",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3433,
         "lng": 78.0482
@@ -1012,6 +1115,7 @@
       "address": "Khasra No, 15, Rajpur Road, Near Mussorie, Diversion, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3707,
         "lng": 78.0761
@@ -1063,7 +1167,8 @@
       "name": "Uttaranchal University",
       "address": "Prem Nagar, Dehradun, Uttarakhand 248007, India, Dehradun, UK",
       "city": "Dehradun",
-      "area": "Prem Nagar"
+      "area": "Prem Nagar",
+      "areaFrom": "text"
     },
     "categories": [
       "Meetups"
@@ -1103,7 +1208,8 @@
       "name": "Tapri - The Teafe",
       "address": "",
       "city": "Dehradun",
-      "area": "Rajpur"
+      "area": "Rajpur",
+      "areaFrom": "table"
     },
     "categories": [
       "Music"
@@ -1142,6 +1248,7 @@
       "address": "India",
       "city": "Dehradun",
       "area": "Tilwari",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.4127,
         "lng": 77.9252
@@ -1191,6 +1298,7 @@
       "address": "Khasra No. 270, Haridwar Bypass Rd, Niranjanpur, Dehradun, Uttarakhand 248171, India Dehradun",
       "city": "Dehradun",
       "area": "Niranjanpur",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.2893,
         "lng": 78.0064
@@ -1247,6 +1355,7 @@
       "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3673,
         "lng": 78.0718
@@ -1280,15 +1389,16 @@
   {
     "id": "65e9a1e8c34bda0a",
     "slug": "vandana-ki-sufi-baithak-christmas-special-at-mos",
-    "title": "Vandana Ki Sufi Baithak, Christmas Special at MOS",
-    "description": "Celebrate the magic of Christmas with an evening of soulful music, mesmerising melodies and festive vibes at Ministry of Sound, Dehradun. Experience the beautiful charm of Sufi music with Vandana Ki Sufi Baithak, bringing together soulful performances and the warmth of the festive season for an unforgettable Christmas celebration. Featuring: Vandana Ki Sufi Baithak Event Highlights: Live Sufi music and soulful melodies Special Christmas celebration Mesmerising musical performances A festive evening filled with music and good vibes Date: 25th December Time: 7 PM onwards Venue: Ministry of Sound, 6th Floor, Centrio Mall, Dehradun Celebrate Christmas with soulful music, festive cheer and an evening to remember!",
-    "startAt": "2026-12-25T19:00:00+05:30",
-    "endAt": "2026-12-26T00:00:00+05:30",
+    "title": "Vandana Ki Sufi Baithak – Christmas Special at Ministry of Sound",
+    "description": "Celebrate the magic of Christmas with an evening of soulful music, mesmerising melodies and festive vibes at Ministry of Sound, Dehradun. ❤️✨Experience the beautiful charm of Sufi music with Vandana Ki Sufi Baithak, bringing together soulful performances and the warmth of the festive season for an unforgettable Christmas celebration.🎤 Featuring: Vandana Ki Sufi Baithak✨ Event Highlights:Live Sufi music and soulful melodiesSpecial Christmas celebrationMesmerising musical performancesA festive evening filled with music and good vibesCelebrate Christmas with soulful music, festive cheer and an evening to remember!",
+    "startAt": "2026-12-25T13:30:00.000Z",
+    "endAt": "2026-12-25T18:29:00.000Z",
     "venue": {
-      "name": "Ministry of Sound: Dehradun",
+      "name": "Ministry of Sound Dehradun",
       "address": "Level 6, Centrio Mall, Ministry of Sound, New Cantonment Road, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Vijay Colony",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3437,
         "lng": 78.048
@@ -1298,10 +1408,17 @@
       "Music"
     ],
     "pricing": {
-      "type": "unknown",
+      "type": "paid",
+      "minPrice": 3000,
       "currency": "INR"
     },
     "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
+        "checkedAt": "2026-12-02T00:08:52.366Z",
+        "confidence": 0.95
+      },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/vandana-ki-sufi-baithak-christmas-special-at-mos/3900031176753127",
@@ -1309,14 +1426,16 @@
         "confidence": 0.75
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
-      "score": 4
+      "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-01T08:13:40.203Z",
-    "lastCheckedAt": "2026-12-01T08:13:40.203Z"
+    "lastSeenAt": "2026-12-02T00:08:52.366Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.366Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
   {
     "id": "a2ad6ec0c7a35048",
@@ -1330,6 +1449,7 @@
       "address": "Dehradun",
       "city": "Dehradun",
       "area": "Jakhan",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3624,
         "lng": 78.0685
@@ -1347,7 +1467,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-01T00:08:41.221Z",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
         "confidence": 0.95
       }
     ],
@@ -1357,8 +1477,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-01T00:08:41.221Z",
-    "lastCheckedAt": "2026-12-01T00:08:41.221Z"
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
   },
   {
     "id": "13607c0b679d89e4",
@@ -1372,6 +1492,7 @@
       "address": "Rajpur Road, Doon Vihar, Jakhan, Dehradun, Uttarakhand 248195, India Dehradun",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3591,
         "lng": 78.0705
@@ -1413,6 +1534,7 @@
       "address": "Near, Survey Chowk, Race Course, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
       "area": "Race Course",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3239,
         "lng": 78.051
@@ -1465,6 +1587,7 @@
       "address": "Gangotri Vihar, Chandrabani, Pitthuwala, Eswara Kalan Road, Dehradun, Uttarakhand 248002, India",
       "city": "Dehradun",
       "area": "Chandrabani",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.2851,
         "lng": 77.9835
@@ -1516,6 +1639,7 @@
       "address": "Jakhan, Dehradun Dehradun",
       "city": "Dehradun",
       "area": "Jakhan",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3673,
         "lng": 78.0718
@@ -1533,7 +1657,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-12-01T00:08:41.221Z",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
         "confidence": 0.95
       },
       {
@@ -1562,8 +1686,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-13T00:08:36.792Z",
-    "lastSeenAt": "2026-12-01T08:13:40.202Z",
-    "lastCheckedAt": "2026-12-01T08:13:40.202Z",
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
@@ -1579,6 +1703,7 @@
       "address": "701, W Canal Road, Near Sai Niwas Guest House, Gangotri Vihar, Majra, Sewla Khurd, Dehradun, Uttarakhand 248002, India",
       "city": "Dehradun",
       "area": "Majra",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.2892,
         "lng": 77.9939
@@ -1636,7 +1761,8 @@
       "name": "goSTOPS Mussoorie, Clock Tower",
       "address": "Mussoorie",
       "city": "Dehradun",
-      "area": "Clock Tower",
+      "area": "Mussoorie",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.4535,
         "lng": 78.0863
@@ -1666,7 +1792,7 @@
     "firstSeenAt": "2026-11-14T00:08:36.688Z",
     "lastSeenAt": "2026-11-30T00:08:41.808Z",
     "lastCheckedAt": "2026-11-30T00:08:41.808Z",
-    "missedRuns": 1
+    "missedRuns": 2
   },
   {
     "id": "4951f0fb07c7567b",
@@ -1680,6 +1806,7 @@
       "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India",
       "city": "Dehradun",
       "area": "Rajpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3722,
         "lng": 78.0787
@@ -1731,6 +1858,7 @@
       "address": "Jakhan, Dehradun Dehradun",
       "city": "Dehradun",
       "area": "Jakhan",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3673,
         "lng": 78.0718
@@ -1748,7 +1876,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-01T00:08:41.223Z",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
         "confidence": 0.95
       },
       {
@@ -1764,8 +1892,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-01T08:13:40.203Z",
-    "lastCheckedAt": "2026-12-01T08:13:40.203Z",
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -1781,6 +1909,7 @@
       "address": "Dehradun",
       "city": "Dehradun",
       "area": "Jakhan",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3624,
         "lng": 78.0685
@@ -1798,7 +1927,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-01T00:08:41.221Z",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
         "confidence": 0.95
       }
     ],
@@ -1808,8 +1937,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-01T00:08:41.221Z",
-    "lastCheckedAt": "2026-12-01T00:08:41.221Z",
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -1878,6 +2007,7 @@
       "address": "Amarshahid Anand Colony, Race Course Road, Race Course, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Race Course",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3044,
         "lng": 78.0408
@@ -1895,7 +2025,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-01T00:08:41.221Z",
+        "checkedAt": "2026-12-02T00:08:52.367Z",
         "confidence": 0.95
       },
       {
@@ -1911,8 +2041,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-01T08:13:40.203Z",
-    "lastCheckedAt": "2026-12-01T08:13:40.203Z",
+    "lastSeenAt": "2026-12-02T00:08:52.367Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.367Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -1928,6 +2058,7 @@
       "address": "Body Guard, 30/1, Canal Road, Saundhon wali, Chironwali, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Chironwali",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3505,
         "lng": 78.0655
@@ -2009,6 +2140,7 @@
       "address": "Upper Garhwali Colony, Nehrugram, Dehradun 248005",
       "city": "Dehradun",
       "area": "Raipur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.30152,
         "lng": 78.07771
@@ -2058,6 +2190,7 @@
       "address": "Parking Area, Doon University Road, Doon University, Kedarpuram, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Garhi Cantt",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.26896,
         "lng": 78.04333
