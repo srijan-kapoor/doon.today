@@ -1192,6 +1192,48 @@
     "lastCheckedAt": "2026-12-03T00:08:52.273Z"
   },
   {
+    "id": "52610f8cf21af41b",
+    "slug": "nag-tibba-serpent-s-peak",
+    "title": "Nag Tibba: Serpent's Peak",
+    "description": "Organized by @the5amclub.in. How to join: Contact @THE5AMCLUB or call/WhatsApp +91 9997876010 for details and itinerary",
+    "startAt": "2026-12-12",
+    "endAt": "2026-12-13",
+    "venue": {
+      "name": "Nag Tibba",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 2299,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgY80vhToM9",
+        "checkedAt": "2026-12-03T16:49:04.741Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgY80vhToM9",
+        "checkedAt": "2026-12-03T16:42:54.542Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-03T16:49:04.741Z",
+    "lastSeenAt": "2026-12-03T16:49:04.741Z",
+    "lastCheckedAt": "2026-12-03T16:49:04.741Z"
+  },
+  {
     "id": "7908213d02899dec",
     "slug": "level-up-play-fest-centrio-mall-dehradun-2026-12-12",
     "title": "Level Up Play Fest- Centrio Mall, Dehradun",
@@ -1794,6 +1836,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
