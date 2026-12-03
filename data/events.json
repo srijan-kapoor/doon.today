@@ -1,45 +1,5 @@
 [
   {
-    "id": "32d9e0263b76be68",
-    "slug": "mehul-ki-mehfil-bollywood-sufi-dinner-show",
-    "title": "Mehul ki Mehfil: Bollywood Sufi Dinner Show",
-    "description": "Step into an evening of music, magic and fine dining at Ministry of Sound, Dehradun! Mehul ki Mehfil brings you the Bollywood Sufi Dinner Show, a live performance of soulful Sufi and your favourite Bollywood classics. Savour a delicious dinner as the music sets the mood for a perfect night out with family and friends.",
-    "startAt": "2026-12-02T14:30:00.000Z",
-    "endAt": "2026-12-02T18:29:00.000Z",
-    "venue": {
-      "name": "Ministry of Sound Dehradun",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.3437,
-        "lng": 78.048
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/mehul-ki-mehfil-bollywood-sufi-dinner-show-dec2-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.368Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
-  },
-  {
     "id": "7d91c8c00d03e826",
     "slug": "naughty-or-nice-friday-darbuka-night",
     "title": "Naughty or Nice: Friday Darbuka Night",
@@ -66,7 +26,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naughty-or-nice-friday-darbuka-night-dec4-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "checkedAt": "2026-12-03T00:08:52.271Z",
         "confidence": 0.95
       }
     ],
@@ -76,8 +36,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
+    "lastSeenAt": "2026-12-03T00:08:52.271Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.271Z"
   },
   {
     "id": "6c412e8f0710ad5e",
@@ -534,7 +494,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/neon-ninja-saturday-international-ninja-day-dec5-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "checkedAt": "2026-12-03T00:08:52.271Z",
         "confidence": 0.95
       }
     ],
@@ -544,8 +504,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
+    "lastSeenAt": "2026-12-03T00:08:52.271Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.271Z"
   },
   {
     "id": "8b06b5560da13c41",
@@ -784,7 +744,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.365Z",
+        "checkedAt": "2026-12-03T00:08:52.271Z",
         "confidence": 0.95
       },
       {
@@ -801,8 +761,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-02T12:34:09.773Z",
-    "lastCheckedAt": "2026-12-02T12:34:09.773Z",
+    "lastSeenAt": "2026-12-03T00:08:52.271Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.271Z",
     "occurrences": [
       "2026-12-06T10:30:00.000Z",
       "2026-12-20T10:30:00.000Z"
@@ -976,7 +936,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/screening-of-abu-dhabi-gp-lights-out-social-community-meetup-dec6-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "checkedAt": "2026-12-03T00:08:52.268Z",
         "confidence": 0.95
       }
     ],
@@ -986,8 +946,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-27T00:08:37.060Z",
-    "lastSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
+    "lastSeenAt": "2026-12-03T00:08:52.268Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.268Z"
   },
   {
     "id": "5e283227587e8ea8",
@@ -1169,7 +1129,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naam-sujal-india-tour-dehradun-dec11-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "checkedAt": "2026-12-03T00:08:52.273Z",
         "confidence": 0.95
       }
     ],
@@ -1179,8 +1139,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T00:08:44.417Z",
-    "lastSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
+    "lastSeenAt": "2026-12-03T00:08:52.273Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.273Z"
   },
   {
     "id": "7908213d02899dec",
@@ -1449,6 +1409,88 @@
     "modifiedAt": "2026-12-01T02:39:17.340Z"
   },
   {
+    "id": "1a186f67bb8b462e",
+    "slug": "dehradun-marketing-professionals-mixer",
+    "title": "Dehradun Marketing Professionals Mixer",
+    "description": "Good conversations can lead to great collaborations! The Dehradun Marketing Professionals Mixer brings together marketing professionals from across the city for an afternoon of networking, conversations and meaningful connections. Whether you're working in digital marketing, branding, advertising, content, social media, PR or any other marketing domain, this is your opportunity to meet like-minded professionals, exchange ideas, share industry perspectives and explore potential collaborations. Step away from your usual work routine, expand your professional",
+    "startAt": "2026-12-18T08:30:00.000Z",
+    "endAt": "2026-12-18T10:30:00.000Z",
+    "venue": {
+      "name": "Dehradun SOCIAL",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3439,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 199,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/dehradun-marketing-professionals-mixer-dec18-2026-buy-tickets",
+        "checkedAt": "2026-12-03T00:08:52.270Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-03T00:08:52.270Z",
+    "lastSeenAt": "2026-12-03T00:08:52.270Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.270Z"
+  },
+  {
+    "id": "88f3e495468307b4",
+    "slug": "doon-ki-shaam",
+    "title": "Doon Ki Shaam",
+    "description": "Some evenings are not meant to be rushed. They are meant to be felt. Doon Ki Shaam is Kashti Collective's first evening of shayari, storytelling and live music in Dehradun: a quiet, soulful night built around words that stay with you. What's in store The evening opens with \"Maanjhi\", a theatre-flavoured opening act by Nitish Malhakar. Then come two rounds of shayari from some of the finest voices around: Prashast Vishal, Sagar Sahab Badayuni, Monika mantasha among others. At the interval, over a cup of chai, Vansh Kalra tells a dastaangoi, the old art of storytelling. The night closes with a live melody set by Aashutosh Bharadwaj and Thakur Rishi. Come for the poetry, stay for the chai, leave with a verse or two. Bring someone who loves words. Presented by Kashti Collective.",
+    "startAt": "2026-12-19T11:30:00.000Z",
+    "endAt": "2026-12-19T14:30:00.000Z",
+    "venue": {
+      "name": "Beverly Hills Shalini School",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3416,
+        "lng": 78.07
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 249,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/doon-ki-shaam-dec19-2026-buy-tickets",
+        "checkedAt": "2026-12-03T00:08:52.271Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-03T00:08:52.271Z",
+    "lastSeenAt": "2026-12-03T00:08:52.271Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.271Z"
+  },
+  {
     "id": "b667fd3ef837c94d",
     "slug": "christmas-market",
     "title": "Christmas Market",
@@ -1713,7 +1755,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.366Z",
+        "checkedAt": "2026-12-03T00:08:52.272Z",
         "confidence": 0.95
       },
       {
@@ -1729,8 +1771,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-02T12:32:05.522Z",
-    "lastCheckedAt": "2026-12-02T12:32:05.522Z",
+    "lastSeenAt": "2026-12-03T00:08:52.272Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.272Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -1764,7 +1806,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "checkedAt": "2026-12-03T00:08:52.272Z",
         "confidence": 0.95
       }
     ],
@@ -1774,8 +1816,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
+    "lastSeenAt": "2026-12-03T00:08:52.272Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.272Z"
   },
   {
     "id": "13607c0b679d89e4",
@@ -1954,7 +1996,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "checkedAt": "2026-12-03T00:08:52.273Z",
         "confidence": 0.95
       },
       {
@@ -1983,8 +2025,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-13T00:08:36.792Z",
-    "lastSeenAt": "2026-12-02T12:32:05.522Z",
-    "lastCheckedAt": "2026-12-02T12:32:05.522Z",
+    "lastSeenAt": "2026-12-03T00:08:52.273Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.273Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
@@ -2084,50 +2126,6 @@
     "firstSeenAt": "2026-12-02T12:34:38.022Z",
     "lastSeenAt": "2026-12-02T12:34:38.022Z",
     "lastCheckedAt": "2026-12-02T12:34:38.022Z"
-  },
-  {
-    "id": "4ddbc7bfa13bac09",
-    "slug": "nye-edit-the-ultimate-new-year-eve-at-gostops-mussoorie-clock-tower-2027",
-    "title": "NYE Edit The Ultimate New Year Eve at goSTOPS Mussoorie Clock Tower | 2027",
-    "description": "This New Year's Eve, leave the usual plans behind and get ready for a night worth remembering! Introducing NYE Edit 2027 by goADDA – a celebration bringing together music, madness and midnight magic. Expect energetic DJ sets, unlimited food and drinks, fun games, great company, and vibrant decor and lighting that set the mood for an unforgettable night. Whether you're travelling with your gang, meeting new people or looking for the perfect New Year party, we've got your plans sorted! Get ready to dance, celebrate, make new connections and welcome 2027 with an evening packed with entertainment, great food, music and unforgettable moments. One Night. Endless Memories. One Epic Celebration. Bring your people or come solo – it's time to make your New Year's Eve count!",
-    "startAt": "2026-12-31T14:30:00.000Z",
-    "endAt": "2026-12-31T19:00:00.000Z",
-    "venue": {
-      "name": "goSTOPS Mussoorie, Clock Tower",
-      "address": "Mussoorie",
-      "city": "Dehradun",
-      "area": "Mussoorie",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.4535,
-        "lng": 78.0863
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 2999,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/nye-edit-2027-the-ultimate-new-year-eve-at-gostops-mussoorie-clock-tower-dec31-2026-buy-tickets",
-        "checkedAt": "2026-11-30T00:08:41.808Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-14T00:08:36.688Z",
-    "lastSeenAt": "2026-11-30T00:08:41.808Z",
-    "lastCheckedAt": "2026-11-30T00:08:41.808Z",
-    "missedRuns": 2
   },
   {
     "id": "c7220d82f09bc416",
@@ -2303,7 +2301,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "checkedAt": "2026-12-03T00:08:52.271Z",
         "confidence": 0.95
       }
     ],
@@ -2313,8 +2311,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastCheckedAt": "2026-12-02T00:08:52.368Z",
+    "lastSeenAt": "2026-12-03T00:08:52.271Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.271Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2401,7 +2399,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.367Z",
+        "checkedAt": "2026-12-03T00:08:52.271Z",
         "confidence": 0.95
       },
       {
@@ -2417,8 +2415,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-02T12:32:05.523Z",
-    "lastCheckedAt": "2026-12-02T12:32:05.523Z",
+    "lastSeenAt": "2026-12-03T00:08:52.271Z",
+    "lastCheckedAt": "2026-12-03T00:08:52.271Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },

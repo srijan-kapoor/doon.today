@@ -1,15 +1,7 @@
 {
-  "ranAt": "2026-12-02T12:32:05.094Z",
+  "ranAt": "2026-12-03T00:08:51.349Z",
   "ran": [
-    "allevents",
-    "virasat",
-    "thrillzone",
-    "literaturefestival",
-    "meetup",
-    "gdg",
-    "bookmyshow",
-    "sortmyscene",
-    "instagram"
+    "district"
   ],
   "sources": {
     "district": {
@@ -17,7 +9,7 @@
       "events": 12,
       "review": 0,
       "diagnostics": {
-        "listingBytes": 222420,
+        "listingBytes": 226418,
         "candidates": 12,
         "eventsParsed": 12,
         "sessionPages": 2,
@@ -27,8 +19,8 @@
         "descriptionPagesFailed": 0,
         "withDescriptions": 12
       },
-      "lastAttemptAt": "2026-12-02T00:08:50.818Z",
-      "lastSuccessAt": "2026-12-02T00:08:50.818Z",
+      "lastAttemptAt": "2026-12-03T00:08:51.349Z",
+      "lastSuccessAt": "2026-12-03T00:08:51.349Z",
       "consecutiveFailures": 0
     },
     "allevents": {
@@ -166,8 +158,8 @@
   },
   "output": {
     "published": 58,
-    "review": 1,
-    "dropped": 0
+    "review": 0,
+    "dropped": 1
   },
   "health": "healthy",
   "primarySourcesAvailable": [
@@ -178,8 +170,8 @@
   ],
   "primarySources": {
     "district": {
-      "lastSuccessAt": "2026-12-02T00:08:50.818Z",
-      "ageHours": 12.4,
+      "lastSuccessAt": "2026-12-03T00:08:51.349Z",
+      "ageHours": 0,
       "fresh": true
     }
   }

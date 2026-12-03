@@ -1,5 +1,45 @@
 [
   {
+    "id": "32d9e0263b76be68",
+    "slug": "mehul-ki-mehfil-bollywood-sufi-dinner-show",
+    "title": "Mehul ki Mehfil: Bollywood Sufi Dinner Show",
+    "description": "Step into an evening of music, magic and fine dining at Ministry of Sound, Dehradun! Mehul ki Mehfil brings you the Bollywood Sufi Dinner Show, a live performance of soulful Sufi and your favourite Bollywood classics. Savour a delicious dinner as the music sets the mood for a perfect night out with family and friends.",
+    "startAt": "2026-12-02T14:30:00.000Z",
+    "endAt": "2026-12-02T18:29:00.000Z",
+    "venue": {
+      "name": "Ministry of Sound Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/mehul-ki-mehfil-bollywood-sufi-dinner-show-dec2-2026-buy-tickets",
+        "checkedAt": "2026-12-02T00:08:52.368Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
+  },
+  {
     "id": "d043a020d990b771",
     "slug": "indian-miniature-painting-workshop",
     "title": "Indian miniature painting workshop",
@@ -4683,94 +4723,5 @@
     "firstSeenAt": "2026-10-19T14:48:02.685Z",
     "lastSeenAt": "2026-11-03T09:42:18.879Z",
     "lastCheckedAt": "2026-11-03T09:42:18.879Z"
-  },
-  {
-    "id": "92cc4f89dc1d9aca",
-    "slug": "virasat-2026-osman-mir",
-    "title": "Virasat 2026: Osman Mir",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-02T20:30:00+05:30",
-    "endAt": "2026-11-02T23:00:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-11",
-        "externalId": "2026-11-osman-mir",
-        "checkedAt": "2026-11-02T09:38:04.943Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T14:48:02.685Z",
-    "lastSeenAt": "2026-11-02T09:38:04.943Z",
-    "lastCheckedAt": "2026-11-02T09:38:04.943Z",
-    "sequence": 1,
-    "modifiedAt": "2026-10-22T04:57:51.693Z"
-  },
-  {
-    "id": "6c05317125ae81a6",
-    "slug": "virasat-2026-tridhara-bharatnatayam-odissi-and-kathak-by-arohi-munshi-vani-madhav-and-moum",
-    "title": "Virasat 2026: “Tridhara” Bharatnatayam , Odissi and Kathak by Arohi Munshi , Vani Madhav and Moumala Nayak",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-02T19:00:00+05:30",
-    "endAt": "2026-11-02T21:00:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-11",
-        "externalId": "2026-11-tridhara-bharatnatayam-odissi-and-kathak-by-arohi-munshi-vani-madhav-and-moumala-nayak",
-        "checkedAt": "2026-11-02T09:38:04.943Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T14:48:02.685Z",
-    "lastSeenAt": "2026-11-02T09:38:04.943Z",
-    "lastCheckedAt": "2026-11-02T09:38:04.943Z"
   }
 ]
