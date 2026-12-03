@@ -2041,5 +2041,48 @@
     "firstSeenAt": "2026-12-03T16:49:04.741Z",
     "lastSeenAt": "2026-12-03T16:49:04.741Z",
     "lastCheckedAt": "2026-12-03T16:49:04.741Z"
+  },
+  {
+    "id": "d23cb67250e8aeb2",
+    "slug": "doodles-darlings-girls-hangout",
+    "title": "Doodles & Darlings (Girls hangout)",
+    "description": "Girls, it's time for a little fun! ☕🎨💛 Draw, sip coffee, spill some tea and meet new people at Doodle & Darling, a girls-only hangout in Dehradun! 👗 Dress Code: Wear What You Have, Nowhere to Wear! 🎟️ Entry: ₹199 Come solo or bring your girl gang! Comment \"darling\" for registration link Register now. Limited spots available. 💌 (Girls hangout, girls day out, drawing, bookmark making, Dehradun girls, dehradun hangout, dehradun event, weekend plans)\n\nOrganized by @dehradun_hangouts. How to join: Comment \"darling\" on the post for registration link",
+    "startAt": "2026-12-06T13:00:00+05:30",
+    "endAt": "2026-12-06T16:00:00+05:30",
+    "venue": {
+      "name": "Daia's Cafe & Bakery, Dalanwala, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups",
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 199,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgb5rMLPXiL",
+        "checkedAt": "2026-12-03T16:49:16.101Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgb5rMLPXiL",
+        "checkedAt": "2026-12-03T16:42:54.542Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-03T16:49:16.101Z",
+    "lastSeenAt": "2026-12-03T16:49:16.101Z",
+    "lastCheckedAt": "2026-12-03T16:49:16.101Z"
   }
 ]
