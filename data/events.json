@@ -26,7 +26,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naughty-or-nice-friday-darbuka-night-dec4-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.271Z",
+        "checkedAt": "2026-12-04T00:08:40.565Z",
         "confidence": 0.95
       }
     ],
@@ -36,8 +36,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastCheckedAt": "2026-12-03T00:08:52.271Z"
+    "lastSeenAt": "2026-12-04T00:08:40.565Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.565Z"
   },
   {
     "id": "6c412e8f0710ad5e",
@@ -543,7 +543,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/neon-ninja-saturday-international-ninja-day-dec5-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.271Z",
+        "checkedAt": "2026-12-04T00:08:40.565Z",
         "confidence": 0.95
       }
     ],
@@ -553,8 +553,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastCheckedAt": "2026-12-03T00:08:52.271Z"
+    "lastSeenAt": "2026-12-04T00:08:40.565Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.565Z"
   },
   {
     "id": "8b06b5560da13c41",
@@ -809,62 +809,6 @@
     "lastCheckedAt": "2026-12-01T08:11:25.339Z"
   },
   {
-    "id": "9c6337b759a5bb0a",
-    "slug": "ghar-an-open-mic-for-words-by-tape-a-tale-dehradun",
-    "title": "Ghar: An Open Mic for Words by Tape A Tale | Dehradun",
-    "description": "Ghar is Tape A Tale's open mic event: a warm, welcoming home for your words. You can come, share your stories or poems, or just sit back and listen to people. At Ghar, you'll always find a space for your art and a family to share it with. P.S. Ghar is a non-biased, chit-based open mic, and we stay true to this format. It's a safe, welcoming space where you'll find a home in the warmth of stories, poems, and the beautiful people you'll meet! ❤️",
-    "startAt": "2026-12-06T10:30:00.000Z",
-    "endAt": "2026-12-20T12:30:00.000Z",
-    "venue": {
-      "name": "Tapri - The Teafe",
-      "address": "5th Floor, MJ Tower, 55,Rajpur Road, Opposite St Joseph Academy, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.3317,
-        "lng": 78.0479
-      }
-    },
-    "categories": [
-      "Comedy"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 300,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.271Z",
-        "confidence": 0.95
-      },
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/ghar-an-open-mic-for-words-by-tape-a-tale/ET00377836",
-        "externalId": "ET00377836",
-        "checkedAt": "2026-12-02T12:34:09.773Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastCheckedAt": "2026-12-03T00:08:52.271Z",
-    "occurrences": [
-      "2026-12-06T10:30:00.000Z",
-      "2026-12-20T10:30:00.000Z"
-    ],
-    "sequence": 4,
-    "modifiedAt": "2026-12-01T07:50:22.853Z"
-  },
-  {
     "id": "eaadd38699714124",
     "slug": "d9-presents-boom-box-pizza-making",
     "title": "D9 Presents Boom Box Pizza Making",
@@ -1030,7 +974,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/screening-of-abu-dhabi-gp-lights-out-social-community-meetup-dec6-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.268Z",
+        "checkedAt": "2026-12-04T00:08:40.565Z",
         "confidence": 0.95
       }
     ],
@@ -1040,8 +984,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-27T00:08:37.060Z",
-    "lastSeenAt": "2026-12-03T00:08:52.268Z",
-    "lastCheckedAt": "2026-12-03T00:08:52.268Z"
+    "lastSeenAt": "2026-12-04T00:08:40.565Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.565Z"
   },
   {
     "id": "5e283227587e8ea8",
@@ -1082,6 +1026,46 @@
     "firstSeenAt": "2026-11-30T14:28:56.479Z",
     "lastSeenAt": "2026-12-03T16:42:54.542Z",
     "lastCheckedAt": "2026-12-03T16:42:54.542Z"
+  },
+  {
+    "id": "895941a3fe0450b6",
+    "slug": "retro-bollywood-night-ft-rahul-upadhya",
+    "title": "Retro Bollywood Night ft. Rahul Upadhya",
+    "description": "Ministry of Sound presents Retro Bollywood Night, Dehradun's best Bollywood night, with Rahul Upadhya performing live! Relive the golden era of Bollywood with timeless classics, soulful melodies and live music that will take you down memory lane. Bring your friends and family, sing along to your favourite retro hits and make your Sunday evening unforgettable.",
+    "startAt": "2026-12-06T13:30:00.000Z",
+    "endAt": "2026-12-06T18:29:00.000Z",
+    "venue": {
+      "name": "Ministry of Sound Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/retro-bollywood-night-ft-rahul-upadhya-dec6-2026-buy-tickets",
+        "checkedAt": "2026-12-04T00:08:40.563Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-04T00:08:40.563Z",
+    "lastSeenAt": "2026-12-04T00:08:40.563Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.563Z"
   },
   {
     "id": "e466e09b8c9739f4",
@@ -1223,7 +1207,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naam-sujal-india-tour-dehradun-dec11-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.273Z",
+        "checkedAt": "2026-12-04T00:08:40.566Z",
         "confidence": 0.95
       }
     ],
@@ -1233,8 +1217,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T00:08:44.417Z",
-    "lastSeenAt": "2026-12-03T00:08:52.273Z",
-    "lastCheckedAt": "2026-12-03T00:08:52.273Z"
+    "lastSeenAt": "2026-12-04T00:08:40.566Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.566Z"
   },
   {
     "id": "52610f8cf21af41b",
@@ -1569,7 +1553,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-marketing-professionals-mixer-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.270Z",
+        "checkedAt": "2026-12-04T00:08:40.565Z",
         "confidence": 0.95
       }
     ],
@@ -1579,14 +1563,14 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.270Z",
-    "lastSeenAt": "2026-12-03T00:08:52.270Z",
-    "lastCheckedAt": "2026-12-03T00:08:52.270Z"
+    "lastSeenAt": "2026-12-04T00:08:40.565Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.565Z"
   },
   {
     "id": "88f3e495468307b4",
     "slug": "doon-ki-shaam",
     "title": "Doon Ki Shaam",
-    "description": "Some evenings are not meant to be rushed. They are meant to be felt. Doon Ki Shaam is Kashti Collective's first evening of shayari, storytelling and live music in Dehradun: a quiet, soulful night built around words that stay with you. What's in store The evening opens with \"Maanjhi\", a theatre-flavoured opening act by Nitish Malhakar. Then come two rounds of shayari from some of the finest voices around: Prashast Vishal, Sagar Sahab Badayuni, Monika mantasha among others. At the interval, over a cup of chai, Vansh Kalra tells a dastaangoi, the old art of storytelling. The night closes with a live melody set by Aashutosh Bharadwaj and Thakur Rishi. Come for the poetry, stay for the chai, leave with a verse or two. Bring someone who loves words. Presented by Kashti Collective.",
+    "description": "Some evenings are not meant to be rushed. They are meant to be felt. Doon Ki Shaam is Kashti Collective's first evening of shayari, storytelling and live music in Dehradun: a quiet, soulful night built around words that stay with you. What's in storeThe evening opens with \"Maanjhi\", a theatre-flavoured opening act by Nitish Malhakar. Then come two rounds of shayari from some of the finest voices around: Prashast Vishal, Sagar Sahab Badayuni, Monika mantasha among others. At the interval, over a cup of chai, Vansh Kalra tells a dastaangoi, the old art of storytelling. The night closes with a live melody set by Aashutosh Bharadwaj and Thakur Rishi. Come for the poetry, stay for the chai, leave with a verse or two. Bring someone who loves words. Presented by Kashti Collective.",
     "startAt": "2026-12-19T11:30:00.000Z",
     "endAt": "2026-12-19T14:30:00.000Z",
     "venue": {
@@ -1613,7 +1597,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/doon-ki-shaam-dec19-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.271Z",
+        "checkedAt": "2026-12-04T00:08:40.565Z",
         "confidence": 0.95
       },
       {
@@ -1629,8 +1613,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastSeenAt": "2026-12-03T16:41:16.719Z",
-    "lastCheckedAt": "2026-12-03T16:41:16.719Z",
+    "lastSeenAt": "2026-12-04T00:08:40.565Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.565Z",
     "sequence": 1,
     "modifiedAt": "2026-12-03T16:43:18.895Z"
   },
@@ -1828,6 +1812,58 @@
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
   {
+    "id": "9c6337b759a5bb0a",
+    "slug": "ghar-an-open-mic-for-words-by-tape-a-tale-dehradun",
+    "title": "Ghar: An Open Mic for Words by Tape A Tale | Dehradun",
+    "description": "Ghar is Tape A Tale's open mic event: a warm, welcoming home for your words. You can come, share your stories or poems, or just sit back and listen to people. At Ghar, you'll always find a space for your art and a family to share it with. P.S. Ghar is a non-biased, chit-based open mic, and we stay true to this format. It's a safe, welcoming space where you'll find a home in the warmth of stories, poems, and the beautiful people you'll meet! ❤️",
+    "startAt": "2026-12-20T10:30:00.000Z",
+    "endAt": "2026-12-20T12:30:00.000Z",
+    "venue": {
+      "name": "Tapri - The Teafe",
+      "address": "5th Floor, MJ Tower, 55,Rajpur Road, Opposite St Joseph Academy, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.3317,
+        "lng": 78.0479
+      }
+    },
+    "categories": [
+      "Comedy"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 300,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
+        "checkedAt": "2026-12-04T00:08:40.562Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/ghar-an-open-mic-for-words-by-tape-a-tale/ET00377836",
+        "externalId": "ET00377836",
+        "checkedAt": "2026-12-02T12:34:09.773Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-10-18T07:29:45.462Z",
+    "lastSeenAt": "2026-12-04T00:08:40.562Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.562Z",
+    "sequence": 5,
+    "modifiedAt": "2026-12-04T00:08:46.648Z"
+  },
+  {
     "id": "caac9b6c619821b3",
     "slug": "christmas-jingle-night-with-dj-sehra",
     "title": "CHRISTMAS JINGLE NIGHT WITH DJ SEHRA",
@@ -1947,7 +1983,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.272Z",
+        "checkedAt": "2026-12-04T00:08:40.563Z",
         "confidence": 0.95
       },
       {
@@ -1963,8 +1999,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-03T16:41:16.719Z",
-    "lastCheckedAt": "2026-12-03T16:41:16.719Z",
+    "lastSeenAt": "2026-12-04T00:08:40.563Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.563Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -1998,7 +2034,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.272Z",
+        "checkedAt": "2026-12-04T00:08:40.566Z",
         "confidence": 0.95
       }
     ],
@@ -2008,8 +2044,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-03T00:08:52.272Z",
-    "lastCheckedAt": "2026-12-03T00:08:52.272Z"
+    "lastSeenAt": "2026-12-04T00:08:40.566Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.566Z"
   },
   {
     "id": "13607c0b679d89e4",
@@ -2505,7 +2541,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.271Z",
+        "checkedAt": "2026-12-04T00:08:40.566Z",
         "confidence": 0.95
       }
     ],
@@ -2515,8 +2551,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastCheckedAt": "2026-12-03T00:08:52.271Z",
+    "lastSeenAt": "2026-12-04T00:08:40.566Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.566Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2603,7 +2639,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-03T00:08:52.271Z",
+        "checkedAt": "2026-12-04T00:08:40.558Z",
         "confidence": 0.95
       },
       {
@@ -2619,8 +2655,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-03T16:41:16.719Z",
-    "lastCheckedAt": "2026-12-03T16:41:16.719Z",
+    "lastSeenAt": "2026-12-04T00:08:40.558Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.558Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
