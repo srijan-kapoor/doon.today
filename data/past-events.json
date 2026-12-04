@@ -4592,48 +4592,5 @@
     "lastSeenAt": "2026-10-21T20:13:18.307Z",
     "lastCheckedAt": "2026-10-21T20:13:18.307Z",
     "missedRuns": 2
-  },
-  {
-    "id": "8805545d02e0fe02",
-    "slug": "virasat-2026-veena-recital-by-ramana-balachandran",
-    "title": "Virasat 2026: Veena recital by Ramana Balachandran",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-04T19:00:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-13",
-        "externalId": "2026-13-veena-recital-by-ramana-balachandran",
-        "checkedAt": "2026-11-04T09:27:37.541Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T14:48:02.685Z",
-    "lastSeenAt": "2026-11-04T09:27:37.541Z",
-    "lastCheckedAt": "2026-11-04T09:27:37.541Z"
   }
 ]
