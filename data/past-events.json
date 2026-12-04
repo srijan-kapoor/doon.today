@@ -1,5 +1,82 @@
 [
   {
+    "id": "6c412e8f0710ad5e",
+    "slug": "desi-boyzz",
+    "title": "Desi Boyzz",
+    "description": "",
+    "startAt": "2026-12-04T20:00:00+05:30",
+    "endAt": "2026-12-05T01:30:00+05:30",
+    "venue": {
+      "name": "Romeo Lane",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/desi-boyzz-dec-04-2026",
+        "externalId": "6b0fd5f2b6dfa550a5790b4b",
+        "checkedAt": "2026-12-04T13:46:14.009Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-02T12:34:38.022Z",
+    "lastSeenAt": "2026-12-04T13:46:14.009Z",
+    "lastCheckedAt": "2026-12-04T13:46:14.009Z"
+  },
+  {
+    "id": "7d91c8c00d03e826",
+    "slug": "naughty-or-nice-friday-darbuka-night",
+    "title": "Naughty or Nice: Friday Darbuka Night",
+    "description": "Ministry of Sound presents Naughty or Nice, a Friday Darbuka Night and Violent Night 2 Movie Special! Get into the festive spirit as Sujoy as Santa performs live on the darbuka, with deck duty by DJ Akki x DJ Anshul. Expect Christmas vibes, high energy beats and a night of pure fun. Whether you are on the naughty list or the nice list, this is the party you cannot miss.",
+    "startAt": "2026-12-04T13:30:00.000Z",
+    "endAt": "2026-12-04T18:29:00.000Z",
+    "venue": {
+      "name": "Ministry of Sound Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/naughty-or-nice-friday-darbuka-night-dec4-2026-buy-tickets",
+        "checkedAt": "2026-12-04T00:08:40.565Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastSeenAt": "2026-12-04T00:08:40.565Z",
+    "lastCheckedAt": "2026-12-04T00:08:40.565Z"
+  },
+  {
     "id": "32d9e0263b76be68",
     "slug": "mehul-ki-mehfil-bollywood-sufi-dinner-show",
     "title": "Mehul ki Mehfil: Bollywood Sufi Dinner Show",
@@ -4510,87 +4587,5 @@
     "firstSeenAt": "2026-10-22T04:57:49.108Z",
     "lastSeenAt": "2026-11-05T09:37:40.917Z",
     "lastCheckedAt": "2026-11-05T09:37:40.917Z"
-  },
-  {
-    "id": "1276cecde7c73cd3",
-    "slug": "virasat-2026-vocal-recital-by-rahul-deshpande",
-    "title": "Virasat 2026: Vocal Recital by Rahul Deshpande",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-04T20:30:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-13",
-        "externalId": "2026-13-vocal-recital-by-rahul-deshpande",
-        "checkedAt": "2026-11-04T20:52:03.739Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-22T04:57:49.108Z",
-    "lastSeenAt": "2026-11-04T20:52:03.739Z",
-    "lastCheckedAt": "2026-11-04T20:52:03.739Z"
-  },
-  {
-    "id": "f04ca668435389a9",
-    "slug": "virasat-2026-vocal-recital-by-anol-chatterjee",
-    "title": "Virasat 2026: Vocal recital by Anol Chatterjee",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-04T20:00:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-13",
-        "externalId": "2026-13-vocal-recital-by-anol-chatterjee",
-        "checkedAt": "2026-10-21T20:13:18.307Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T14:48:02.685Z",
-    "lastSeenAt": "2026-10-21T20:13:18.307Z",
-    "lastCheckedAt": "2026-10-21T20:13:18.307Z",
-    "missedRuns": 2
   }
 ]
