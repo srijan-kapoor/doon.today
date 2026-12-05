@@ -1,5 +1,354 @@
 [
   {
+    "id": "8190a018b4bb6b13",
+    "slug": "neon-ninja-saturday-international-ninja-day",
+    "title": "Neon Ninja Saturday: International Ninja Day",
+    "description": "Ministry of Sound presents Neon Ninja Saturday, an International Ninja Day special! Step into a neon lit night of high energy beats and festive vibes with deck duty by DJ Akki x Sujoy x DJ Anshul. Dress up, bring your crew and get ready to party like a ninja all night long.",
+    "startAt": "2026-12-05T13:30:00.000Z",
+    "endAt": "2026-12-05T18:29:00.000Z",
+    "venue": {
+      "name": "Ministry of Sound Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/neon-ninja-saturday-international-ninja-day-dec5-2026-buy-tickets",
+        "checkedAt": "2026-12-05T00:08:25.641Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-02T00:08:52.368Z",
+    "lastSeenAt": "2026-12-05T00:08:25.641Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.641Z"
+  },
+  {
+    "id": "007cfd1bd4982f30",
+    "slug": "live-singing-flute-nicht",
+    "title": "Live singing FLUTE NICHT",
+    "description": "FLUTE NIGHT AN EVENING OF SOULFUL MUSIC AND MAGICAL MELODIES Get ready to experience an enchanting evening filled with music soulful melodies and unforgettable vibes Join us for a magical night where beautiful tunes heartfelt vocals and mesmerizing performances come together to create an unforgettable musical experience LIVE SINGING BY ADITYA AND LOVISH Enjoy a spectacular live musical performance by Aditya and Lovish as they bring soulful melodies romantic songs and captivating vocals to the stage WHAT TO EXPECT LIVE MUSICAL PERFORMANCE Experience an incredible live singing performance featuring beautiful melodies soulful music and captivating vocals MAGICAL MUSICAL VIBES Immerse yourself in an evening filled with soothing tunes romantic melodies and unforgettable musical moments SOULFUL SONGS Enjoy a beautiful collection of soulful romantic Bollywood and heart touching songs that will make your evening truly special PERFECT EVENING WITH FRIENDS Spend quality time with your friends family and loved ones while enjoying live music and a magical atmosphere FOOD AND REFRESHMENTS Enjoy delicious food refreshing drinks and a perfect evening of music and entertainment AN EVENING TO REMEMBER Let the music take over your heart and create memories that last forever PERFECT FOR EVERYONE Whether you love soulful music romantic songs or live performances this evening promises something special for everyone Bring your FRIENDS Bring your FAMILY Bring your PARTNER Bring your SQUAD Come for the music Stay for the vibes Leave with unforgettable memories GET READY FOR AN EVENING OF MUSIC GET READY FOR MAGICAL MELODIES GET READY FOR FLUTE NIGHT",
+    "startAt": "2026-12-05T19:00:00+05:30",
+    "endAt": "2026-12-05T22:00:00+05:30",
+    "venue": {
+      "name": "Rumours: Dehradun",
+      "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3673,
+        "lng": 78.0718
+      }
+    },
+    "categories": [
+      "Music",
+      "Food"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/live-singing-flute-nicht/3900031176755849",
+        "checkedAt": "2026-12-05T10:53:53.064Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-01T02:37:03.071Z",
+    "lastSeenAt": "2026-12-05T10:53:53.064Z",
+    "lastCheckedAt": "2026-12-05T10:53:53.064Z"
+  },
+  {
+    "id": "eda805f793136aee",
+    "slug": "resin-tray-making",
+    "title": "Resin Tray Making",
+    "description": "",
+    "startAt": "2026-12-05T15:00:00+05:30",
+    "endAt": "2026-12-05T16:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 899,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/resin-tray-making/ET00512635",
+        "externalId": "ET00512635",
+        "checkedAt": "2026-12-02T12:34:36.102Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-02T12:34:36.102Z",
+    "lastSeenAt": "2026-12-02T12:34:36.102Z",
+    "lastCheckedAt": "2026-12-02T12:34:36.102Z"
+  },
+  {
+    "id": "9bd3fd57531a370b",
+    "slug": "japanese-kintsugi-2026-12-05",
+    "title": "Japanese Kintsugi",
+    "description": "✨ Japanese Kintsugi Art – Embrace the Beauty of Broken Things 🥣💛 Relax and reconnect through the ancient Japanese art of Kintsugi—the mindful practice of mending broken pottery with gold. Discover how flaws can become beauty, and cracks can tell a story. We’ll provide everything you need—you just come as you are and enjoy this soulful, creative journey. It’s a calming and meaningful activity for everyone—kids, adults, couples, or anyone looking to try something unique and reflective. 🌿 Mindful & artistic | 🌟 No prior experience needed | 🍽️ Includes redeemable food coupon Note: Customers are required to pay an additional ₹400 Per Person at the venue, which will be redeemable as a food coupon on their order.",
+    "startAt": "2026-12-05T13:15:00+05:30",
+    "endAt": "2026-12-05T15:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/japanese-kintsugi-art/ET00450480",
+        "externalId": "ET00450480",
+        "checkedAt": "2026-12-02T12:34:33.311Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-02T12:34:33.311Z",
+    "lastSeenAt": "2026-12-02T12:34:33.311Z",
+    "lastCheckedAt": "2026-12-02T12:34:33.311Z"
+  },
+  {
+    "id": "0d368cf55a3359e2",
+    "slug": "japanese-kintsugi-art",
+    "title": "Japanese kintsugi Art",
+    "description": "",
+    "startAt": "2026-12-05T13:15:00+05:30",
+    "endAt": "2026-12-05T14:45:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/japanese-kintsugi-art/ET00477641",
+        "externalId": "ET00477641",
+        "checkedAt": "2026-12-01T08:15:05.584Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-24T23:32:16.184Z",
+    "lastSeenAt": "2026-12-01T08:15:05.584Z",
+    "lastCheckedAt": "2026-12-01T08:15:05.584Z"
+  },
+  {
+    "id": "da5cb70686b0b4e9",
+    "slug": "canvas-painting",
+    "title": "Canvas Painting",
+    "description": "Unleash Your Creativity: Boho Canvas Painting Workshop Immerse yourself in a world of warm, earthy hues and boundless imagination Join us for a beginner friendly session where you will craft your very own bohemian style canvas masterpiece. What We Provide: Premium Canvas: A high quality surface ready for your design. Complete Art Supplies: All acrylic paints, brushes, and necessary materials are included. Expert Instruction: Step-by-step guidance and technical tips from our talented artists. Mindful Atmosphere: A relaxing, aesthetically pleasing environment designed to spark your creativity. Who should join? This session is perfectly tailored for beginners, passionate art lovers, and absolutely anyone seeking a relaxing, mindful creative outlet. IMP NOTE: Custs Required to Pay an Mandatory 400 Per Person Cover Charges at Venue, Which is Fully Redeemable at Thier F/B Billing at Venue. Billing only Have to be in Cash, Card, UPI only, No Dineout apps are not Allowed to Pay F/B bill at Venue. \"Third Wave Coffee is our venue partner. In case of any event queries, pls reach out to 8178843788\"",
+    "startAt": "2026-12-05T13:15:00+05:30",
+    "endAt": "2026-12-05T14:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/canvas-painting/3900031192617413",
+        "checkedAt": "2026-12-05T10:53:53.064Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-03T16:41:16.720Z",
+    "lastSeenAt": "2026-12-05T10:53:53.064Z",
+    "lastCheckedAt": "2026-12-05T10:53:53.064Z"
+  },
+  {
+    "id": "ffc6b640ade181a0",
+    "slug": "clay-sculpting",
+    "title": "Clay Sculpting",
+    "description": "A Hands-On Pottery Experience Take a break from the everyday and get your hands dirty at Play With Clay , a fun and relaxing pottery workshop where you can explore your creativity through handbuilding. Whether you are a complete beginner or simply looking to try something new, this workshop is perfect for everyone. Please Note: This is not a wheel pottery workshop. It is a handbuilding pottery experience. I MP NOTE: Custs Required to Pay an Mandatory 400 Per Person Cover Charges at Venue, Which is Fully Redeemable at Thier F/B Billing at Venue. Billing only Have to be in Cash, Card, UPI only, No Dineout apps are not Allowed to Pay F/B bill at Venue.",
+    "startAt": "2026-12-05T13:15:00+05:30",
+    "endAt": "2026-12-05T14:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/clay-sculpting/3900031206570514",
+        "checkedAt": "2026-12-04T22:03:19.408Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-04T13:43:08.925Z",
+    "lastSeenAt": "2026-12-04T22:03:19.408Z",
+    "lastCheckedAt": "2026-12-04T22:03:19.408Z",
+    "missedRuns": 1
+  },
+  {
+    "id": "55086e71aaee341e",
+    "slug": "perfume-making-workshop",
+    "title": "Perfume Making Workshop",
+    "description": "🌸 Perfume Making Workshop – Craft Your Signature Scent ✨🍫 Dive into the world of fragrances and design a perfume that’s as unique as your personality! Choose from warm, delicious Vanilla and rich Chocolate notes—or blend them together to create a scent that feels cozy, sweet, and unforgettable. 🤎✨ Our experts will guide you step-by-step—perfect for complete beginners who simply want to explore, enjoy, and get creative. 🎁 Take home your own 20ml handcrafted perfume in a stylish bottle 🧪 Learn how fragrances are layered: Top, Middle & Base notes 🎨 Customize the scent intensity to match your vibe 👫 Great for individuals, friends, and couples We’ll provide everything—premium oils, tools, and cozy vibes. You just show up ready to sniff, blend, and create memories! Note: Customers are required to pay an additional ₹500(Per Person) at the venue, which will be redeemable as a food coupon on their order.",
+    "startAt": "2026-12-05T13:15:00+05:30",
+    "endAt": "2026-12-05T14:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop",
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 499,
+      "currency": "INR",
+      "maxPrice": 550
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/perfume-making-workshop/ET00475021",
+        "externalId": "ET00475021",
+        "checkedAt": "2026-12-04T22:05:36.544Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/perfume-making-workshop/ET00516863",
+        "externalId": "ET00516863",
+        "checkedAt": "2026-12-04T22:05:21.348Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/perfume-making-workshop/3900031193221616",
+        "checkedAt": "2026-12-05T10:53:53.064Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-24T23:32:18.386Z",
+    "lastSeenAt": "2026-12-05T10:53:53.064Z",
+    "lastCheckedAt": "2026-12-05T10:53:53.064Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-04T22:06:23.729Z"
+  },
+  {
     "id": "6c412e8f0710ad5e",
     "slug": "desi-boyzz",
     "title": "Desi Boyzz",
@@ -35,6 +384,86 @@
     "firstSeenAt": "2026-12-02T12:34:38.022Z",
     "lastSeenAt": "2026-12-04T13:46:14.009Z",
     "lastCheckedAt": "2026-12-04T13:46:14.009Z"
+  },
+  {
+    "id": "e25bf6cd4e0cb733",
+    "slug": "couple-pottery-workshop",
+    "title": "Couple Pottery Workshop",
+    "description": "",
+    "startAt": "2026-12-05",
+    "endAt": "2026-12-05",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/couple-pottery-workshop/3900031183983719",
+        "checkedAt": "2026-12-05T10:53:53.063Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-05T10:53:53.063Z",
+    "lastSeenAt": "2026-12-05T10:53:53.063Z",
+    "lastCheckedAt": "2026-12-05T10:53:53.063Z"
+  },
+  {
+    "id": "848a31c9222a5087",
+    "slug": "diy-incense-holder-workshop",
+    "title": "DIY Incense Holder Workshop",
+    "description": "",
+    "startAt": "2026-12-05",
+    "endAt": "2026-12-05",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/diy-incense-holder-workshop/3900031192430105",
+        "checkedAt": "2026-12-05T10:53:53.064Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-05T10:53:53.064Z",
+    "lastSeenAt": "2026-12-05T10:53:53.064Z",
+    "lastCheckedAt": "2026-12-05T10:53:53.064Z"
   },
   {
     "id": "7d91c8c00d03e826",
@@ -4414,178 +4843,5 @@
     "lastSeenAt": "2026-10-21T20:13:18.307Z",
     "lastCheckedAt": "2026-10-21T20:13:18.307Z",
     "missedRuns": 2
-  },
-  {
-    "id": "7f3785ce38bdf6a9",
-    "slug": "blood-on-the-clocktower",
-    "title": "Blood on the Clocktower",
-    "description": "Dm us to participate UPCOMING EVENTS 🎲 5 November 2026 (Thursday) * Blood on the Clocktower (BOTC) * Time: 7:00 PM 6 November 2026 (Friday) * Betrayal * Time: 7:00 PM 7 November 2026 (Saturday) – Board Game Challenge Games: * Exploding Kittens * Catan * Splendor * Incan Gold 🏆 Prize: The player with the most points across the games will be the winner and receive a prize.\n\nOrganized by @boardandbanter.ddn. How to join: DM the account to participate",
-    "startAt": "2026-11-05T19:00:00+05:30",
-    "endAt": "2026-11-05T22:00:00+05:30",
-    "venue": {
-      "name": "Board & Banter",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Games"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://www.instagram.com/p/DfUbSBiikrc",
-        "checkedAt": "2026-11-05T09:42:45.759Z",
-        "confidence": 1
-      },
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DfUbSBiikrc",
-        "checkedAt": "2026-11-05T09:39:56.389Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 5
-    },
-    "firstSeenAt": "2026-11-05T09:42:45.759Z",
-    "lastSeenAt": "2026-11-05T09:42:45.759Z",
-    "lastCheckedAt": "2026-11-05T09:42:45.759Z"
-  },
-  {
-    "id": "116271ac6a377d06",
-    "slug": "the-carnival",
-    "title": "The carnival",
-    "description": "🪔✨ THE CARNIVAL 2026 — DEHRADUN’S ULTIMATE DIWALI CELEBRATION! ✨🪔Get ready, Dehradun! 🔥 This Diwali, we’re turning up the energy with THE CARNIVAL 2026 — a night full of music, dance, festive vibes, and unforgettable memories! 🎉💃Experience the magic of Diwali like never before with an exciting celeb",
-    "startAt": "2026-11-05T17:00:00+05:30",
-    "endAt": "2026-11-05T22:00:00+05:30",
-    "venue": {
-      "name": "Nath Vatika",
-      "address": "Ballupur Road, 740, 1, Chakrata Rd, Friends Colony, Ram Vihar, Ballupur, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.33377,
-        "lng": 78.01485
-      },
-      "area": "Ballupur"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 700,
-      "maxPrice": 6500,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/the-carnival-tickets/80002750523292",
-        "checkedAt": "2026-10-28T05:50:45.804Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-10-28T05:50:45.804Z",
-    "lastSeenAt": "2026-10-28T05:50:45.804Z",
-    "lastCheckedAt": "2026-10-28T05:50:45.804Z",
-    "missedRuns": 2
-  },
-  {
-    "id": "3f54ac689b6f0c57",
-    "slug": "virasat-2026-an-evening-of-confluence",
-    "title": "Virasat 2026: An evening of confluence",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-05T20:30:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-14",
-        "externalId": "2026-14-an-evening-of-confluence",
-        "checkedAt": "2026-11-05T09:37:40.917Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T14:48:02.685Z",
-    "lastSeenAt": "2026-11-05T09:37:40.917Z",
-    "lastCheckedAt": "2026-11-05T09:37:40.917Z",
-    "sequence": 1,
-    "modifiedAt": "2026-10-22T04:57:51.695Z"
-  },
-  {
-    "id": "cf2c13b84dca1774",
-    "slug": "virasat-2026-hindustani-vocal-by-anol-chatterjee",
-    "title": "Virasat 2026: Hindustani Vocal by Anol Chatterjee",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-05T19:00:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-14",
-        "externalId": "2026-14-hindustani-vocal-by-anol-chatterjee",
-        "checkedAt": "2026-11-05T09:37:40.917Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-22T04:57:49.108Z",
-    "lastSeenAt": "2026-11-05T09:37:40.917Z",
-    "lastCheckedAt": "2026-11-05T09:37:40.917Z"
   }
 ]
