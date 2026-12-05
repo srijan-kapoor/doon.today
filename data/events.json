@@ -516,7 +516,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/neon-ninja-saturday-international-ninja-day-dec5-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.565Z",
+        "checkedAt": "2026-12-05T00:08:25.641Z",
         "confidence": 0.95
       }
     ],
@@ -526,8 +526,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastSeenAt": "2026-12-04T00:08:40.565Z",
-    "lastCheckedAt": "2026-12-04T00:08:40.565Z"
+    "lastSeenAt": "2026-12-05T00:08:25.641Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.641Z"
   },
   {
     "id": "8b06b5560da13c41",
@@ -991,7 +991,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/screening-of-abu-dhabi-gp-lights-out-social-community-meetup-dec6-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.565Z",
+        "checkedAt": "2026-12-05T00:08:25.642Z",
         "confidence": 0.95
       }
     ],
@@ -1001,8 +1001,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-27T00:08:37.060Z",
-    "lastSeenAt": "2026-12-04T00:08:40.565Z",
-    "lastCheckedAt": "2026-12-04T00:08:40.565Z"
+    "lastSeenAt": "2026-12-05T00:08:25.642Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.642Z"
   },
   {
     "id": "5e283227587e8ea8",
@@ -1071,7 +1071,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/retro-bollywood-night-ft-rahul-upadhya-dec6-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.563Z",
+        "checkedAt": "2026-12-05T00:08:25.642Z",
         "confidence": 0.95
       }
     ],
@@ -1081,8 +1081,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-04T00:08:40.563Z",
-    "lastSeenAt": "2026-12-04T00:08:40.563Z",
-    "lastCheckedAt": "2026-12-04T00:08:40.563Z"
+    "lastSeenAt": "2026-12-05T00:08:25.642Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.642Z"
   },
   {
     "id": "e466e09b8c9739f4",
@@ -1224,7 +1224,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naam-sujal-india-tour-dehradun-dec11-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.566Z",
+        "checkedAt": "2026-12-05T00:08:25.643Z",
         "confidence": 0.95
       }
     ],
@@ -1234,8 +1234,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T00:08:44.417Z",
-    "lastSeenAt": "2026-12-04T00:08:40.566Z",
-    "lastCheckedAt": "2026-12-04T00:08:40.566Z"
+    "lastSeenAt": "2026-12-05T00:08:25.643Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.643Z"
   },
   {
     "id": "52610f8cf21af41b",
@@ -1543,6 +1543,49 @@
     "modifiedAt": "2026-12-01T02:39:17.340Z"
   },
   {
+    "id": "a4cbc924b3338f57",
+    "slug": "dehradun-film-makers-meetup",
+    "title": "Dehradun Film Makers Meetup",
+    "description": "What's the scene this Tuesday? A room full of creative minds and stories waiting to be told. 🎬A camera can capture a moment. But the story behind it? That's where things get interesting. Film Makers Meetup brings filmmakers, aspiring filmmakers, content creators and cinema enthusiasts together at Dehradun SOCIAL to talk about the craft, share their experiences and explore what goes into bringing a film to life. Whether it's discussing storytelling techniques, dissecting favourite films or talking about projects in the making, there's plenty to get into. Hosted by Rouchelle, it's an opportunity to meet people from the world of filmmaking, discover new approaches and perhaps find your next creative collaborator.",
+    "startAt": "2026-12-15T10:30:00.000Z",
+    "endAt": "2026-12-15T12:30:00.000Z",
+    "venue": {
+      "name": "Dehradun Social | Hathibarkala Salwala, Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "area": "Hathibarkala",
+      "areaFrom": "text",
+      "geo": {
+        "lat": 30.3431,
+        "lng": 78.0482
+      }
+    },
+    "categories": [
+      "Film",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/dehradun-film-makers-meetup-dec18-2026-buy-tickets",
+        "checkedAt": "2026-12-05T00:08:25.642Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-05T00:08:25.642Z",
+    "lastSeenAt": "2026-12-05T00:08:25.642Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.642Z"
+  },
+  {
     "id": "1a186f67bb8b462e",
     "slug": "dehradun-marketing-professionals-mixer",
     "title": "Dehradun Marketing Professionals Mixer",
@@ -1570,7 +1613,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-marketing-professionals-mixer-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.565Z",
+        "checkedAt": "2026-12-05T00:08:25.640Z",
         "confidence": 0.95
       }
     ],
@@ -1580,8 +1623,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.270Z",
-    "lastSeenAt": "2026-12-04T00:08:40.565Z",
-    "lastCheckedAt": "2026-12-04T00:08:40.565Z"
+    "lastSeenAt": "2026-12-05T00:08:25.640Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.640Z"
   },
   {
     "id": "88f3e495468307b4",
@@ -1614,7 +1657,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/doon-ki-shaam-dec19-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.565Z",
+        "checkedAt": "2026-12-05T00:08:25.642Z",
         "confidence": 0.95
       },
       {
@@ -1630,8 +1673,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastSeenAt": "2026-12-04T22:03:19.406Z",
-    "lastCheckedAt": "2026-12-04T22:03:19.406Z",
+    "lastSeenAt": "2026-12-05T00:08:25.642Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.642Z",
     "sequence": 1,
     "modifiedAt": "2026-12-03T16:43:18.895Z"
   },
@@ -1858,7 +1901,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.562Z",
+        "checkedAt": "2026-12-05T00:08:25.641Z",
         "confidence": 0.95
       },
       {
@@ -1875,8 +1918,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-04T22:05:46.049Z",
-    "lastCheckedAt": "2026-12-04T22:05:46.049Z",
+    "lastSeenAt": "2026-12-05T00:08:25.641Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.641Z",
     "sequence": 5,
     "modifiedAt": "2026-12-04T00:08:46.648Z"
   },
@@ -1934,6 +1977,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
@@ -1999,7 +2043,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.563Z",
+        "checkedAt": "2026-12-05T00:08:25.641Z",
         "confidence": 0.95
       },
       {
@@ -2015,8 +2059,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-04T22:03:19.406Z",
-    "lastCheckedAt": "2026-12-04T22:03:19.406Z",
+    "lastSeenAt": "2026-12-05T00:08:25.641Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.641Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -2096,7 +2140,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.566Z",
+        "checkedAt": "2026-12-05T00:08:25.643Z",
         "confidence": 0.95
       }
     ],
@@ -2106,8 +2150,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-04T00:08:40.566Z",
-    "lastCheckedAt": "2026-12-04T00:08:40.566Z"
+    "lastSeenAt": "2026-12-05T00:08:25.643Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.643Z"
   },
   {
     "id": "13607c0b679d89e4",
@@ -2603,7 +2647,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.566Z",
+        "checkedAt": "2026-12-05T00:08:25.642Z",
         "confidence": 0.95
       }
     ],
@@ -2613,8 +2657,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-04T00:08:40.566Z",
-    "lastCheckedAt": "2026-12-04T00:08:40.566Z",
+    "lastSeenAt": "2026-12-05T00:08:25.642Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.642Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2701,7 +2745,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-04T00:08:40.558Z",
+        "checkedAt": "2026-12-05T00:08:25.638Z",
         "confidence": 0.95
       },
       {
@@ -2717,8 +2761,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-04T22:03:19.406Z",
-    "lastCheckedAt": "2026-12-04T22:03:19.406Z",
+    "lastSeenAt": "2026-12-05T00:08:25.638Z",
+    "lastCheckedAt": "2026-12-05T00:08:25.638Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
