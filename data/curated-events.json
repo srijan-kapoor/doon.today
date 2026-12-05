@@ -2126,5 +2126,46 @@
     "firstSeenAt": "2026-12-05T02:37:46.717Z",
     "lastSeenAt": "2026-12-05T02:37:46.717Z",
     "lastCheckedAt": "2026-12-05T02:37:46.717Z"
+  },
+  {
+    "id": "57541df2e44fd840",
+    "slug": "doon-deoband-ganga-loop-brm-200",
+    "title": "Doon-Deoband Ganga Loop BRM 200",
+    "description": "🚴♂️ DOON–DEOBAND GANGA LOOP | BRM 200 The roads are calling, the wheels are ready, and another endurance challenge awaits! Get ready to pedal through the Doon–Deoband Ganga Loop, pushing your limits with 200 kilometres of determination, endurance, and the joy of riding. 📅 6th December 2026 ⏰ 5:30 A.M. 📍 Decathlon, Dehradun Register now Link in bio\n\nOrganized by @pahadipedallers. How to join: Register via link in bio",
+    "startAt": "2026-12-06T05:30:00+05:30",
+    "venue": {
+      "name": "Decathlon, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness",
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgg3F3PO8jB",
+        "checkedAt": "2026-12-05T02:38:19.420Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgg3F3PO8jB",
+        "checkedAt": "2026-12-04T22:05:56.467Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-05T02:38:19.420Z",
+    "lastSeenAt": "2026-12-05T02:38:19.420Z",
+    "lastCheckedAt": "2026-12-05T02:38:19.420Z"
   }
 ]

@@ -1,49 +1,5 @@
 [
   {
-    "id": "204c0afe9e7ecaec",
-    "slug": "doon-deoband-ganga-loop-brm-200",
-    "title": "Doon-Deoband Ganga Loop BRM 200",
-    "description": "🚴‍♂️ DOON–DEOBAND GANGA LOOP | BRM 200\n\nThe roads are calling, the wheels are ready, and another endurance challenge awaits!\n\nGet ready to pedal through the Doon–Deoband Ganga Loop, pushing your limits with 200 kilometres of determination, endurance, and the joy of riding.\n\n📅 6th December 2026\n⏰ 5:30 A.M.\n📍 Decathlon, Dehradun\n\nRegister now\nLink in bio",
-    "startAt": "2026-12-06T05:30:00+05:30",
-    "venue": {
-      "name": "Decathlon, Dehradun",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Fitness",
-      "Outdoors"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "howToJoin": "Register via link in bio",
-    "organizer": "pahadipedallers",
-    "posts": [
-      "https://www.instagram.com/p/Dgg3F3PO8jB"
-    ],
-    "reading": {
-      "detailsFrom": "both",
-      "confidence": "high"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/Dgg3F3PO8jB",
-        "checkedAt": "2026-12-04T22:05:56.467Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-04T22:05:56.467Z",
-    "lastSeenAt": "2026-12-04T22:05:56.467Z",
-    "lastCheckedAt": "2026-12-04T22:05:56.467Z"
-  },
-  {
     "id": "59e44502addb1227",
     "slug": "resin-art-jewelry-making-workshop",
     "title": "Resin Art Jewelry Making Workshop",
