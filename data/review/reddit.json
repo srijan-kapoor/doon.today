@@ -1,52 +1,5 @@
 [
   {
-    "id": "cb9ac5408ff79b06",
-    "slug": "run-with-bee-x-run-amigo",
-    "title": "Run With Bee x Run Amigo",
-    "description": "Good mornings, great people and a whole lot of movement! ❤️\n\nWe’re bringing running, games, hybrid fitness and community together for one exciting morning.\n\nRun With Bee x Run Amigo 🏃‍♂️\n\n📍 Centrio Mall, Dehradun\n📅 6th December | 6:30 AM\n\nLet’s make this Sunday count!",
-    "startAt": "2026-12-06T06:30:00+05:30",
-    "venue": {
-      "name": "Centrio Mall, Dehradun",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Fitness",
-      "Games"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "howToJoin": "",
-    "organizer": "_runwithbee",
-    "posts": [
-      "https://www.instagram.com/p/Dgh1aNMqplP",
-      "https://www.instagram.com/p/DghoTlmy4_5",
-      "https://www.instagram.com/p/Dghi488SCiV",
-      "https://www.instagram.com/p/Dgcr3zOS7AE"
-    ],
-    "reading": {
-      "detailsFrom": "both",
-      "confidence": "high"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/Dgh1aNMqplP",
-        "checkedAt": "2026-12-04T22:05:56.467Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-04T22:05:56.467Z",
-    "lastSeenAt": "2026-12-04T22:05:56.467Z",
-    "lastCheckedAt": "2026-12-04T22:05:56.467Z"
-  },
-  {
     "id": "204c0afe9e7ecaec",
     "slug": "doon-deoband-ganga-loop-brm-200",
     "title": "Doon-Deoband Ganga Loop BRM 200",

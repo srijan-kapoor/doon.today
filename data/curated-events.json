@@ -2084,5 +2084,47 @@
     "firstSeenAt": "2026-12-03T16:49:16.101Z",
     "lastSeenAt": "2026-12-03T16:49:16.101Z",
     "lastCheckedAt": "2026-12-03T16:49:16.101Z"
+  },
+  {
+    "id": "b8b276cae62925f4",
+    "slug": "run-with-bee-x-run-amigo",
+    "title": "Run With Bee x Run Amigo",
+    "description": "Good mornings, great people and a whole lot of movement! ❤️ We’re bringing running, games, hybrid fitness and community together for one exciting morning. Run With Bee x Run Amigo 🏃♂️ 📍 Centrio Mall, Dehradun 📅 6th December | 6:30 AM Let’s make this Sunday count!\n\nOrganized by @_runwithbee.",
+    "startAt": "2026-12-06T06:30:00+05:30",
+    "venue": {
+      "name": "Centrio Mall, Dehradun",
+      "city": "Dehradun",
+      "area": "Vijay Colony"
+    },
+    "categories": [
+      "Fitness",
+      "Games"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgh1aNMqplP",
+        "checkedAt": "2026-12-05T02:37:46.717Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgh1aNMqplP",
+        "checkedAt": "2026-12-04T22:05:56.467Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-05T02:37:46.717Z",
+    "lastSeenAt": "2026-12-05T02:37:46.717Z",
+    "lastCheckedAt": "2026-12-05T02:37:46.717Z"
   }
 ]
