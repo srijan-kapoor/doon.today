@@ -2237,6 +2237,49 @@
     "lastCheckedAt": "2026-12-05T00:08:25.643Z"
   },
   {
+    "id": "3ae319e7c4a8d2a0",
+    "slug": "resin-art-jewelry-making-workshop",
+    "title": "Resin Art Jewelry Making Workshop",
+    "description": "As the year winds down, there’s no better way to close it out than with the people who make it special—and a keepsake that holds onto what matters most. ✨ Splashit brings you a heartwarming Resin Jewellery Making Workshop where you can craft your own piece from scratch. Got a tiny token, a dried flower, or a memory you want to hold onto? Bring it along, seal it in forever, and wear it close. 🗓 27th December 🕚 11:00 AM – 5:00 PM 📍 Splashit, Dehradun 💸 Just ₹599 Come with your favourite people, slow down, and make something lasting before the year turns. Limited spots—DM to save yours! 💛\n\nOrganized by @mandarin_trails. How to join: Call 7668775456 for enquiries and registrations, or DM @mandarin_trails",
+    "startAt": "2026-12-27T11:00:00+05:30",
+    "endAt": "2026-12-27T17:00:00+05:30",
+    "venue": {
+      "name": "Splashit, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Workshop",
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 599,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dghz3m8NR9Y",
+        "checkedAt": "2026-12-05T02:38:45.711Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dghz3m8NR9Y",
+        "checkedAt": "2026-12-04T22:05:56.467Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-05T02:38:45.711Z",
+    "lastSeenAt": "2026-12-05T02:38:45.711Z",
+    "lastCheckedAt": "2026-12-05T02:38:45.711Z"
+  },
+  {
     "id": "13607c0b679d89e4",
     "slug": "closer-a-stand-up-comedy-show-by-vivek-kapruwan",
     "title": "Closer: A Stand-up Comedy Show by Vivek Kapruwan",
