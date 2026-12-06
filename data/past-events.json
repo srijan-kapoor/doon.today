@@ -1,5 +1,245 @@
 [
   {
+    "id": "1fd7b640a5577e84",
+    "slug": "children-fete-bal-mela",
+    "title": "Children Fete(Bal Mela)",
+    "description": "Everyone is Welcome, come with your family, friends and relatives, enjoy the fete",
+    "startAt": "2026-12-06T10:00:00+05:30",
+    "endAt": "2026-12-06T14:00:00+05:30",
+    "venue": {
+      "name": "Gorakhpur Chowk, Baniyawala, Dehra Dun, Uttarakhand, India",
+      "address": "New Suraj Band, Gorakhpur Road, Baniyawala, Arcadia Grant, Dehradun 248007, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.31668,
+        "lng": 77.96195
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/children-fetebal-mela/200031159934554",
+        "checkedAt": "2026-12-05T21:56:45.937Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-11-28T14:23:06.274Z",
+    "lastSeenAt": "2026-12-05T21:56:45.937Z",
+    "lastCheckedAt": "2026-12-05T21:56:45.937Z"
+  },
+  {
+    "id": "a2a3d31e539d3424",
+    "slug": "chapter-45-dhyan-dhareshwar-mahadev-trail-matogi",
+    "title": "Chapter 45: Dhyan Dhareshwar Mahadev Trail, Matogi",
+    "description": "🌿 Some mornings are meant to be spent in the mountains. This December, we’re heading towards Dhyan Dhareshwar Mahadev, Matogi — through winding mountain roads, a peaceful temple setting and a trail surrounded by nature. A little exploration, a little adventure, and a morning away from the usual routine. 🏔️ 📍 Dhyan Dhareshwar Mahadev, Matogi 📅 6 December 2026 | Sunday ⏰ Reporting: 6:00 AM 🥾 Trail: Approx. 6 KM (to & fro) 🚙 Own vehicle mandatory. 📝 Registrations are now open. Register through the link in bio. Come for the trail. Stay for the conversations. Leave with a story. DOON WALKERS Community • Commitment • Movement DehradunDiaries Uttarakhand ExploreUttarakhand MountainTrails TempleTrail HikingIndia WeekendGetaway ExploreWithDoonWalkers\n\nOrganized by @doon_walkers. How to join: Registration link in bio",
+    "startAt": "2026-12-06T06:15:00+05:30",
+    "endAt": "2026-12-06T12:00:00+05:30",
+    "venue": {
+      "name": "Dhyan Dhareshwar Mahadev, Matogi",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgT41MFytQe",
+        "checkedAt": "2026-11-30T04:27:44.415Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgT41MFytQe",
+        "checkedAt": "2026-11-30T02:32:34.357Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-11-30T04:27:44.415Z",
+    "lastSeenAt": "2026-11-30T04:27:44.415Z",
+    "lastCheckedAt": "2026-11-30T04:27:44.415Z"
+  },
+  {
+    "id": "af9f39d3d96b0b99",
+    "slug": "mall-run-2-0",
+    "title": "MALL RUN 2.0",
+    "description": "",
+    "startAt": "2026-12-06T06:30:00+05:30",
+    "endAt": "2026-12-06T09:30:00+05:30",
+    "venue": {
+      "name": "Unison Centrio Mall",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 249,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/mall-run-2-0-dec-06-2026",
+        "externalId": "6b0eae0c7f87224f5b496b49",
+        "checkedAt": "2026-12-05T21:58:23.540Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-02T12:34:38.022Z",
+    "lastSeenAt": "2026-12-05T21:58:23.540Z",
+    "lastCheckedAt": "2026-12-05T21:58:23.540Z"
+  },
+  {
+    "id": "b8b276cae62925f4",
+    "slug": "run-with-bee-x-run-amigo",
+    "title": "Run With Bee x Run Amigo",
+    "description": "Good mornings, great people and a whole lot of movement! ❤️ We’re bringing running, games, hybrid fitness and community together for one exciting morning. Run With Bee x Run Amigo 🏃♂️ 📍 Centrio Mall, Dehradun 📅 6th December | 6:30 AM Let’s make this Sunday count!\n\nOrganized by @_runwithbee.",
+    "startAt": "2026-12-06T06:30:00+05:30",
+    "venue": {
+      "name": "Centrio Mall, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness",
+      "Games"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgh1aNMqplP",
+        "checkedAt": "2026-12-05T02:37:46.717Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgh1aNMqplP",
+        "checkedAt": "2026-12-04T22:05:56.467Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-05T02:37:46.717Z",
+    "lastSeenAt": "2026-12-05T02:37:46.717Z",
+    "lastCheckedAt": "2026-12-05T02:37:46.717Z"
+  },
+  {
+    "id": "8b06b5560da13c41",
+    "slug": "temple-of-darkness-teaser",
+    "title": "TEMPLE OF DARKNESS TEASER",
+    "description": "",
+    "startAt": "2026-12-05T20:00:00+05:30",
+    "endAt": "2026-12-06T06:30:00+05:30",
+    "venue": {
+      "name": "Club Ignite",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 950,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/temple-of-darkness-teaser-dec-05-2026",
+        "externalId": "6b06e75186056726751bcffa",
+        "checkedAt": "2026-12-05T21:58:23.540Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-11-25T14:27:46.374Z",
+    "lastSeenAt": "2026-12-05T21:58:23.540Z",
+    "lastCheckedAt": "2026-12-05T21:58:23.540Z"
+  },
+  {
+    "id": "57541df2e44fd840",
+    "slug": "doon-deoband-ganga-loop-brm-200",
+    "title": "Doon-Deoband Ganga Loop BRM 200",
+    "description": "🚴♂️ DOON–DEOBAND GANGA LOOP | BRM 200 The roads are calling, the wheels are ready, and another endurance challenge awaits! Get ready to pedal through the Doon–Deoband Ganga Loop, pushing your limits with 200 kilometres of determination, endurance, and the joy of riding. 📅 6th December 2026 ⏰ 5:30 A.M. 📍 Decathlon, Dehradun Register now Link in bio\n\nOrganized by @pahadipedallers. How to join: Register via link in bio",
+    "startAt": "2026-12-06T05:30:00+05:30",
+    "venue": {
+      "name": "Decathlon, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness",
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgg3F3PO8jB",
+        "checkedAt": "2026-12-05T02:38:19.420Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgg3F3PO8jB",
+        "checkedAt": "2026-12-04T22:05:56.467Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-05T02:38:19.420Z",
+    "lastSeenAt": "2026-12-05T02:38:19.420Z",
+    "lastCheckedAt": "2026-12-05T02:38:19.420Z"
+  },
+  {
     "id": "8190a018b4bb6b13",
     "slug": "neon-ninja-saturday-international-ninja-day",
     "title": "Neon Ninja Saturday: International Ninja Day",

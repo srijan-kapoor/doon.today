@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "id": "3b9fd29524ec4a14",
+    "slug": "the-trail-to-kutchery",
+    "title": "The Trail to Kutchery",
+    "description": "➡️Hello friends! Join us this Sunday morning, December 6, 2026 as we walk through the heart of the city till the Court/Kutchery complex and know more about the history, heritage and architecture of the area.\n\n➡️Meeting point : Rajiv Gandhi Multipurpose Complex Parking, Opposite Tehsil Chowk\n\n🕰️Meeting time: *8 am*, Sunday, December 6, 2026\n\n🥾The total walking distance is about 3.5 kms.\n\n➡️Walk level is easy and the walk will end by 9:30 am. See you! Please carry your water bottles.",
+    "startAt": "2026-12-06T08:00:00+05:30",
+    "endAt": "2026-12-06T09:30:00+05:30",
+    "venue": {
+      "name": "Rajiv Gandhi Multipurpose Complex Parking, Opposite Tehsil Chowk, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "Meet at the meeting point at 8 am; no registration mentioned",
+    "organizer": "btdt_official",
+    "posts": [
+      "https://www.instagram.com/p/DgiCtCMNLRH"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgiCtCMNLRH",
+        "checkedAt": "2026-12-06T10:33:49.322Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-06T10:33:49.322Z",
+    "lastSeenAt": "2026-12-06T10:33:49.322Z",
+    "lastCheckedAt": "2026-12-06T10:33:49.322Z"
+  },
+  {
+    "id": "97ae0e33eb7cb0a0",
+    "slug": "midnight-meteor-meet",
+    "title": "Midnight Meteor Meet",
+    "description": "One small step for Dehradun, one giant step for DAC! ☄️\n\nWe are excited to announce an exclusive Midnight Meteor Meet on 13th December, Sunday, starting 7.00 pm at @devraha2026, Bhauwala.\n\nUnder the dark (and cold!) skies, we will catch some shooting stars from the Geminid meteor showers, enjoy cozy bonfire and stories, break bread with fellow stargazers and look at some celestial bodies through the telescope. 🪐\n\nSince the location is at a distance from the city, we have the provision for overnight stay or a shared shuttle for drop back, available on a first-cum basis. DM us for details.\n\nWe are opening this event only for 15 people to ensure that the experience remains enjoyable for everyone. ✨\n\nDM for more details or register from the link in the bio.\n\n__________\n\nFAQs about Midnight Me",
+    "startAt": "2026-12-13T19:00:00+05:30",
+    "endAt": "2026-12-14T01:00:00+05:30",
+    "venue": {
+      "name": "Dev Raha, Jagatpur, Bhauwala, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 1499,
+      "currency": "INR"
+    },
+    "howToJoin": "Register via the link in the bio or DM @dehradun_astronomy_club",
+    "organizer": "dehradun_astronomy_club",
+    "posts": [
+      "https://www.instagram.com/p/Dgh5k1REw_0"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgh5k1REw_0",
+        "checkedAt": "2026-12-06T10:33:49.322Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-06T10:33:49.322Z",
+    "lastSeenAt": "2026-12-06T10:33:49.322Z",
+    "lastCheckedAt": "2026-12-06T10:33:49.322Z"
+  }
+]
