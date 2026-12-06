@@ -1,5 +1,254 @@
 [
   {
+    "id": "895941a3fe0450b6",
+    "slug": "retro-bollywood-night-ft-rahul-upadhya",
+    "title": "Retro Bollywood Night ft. Rahul Upadhya",
+    "description": "Ministry of Sound presents Retro Bollywood Night, Dehradun's best Bollywood night, with Rahul Upadhya performing live! Relive the golden era of Bollywood with timeless classics, soulful melodies and live music that will take you down memory lane. Bring your friends and family, sing along to your favourite retro hits and make your Sunday evening unforgettable.",
+    "startAt": "2026-12-06T13:30:00.000Z",
+    "endAt": "2026-12-06T18:29:00.000Z",
+    "venue": {
+      "name": "Ministry of Sound Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/retro-bollywood-night-ft-rahul-upadhya-dec6-2026-buy-tickets",
+        "checkedAt": "2026-12-06T00:08:26.908Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-04T00:08:40.563Z",
+    "lastSeenAt": "2026-12-06T00:08:26.908Z",
+    "lastCheckedAt": "2026-12-06T00:08:26.908Z"
+  },
+  {
+    "id": "5e283227587e8ea8",
+    "slug": "all-seasons-ep-launch-event",
+    "title": "All Seasons EP Launch Event",
+    "description": "",
+    "startAt": "2026-12-06T19:00:00+05:30",
+    "endAt": "2026-12-06T23:30:00+05:30",
+    "venue": {
+      "name": "Kytes Kitchen, Airbar",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 199,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/all-seasons-ep-launch-event-dec-06-2026",
+        "externalId": "6b0d350d487c340d306c0fd6",
+        "checkedAt": "2026-12-06T10:33:49.322Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-11-30T14:28:56.479Z",
+    "lastSeenAt": "2026-12-06T10:33:49.322Z",
+    "lastCheckedAt": "2026-12-06T10:33:49.322Z"
+  },
+  {
+    "id": "d55895d47b3ab100",
+    "slug": "community-meetup-abu-dhabi-gp-lights-out-social-dehradun-social",
+    "title": "Community Meetup : Abu Dhabi GP | Lights Out @SOCIAL | Dehradun SOCIAL",
+    "description": "Love racing? You’re in the right place. 🏁Lights Out @SOCIAL is bringing the motorsport community together at Dehradun SOCIAL for the Abu Dhabi race. Meet fellow fans, talk drivers and teams, share your takes and geek out over the sport.",
+    "startAt": "2026-12-06T13:00:00.000Z",
+    "endAt": "2026-12-06T15:00:00.000Z",
+    "venue": {
+      "name": "Dehradun Social | Hathibarkala Salwala, Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3431,
+        "lng": 78.0482
+      }
+    },
+    "categories": [
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/screening-of-abu-dhabi-gp-lights-out-social-community-meetup-dec6-2026-buy-tickets",
+        "checkedAt": "2026-12-06T00:08:26.909Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-27T00:08:37.060Z",
+    "lastSeenAt": "2026-12-06T00:08:26.909Z",
+    "lastCheckedAt": "2026-12-06T00:08:26.909Z"
+  },
+  {
+    "id": "65de228cded6aeb1",
+    "slug": "centrio-comedy-night",
+    "title": "Centrio Comedy Night",
+    "description": "Get ready for an evening packed with non-stop laughter, hilarious stories, and endless entertainment at the Centrio Stand-Up Comedy Night. Catch Inder Sahani and Rajat Sood live as they take the stage at the Centrio Rooftop Sky Lounge for a night of comedy, fun, and unforgettable moments. From relatable observations to witty punchlines and laugh-out-loud stories, this is the perfect excuse to step out, bring your friends, and enjoy an evening filled with great comedy and entertainment. Event Details Date: 6th December 2026 Venue: Centrio Rooftop Sky Lounge Featuring: Inder Sahani & Rajat Sood Entry: Ticketed Entry Only What to Expect Live stand-up comedy Non-stop laughter and entertainment Performances by Inder Sahani and Rajat Sood A rooftop evening experience A fun night out with friends and family Book your tickets now and get ready for an unforgettable evening of stand-up comedy at Centrio.",
+    "startAt": "2026-12-06T18:00:00+05:30",
+    "endAt": "2026-12-06T20:00:00+05:30",
+    "venue": {
+      "name": "Centrio Mall: Dehradun",
+      "address": "108/84, Rabindra Nath Tagore Marg,Vijay Colony,Shakti Colony,Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3433,
+        "lng": 78.0482
+      }
+    },
+    "categories": [
+      "Comedy",
+      "Books"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/centrio-comedy-night/3900031051689313",
+        "checkedAt": "2026-12-06T10:32:12.798Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-11-15T19:49:34.930Z",
+    "lastSeenAt": "2026-12-06T10:32:12.798Z",
+    "lastCheckedAt": "2026-12-06T10:32:12.798Z"
+  },
+  {
+    "id": "37149b72433966df",
+    "slug": "daru-badnaam-a-comedy-show-by-inder-sahani-2026-12-06",
+    "title": "Daru Badnaam - A Comedy Show by Inder Sahani",
+    "description": "Drinking is a social habit, Inder has successfully stayed away from this since 1995, but his friends on the other hand has had a glass in their hand every time, if you have group and drunk story, this show should not be missed.Inder says Everyone should once watch this show with their whole gang and you will leave with the feeling Sahani saab baithna hai aapke saath",
+    "startAt": "2026-12-06T18:00:00+05:30",
+    "endAt": "2026-12-06T19:30:00+05:30",
+    "venue": {
+      "name": "Studio XO Bar",
+      "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3722,
+        "lng": 78.0787
+      }
+    },
+    "categories": [
+      "Comedy"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 499,
+      "maxPrice": 999,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/daru-badnaam-a-comedy-show-by-inder-sahani/ET00484118",
+        "externalId": "ET00484118",
+        "checkedAt": "2026-11-15T19:51:02.434Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/daru-badnaam-a-comedy-show-by-inder-sahani/3900030972909835",
+        "checkedAt": "2026-12-06T10:32:12.796Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-02T09:30:16.455Z",
+    "lastSeenAt": "2026-12-06T10:32:12.796Z",
+    "lastCheckedAt": "2026-12-06T10:32:12.796Z"
+  },
+  {
+    "id": "112efddf1cfc0f38",
+    "slug": "sunday-winterline-hike",
+    "title": "Sunday Winterline Hike",
+    "description": "Hey everyone This Sunday, we changed the plot Wake up at your own time, but spend your evening with us. Because this Sunday, we are going for an Evening Sunset Hike! Sounds different, right? This time, we are going to witness the most famous Winterline of Mussoorie. We have seen enough sunrises, now let's experience the evening too. And on our way back, we will also experience a Dark Hike. That means — Beauty with Thrill So, who all are excited? Details will be shared on Wednesday in our WhatsApp group Thank you\n\nOrganized by @the5amclub.in. How to join: Details will be shared on Wednesday in the WhatsApp group",
+    "startAt": "2026-12-06T15:30:00+05:30",
+    "endAt": "2026-12-06T19:00:00+05:30",
+    "venue": {
+      "name": "Shahnshahi Shreya Tea Point, Barlowganj via Jharipani",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgW-m3CTzyH",
+        "checkedAt": "2026-12-01T08:11:25.339Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgW-m3CTzyH",
+        "checkedAt": "2026-12-01T07:49:56.633Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-01T08:11:25.339Z",
+    "lastSeenAt": "2026-12-01T08:11:25.339Z",
+    "lastCheckedAt": "2026-12-01T08:11:25.339Z"
+  },
+  {
     "id": "d23cb67250e8aeb2",
     "slug": "doodles-darlings-girls-hangout",
     "title": "Doodles & Darlings (Girls hangout)",
@@ -4970,123 +5219,5 @@
     "firstSeenAt": "2026-11-05T09:43:15.892Z",
     "lastSeenAt": "2026-11-05T09:43:15.892Z",
     "lastCheckedAt": "2026-11-05T09:43:15.892Z"
-  },
-  {
-    "id": "b1d7787486669b05",
-    "slug": "romeo-wali-diwali",
-    "title": "Romeo Wali Diwali",
-    "description": "",
-    "startAt": "2026-11-06T20:00:00+05:30",
-    "endAt": "2026-11-07T01:30:00+05:30",
-    "venue": {
-      "name": "Romeo Lane",
-      "address": "",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/romeo-wali-diwali-nov-06-2026",
-        "externalId": "6ae234b8eb71ac0a77c43b8b",
-        "checkedAt": "2026-11-06T09:33:43.747Z",
-        "confidence": 0.85
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-11-06T09:33:43.747Z",
-    "lastSeenAt": "2026-11-06T09:33:43.747Z",
-    "lastCheckedAt": "2026-11-06T09:33:43.747Z"
-  },
-  {
-    "id": "602b9a547bda7ac5",
-    "slug": "diwali-chaos-biggest-diwali-party",
-    "title": "Diwali Chaos - Biggest Diwali Party",
-    "description": "",
-    "startAt": "2026-11-06T18:00:00+05:30",
-    "endAt": "2026-11-06T23:30:00+05:30",
-    "venue": {
-      "name": "Mybar Headquarters",
-      "address": "",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 399,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/diwali-chaos-biggest-diwali-party-nov-06-2026",
-        "externalId": "6ae8315cfeb5014936bd8df9",
-        "checkedAt": "2026-11-06T09:33:43.747Z",
-        "confidence": 0.85
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-11-06T09:33:43.747Z",
-    "lastSeenAt": "2026-11-06T09:33:43.747Z",
-    "lastCheckedAt": "2026-11-06T09:33:43.747Z"
-  },
-  {
-    "id": "026b60166805ecc4",
-    "slug": "virasat-2026-usha-uthup-live",
-    "title": "Virasat 2026: Usha Uthup Live!",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-06T20:30:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-15",
-        "externalId": "2026-15-usha-uthup-live",
-        "checkedAt": "2026-11-06T20:28:52.895Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T14:48:02.685Z",
-    "lastSeenAt": "2026-11-06T20:28:52.895Z",
-    "lastCheckedAt": "2026-11-06T20:28:52.895Z"
   }
 ]
