@@ -1,5 +1,92 @@
 [
   {
+    "id": "d23cb67250e8aeb2",
+    "slug": "doodles-darlings-girls-hangout",
+    "title": "Doodles & Darlings (Girls hangout)",
+    "description": "Girls, it's time for a little fun! ☕🎨💛 Draw, sip coffee, spill some tea and meet new people at Doodle & Darling, a girls-only hangout in Dehradun! 👗 Dress Code: Wear What You Have, Nowhere to Wear! 🎟️ Entry: ₹199 Come solo or bring your girl gang! Comment \"darling\" for registration link Register now. Limited spots available. 💌 (Girls hangout, girls day out, drawing, bookmark making, Dehradun girls, dehradun hangout, dehradun event, weekend plans)\n\nOrganized by @dehradun_hangouts. How to join: Comment \"darling\" on the post for registration link",
+    "startAt": "2026-12-06T13:00:00+05:30",
+    "endAt": "2026-12-06T16:00:00+05:30",
+    "venue": {
+      "name": "Daia's Cafe & Bakery, Dalanwala, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups",
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 199,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgb5rMLPXiL",
+        "checkedAt": "2026-12-03T16:49:16.101Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgb5rMLPXiL",
+        "checkedAt": "2026-12-03T16:42:54.542Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-03T16:49:16.101Z",
+    "lastSeenAt": "2026-12-03T16:49:16.101Z",
+    "lastCheckedAt": "2026-12-03T16:49:16.101Z"
+  },
+  {
+    "id": "771d833c459b3509",
+    "slug": "pottery-date-workshop",
+    "title": "Pottery Date Workshop",
+    "description": "",
+    "startAt": "2026-12-06T13:15:00+05:30",
+    "endAt": "2026-12-06T14:45:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 699,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-date-workshop/ET00505526",
+        "externalId": "ET00505526",
+        "checkedAt": "2026-12-05T21:58:12.011Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-30T02:32:14.761Z",
+    "lastSeenAt": "2026-12-05T21:58:12.011Z",
+    "lastCheckedAt": "2026-12-05T21:58:12.011Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-05T21:58:28.149Z"
+  },
+  {
     "id": "1fd7b640a5577e84",
     "slug": "children-fete-bal-mela",
     "title": "Children Fete(Bal Mela)",
@@ -5001,87 +5088,5 @@
     "firstSeenAt": "2026-10-19T14:48:02.685Z",
     "lastSeenAt": "2026-11-06T20:28:52.895Z",
     "lastCheckedAt": "2026-11-06T20:28:52.895Z"
-  },
-  {
-    "id": "fcca59fd3003c63f",
-    "slug": "virasat-2026-gaya-ang-thumri",
-    "title": "Virasat 2026: Gaya Ang Thumri",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-06T19:00:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt",
-      "geo": {
-        "lat": 30.35473,
-        "lng": 78.01122
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-15",
-        "externalId": "2026-15-gaya-ang-thumri",
-        "checkedAt": "2026-11-06T09:30:20.669Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T14:48:02.685Z",
-    "lastSeenAt": "2026-11-06T09:30:20.669Z",
-    "lastCheckedAt": "2026-11-06T09:30:20.669Z"
-  },
-  {
-    "id": "589c4c1212ae33a9",
-    "slug": "virasat-2026-closing-ceremony",
-    "title": "Virasat 2026: Closing Ceremony",
-    "description": "Ticketed performance at Virasat 2026. Check the official programme and ticket page for details.",
-    "startAt": "2026-11-06T18:00:00+05:30",
-    "venue": {
-      "name": "Himalayan Cultural Centre — Auditorium",
-      "address": "Garhi Cantt",
-      "city": "Dehradun",
-      "area": "Garhi Cantt"
-    },
-    "categories": [
-      "Music",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "virasat",
-        "url": "https://reachvirasat.org/programme#day-15",
-        "externalId": "2026-15-closing-ceremony",
-        "checkedAt": "2026-10-21T20:13:18.307Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-10-19T14:48:02.685Z",
-    "lastSeenAt": "2026-10-21T20:13:18.307Z",
-    "lastCheckedAt": "2026-10-21T20:13:18.307Z",
-    "missedRuns": 2
   }
 ]

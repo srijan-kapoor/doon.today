@@ -1,96 +1,5 @@
 [
   {
-    "id": "d23cb67250e8aeb2",
-    "slug": "doodles-darlings-girls-hangout",
-    "title": "Doodles & Darlings (Girls hangout)",
-    "description": "Girls, it's time for a little fun! ☕🎨💛 Draw, sip coffee, spill some tea and meet new people at Doodle & Darling, a girls-only hangout in Dehradun! 👗 Dress Code: Wear What You Have, Nowhere to Wear! 🎟️ Entry: ₹199 Come solo or bring your girl gang! Comment \"darling\" for registration link Register now. Limited spots available. 💌 (Girls hangout, girls day out, drawing, bookmark making, Dehradun girls, dehradun hangout, dehradun event, weekend plans)\n\nOrganized by @dehradun_hangouts. How to join: Comment \"darling\" on the post for registration link",
-    "startAt": "2026-12-06T13:00:00+05:30",
-    "endAt": "2026-12-06T16:00:00+05:30",
-    "venue": {
-      "name": "Daia's Cafe & Bakery, Dalanwala, Dehradun",
-      "city": "Dehradun",
-      "area": "Dalanwala",
-      "areaFrom": "text"
-    },
-    "categories": [
-      "Meetups",
-      "Art"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 199,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://www.instagram.com/p/Dgb5rMLPXiL",
-        "checkedAt": "2026-12-03T16:49:16.101Z",
-        "confidence": 1
-      },
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/Dgb5rMLPXiL",
-        "checkedAt": "2026-12-03T16:42:54.542Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 5
-    },
-    "firstSeenAt": "2026-12-03T16:49:16.101Z",
-    "lastSeenAt": "2026-12-03T16:49:16.101Z",
-    "lastCheckedAt": "2026-12-03T16:49:16.101Z"
-  },
-  {
-    "id": "771d833c459b3509",
-    "slug": "pottery-date-workshop",
-    "title": "Pottery Date Workshop",
-    "description": "",
-    "startAt": "2026-12-06T13:15:00+05:30",
-    "endAt": "2026-12-06T14:45:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 699,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/pottery-date-workshop/ET00505526",
-        "externalId": "ET00505526",
-        "checkedAt": "2026-12-05T21:58:12.011Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-30T02:32:14.761Z",
-    "lastSeenAt": "2026-12-05T21:58:12.011Z",
-    "lastCheckedAt": "2026-12-05T21:58:12.011Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-05T21:58:28.149Z"
-  },
-  {
     "id": "112efddf1cfc0f38",
     "slug": "sunday-winterline-hike",
     "title": "Sunday Winterline Hike",
@@ -976,6 +885,49 @@
     "lastCheckedAt": "2026-12-06T10:32:12.800Z"
   },
   {
+    "id": "987f41c3f0988edf",
+    "slug": "midnight-meteor-meet",
+    "title": "Midnight Meteor Meet",
+    "description": "One small step for Dehradun, one giant step for DAC! ☄️ We are excited to announce an exclusive Midnight Meteor Meet on 13th December, Sunday, starting 7.00 pm at @devraha2026, Bhauwala. Under the dark (and cold!) skies, we will catch some shooting stars from the Geminid meteor showers, enjoy cozy bonfire and stories, break bread with fellow stargazers and look at some celestial bodies through the telescope. 🪐 Since the location is at a distance from the city, we have the provision for overnight stay or a shared shuttle for drop back, available on a first-cum basis. DM us for details. We are opening this event only for 15 people to ensure that the experience remains enjoyable for everyone. ✨ DM for more details or register from the link in the bio. __________ FAQs about Midnight Me\n\nOrganized by @dehradun_astronomy_club. How to join: Register via the link in the bio or DM @dehradun_astronomy_club",
+    "startAt": "2026-12-13T19:00:00+05:30",
+    "endAt": "2026-12-14T01:00:00+05:30",
+    "venue": {
+      "name": "Dev Raha, Jagatpur, Bhauwala, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 1499,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgh5k1REw_0",
+        "checkedAt": "2026-12-06T14:23:42.248Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgh5k1REw_0",
+        "checkedAt": "2026-12-06T10:33:49.322Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-06T14:23:42.248Z",
+    "lastSeenAt": "2026-12-06T14:23:42.248Z",
+    "lastCheckedAt": "2026-12-06T14:23:42.248Z"
+  },
+  {
     "id": "fc289a52592864e7",
     "slug": "lath-dhara-bhittar-by-amit-mahrana-2026-12-13",
     "title": "Amit Mahrana Live",
@@ -1592,6 +1544,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
