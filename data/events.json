@@ -260,7 +260,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/naam-sujal-india-tour-dehradun-dec11-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.901Z",
+        "checkedAt": "2026-12-08T00:08:39.563Z",
         "confidence": 0.95
       }
     ],
@@ -270,8 +270,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-24T00:08:44.417Z",
-    "lastSeenAt": "2026-12-07T00:08:35.901Z",
-    "lastCheckedAt": "2026-12-07T00:08:35.901Z",
+    "lastSeenAt": "2026-12-08T00:08:39.563Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.563Z",
     "sequence": 1,
     "modifiedAt": "2026-12-07T00:08:41.615Z"
   },
@@ -1048,7 +1048,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-film-makers-meetup-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.898Z",
+        "checkedAt": "2026-12-08T00:08:39.561Z",
         "confidence": 0.95
       }
     ],
@@ -1058,8 +1058,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-05T00:08:25.642Z",
-    "lastSeenAt": "2026-12-07T00:08:35.898Z",
-    "lastCheckedAt": "2026-12-07T00:08:35.898Z"
+    "lastSeenAt": "2026-12-08T00:08:39.561Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.561Z"
   },
   {
     "id": "1a186f67bb8b462e",
@@ -1091,7 +1091,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-marketing-professionals-mixer-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.899Z",
+        "checkedAt": "2026-12-08T00:08:39.562Z",
         "confidence": 0.95
       },
       {
@@ -1107,8 +1107,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.270Z",
-    "lastSeenAt": "2026-12-07T11:44:37.162Z",
-    "lastCheckedAt": "2026-12-07T11:44:37.162Z",
+    "lastSeenAt": "2026-12-08T00:08:39.562Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.562Z",
     "sequence": 1,
     "modifiedAt": "2026-12-05T21:58:28.149Z"
   },
@@ -1143,7 +1143,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/doon-ki-shaam-dec19-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.899Z",
+        "checkedAt": "2026-12-08T00:08:39.561Z",
         "confidence": 0.95
       },
       {
@@ -1159,8 +1159,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastSeenAt": "2026-12-07T11:44:37.160Z",
-    "lastCheckedAt": "2026-12-07T11:44:37.160Z",
+    "lastSeenAt": "2026-12-08T00:08:39.561Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.561Z",
     "sequence": 1,
     "modifiedAt": "2026-12-03T16:43:18.895Z"
   },
@@ -1371,7 +1371,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-bel-awards-2026-dec20-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.901Z",
+        "checkedAt": "2026-12-08T00:08:39.563Z",
         "confidence": 0.95
       },
       {
@@ -1393,8 +1393,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-05T09:37:22.961Z",
-    "lastSeenAt": "2026-12-07T11:44:37.158Z",
-    "lastCheckedAt": "2026-12-07T11:44:37.158Z",
+    "lastSeenAt": "2026-12-08T00:08:39.563Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.563Z",
     "sequence": 2,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -1428,7 +1428,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.899Z",
+        "checkedAt": "2026-12-08T00:08:39.559Z",
         "confidence": 0.95
       },
       {
@@ -1445,8 +1445,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-07T00:08:35.899Z",
-    "lastCheckedAt": "2026-12-07T00:08:35.899Z",
+    "lastSeenAt": "2026-12-08T00:08:39.559Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.559Z",
     "sequence": 5,
     "modifiedAt": "2026-12-04T00:08:46.648Z"
   },
@@ -1541,6 +1541,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
@@ -1606,7 +1607,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.900Z",
+        "checkedAt": "2026-12-08T00:08:39.562Z",
         "confidence": 0.95
       },
       {
@@ -1622,8 +1623,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-07T11:44:37.159Z",
-    "lastCheckedAt": "2026-12-07T11:44:37.159Z",
+    "lastSeenAt": "2026-12-08T00:08:39.562Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.562Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -1703,7 +1704,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.899Z",
+        "checkedAt": "2026-12-08T00:08:39.562Z",
         "confidence": 0.95
       }
     ],
@@ -1713,8 +1714,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-07T00:08:35.899Z",
-    "lastCheckedAt": "2026-12-07T00:08:35.899Z"
+    "lastSeenAt": "2026-12-08T00:08:39.562Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.562Z"
   },
   {
     "id": "3ae319e7c4a8d2a0",
@@ -1936,7 +1937,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.899Z",
+        "checkedAt": "2026-12-08T00:08:39.562Z",
         "confidence": 0.95
       },
       {
@@ -1965,8 +1966,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-13T00:08:36.792Z",
-    "lastSeenAt": "2026-12-07T11:44:37.158Z",
-    "lastCheckedAt": "2026-12-07T11:44:37.158Z",
+    "lastSeenAt": "2026-12-08T00:08:39.562Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.562Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
@@ -2123,58 +2124,6 @@
   {
     "id": "34aca6cf77b91209",
     "slug": "100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga",
-    "title": "200 Hour Yoga Teacher Training Course in Dehradun, India – Kunwar Yoga 2027",
-    "description": "Discover the transformative power of yoga with Kunwar Yoga’s 100 Hour Yoga Teacher Training in Dehradun, India . This 12-day foundational programme is ideal for beginners, yoga enthusiasts and individuals looking to deepen their personal practice. The programme combines traditional yogic knowledge with practical training, helping participants develop physical flexibility, mental clarity and a strong foundation in yoga teaching. What You Will Learn: Traditional yoga asanas and alignment techniques Pranayama and breathing exercises Meditation and mindfulness practices Yoga philosophy and yogic lifestyle Human anatomy and physiology Yoga teaching methodology Practical training and self-study Course Highlights: Experienced yoga instructors Beginner-friendly training programme Peaceful Himalayan surroundings Residential and non-residential packages Nutritious sattvic meals with residential packages 100 Hour Yoga Course Completion Certificate Event Information: Organiser: Kunwar Yoga Location: Dehradun, Uttarakhand, India Duration: 12 Days Course Fee: Starting from ₹8,999 Contact: +91 79062 13478 Email: kunwar.ajitesh@gmail.com Start your yoga journey in a supportive learning environment and experience the benefits of authentic yogic practices. For upcoming batch dates, course information and registration, visit: https://www.ajiteshkunwar.com/100-hour-yoga-ttc-in-dehradun.html",
-    "startAt": "2027-01-05T06:00:00+05:30",
-    "endAt": "2027-01-16T18:15:00+05:30",
-    "venue": {
-      "name": "Kunwar Yoga Classes | Yoga Classes in Dehradun | Yoga Course in Dehradun | Yoga Teacher Training in Dehradun",
-      "address": "Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Dharampur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.30182,
-        "lng": 78.04977
-      }
-    },
-    "categories": [
-      "Workshop",
-      "Wellness"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 8999,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga-tickets/80002325146994",
-        "checkedAt": "2026-12-07T11:44:37.160Z",
-        "confidence": 0.75
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-course-in-dehradun-india-kunwar-yoga-2027-tickets/80003782657300",
-        "checkedAt": "2026-12-07T11:44:37.162Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-06T10:32:12.801Z",
-    "lastSeenAt": "2026-12-07T11:44:37.162Z",
-    "lastCheckedAt": "2026-12-07T11:44:37.162Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-07T11:45:48.299Z"
-  },
-  {
-    "id": "baf8a5ad18abef4c",
-    "slug": "200-hour-yoga-teacher-training-in-dehradun-india-january-2027",
     "title": "200 Hour Yoga Teacher Training in Dehradun, India | January 2027",
     "description": "Join Kunwar Yoga’s 200 Hour Yoga Teacher Training in Dehradun from 5–20 January 2027. Learn Hatha, Ashtanga, meditation and pranayama. About this Event Begin your journey towards becoming a yoga teacher with the , India , organised by Kunwar Yoga, a Yoga Alliance registered school (RYS 200). This comprehensive programme is designed for beginners, intermediate practitioners and aspiring yoga instructors. Develop your personal practice, explore traditional yogic wisdom and gain practical teaching skills under experienced instructors in the peaceful Himalayan surroundings of Dehradun. Event Highlights: Traditional Hatha and Ashtanga Yoga Yoga postures, alignment and adjustments Meditation and pranayama Yoga philosophy, anatomy and physiology Teaching methodology and practical training Ayurveda and yogic lifestyle Aerial yoga session Residential and non-residential packages Sattvic meals with residential packages 200 Hour Yoga Teacher Training completion certificate Event Details: Organiser: Kunwar Yoga Start Date: 5 January 2027 End Date: 29 January 2027 Location: Dehradun, Uttarakhand, India Course Fee: Starting from ₹17,500 WhatsApp: +91 79062 13478 Email: a3Vud2FyICEgYWppdGVzaCB8IGdtYWlsICEgY29t Deepen your yoga knowledge, develop your teaching confidence and embrace a balanced yogic lifestyle. For registration and complete course information, visit 200 Hour Yoga Teacher Training in Dehradun.",
     "startAt": "2027-01-05T10:00:00+05:30",
@@ -2202,6 +2151,18 @@
     "sources": [
       {
         "provider": "allevents",
+        "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga-tickets/80002325146994",
+        "checkedAt": "2026-12-07T11:44:37.160Z",
+        "confidence": 0.75
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-course-in-dehradun-india-kunwar-yoga-2027-tickets/80003782657300",
+        "checkedAt": "2026-12-07T11:44:37.162Z",
+        "confidence": 0.75
+      },
+      {
+        "provider": "allevents",
         "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
         "checkedAt": "2026-12-07T11:44:37.162Z",
         "confidence": 0.75
@@ -2212,9 +2173,11 @@
       "status": "published",
       "score": 4
     },
-    "firstSeenAt": "2026-12-07T11:44:37.162Z",
+    "firstSeenAt": "2026-12-06T10:32:12.801Z",
     "lastSeenAt": "2026-12-07T11:44:37.162Z",
-    "lastCheckedAt": "2026-12-07T11:44:37.162Z"
+    "lastCheckedAt": "2026-12-07T11:44:37.162Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-07T11:45:48.299Z"
   },
   {
     "id": "4951f0fb07c7567b",
@@ -2298,7 +2261,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.901Z",
+        "checkedAt": "2026-12-08T00:08:39.563Z",
         "confidence": 0.95
       },
       {
@@ -2314,8 +2277,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-07T11:44:37.159Z",
-    "lastCheckedAt": "2026-12-07T11:44:37.159Z",
+    "lastSeenAt": "2026-12-08T00:08:39.563Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.563Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -2349,7 +2312,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.899Z",
+        "checkedAt": "2026-12-08T00:08:39.561Z",
         "confidence": 0.95
       }
     ],
@@ -2359,8 +2322,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-07T00:08:35.899Z",
-    "lastCheckedAt": "2026-12-07T00:08:35.899Z",
+    "lastSeenAt": "2026-12-08T00:08:39.561Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.561Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2447,7 +2410,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-07T00:08:35.896Z",
+        "checkedAt": "2026-12-08T00:08:39.561Z",
         "confidence": 0.95
       },
       {
@@ -2463,8 +2426,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-07T11:44:37.159Z",
-    "lastCheckedAt": "2026-12-07T11:44:37.159Z",
+    "lastSeenAt": "2026-12-08T00:08:39.561Z",
+    "lastCheckedAt": "2026-12-08T00:08:39.561Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
