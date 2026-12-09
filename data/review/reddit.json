@@ -1,1 +1,94 @@
-[]
+[
+  {
+    "id": "a8652d420fddc755",
+    "slug": "chapter-46-the-year-end-celebration",
+    "title": "Chapter 46 - The Year-End Celebration",
+    "description": "THE LAST CHAPTER OF 2026. 🏔️🌲\n\nSome journeys deserve a beautiful ending.\n\nThis December, Doon Walkers is heading to KANASAR × MOILA TOP for a two-day mountain escape filled with scenic trails, beautiful views, a cosy stay, bonfire nights, games and unforgettable community moments.\n\n✨ DOON WALKERS | CHAPTER 46 – THE YEAR-END CELEBRATION\n\n19–20 December 2026\n📍 Kanasar & Moila Top, Uttarakhand\n💰 ₹3,999 per person\n👥 Only 22 Seats Available\n\nWHAT’S INCLUDED?\n• Round-trip transport from Dehradun\n• 1-night stay (quad sharing)\n• 5 meals\n• Mountain trails & exploration\n• Bonfire, games & community time\n\nTwo days. One final adventure. One beautiful way to end 2026.\n\n⏳ Registrations close on 16 December or as soon as all 22 seats are filled — whichever comes first.\n\nReady to be part of our last ",
+    "startAt": "2026-12-19",
+    "endAt": "2026-12-20",
+    "venue": {
+      "name": "Kanasar & Moila Top, Uttarakhand",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 3999,
+      "currency": "INR"
+    },
+    "howToJoin": "Link in bio (registration)",
+    "organizer": "doon_walkers",
+    "posts": [
+      "https://www.instagram.com/p/DgsJm17RE05",
+      "https://www.instagram.com/p/Dgpe2XKSWW-"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgsJm17RE05",
+        "checkedAt": "2026-12-09T15:04:09.490Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-09T15:04:09.490Z",
+    "lastSeenAt": "2026-12-09T15:04:09.490Z",
+    "lastCheckedAt": "2026-12-09T15:04:09.490Z"
+  },
+  {
+    "id": "57efd61def6cfb2e",
+    "slug": "sunday-breakfast-run-maldevta",
+    "title": "Sunday Breakfast Run: Maldevta",
+    "description": "Sunday sunshine, the Maldevta valley and a hot breakfast ☀️\n\nSun 13 Dec. Meet 8:30 at Maharana Pratap Chowk (Raipur), flag-off 9:00.\nMaldevta riverside → Kuwan road (views over Doon) → breakfast at Sahastradhara. 45 km, easy, done by 12:30.\n\nPerfect for your first REV ride. The lead shows the way, the sweep stays at the back, and you ride as slow as you like.\n\nWho are you bringing on their first ride? Tag them 👇\n\nRoute, plans and booking: revmc.in (link in bio)",
+    "startAt": "2026-12-13T09:00:00+05:30",
+    "endAt": "2026-12-13T12:30:00+05:30",
+    "venue": {
+      "name": "Maharana Pratap Chowk (Raipur), start point; route via Maldevta riverside, Kuwan road, breakfast at Sahastradhara",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "Route, plans and booking at revmc.in (link in bio)",
+    "organizer": "rev_motoclub",
+    "posts": [
+      "https://www.instagram.com/p/DgsJs20G5Sj"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgsJs20G5Sj",
+        "checkedAt": "2026-12-09T15:04:09.490Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-09T15:04:09.490Z",
+    "lastSeenAt": "2026-12-09T15:04:09.490Z",
+    "lastCheckedAt": "2026-12-09T15:04:09.490Z"
+  }
+]
