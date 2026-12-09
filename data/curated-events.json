@@ -2296,5 +2296,48 @@
     "firstSeenAt": "2026-12-09T15:46:12.537Z",
     "lastSeenAt": "2026-12-09T15:46:12.537Z",
     "lastCheckedAt": "2026-12-09T15:46:12.537Z"
+  },
+  {
+    "id": "8544a91c6baf431c",
+    "slug": "chapter-46-the-year-end-celebration",
+    "title": "Chapter 46 - The Year-End Celebration",
+    "description": "THE LAST CHAPTER OF 2026. 🏔️🌲 Some journeys deserve a beautiful ending. This December, Doon Walkers is heading to KANASAR × MOILA TOP for a two-day mountain escape filled with scenic trails, beautiful views, a cosy stay, bonfire nights, games and unforgettable community moments. ✨ DOON WALKERS | CHAPTER 46 – THE YEAR-END CELEBRATION 19–20 December 2026 📍 Kanasar & Moila Top, Uttarakhand 💰 ₹3,999 per person 👥 Only 22 Seats Available WHAT’S INCLUDED? • Round-trip transport from Dehradun • 1-night stay (quad sharing) • 5 meals • Mountain trails & exploration • Bonfire, games & community time Two days. One final adventure. One beautiful way to end 2026. ⏳ Registrations close on 16 December or as soon as all 22 seats are filled — whichever comes first. Ready to be part of our last\n\nOrganized by @doon_walkers. How to join: Link in bio (registration)",
+    "startAt": "2026-12-19",
+    "endAt": "2026-12-20",
+    "venue": {
+      "name": "Kanasar & Moila Top, Uttarakhand",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 3999,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgsJm17RE05",
+        "checkedAt": "2026-12-09T15:47:22.275Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgsJm17RE05",
+        "checkedAt": "2026-12-09T15:04:09.490Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-09T15:47:22.275Z",
+    "lastSeenAt": "2026-12-09T15:47:22.275Z",
+    "lastCheckedAt": "2026-12-09T15:47:22.275Z"
   }
 ]
