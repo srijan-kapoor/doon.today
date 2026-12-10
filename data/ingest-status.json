@@ -1,35 +1,24 @@
 {
-  "ranAt": "2026-12-09T15:02:45.935Z",
+  "ranAt": "2026-12-10T00:07:38.193Z",
   "ran": [
-    "allevents",
-    "virasat",
-    "thrillzone",
-    "literaturefestival",
-    "meetup",
-    "gdg",
-    "bookmyshow",
-    "sortmyscene",
-    "instagram"
+    "district"
   ],
   "sources": {
     "district": {
-      "status": "ok",
-      "events": 12,
-      "review": 0,
+      "status": "failed",
+      "error": "Error: 403 Forbidden from https://www.district.in/events/upcoming-events-in-dehradun\n    at fetchText (file:///home/user/doon.today/ingest/lib/http.mjs:25:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchDistrict (file:///home/user/doon.today/ingest/sources/district.mjs:83:14)\n    at async file:///home/user/doon.today/ingest/run.mjs:37:13",
       "diagnostics": {
-        "listingBytes": 237951,
-        "candidates": 12,
-        "eventsParsed": 12,
-        "sessionPages": 1,
-        "sessionPagesFailed": 0,
-        "withOccurrences": 0,
-        "descriptionPages": 12,
-        "descriptionPagesFailed": 0,
-        "withDescriptions": 12
+        "status": 403,
+        "requestedUrl": "https://www.district.in/events/upcoming-events-in-dehradun",
+        "finalUrl": "https://www.district.in/events/upcoming-events-in-dehradun",
+        "contentType": "text/html",
+        "server": null,
+        "cacheStatus": null,
+        "retryAfter": null
       },
-      "lastAttemptAt": "2026-12-09T00:07:42.255Z",
+      "lastAttemptAt": "2026-12-10T00:07:38.193Z",
       "lastSuccessAt": "2026-12-09T00:07:42.255Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     "allevents": {
       "status": "ok",
@@ -165,9 +154,9 @@
     }
   },
   "output": {
-    "published": 68,
-    "review": 2,
-    "dropped": 5
+    "published": 69,
+    "review": 0,
+    "dropped": 0
   },
   "health": "healthy",
   "primarySourcesAvailable": [
@@ -179,7 +168,7 @@
   "primarySources": {
     "district": {
       "lastSuccessAt": "2026-12-09T00:07:42.255Z",
-      "ageHours": 14.9,
+      "ageHours": 24,
       "fresh": true
     }
   }

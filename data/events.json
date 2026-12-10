@@ -1,47 +1,5 @@
 [
   {
-    "id": "167de5661903cabf",
-    "slug": "raqs-e-sufi",
-    "title": "Raqs-e-Sufi",
-    "description": "Step into an evening of soulful melodies, captivating rhythms and the timeless magic of Sufi music at RAQS-E-SUFI , presented at Studio XO, Dehradun. Experience an immersive musical evening as RAQS-E-SUFI brings together the essence of Sufi music and live performances. Featuring the talented artists of RAQS-E-SUFI, the evening promises a soulful musical experience filled with melodies and rhythms that create the perfect setting for music lovers. Adding to the evening, J.ONE will also be featured, bringing another dimension to the musical experience. Join us on 9th December at 8 PM onwards at Studio XO, Dehradun , for an evening dedicated to music, rhythm and soulful vibes. Gather your friends, soak in the atmosphere and be part of an evening where music takes centre stage.",
-    "startAt": "2026-12-09T20:00:00+05:30",
-    "endAt": "2026-12-09T22:00:00+05:30",
-    "venue": {
-      "name": "Studio XO Bar: Dehradun",
-      "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3722,
-        "lng": 78.0787
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/raqs-e-sufi/3900031240252441",
-        "checkedAt": "2026-12-09T15:02:46.319Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-08T03:38:24.180Z",
-    "lastSeenAt": "2026-12-09T15:02:46.319Z",
-    "lastCheckedAt": "2026-12-09T15:02:46.319Z"
-  },
-  {
     "id": "d092613afd25636e",
     "slug": "level-up-play-fest-centrio-mall-dehradun",
     "title": "Level Up Play Fest- Centrio Mall, Dehradun",
