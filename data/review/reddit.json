@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "0dd332874c70dff0",
+    "slug": "husband-material-by-badal-sharma",
+    "title": "Husband Material By Badal Sharma",
+    "description": "",
+    "startAt": "2027-01-02",
+    "endAt": "2027-01-02",
+    "venue": {
+      "name": "Venue To Be Announced: Dehradun",
+      "address": "Dehradun, Uttarakhand India Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/husband-material-by-badal-sharma/3900031254395150",
+        "checkedAt": "2026-12-10T16:58:18.168Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "review",
+      "score": 2
+    },
+    "firstSeenAt": "2026-12-10T16:58:18.168Z",
+    "lastSeenAt": "2026-12-10T16:58:18.168Z",
+    "lastCheckedAt": "2026-12-10T16:58:18.168Z"
+  }
+]
