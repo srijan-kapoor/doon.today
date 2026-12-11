@@ -1,5 +1,56 @@
 [
   {
+    "id": "d092613afd25636e",
+    "slug": "level-up-play-fest-centrio-mall-dehradun",
+    "title": "Level Up Play Fest- Centrio Mall, Dehradun",
+    "description": "Get ready for LevelUp PlayFest - Dehradun , a three day kids festival at Centrio Mall, Dehradun! Explore the exciting world of robotics, LEGO, coding, VR and AR, RC racing, science, arts, and interactive STEAM experiences. A fun filled celebration where creativity meets innovation, giving children the opportunity to learn, explore, experiment, and play!",
+    "startAt": "2026-12-11T11:00:00+05:30",
+    "endAt": "2026-12-11T20:00:00+05:30",
+    "venue": {
+      "name": "Centrio Mall",
+      "address": "108/84, Rabindra Nath Tagore Marg,Vijay Colony,Shakti Colony,Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3433,
+        "lng": 78.0482
+      }
+    },
+    "categories": [
+      "Art",
+      "Culture"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 799,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/level-up-play-fest-centrio-mall-dehradun/ET00523878",
+        "externalId": "ET00523878",
+        "checkedAt": "2026-11-24T12:40:06.823Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/level-up-play-fest-centrio-mall-dehradun/3900030931951226",
+        "checkedAt": "2026-12-10T16:58:18.173Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-10-28T21:09:08.578Z",
+    "lastSeenAt": "2026-12-10T16:58:18.173Z",
+    "lastCheckedAt": "2026-12-10T16:58:18.173Z",
+    "sequence": 1,
+    "modifiedAt": "2026-11-02T09:30:37.865Z"
+  },
+  {
     "id": "167de5661903cabf",
     "slug": "raqs-e-sufi",
     "title": "Raqs-e-Sufi",

@@ -22,7 +22,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/husband-material-by-badal-sharma/3900031254395150",
-        "checkedAt": "2026-12-10T16:58:18.168Z",
+        "checkedAt": "2026-12-11T18:21:59.657Z",
         "confidence": 0.75
       }
     ],
@@ -31,8 +31,141 @@
       "status": "review",
       "score": 2
     },
-    "firstSeenAt": "2026-12-10T16:58:18.168Z",
-    "lastSeenAt": "2026-12-10T16:58:18.168Z",
-    "lastCheckedAt": "2026-12-10T16:58:18.168Z"
+    "firstSeenAt": "2026-12-11T18:21:59.657Z",
+    "lastSeenAt": "2026-12-11T18:21:59.657Z",
+    "lastCheckedAt": "2026-12-11T18:21:59.657Z"
+  },
+  {
+    "id": "c9421c5d161ffa7d",
+    "slug": "board-game-meetup",
+    "title": "Board Game Meetup",
+    "description": "🎲 Roll, play, laugh & repeat!\n\nJoin LocalMeeple Doon for a Saturday filled with board games, strategy and good company!\n\n📅 Saturday, 12th December ⏰ 4 PM – 7 PM 📍 Arunima, Nagal Hatnala, Off Sahastradhara Road, Dehradun (scan QR for location)\n\n🧩 20+ board games to explore 🙌 Beginners welcome – we’ll teach you! 🎟️ FREE ENTRY\n\nDM us to be added to our WhatsApp group! Come solo or bring your gang. Just show up and play!",
+    "startAt": "2026-12-12T16:00:00+05:30",
+    "endAt": "2026-12-12T19:00:00+05:30",
+    "venue": {
+      "name": "Arunima, Nagal Hatnala, Off Sahastradhara Road, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Games",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "howToJoin": "DM @localmeeple_doon to be added to the WhatsApp group, or walk in",
+    "organizer": "localmeeple_doon",
+    "posts": [
+      "https://www.instagram.com/p/Dgt8leEM0Iw"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgt8leEM0Iw",
+        "checkedAt": "2026-12-11T18:23:02.389Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-11T18:23:02.389Z",
+    "lastSeenAt": "2026-12-11T18:23:02.389Z",
+    "lastCheckedAt": "2026-12-11T18:23:02.389Z"
+  },
+  {
+    "id": "ba0a3a5438cbb9d2",
+    "slug": "book-hangout",
+    "title": "Book Hangout",
+    "description": "BOOK HANGOUT 📚 in Dehradun\n\n📍 Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala\n\n13th December 12 PM - 3 PM",
+    "startAt": "2026-12-13T12:00:00+05:30",
+    "endAt": "2026-12-13T15:00:00+05:30",
+    "venue": {
+      "name": "Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "",
+    "organizer": "dehradun_hangouts",
+    "posts": [
+      "https://www.instagram.com/p/DgvA2ZqvNbG"
+    ],
+    "reading": {
+      "detailsFrom": "caption",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgvA2ZqvNbG",
+        "checkedAt": "2026-12-11T18:23:02.389Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-11T18:23:02.389Z",
+    "lastSeenAt": "2026-12-11T18:23:02.389Z",
+    "lastCheckedAt": "2026-12-11T18:23:02.389Z"
+  },
+  {
+    "id": "429c0fc7f77d5922",
+    "slug": "community-clean-up-drive-at-gucchupani-robber-s-cave",
+    "title": "Community clean-up drive at Gucchupani (Robber's Cave)",
+    "description": "🌿 This International Mountain Day, Let’s Give Back to Our Mountains!\n\nThis 11th December, join Waste Warriors Society for a community clean-up drive at Gucchupani (Robber’s Cave), Dehradun, in collaboration with Make a Difference by being the Difference (MAD).\n\nLet’s bring together passionate volunteers and young changemakers to take action against waste pollution and do our bit to protect the mountains we love.\n\n📅 Date: 11th December 2026\n📍 Location: Gucchupani (Robber’s Cave), Dehradun\n🕗 Time: 8:30 am\n\nMountains need more than our admiration; they need our action! 💚\n\nCome, volunteer and be a part of the change! 🌱",
+    "startAt": "2026-12-11T08:30:00+05:30",
+    "venue": {
+      "name": "Gucchupani (Robber's Cave), Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "",
+    "organizer": "mandarin_trails",
+    "posts": [
+      "https://www.instagram.com/p/Dgw-x4_BRud"
+    ],
+    "reading": {
+      "detailsFrom": "caption",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgw-x4_BRud",
+        "checkedAt": "2026-12-11T18:23:02.389Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-11T18:23:02.389Z",
+    "lastSeenAt": "2026-12-11T18:23:02.389Z",
+    "lastCheckedAt": "2026-12-11T18:23:02.389Z"
   }
 ]
