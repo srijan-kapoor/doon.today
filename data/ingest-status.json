@@ -1,32 +1,27 @@
 {
-  "ranAt": "2026-12-10T16:58:17.942Z",
+  "ranAt": "2026-12-11T00:10:36.474Z",
   "ran": [
-    "allevents",
-    "virasat",
-    "thrillzone",
-    "literaturefestival",
-    "meetup",
-    "gdg",
-    "bookmyshow",
-    "sortmyscene",
-    "instagram"
+    "district"
   ],
   "sources": {
     "district": {
-      "status": "failed",
-      "error": "Error: 403 Forbidden from https://www.district.in/events/upcoming-events-in-dehradun\n    at fetchText (file:///home/user/doon.today/ingest/lib/http.mjs:25:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchDistrict (file:///home/user/doon.today/ingest/sources/district.mjs:83:14)\n    at async file:///home/user/doon.today/ingest/run.mjs:37:13",
+      "status": "ok",
+      "events": 12,
+      "review": 0,
       "diagnostics": {
-        "status": 403,
-        "requestedUrl": "https://www.district.in/events/upcoming-events-in-dehradun",
-        "finalUrl": "https://www.district.in/events/upcoming-events-in-dehradun",
-        "contentType": "text/html",
-        "server": null,
-        "cacheStatus": null,
-        "retryAfter": null
+        "listingBytes": 239348,
+        "candidates": 12,
+        "eventsParsed": 12,
+        "sessionPages": 1,
+        "sessionPagesFailed": 0,
+        "withOccurrences": 0,
+        "descriptionPages": 12,
+        "descriptionPagesFailed": 0,
+        "withDescriptions": 12
       },
-      "lastAttemptAt": "2026-12-10T00:07:38.193Z",
-      "lastSuccessAt": "2026-12-09T00:07:42.255Z",
-      "consecutiveFailures": 1
+      "lastAttemptAt": "2026-12-11T00:10:36.474Z",
+      "lastSuccessAt": "2026-12-11T00:10:36.474Z",
+      "consecutiveFailures": 0
     },
     "allevents": {
       "status": "ok",
@@ -160,20 +155,22 @@
     }
   },
   "output": {
-    "published": 75,
+    "published": 76,
     "review": 1,
     "dropped": 0
   },
-  "health": "degraded",
-  "primarySourcesAvailable": [],
+  "health": "healthy",
+  "primarySourcesAvailable": [
+    "district"
+  ],
   "primarySourcesExpected": [
     "district"
   ],
   "primarySources": {
     "district": {
-      "lastSuccessAt": "2026-12-09T00:07:42.255Z",
-      "ageHours": 40.8,
-      "fresh": false
+      "lastSuccessAt": "2026-12-11T00:10:36.474Z",
+      "ageHours": 0,
+      "fresh": true
     }
   }
 }

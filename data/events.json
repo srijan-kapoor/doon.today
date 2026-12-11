@@ -96,7 +96,7 @@
     "lastCheckedAt": "2026-12-08T00:08:39.563Z",
     "sequence": 1,
     "modifiedAt": "2026-12-07T00:08:41.615Z",
-    "missedRuns": 1
+    "missedRuns": 2
   },
   {
     "id": "2dcca2506eee302d",
@@ -889,12 +889,12 @@
   {
     "id": "193e2f14b9089495",
     "slug": "bollywood-night-with-sujal-and-sakshi",
-    "title": "BOLLYWOOD NIGHT WITH SUJAL AND SAKSHI",
-    "description": "BOLLYWOOD NIGHT WITH SUJAL AND SAKSHI GET READY FOR A NIGHT WHERE BOLLYWOOD TAKES OVER! Step into a world of music, glamour, romance and unlimited entertainment as we bring you an unforgettable BOLLYWOOD NIGHT WITH SUJAL AND SAKSHI! Get ready to experience the magic of Bollywood like never before. From soulful melodies and romantic classics to high energy dance numbers and chartbuster hits, this night promises a perfect blend of music, masti and madness! Let the music take over, sing your favourite songs at the top of your voice and dance like nobody is watching. With electrifying live performances by SUJAL AND SAKSHI, every moment will be filled with excitement, entertainment and pure Bollywood vibes! Whether you love romantic melodies, old school Bollywood classics or the latest party anthems, there is something for everyone. Get your squad together and be ready for a night that will keep you singing, dancing and celebrating till the very end! WHAT AWAITS YOU LIVE BOLLYWOOD PERFORMANCE BY SUJAL AND SAKSHI SOULFUL MELODIES AND ROMANTIC HITS POWER PACKED BOLLYWOOD CHARTBUSTERS ELECTRIFYING DJ BEATS AND DANCE FLOOR VIBES DELICIOUS FOOD AND REFRESHING DRINKS GLAMOROUS PARTY ATMOSPHERE UNFORGETTABLE MOMENTS AND NON STOP ENTERTAINMENT COVER CHARGES FULLY REDEEMABLE AT VENUE 1500 SINGLE 2500 COUPLE MEN AND WOMEN This amount will be charged at the venue and is compulsory for everyone. GET READY TO FEEL THE BOLLYWOOD MAGIC! From singing your heart out to dancing your worries away, this is your chance to experience a night full of music, memories and madness. Join us for BOLLYWOOD NIGHT WITH SUJAL AND SAKSHI - WHERE EVERY SONG TELLS A STORY, EVERY BEAT BRINGS A CELEBRATION AND EVERY MOMENT FEELS LIKE A BOLLYWOOD DREAM!",
-    "startAt": "2026-12-12T19:00:00+05:30",
-    "endAt": "2026-12-12T22:00:00+05:30",
+    "title": "Bollywood Night with Sujal And Sakshi",
+    "description": "GET READY FOR A NIGHT WHERE BOLLYWOOD TAKES OVER!Step into a world of music, glamour, romance and unlimited entertainment as we bring you an unforgettable BOLLYWOOD NIGHT WITH SUJAL AND SAKSHI!Get ready to experience the magic of Bollywood like never before. From soulful melodies and romantic classics to high-energy dance numbers and chartbuster hits, this night promises a perfect blend of music, masti and madness! Let the music take over, sing your favourite songs at the top of your voice and dance like nobody is watching. With electrifying live performances by SUJAL AND SAKSHI, every moment will be filled with excitement, entertainment and pure Bollywood vibes! Whether you love romantic melodies, old-school Bollywood classics or the latest party anthems, there is something for everyone. Get your squad together and be ready for a night that will keep you singing, dancing and celebrating till the very end! WHAT AWAITS YOULIVE BOLLYWOOD PERFORMANCE BY SUJAL AND SAKSHISOULFUL MELODIES AND ROMANTIC HITSPOWER-PACKED BOLLYWOOD CHARTBUSTERSELECTRIFYING DJ BEATS AND DANCE FLOOR VIBESDELICIOUS FOOD AND REFRESHING DRINKSGLAMOROUS PARTY ATMOSPHEREUNFORGETTABLE MOMENTS AND NON-STOP ENTERTAINMENTGET READY TO FEEL THE BOLLYWOOD MAGIC!From singing your heart out to dancing your worries away, this is your chance to experience a night full of music, memories and madness. Join us for BOLLYWOOD NIGHT WITH SUJAL AND SAKSHI - WHERE EVERY SONG TELLS A STORY, EVERY BEAT BRINGS A CELEBRATION AND EVERY MOMENT FEELS LIKE A BOLLYWOOD DREAM!",
+    "startAt": "2026-12-12T13:30:00.000Z",
+    "endAt": "2026-12-12T17:30:00.000Z",
     "venue": {
-      "name": "Rumours: Dehradun",
+      "name": "Rumours | Jakhan, Dehradun",
       "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Rajpur",
@@ -909,10 +909,17 @@
       "Food"
     ],
     "pricing": {
-      "type": "unknown",
+      "type": "paid",
+      "minPrice": 199,
       "currency": "INR"
     },
     "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/bollywood-live-singing-dec12-2026-buy-tickets",
+        "checkedAt": "2026-12-11T00:10:37.923Z",
+        "confidence": 0.95
+      },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/bollywood-night-with-sujal-and-sakshi/3900031246625222",
@@ -920,14 +927,16 @@
         "confidence": 0.75
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
-      "score": 4
+      "score": 8
     },
     "firstSeenAt": "2026-12-09T00:49:44.941Z",
-    "lastSeenAt": "2026-12-10T16:58:18.171Z",
-    "lastCheckedAt": "2026-12-10T16:58:18.171Z"
+    "lastSeenAt": "2026-12-11T00:10:37.923Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.923Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-11T00:10:44.762Z"
   },
   {
     "id": "ec167ff4a3a732d2",
@@ -1196,6 +1205,47 @@
     "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
   {
+    "id": "1ef7c5c7231a9d4c",
+    "slug": "masquerade-night-party",
+    "title": "Masquerade Night Party",
+    "description": "Behind the mask, the night hits different. 🎭✨Leo Cafe & Restaurant presents The Masquerade Night—where velvet shadows, golden lights, and midnight beats collide. Start with live music, step up to the open mic, stay for the DJ till midnight, and keep the energy going with free snooker all night.👗 Dress Code: Black, gold, red, or full formals (your mask awaits at the door).🎤 Open Mic: Want to take the stage? Ask at the entry desk to reserve your slot.",
+    "startAt": "2026-12-13T14:30:00.000Z",
+    "endAt": "2026-12-13T19:30:00.000Z",
+    "venue": {
+      "name": "Leo Cafe & Restaurant",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3519,
+        "lng": 78.0664
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 500,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/masquerade-night-party-dec13-2026-buy-tickets",
+        "checkedAt": "2026-12-11T00:10:37.922Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-11T00:10:37.922Z",
+    "lastSeenAt": "2026-12-11T00:10:37.922Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.922Z"
+  },
+  {
     "id": "a986ba63c959f749",
     "slug": "aws-community-meetup-dehradun-uu",
     "title": "AWS Community Meetup Dehradun UU",
@@ -1266,7 +1316,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-film-makers-meetup-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.521Z",
+        "checkedAt": "2026-12-11T00:10:37.922Z",
         "confidence": 0.95
       }
     ],
@@ -1276,8 +1326,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-05T00:08:25.642Z",
-    "lastSeenAt": "2026-12-09T00:07:43.521Z",
-    "lastCheckedAt": "2026-12-09T00:07:43.521Z"
+    "lastSeenAt": "2026-12-11T00:10:37.922Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.922Z"
   },
   {
     "id": "1a186f67bb8b462e",
@@ -1309,7 +1359,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-marketing-professionals-mixer-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.519Z",
+        "checkedAt": "2026-12-11T00:10:37.921Z",
         "confidence": 0.95
       },
       {
@@ -1325,8 +1375,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.270Z",
-    "lastSeenAt": "2026-12-10T16:58:18.171Z",
-    "lastCheckedAt": "2026-12-10T16:58:18.171Z",
+    "lastSeenAt": "2026-12-11T00:10:37.921Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.921Z",
     "sequence": 1,
     "modifiedAt": "2026-12-05T21:58:28.149Z"
   },
@@ -1404,7 +1454,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/doon-ki-shaam-dec19-2026-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.521Z",
+        "checkedAt": "2026-12-11T00:10:37.922Z",
         "confidence": 0.95
       },
       {
@@ -1420,8 +1470,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastSeenAt": "2026-12-10T16:58:18.172Z",
-    "lastCheckedAt": "2026-12-10T16:58:18.172Z",
+    "lastSeenAt": "2026-12-11T00:10:37.922Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.922Z",
     "sequence": 1,
     "modifiedAt": "2026-12-03T16:43:18.895Z"
   },
@@ -1732,7 +1782,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.521Z",
+        "checkedAt": "2026-12-11T00:10:37.919Z",
         "confidence": 0.95
       },
       {
@@ -1749,8 +1799,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-09T15:04:05.009Z",
-    "lastCheckedAt": "2026-12-09T15:04:05.009Z",
+    "lastSeenAt": "2026-12-11T00:10:37.919Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.919Z",
     "sequence": 5,
     "modifiedAt": "2026-12-04T00:08:46.648Z"
   },
@@ -1921,6 +1971,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
@@ -1986,7 +2037,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.520Z",
+        "checkedAt": "2026-12-11T00:10:37.921Z",
         "confidence": 0.95
       },
       {
@@ -2002,8 +2053,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-10T16:58:18.168Z",
-    "lastCheckedAt": "2026-12-10T16:58:18.168Z",
+    "lastSeenAt": "2026-12-11T00:10:37.921Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.921Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -2089,7 +2140,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.521Z",
+        "checkedAt": "2026-12-11T00:10:37.922Z",
         "confidence": 0.95
       }
     ],
@@ -2099,8 +2150,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-09T00:07:43.521Z",
-    "lastCheckedAt": "2026-12-09T00:07:43.521Z"
+    "lastSeenAt": "2026-12-11T00:10:37.922Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.922Z"
   },
   {
     "id": "3ae319e7c4a8d2a0",
@@ -2934,7 +2985,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.521Z",
+        "checkedAt": "2026-12-11T00:10:37.922Z",
         "confidence": 0.95
       },
       {
@@ -2950,8 +3001,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-10T16:58:18.168Z",
-    "lastCheckedAt": "2026-12-10T16:58:18.168Z",
+    "lastSeenAt": "2026-12-11T00:10:37.922Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.922Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -2985,7 +3036,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.521Z",
+        "checkedAt": "2026-12-11T00:10:37.922Z",
         "confidence": 0.95
       }
     ],
@@ -2995,8 +3046,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-09T00:07:43.521Z",
-    "lastCheckedAt": "2026-12-09T00:07:43.521Z",
+    "lastSeenAt": "2026-12-11T00:10:37.922Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.922Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -3083,7 +3134,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.520Z",
+        "checkedAt": "2026-12-11T00:10:37.921Z",
         "confidence": 0.95
       },
       {
@@ -3099,8 +3150,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-10T16:58:18.169Z",
-    "lastCheckedAt": "2026-12-10T16:58:18.169Z",
+    "lastSeenAt": "2026-12-11T00:10:37.921Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.921Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -3402,7 +3453,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.517Z",
+        "checkedAt": "2026-12-11T00:10:37.922Z",
         "confidence": 0.95
       }
     ],
@@ -3412,8 +3463,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastCheckedAt": "2026-12-09T00:07:43.517Z"
+    "lastSeenAt": "2026-12-11T00:10:37.922Z",
+    "lastCheckedAt": "2026-12-11T00:10:37.922Z"
   },
   {
     "id": "4adc16d3d6234306",
