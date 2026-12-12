@@ -1,5 +1,586 @@
 [
   {
+    "id": "7908213d02899dec",
+    "slug": "level-up-play-fest-centrio-mall-dehradun-2026-12-12",
+    "title": "Level Up Play Fest- Centrio Mall, Dehradun",
+    "description": "",
+    "startAt": "2026-12-12T11:00:00+05:30",
+    "endAt": "2026-12-12T20:00:00+05:30",
+    "venue": {
+      "name": "Centrio Mall",
+      "address": "108/84, Rabindra Nath Tagore Marg,Vijay Colony,Shakti Colony,Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3433,
+        "lng": 78.0482
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 599,
+      "maxPrice": 1199,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/level-up-play-fest-centrio-mall-dehradun/ET00523878",
+        "externalId": "ET00523878",
+        "checkedAt": "2026-12-02T12:34:30.088Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-30T14:28:54.291Z",
+    "lastSeenAt": "2026-12-02T12:34:30.088Z",
+    "lastCheckedAt": "2026-12-02T12:34:30.088Z"
+  },
+  {
+    "id": "bc908669abee315b",
+    "slug": "board-game-meetup",
+    "title": "Board Game Meetup",
+    "description": "🎲 Roll, play, laugh & repeat! Join LocalMeeple Doon for a Saturday filled with board games, strategy and good company! 📅 Saturday, 12th December ⏰ 4 PM – 7 PM 📍 Arunima, Nagal Hatnala, Off Sahastradhara Road, Dehradun (scan QR for location) 🧩 20+ board games to explore 🙌 Beginners welcome – we’ll teach you! 🎟️ FREE ENTRY DM us to be added to our WhatsApp group! Come solo or bring your gang. Just show up and play!\n\nOrganized by @localmeeple_doon. How to join: DM @localmeeple_doon to be added to the WhatsApp group, or walk in",
+    "startAt": "2026-12-12T16:00:00+05:30",
+    "endAt": "2026-12-12T19:00:00+05:30",
+    "venue": {
+      "name": "Arunima, Nagal Hatnala, Off Sahastradhara Road, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Games",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgt8leEM0Iw",
+        "checkedAt": "2026-12-12T01:46:24.775Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgt8leEM0Iw",
+        "checkedAt": "2026-12-11T18:23:02.389Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-12T01:46:24.775Z",
+    "lastSeenAt": "2026-12-12T01:46:24.775Z",
+    "lastCheckedAt": "2026-12-12T01:46:24.775Z"
+  },
+  {
+    "id": "0140e7df17297ef2",
+    "slug": "d9-doon-presents-pizza-making",
+    "title": "D9 Doon Presents Pizza Making",
+    "description": "",
+    "startAt": "2026-12-12T16:00:00+05:30",
+    "endAt": "2026-12-12T19:00:00+05:30",
+    "venue": {
+      "name": "D9, Dehradun",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/d9-doon-presents-pizza-making-dec-12-2026",
+        "externalId": "6b0ff7547fb53663bd6cb33e",
+        "checkedAt": "2026-12-10T16:59:56.659Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-02T12:34:38.022Z",
+    "lastSeenAt": "2026-12-10T16:59:56.659Z",
+    "lastCheckedAt": "2026-12-10T16:59:56.659Z",
+    "missedRuns": 1
+  },
+  {
+    "id": "f98cf8b99b366e36",
+    "slug": "pasta-making-at-d9-dehradun",
+    "title": "Pasta Making at D9 Dehradun",
+    "description": "",
+    "startAt": "2026-12-12T15:00:00+05:30",
+    "endAt": "2026-12-12T19:00:00+05:30",
+    "venue": {
+      "name": "D9, Dehradun",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 699,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/pasta-making-at-d9-dehradun-dec-12-2026",
+        "externalId": "6b10100ac25b016c781c0256",
+        "checkedAt": "2026-12-10T16:59:56.659Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-02T12:34:38.022Z",
+    "lastSeenAt": "2026-12-10T16:59:56.659Z",
+    "lastCheckedAt": "2026-12-10T16:59:56.659Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-03T16:43:18.896Z",
+    "missedRuns": 1
+  },
+  {
+    "id": "61cf684d4d69eb08",
+    "slug": "pizza-making",
+    "title": "Pizza Making",
+    "description": "Make Your Own Pizza! Get your hands messy and bring out the chef in you! Join us for a fun, hands-on pizza-making experience where you'll get to prepare your very own thin-crust, New York-style vegetarian pizza. Learn the basics, add your favourite toppings and enjoy the pizza you've made yourself. What's included: Hands-on pizza-making experience Thin-crust New York-style vegetarian pizza 4 slices per participant Note: This is a completely vegetarian experience.",
+    "startAt": "2026-12-12T16:00:00+05:30",
+    "endAt": "2026-12-12T17:30:00+05:30",
+    "venue": {
+      "name": "D9: Dehradun",
+      "address": "Khasra No. 766, Chakrata Road, Opposite LP Vilas, Nanda Ki Chowki, Sudhowala, Dehradun, Uttarakhand 248015, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3446,
+        "lng": 77.9466
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/pizza-making/3900031193225939",
+        "checkedAt": "2026-12-11T18:21:59.659Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-03T16:41:16.720Z",
+    "lastSeenAt": "2026-12-11T18:21:59.659Z",
+    "lastCheckedAt": "2026-12-11T18:21:59.659Z"
+  },
+  {
+    "id": "09ea9ae36eb16a1b",
+    "slug": "canvas-painting-wokrshop",
+    "title": "Canvas Painting Wokrshop",
+    "description": "Learn basic painting techniques, explore color blending, and create a beautiful artwork with step-by-step guidance from our instructor. Whether you are a beginner or an art enthusiast, this workshop is the perfect way to relax and express yourself. Everyone gets to take their finished canvas painting home as a beautiful keepsake. Important Note: Customers are required to pay an additional mandatory INR 400 per person cover charge at the venue. This amount is fully redeemable against food and beverage purchases at the venue.",
+    "startAt": "2026-12-12T14:15:00+05:30",
+    "endAt": "2026-12-12T15:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR",
+      "maxPrice": 400
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/canvas-painting-workshop/ET00509944",
+        "externalId": "ET00509944",
+        "checkedAt": "2026-12-09T00:52:14.730Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/canvas-painting-wokrshop/ET00516875",
+        "externalId": "ET00516875",
+        "checkedAt": "2026-12-09T15:03:40.232Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/canvas-painting-wokrshop/3900031237148232",
+        "checkedAt": "2026-12-11T18:21:59.657Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-08T03:38:24.180Z",
+    "lastSeenAt": "2026-12-11T18:21:59.657Z",
+    "lastCheckedAt": "2026-12-11T18:21:59.657Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-09T15:04:44.174Z"
+  },
+  {
+    "id": "a7970a4ff3a79712",
+    "slug": "pottery",
+    "title": "Pottery Workshop",
+    "description": "🎨 Play With Clay: Hands-On Hand-Building Experience This event offers a relaxed, no-pressure creative escape for everyone, from beginners to experienced creators. It focuses exclusively on hand-building pottery, allowing participants to shape, mold, and design whatever they wish without formal instructions—it`s do-your-own-thing pottery. Key Features: Creative Freedom: No rules or instructions; pure experimentation. All-Inclusive: Top-quality clay, tools, and brushes are provided. Relaxing Escape: A perfect way to unplug, unwind, and enjoy hands-on fun. Exclusion: WHEEL POTTERY IS NOT INCLUDED. Important Note on Booking: An additional mandatory fee of ₹500 per person must be paid at the venue. This fee is fully redeemable as a food coupon for orders at the venue",
+    "startAt": "2026-12-12T13:15:00+05:30",
+    "endAt": "2026-12-12T15:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop",
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR",
+      "maxPrice": 549
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00450040",
+        "externalId": "ET00450040",
+        "checkedAt": "2026-12-01T07:49:53.235Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00477593",
+        "externalId": "ET00477593",
+        "checkedAt": "2026-12-11T18:22:48.982Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00495265",
+        "externalId": "ET00495265",
+        "checkedAt": "2026-12-06T21:59:20.167Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00472621",
+        "externalId": "ET00472621",
+        "checkedAt": "2026-12-11T18:22:54.491Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00473532",
+        "externalId": "ET00473532",
+        "checkedAt": "2026-12-01T08:15:27.827Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00509576",
+        "externalId": "ET00509576",
+        "checkedAt": "2026-12-11T18:22:48.033Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/pottery-workshop/3900031237558753",
+        "checkedAt": "2026-12-11T18:21:59.659Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-01T07:49:53.235Z",
+    "lastSeenAt": "2026-12-11T18:22:54.491Z",
+    "lastCheckedAt": "2026-12-11T18:22:54.491Z",
+    "sequence": 8,
+    "modifiedAt": "2026-12-11T18:23:25.786Z"
+  },
+  {
+    "id": "f0719ffe8f6d9f7e",
+    "slug": "japanese-kintsugi-art-2026-12-06",
+    "title": "Japanese kintsugi Art",
+    "description": "",
+    "startAt": "2026-12-12T13:15:00+05:30",
+    "endAt": "2026-12-12T14:45:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/japanese-kintsugi-art/ET00477641",
+        "externalId": "ET00477641",
+        "checkedAt": "2026-12-06T21:59:28.144Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-06T10:33:46.202Z",
+    "lastSeenAt": "2026-12-06T21:59:28.144Z",
+    "lastCheckedAt": "2026-12-06T21:59:28.144Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-06T21:59:31.418Z"
+  },
+  {
+    "id": "d9e77ff65f1de81b",
+    "slug": "clay-home-decore",
+    "title": "Clay home Decore",
+    "description": "Clay Home Decore Experience Take a break from the everyday and get your hands dirty at Play With Clay , a fun and relaxing pottery workshop where you can explore your creativity through handbuilding. Whether you are a complete beginner or simply looking to try something new, this workshop is perfect for everyone. Please Note: This is not a wheel pottery workshop. It is a handbuilding pottery experience. I MP NOTE: Custs Required to Pay an Mandatory 400 Per Person Cover Charges at Venue, Which is Fully Redeemable at Thier F/B Billing at Venue. Billing only Have to be in Cash, Card, UPI only, No Dineout apps are not Allowed to Pay F/B bill at Venue.",
+    "startAt": "2026-12-12T13:30:00+05:30",
+    "endAt": "2026-12-12T14:30:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/clay-home-decore/3900031251617613",
+        "checkedAt": "2026-12-11T18:21:59.659Z",
+        "confidence": 0.75
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/diy-lighter-decore/3900031251699607",
+        "checkedAt": "2026-12-09T15:02:46.323Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-09T15:02:46.322Z",
+    "lastSeenAt": "2026-12-11T18:21:59.659Z",
+    "lastCheckedAt": "2026-12-11T18:21:59.659Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-10T17:00:00.583Z"
+  },
+  {
+    "id": "a7073dca877379ef",
+    "slug": "japanese-kintsugi-workshop",
+    "title": "Japanese kintsugi Workshop",
+    "description": "Experience the timeless Japanese art of Kintsugi, where broken pottery is repaired with gold, transforming imperfections into beautiful works of art. Discover the beauty of resilience in this relaxing and beginner-friendly workshop. All materials and guidance will be provided, so simply come and enjoy a unique creative experience. IMPORTANT NOTE: Customers are required to pay an additional INR 400 per person at the venue. This amount is fully redeemable against their Food and Beverage bill at the venue.",
+    "startAt": "2026-12-12T13:30:00+05:30",
+    "endAt": "2026-12-12T14:30:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 400,
+      "currency": "INR",
+      "maxPrice": 499
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/japanese-kintsugi-workshop/ET00509948",
+        "externalId": "ET00509948",
+        "checkedAt": "2026-12-09T15:03:45.917Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/japanese-kintsugi-workshop/3900031241853011",
+        "checkedAt": "2026-12-11T18:21:59.659Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-09T00:49:44.943Z",
+    "lastSeenAt": "2026-12-11T18:21:59.659Z",
+    "lastCheckedAt": "2026-12-11T18:21:59.659Z"
+  },
+  {
+    "id": "79ae9583c6b592fb",
+    "slug": "craft-your-lighter",
+    "title": "Craft Your Lighter",
+    "description": "A Hands On DIY Lighter Making Experience Take a break from the everyday and unleash your creativity at our DIY Lighter Making Workshop, a fun and engaging experience where you can personalise and decorate your own lighter. Explore different designs, colours and decorative materials to create a unique lighter that reflects your personal style. Whether you are a complete beginner, a craft enthusiast or simply looking to try something new, this workshop is perfect for everyone. Enjoy a relaxing creative experience and take home your personalised lighter. Please Note: Each ticket allows one participant to customise and decorate one lighter only. No prior experience is required. IMPORTANT NOTE: Customers are required to pay a mandatory cover charge of Rs 400 per person at the venue, which is fully redeemable against their food and beverage (F&B) bill. F&B payments must be made directly at the venue via Cash, Card or UPI only. Dineout and other third party dining apps are not permitted for F&B bill payments.",
+    "startAt": "2026-12-12T13:25:00+05:30",
+    "endAt": "2026-12-12T14:25:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Workshop",
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 400,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/craft-your-lighter/3900031251586126",
+        "checkedAt": "2026-12-11T18:21:59.659Z",
+        "confidence": 0.75
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/diy-lighter-making/3900031251689304",
+        "checkedAt": "2026-12-09T15:02:46.323Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-09T15:02:46.323Z",
+    "lastSeenAt": "2026-12-11T18:21:59.659Z",
+    "lastCheckedAt": "2026-12-11T18:21:59.659Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-10T17:00:00.583Z"
+  },
+  {
+    "id": "9277a5727ec5f0e3",
+    "slug": "sweat-play-fest",
+    "title": "Sweat & Play Fest",
+    "description": "",
+    "startAt": "2026-12-12T07:00:00+05:30",
+    "endAt": "2026-12-12T09:30:00+05:30",
+    "venue": {
+      "name": "D9, Dehradun",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 199,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/sweat-play-fest-dec-12-2026",
+        "externalId": "6b16c3f1c01bdb5effc8387d",
+        "checkedAt": "2026-12-11T18:23:02.388Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-08T03:39:27.356Z",
+    "lastSeenAt": "2026-12-11T18:23:02.388Z",
+    "lastCheckedAt": "2026-12-11T18:23:02.388Z"
+  },
+  {
     "id": "2dcca2506eee302d",
     "slug": "the-bewafa-boy",
     "title": "The Bewafa Boy",
