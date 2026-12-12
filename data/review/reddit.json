@@ -36,50 +36,6 @@
     "lastCheckedAt": "2026-12-11T18:21:59.657Z"
   },
   {
-    "id": "ba0a3a5438cbb9d2",
-    "slug": "book-hangout",
-    "title": "Book Hangout",
-    "description": "BOOK HANGOUT 📚 in Dehradun\n\n📍 Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala\n\n13th December 12 PM - 3 PM",
-    "startAt": "2026-12-13T12:00:00+05:30",
-    "endAt": "2026-12-13T15:00:00+05:30",
-    "venue": {
-      "name": "Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Meetups"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "howToJoin": "",
-    "organizer": "dehradun_hangouts",
-    "posts": [
-      "https://www.instagram.com/p/DgvA2ZqvNbG"
-    ],
-    "reading": {
-      "detailsFrom": "caption",
-      "confidence": "high"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DgvA2ZqvNbG",
-        "checkedAt": "2026-12-11T18:23:02.389Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-11T18:23:02.389Z",
-    "lastSeenAt": "2026-12-11T18:23:02.389Z",
-    "lastCheckedAt": "2026-12-11T18:23:02.389Z"
-  },
-  {
     "id": "429c0fc7f77d5922",
     "slug": "community-clean-up-drive-at-gucchupani-robber-s-cave",
     "title": "Community clean-up drive at Gucchupani (Robber's Cave)",

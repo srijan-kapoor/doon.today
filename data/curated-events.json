@@ -2381,5 +2381,47 @@
     "firstSeenAt": "2026-12-12T01:46:24.775Z",
     "lastSeenAt": "2026-12-12T01:46:24.775Z",
     "lastCheckedAt": "2026-12-12T01:46:24.775Z"
+  },
+  {
+    "id": "7f46dc55820b8277",
+    "slug": "book-hangout",
+    "title": "Book Hangout",
+    "description": "BOOK HANGOUT 📚 in Dehradun 📍 Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala 13th December 12 PM - 3 PM\n\nOrganized by @dehradun_hangouts.",
+    "startAt": "2026-12-13T12:00:00+05:30",
+    "endAt": "2026-12-13T15:00:00+05:30",
+    "venue": {
+      "name": "Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala",
+      "city": "Dehradun",
+      "area": "Mothrowala"
+    },
+    "categories": [
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgvA2ZqvNbG",
+        "checkedAt": "2026-12-12T01:47:18.148Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgvA2ZqvNbG",
+        "checkedAt": "2026-12-11T18:23:02.389Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-12T01:47:18.148Z",
+    "lastSeenAt": "2026-12-12T01:47:18.148Z",
+    "lastCheckedAt": "2026-12-12T01:47:18.148Z"
   }
 ]
