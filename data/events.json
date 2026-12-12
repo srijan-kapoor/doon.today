@@ -1,132 +1,5 @@
 [
   {
-    "id": "59d4a35f8501be17",
-    "slug": "bar-rave-baddies-night-ft-dj-elfaa",
-    "title": "Bar Rave - Baddies Night ft. DJ Elfaa",
-    "description": "",
-    "startAt": "2026-12-11",
-    "endAt": "2026-12-11",
-    "venue": {
-      "name": "Studio XO Bar: Dehradun",
-      "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3722,
-        "lng": 78.0787
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/bar-rave-baddies-night-ft-dj-elfaa/3900031263082221",
-        "checkedAt": "2026-12-11T18:21:59.659Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-11T18:21:59.659Z",
-    "lastSeenAt": "2026-12-11T18:21:59.659Z",
-    "lastCheckedAt": "2026-12-11T18:21:59.659Z"
-  },
-  {
-    "id": "fe34d9cc5970d79c",
-    "slug": "naam-ka-tour-dehradun",
-    "title": "Naam Ka Tour | Dehradun",
-    "description": "The wait is over! Naam Sujal is coming to DEHRADUN!Get ready for an explosive night of Indian hip-hop as Naam Sujal brings his India Tour to your city, delivering a one-of-a-kind live experience packed with hard-hitting bars, infectious flows, crazy beats and undeniable stage energy. Hailing from Nagpur, Naam Sujal is one of the exciting new voices in India's hip-hop scene. Rising to national recognition on MTV Hustle Season 4, he has built his identity with his distinctive flow, clever wordplay and unique style of storytelling. His 15-track project MAMAFICATION, along with his Red Bull 64 Bars – BAJESH VISHAY, showcases his versatility and continues to establish his presence in the Indian hip-hop scene.",
-    "startAt": "2026-12-11T13:30:00.000Z",
-    "endAt": "2026-12-11T18:29:00.000Z",
-    "venue": {
-      "name": "Kytes Kitchen",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "area": "IT Park",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.3638,
-        "lng": 78.0845
-      }
-    },
-    "categories": [
-      "Live shows"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 499,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/naam-sujal-india-tour-dehradun-dec11-2026-buy-tickets",
-        "checkedAt": "2026-12-08T00:08:39.563Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-24T00:08:44.417Z",
-    "lastSeenAt": "2026-12-08T00:08:39.563Z",
-    "lastCheckedAt": "2026-12-08T00:08:39.563Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-07T00:08:41.615Z",
-    "missedRuns": 2
-  },
-  {
-    "id": "2dcca2506eee302d",
-    "slug": "the-bewafa-boy",
-    "title": "The Bewafa Boy",
-    "description": "",
-    "startAt": "2026-12-11T20:00:00+05:30",
-    "endAt": "2026-12-12T01:30:00+05:30",
-    "venue": {
-      "name": "Romeo Lane",
-      "address": "",
-      "city": "Dehradun",
-      "area": "Malsi",
-      "areaFrom": "table"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/the-bewafa-boy-dec-11-2026",
-        "externalId": "6b16706f270d3a46ae007695",
-        "checkedAt": "2026-12-11T18:23:02.388Z",
-        "confidence": 0.85
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-12-07T11:45:43.187Z",
-    "lastSeenAt": "2026-12-11T18:23:02.388Z",
-    "lastCheckedAt": "2026-12-11T18:23:02.388Z"
-  },
-  {
     "id": "52610f8cf21af41b",
     "slug": "nag-tibba-serpent-s-peak",
     "title": "Nag Tibba: Serpent's Peak",
@@ -1307,7 +1180,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/masquerade-night-party-dec13-2026-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.922Z",
+        "checkedAt": "2026-12-12T00:10:45.629Z",
         "confidence": 0.95
       }
     ],
@@ -1317,8 +1190,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-11T00:10:37.922Z",
-    "lastSeenAt": "2026-12-11T00:10:37.922Z",
-    "lastCheckedAt": "2026-12-11T00:10:37.922Z"
+    "lastSeenAt": "2026-12-12T00:10:45.629Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.629Z"
   },
   {
     "id": "a986ba63c959f749",
@@ -1391,7 +1264,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-film-makers-meetup-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.922Z",
+        "checkedAt": "2026-12-12T00:10:45.628Z",
         "confidence": 0.95
       }
     ],
@@ -1401,8 +1274,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-05T00:08:25.642Z",
-    "lastSeenAt": "2026-12-11T00:10:37.922Z",
-    "lastCheckedAt": "2026-12-11T00:10:37.922Z"
+    "lastSeenAt": "2026-12-12T00:10:45.628Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.628Z"
   },
   {
     "id": "1a186f67bb8b462e",
@@ -1434,7 +1307,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-marketing-professionals-mixer-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.921Z",
+        "checkedAt": "2026-12-12T00:10:45.628Z",
         "confidence": 0.95
       },
       {
@@ -1450,8 +1323,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.270Z",
-    "lastSeenAt": "2026-12-11T18:21:59.659Z",
-    "lastCheckedAt": "2026-12-11T18:21:59.659Z",
+    "lastSeenAt": "2026-12-12T00:10:45.628Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.628Z",
     "sequence": 1,
     "modifiedAt": "2026-12-05T21:58:28.149Z"
   },
@@ -1529,7 +1402,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/doon-ki-shaam-dec19-2026-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.922Z",
+        "checkedAt": "2026-12-12T00:10:45.628Z",
         "confidence": 0.95
       },
       {
@@ -1545,8 +1418,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastSeenAt": "2026-12-11T18:21:59.659Z",
-    "lastCheckedAt": "2026-12-11T18:21:59.659Z",
+    "lastSeenAt": "2026-12-12T00:10:45.628Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.628Z",
     "sequence": 1,
     "modifiedAt": "2026-12-03T16:43:18.895Z"
   },
@@ -1857,7 +1730,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.919Z",
+        "checkedAt": "2026-12-12T00:10:45.627Z",
         "confidence": 0.95
       },
       {
@@ -1874,8 +1747,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-11T18:22:47.011Z",
-    "lastCheckedAt": "2026-12-11T18:22:47.011Z",
+    "lastSeenAt": "2026-12-12T00:10:45.627Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.627Z",
     "sequence": 5,
     "modifiedAt": "2026-12-04T00:08:46.648Z"
   },
@@ -2046,6 +1919,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
@@ -2111,7 +1985,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.921Z",
+        "checkedAt": "2026-12-12T00:10:45.627Z",
         "confidence": 0.95
       },
       {
@@ -2127,8 +2001,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-11T18:21:59.657Z",
-    "lastCheckedAt": "2026-12-11T18:21:59.657Z",
+    "lastSeenAt": "2026-12-12T00:10:45.627Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.627Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -2214,7 +2088,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.922Z",
+        "checkedAt": "2026-12-12T00:10:45.628Z",
         "confidence": 0.95
       }
     ],
@@ -2224,8 +2098,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-11T00:10:37.922Z",
-    "lastCheckedAt": "2026-12-11T00:10:37.922Z"
+    "lastSeenAt": "2026-12-12T00:10:45.628Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.628Z"
   },
   {
     "id": "3ae319e7c4a8d2a0",
@@ -2534,7 +2408,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.521Z",
+        "checkedAt": "2026-12-12T00:10:45.629Z",
         "confidence": 0.95
       },
       {
@@ -2563,8 +2437,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-13T00:08:36.792Z",
-    "lastSeenAt": "2026-12-11T18:21:59.657Z",
-    "lastCheckedAt": "2026-12-11T18:21:59.657Z",
+    "lastSeenAt": "2026-12-12T00:10:45.629Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.629Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
@@ -3018,7 +2892,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.922Z",
+        "checkedAt": "2026-12-12T00:10:45.629Z",
         "confidence": 0.95
       },
       {
@@ -3034,8 +2908,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-11T18:21:59.657Z",
-    "lastCheckedAt": "2026-12-11T18:21:59.657Z",
+    "lastSeenAt": "2026-12-12T00:10:45.629Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.629Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -3069,7 +2943,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.922Z",
+        "checkedAt": "2026-12-12T00:10:45.628Z",
         "confidence": 0.95
       }
     ],
@@ -3079,8 +2953,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-11T00:10:37.922Z",
-    "lastCheckedAt": "2026-12-11T00:10:37.922Z",
+    "lastSeenAt": "2026-12-12T00:10:45.628Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.628Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -3167,7 +3041,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.921Z",
+        "checkedAt": "2026-12-12T00:10:45.627Z",
         "confidence": 0.95
       },
       {
@@ -3183,8 +3057,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-11T18:21:59.657Z",
-    "lastCheckedAt": "2026-12-11T18:21:59.657Z",
+    "lastSeenAt": "2026-12-12T00:10:45.627Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.627Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -3523,7 +3397,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-11T00:10:37.922Z",
+        "checkedAt": "2026-12-12T00:10:45.624Z",
         "confidence": 0.95
       }
     ],
@@ -3533,8 +3407,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-11T00:10:37.922Z",
-    "lastCheckedAt": "2026-12-11T00:10:37.922Z"
+    "lastSeenAt": "2026-12-12T00:10:45.624Z",
+    "lastCheckedAt": "2026-12-12T00:10:45.624Z"
   },
   {
     "id": "4adc16d3d6234306",
