@@ -36,51 +36,6 @@
     "lastCheckedAt": "2026-12-11T18:21:59.657Z"
   },
   {
-    "id": "c9421c5d161ffa7d",
-    "slug": "board-game-meetup",
-    "title": "Board Game Meetup",
-    "description": "🎲 Roll, play, laugh & repeat!\n\nJoin LocalMeeple Doon for a Saturday filled with board games, strategy and good company!\n\n📅 Saturday, 12th December ⏰ 4 PM – 7 PM 📍 Arunima, Nagal Hatnala, Off Sahastradhara Road, Dehradun (scan QR for location)\n\n🧩 20+ board games to explore 🙌 Beginners welcome – we’ll teach you! 🎟️ FREE ENTRY\n\nDM us to be added to our WhatsApp group! Come solo or bring your gang. Just show up and play!",
-    "startAt": "2026-12-12T16:00:00+05:30",
-    "endAt": "2026-12-12T19:00:00+05:30",
-    "venue": {
-      "name": "Arunima, Nagal Hatnala, Off Sahastradhara Road, Dehradun",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Games",
-      "Meetups"
-    ],
-    "pricing": {
-      "type": "free",
-      "currency": "INR"
-    },
-    "howToJoin": "DM @localmeeple_doon to be added to the WhatsApp group, or walk in",
-    "organizer": "localmeeple_doon",
-    "posts": [
-      "https://www.instagram.com/p/Dgt8leEM0Iw"
-    ],
-    "reading": {
-      "detailsFrom": "both",
-      "confidence": "high"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/Dgt8leEM0Iw",
-        "checkedAt": "2026-12-11T18:23:02.389Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-11T18:23:02.389Z",
-    "lastSeenAt": "2026-12-11T18:23:02.389Z",
-    "lastCheckedAt": "2026-12-11T18:23:02.389Z"
-  },
-  {
     "id": "ba0a3a5438cbb9d2",
     "slug": "book-hangout",
     "title": "Book Hangout",

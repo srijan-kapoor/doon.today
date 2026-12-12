@@ -792,6 +792,50 @@
     "lastCheckedAt": "2026-12-11T18:21:59.659Z"
   },
   {
+    "id": "bc908669abee315b",
+    "slug": "board-game-meetup",
+    "title": "Board Game Meetup",
+    "description": "🎲 Roll, play, laugh & repeat! Join LocalMeeple Doon for a Saturday filled with board games, strategy and good company! 📅 Saturday, 12th December ⏰ 4 PM – 7 PM 📍 Arunima, Nagal Hatnala, Off Sahastradhara Road, Dehradun (scan QR for location) 🧩 20+ board games to explore 🙌 Beginners welcome – we’ll teach you! 🎟️ FREE ENTRY DM us to be added to our WhatsApp group! Come solo or bring your gang. Just show up and play!\n\nOrganized by @localmeeple_doon. How to join: DM @localmeeple_doon to be added to the WhatsApp group, or walk in",
+    "startAt": "2026-12-12T16:00:00+05:30",
+    "endAt": "2026-12-12T19:00:00+05:30",
+    "venue": {
+      "name": "Arunima, Nagal Hatnala, Off Sahastradhara Road, Dehradun",
+      "city": "Dehradun",
+      "area": "Sahastradhara",
+      "areaFrom": "text"
+    },
+    "categories": [
+      "Games",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgt8leEM0Iw",
+        "checkedAt": "2026-12-12T01:46:24.775Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgt8leEM0Iw",
+        "checkedAt": "2026-12-11T18:23:02.389Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-12T01:46:24.775Z",
+    "lastSeenAt": "2026-12-12T01:46:24.775Z",
+    "lastCheckedAt": "2026-12-12T01:46:24.775Z"
+  },
+  {
     "id": "193e2f14b9089495",
     "slug": "bollywood-night-with-sujal-and-sakshi",
     "title": "Bollywood Night with Sujal And Sakshi",
