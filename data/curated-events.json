@@ -2423,5 +2423,46 @@
     "firstSeenAt": "2026-12-12T01:47:18.148Z",
     "lastSeenAt": "2026-12-12T01:47:18.148Z",
     "lastCheckedAt": "2026-12-12T01:47:18.148Z"
+  },
+  {
+    "id": "53df134affcc9ea5",
+    "slug": "community-clean-up-drive-at-gucchupani-robber-s-cave",
+    "title": "Community clean-up drive at Gucchupani (Robber's Cave)",
+    "description": "🌿 This International Mountain Day, Let’s Give Back to Our Mountains! This 11th December, join Waste Warriors Society for a community clean-up drive at Gucchupani (Robber’s Cave), Dehradun, in collaboration with Make a Difference by being the Difference (MAD). Let’s bring together passionate volunteers and young changemakers to take action against waste pollution and do our bit to protect the mountains we love. 📅 Date: 11th December 2026 📍 Location: Gucchupani (Robber’s Cave), Dehradun 🕗 Time: 8:30 am Mountains need more than our admiration; they need our action! 💚 Come, volunteer and be a part of the change! 🌱\n\nOrganized by @mandarin_trails.",
+    "startAt": "2026-12-11T08:30:00+05:30",
+    "venue": {
+      "name": "Gucchupani (Robber's Cave), Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dgw-x4_BRud",
+        "checkedAt": "2026-12-12T01:50:43.311Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dgw-x4_BRud",
+        "checkedAt": "2026-12-11T18:23:02.389Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-12T01:50:43.311Z",
+    "lastSeenAt": "2026-12-12T01:50:43.311Z",
+    "lastCheckedAt": "2026-12-12T01:50:43.311Z"
   }
 ]
