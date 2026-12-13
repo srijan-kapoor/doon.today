@@ -2666,5 +2666,40 @@
     "firstSeenAt": "2026-12-13T17:42:59.853Z",
     "lastSeenAt": "2026-12-13T17:42:59.853Z",
     "lastCheckedAt": "2026-12-13T17:42:59.853Z"
+  },
+  {
+    "id": "66e67273e8ac7f34",
+    "slug": "200-hour-residential-yoga-teacher-training-in-rishikesh",
+    "title": "200-Hour Residential Yoga Teacher Training in Rishikesh",
+    "description": "3–26 January 2027. A 24-day residential foundation course taught in English, covering Hatha and Ashtanga Vinyasa, pranayama, meditation, anatomy and supervised teaching practice. Tuition includes accommodation and vegetarian meals. Official course photo: https://transformwire.com/wp-content/uploads/event-manager-uploads/event_banner/2026/12/200-hour-yoga-teacher-training.jpg\n\nOrganized by Rishikesh Yoga Valley. How to join: https://rishikeshyogavalley.com/200-hour-yoga-teacher-training-in-rishikesh-india/",
+    "startAt": "2027-01-03T10:30:00+05:30",
+    "venue": {
+      "name": "Rishikesh Yoga Valley, Yoga Village Road, near Ram Jhula, Swarg Ashram, Jonk, Rishikesh, Uttarakhand 249304",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Wellness"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 45000,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://rishikeshyogavalley.com/200-hour-yoga-teacher-training-in-rishikesh-india/",
+        "checkedAt": "2026-12-13T17:43:46.540Z",
+        "confidence": 1
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-13T17:43:46.540Z",
+    "lastSeenAt": "2026-12-13T17:43:46.540Z",
+    "lastCheckedAt": "2026-12-13T17:43:46.540Z"
   }
 ]
