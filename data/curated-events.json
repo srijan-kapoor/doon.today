@@ -2504,5 +2504,47 @@
     "firstSeenAt": "2026-12-13T17:39:44.014Z",
     "lastSeenAt": "2026-12-13T17:39:44.014Z",
     "lastCheckedAt": "2026-12-13T17:39:44.014Z"
+  },
+  {
+    "id": "e29e96ad2b182368",
+    "slug": "echoes-of-chamba",
+    "title": "Echoes of Chamba",
+    "description": "210 km. 2 days. 1 bonfire. Echoes of Chamba is back in its winter coat 🏔️ Sat–Sun, 19–20 Dec. 210 km, overnight. Day 1: REV HQ → Mussoorie → Suwakholi → Dhanaulti (breakfast) → Kanatal → Chamba. Bonfire at night 🔥 Day 2: Tehri lake viewpoint → Narendranagar → Rishikesh → Doon, home by 4 pm. Meet 7:00, flag-off 7:30 from Al Fresco (REV HQ). Mornings up top are 0–5°C, so layer up. Beginner? Come along. Lead in front, sweep at the back, regroup at every stop. Who was on the last one? 👇 Route, plans and booking: revmc.in (link in bio)\n\nOrganized by @rev_motoclub. How to join: Route, plans and booking at revmc.in (link in bio)",
+    "startAt": "2026-12-19T07:30:00+05:30",
+    "endAt": "2026-12-20T16:00:00+05:30",
+    "venue": {
+      "name": "REV HQ, Ballupur (Al Fresco), Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dg1bpS9Cvss",
+        "checkedAt": "2026-12-13T17:40:32.516Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dg1bpS9Cvss",
+        "checkedAt": "2026-12-13T16:12:40.969Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-13T17:40:32.516Z",
+    "lastSeenAt": "2026-12-13T17:40:32.516Z",
+    "lastCheckedAt": "2026-12-13T17:40:32.516Z"
   }
 ]
