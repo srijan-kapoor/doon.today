@@ -211,48 +211,5 @@
     "firstSeenAt": "2026-12-13T16:12:40.969Z",
     "lastSeenAt": "2026-12-13T16:12:40.969Z",
     "lastCheckedAt": "2026-12-13T16:12:40.969Z"
-  },
-  {
-    "id": "a35acf018bb48c08",
-    "slug": "rev-lohri-night",
-    "title": "REV Lohri Night",
-    "description": "Some of our best REV nights have no bikes in them.\n\nThe All-Nighter on 31 Oct: snooker, games, terrible trash talk and a lot of first-time cue holders. Riders and non-riders, same table.\n\nNext social: REV Lohri Night, Wed 13 Jan at REV HQ.\n\nWhat game should we play next time?\n\nEvents and meetups: revmc.in (link in bio)",
-    "startAt": "2027-01-13",
-    "venue": {
-      "name": "REV HQ",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Meetups"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "howToJoin": "",
-    "organizer": "rev_motoclub",
-    "posts": [
-      "https://www.instagram.com/p/Dg2c4MzFXTX"
-    ],
-    "reading": {
-      "detailsFrom": "caption",
-      "confidence": "medium"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/Dg2c4MzFXTX",
-        "checkedAt": "2026-12-13T16:12:40.969Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-13T16:12:40.969Z",
-    "lastSeenAt": "2026-12-13T16:12:40.969Z",
-    "lastCheckedAt": "2026-12-13T16:12:40.969Z"
   }
 ]
