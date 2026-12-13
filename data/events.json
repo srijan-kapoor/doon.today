@@ -1619,6 +1619,50 @@
     "lastCheckedAt": "2026-12-05T02:38:45.711Z"
   },
   {
+    "id": "ea5acb535a6460f0",
+    "slug": "a-christmas-carol-movie-screening",
+    "title": "A Christmas Carol movie screening",
+    "description": "‘Tis the season to be jolly fa-la-la-la-lah!! DM to book your spot ✨🔔Join us for a movie screening based on December special book of the month A Christmas Carol (1999) at @laatacafe December 27th Sunday 12 pm to 3 pm . . . . . • Dehradun book club• Christmas movie screening Dehradun• A Christmas Carol screening• Charles Dickens Book of the Month• Christmas event Dehradun things to do in Dehradun this weekend • Cafe Laata Jakhan Rajpur Road cafe\n\nOrganized by @allwereaddehradun. How to join: DM @allwereaddehradun to book a spot",
+    "startAt": "2026-12-27T12:00:00+05:30",
+    "endAt": "2026-12-27T15:00:00+05:30",
+    "venue": {
+      "name": "Cafe Laata, Jakhan, Dehradun",
+      "city": "Dehradun",
+      "area": "Jakhan"
+    },
+    "categories": [
+      "Film",
+      "Books"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 150,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgzHzhNkZsb",
+        "checkedAt": "2026-12-13T17:41:07.243Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgzHzhNkZsb",
+        "checkedAt": "2026-12-13T16:12:40.969Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-13T17:41:07.243Z",
+    "lastSeenAt": "2026-12-13T17:41:07.243Z",
+    "lastCheckedAt": "2026-12-13T17:41:07.243Z"
+  },
+  {
     "id": "24ba3eb828d29294",
     "slug": "baithak-e-khaas-2-0-live-ghazal-evening",
     "title": "Baithak-e-khaas 2.0 - Live Ghazal Evening",
