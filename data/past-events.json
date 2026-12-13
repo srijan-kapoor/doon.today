@@ -1,5 +1,55 @@
 [
   {
+    "id": "193e2f14b9089495",
+    "slug": "bollywood-night-with-sujal-and-sakshi",
+    "title": "Bollywood Night with Sujal And Sakshi",
+    "description": "GET READY FOR A NIGHT WHERE BOLLYWOOD TAKES OVER!Step into a world of music, glamour, romance and unlimited entertainment as we bring you an unforgettable BOLLYWOOD NIGHT WITH SUJAL AND SAKSHI!Get ready to experience the magic of Bollywood like never before. From soulful melodies and romantic classics to high-energy dance numbers and chartbuster hits, this night promises a perfect blend of music, masti and madness! Let the music take over, sing your favourite songs at the top of your voice and dance like nobody is watching. With electrifying live performances by SUJAL AND SAKSHI, every moment will be filled with excitement, entertainment and pure Bollywood vibes! Whether you love romantic melodies, old-school Bollywood classics or the latest party anthems, there is something for everyone. Get your squad together and be ready for a night that will keep you singing, dancing and celebrating till the very end! WHAT AWAITS YOULIVE BOLLYWOOD PERFORMANCE BY SUJAL AND SAKSHISOULFUL MELODIES AND ROMANTIC HITSPOWER-PACKED BOLLYWOOD CHARTBUSTERSELECTRIFYING DJ BEATS AND DANCE FLOOR VIBESDELICIOUS FOOD AND REFRESHING DRINKSGLAMOROUS PARTY ATMOSPHEREUNFORGETTABLE MOMENTS AND NON-STOP ENTERTAINMENTGET READY TO FEEL THE BOLLYWOOD MAGIC!From singing your heart out to dancing your worries away, this is your chance to experience a night full of music, memories and madness. Join us for BOLLYWOOD NIGHT WITH SUJAL AND SAKSHI - WHERE EVERY SONG TELLS A STORY, EVERY BEAT BRINGS A CELEBRATION AND EVERY MOMENT FEELS LIKE A BOLLYWOOD DREAM!",
+    "startAt": "2026-12-12T13:30:00.000Z",
+    "endAt": "2026-12-12T17:30:00.000Z",
+    "venue": {
+      "name": "Rumours | Jakhan, Dehradun",
+      "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3673,
+        "lng": 78.0718
+      }
+    },
+    "categories": [
+      "Music",
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 199,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/bollywood-live-singing-dec12-2026-buy-tickets",
+        "checkedAt": "2026-12-11T00:10:37.923Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/bollywood-night-with-sujal-and-sakshi/3900031246625222",
+        "checkedAt": "2026-12-12T16:59:51.105Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-09T00:49:44.941Z",
+    "lastSeenAt": "2026-12-12T16:59:51.105Z",
+    "lastCheckedAt": "2026-12-12T16:59:51.105Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-11T00:10:44.762Z"
+  },
+  {
     "id": "7908213d02899dec",
     "slug": "level-up-play-fest-centrio-mall-dehradun-2026-12-12",
     "title": "Level Up Play Fest- Centrio Mall, Dehradun",
@@ -616,6 +666,46 @@
     "firstSeenAt": "2026-12-07T11:45:43.187Z",
     "lastSeenAt": "2026-12-11T18:23:02.388Z",
     "lastCheckedAt": "2026-12-11T18:23:02.388Z"
+  },
+  {
+    "id": "59b2e2eec8e5b307",
+    "slug": "d9-presents-boom-box",
+    "title": "D9 Presents Boom Box",
+    "description": "D9 Doon Presents: BOOM BOX Get ready for a day full of food, fun and exciting experiences at BOOM BOX! Put on your chef hat and try your hand at making your own thin-crust, New York-style vegetarian pizza (4 slices) or a delicious bowl of creamy white sauce penne pasta, prepared with fresh vegetarian ingredients. And when you`re done cooking, it`s time for some action! Step inside a giant inflatable ball and enjoy the thrill of zorbing with your friends. What`s Included: Pizza Making: Hands-on workshop to make your own thin-crust New York-style vegetarian pizza (4 slices). Pasta Making: Hands-on experience making creamy white sauce penne pasta (1 serving). Zorbing: A fun and exciting zorbing experience. All food options are 100% vegetarian. Come for the activities, stay for the food and leave with some great memories. See you at BOOM BOX!",
+    "startAt": "2026-12-12",
+    "venue": {
+      "name": "D9: Dehradun",
+      "address": "Khasra No. 766, Chakrata Road, Opposite LP Vilas, Nanda Ki Chowki, Sudhowala, Dehradun, Uttarakhand 248015, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3446,
+        "lng": 77.9466
+      }
+    },
+    "categories": [
+      "Workshop",
+      "Food"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/d9-presents-boom-box/3900031143983736",
+        "checkedAt": "2026-12-12T16:59:51.106Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-11T18:21:59.657Z",
+    "lastSeenAt": "2026-12-12T16:59:51.106Z",
+    "lastCheckedAt": "2026-12-12T16:59:51.106Z"
   },
   {
     "id": "fe34d9cc5970d79c",
