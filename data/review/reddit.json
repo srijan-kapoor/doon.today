@@ -76,49 +76,5 @@
     "firstSeenAt": "2026-12-13T16:11:12.660Z",
     "lastSeenAt": "2026-12-13T16:11:12.660Z",
     "lastCheckedAt": "2026-12-13T16:11:12.660Z"
-  },
-  {
-    "id": "cedff65ecac35773",
-    "slug": "soundgarden-superunknown-album-listening-session-and-jam",
-    "title": "Soundgarden Superunknown Album Listening Session and Jam",
-    "description": "🎸 DEHRADUN, GRUNGE LOVERS, THIS ONE'S FOR YOU!\n\nThis time at Melophile, we're listening to Soundgarden's Superunknown, front to back. No skipping, no distractions. Just great music and good company. 🖤\n\nAnd when the album ends? We're having a JAM SESSION! 🔥\n\nBring your instruments, meet fellow musicians, discover new music, or simply come hang out with other rock lovers.\n\n🎧 Meet people who share your music taste\n🎸 Connect with fellow musicians\n💿 Experience an entire album together\n🔥 Jam and make some music!\n\n📅 Sunday, 13 December\n🕓 4:00 PM\n📍 City Forest Park, Dehradun\n\nTHE BEST PART? ENTRY IS ABSOLUTELY FREE!\n\nOpen to everyone. You don't need to be a musician or even a Soundgarden fan. Just bring your love for music.\n\nWant to join? DM us or comment below!\n\nCome alone or bring a fr",
-    "startAt": "2026-12-13T16:00:00+05:30",
-    "venue": {
-      "name": "City Forest Park, Dehradun",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Music",
-      "Meetups"
-    ],
-    "pricing": {
-      "type": "free",
-      "currency": "INR"
-    },
-    "howToJoin": "DM us or comment below",
-    "organizer": "melophile.ddn",
-    "posts": [
-      "https://www.instagram.com/p/Dg1nbmruCzw"
-    ],
-    "reading": {
-      "detailsFrom": "both",
-      "confidence": "high"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/Dg1nbmruCzw",
-        "checkedAt": "2026-12-13T16:12:40.969Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-13T16:12:40.969Z",
-    "lastSeenAt": "2026-12-13T16:12:40.969Z",
-    "lastCheckedAt": "2026-12-13T16:12:40.969Z"
   }
 ]
