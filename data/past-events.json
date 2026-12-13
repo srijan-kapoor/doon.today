@@ -1,5 +1,212 @@
 [
   {
+    "id": "7f46dc55820b8277",
+    "slug": "book-hangout",
+    "title": "Book Hangout",
+    "description": "BOOK HANGOUT 📚 in Dehradun 📍 Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala 13th December 12 PM - 3 PM\n\nOrganized by @dehradun_hangouts.",
+    "startAt": "2026-12-13T12:00:00+05:30",
+    "endAt": "2026-12-13T15:00:00+05:30",
+    "venue": {
+      "name": "Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgvA2ZqvNbG",
+        "checkedAt": "2026-12-12T01:47:18.148Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgvA2ZqvNbG",
+        "checkedAt": "2026-12-11T18:23:02.389Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-12T01:47:18.148Z",
+    "lastSeenAt": "2026-12-12T01:47:18.148Z",
+    "lastCheckedAt": "2026-12-12T01:47:18.148Z"
+  },
+  {
+    "id": "102ff19a700e4179",
+    "slug": "pottery-date-workshop-2026-12-13",
+    "title": "Pottery Date Workshop",
+    "description": "",
+    "startAt": "2026-12-13T13:15:00+05:30",
+    "endAt": "2026-12-13T14:45:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 699,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-date-workshop/ET00505526",
+        "externalId": "ET00505526",
+        "checkedAt": "2026-12-12T17:02:36.055Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-06T21:59:19.095Z",
+    "lastSeenAt": "2026-12-12T17:02:36.055Z",
+    "lastCheckedAt": "2026-12-12T17:02:36.055Z"
+  },
+  {
+    "id": "f52d5779c6e4e679",
+    "slug": "canvas-painting-workshop",
+    "title": "Canvas Painting Workshop",
+    "description": "",
+    "startAt": "2026-12-13T13:20:00+05:30",
+    "endAt": "2026-12-13T14:10:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/canvas-painting-workshop/ET00509944",
+        "externalId": "ET00509944",
+        "checkedAt": "2026-12-12T17:03:02.549Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-12T17:03:02.549Z",
+    "lastSeenAt": "2026-12-12T17:03:02.549Z",
+    "lastCheckedAt": "2026-12-12T17:03:02.549Z"
+  },
+  {
+    "id": "536a6561ffb17ddf",
+    "slug": "sunday-breakfast-run-maldevta",
+    "title": "Sunday Breakfast Run: Maldevta",
+    "description": "Sunday sunshine, the Maldevta valley and a hot breakfast ☀️ Sun 13 Dec. Meet 8:30 at Maharana Pratap Chowk (Raipur), flag-off 9:00. Maldevta riverside → Kuwan road (views over Doon) → breakfast at Sahastradhara. 45 km, easy, done by 12:30. Perfect for your first REV ride. The lead shows the way, the sweep stays at the back, and you ride as slow as you like. Who are you bringing on their first ride? Tag them 👇 Route, plans and booking: revmc.in (link in bio)\n\nOrganized by @rev_motoclub. How to join: Route, plans and booking at revmc.in (link in bio)",
+    "startAt": "2026-12-13T09:00:00+05:30",
+    "endAt": "2026-12-13T12:30:00+05:30",
+    "venue": {
+      "name": "Maharana Pratap Chowk (Raipur), start point; route via Maldevta riverside, Kuwan road, breakfast at Sahastradhara",
+      "city": "Dehradun",
+      "area": "Maldevta"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DgsJs20G5Sj",
+        "checkedAt": "2026-12-09T15:46:12.537Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DgsJs20G5Sj",
+        "checkedAt": "2026-12-09T15:04:09.490Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-09T15:46:12.537Z",
+    "lastSeenAt": "2026-12-09T15:46:12.537Z",
+    "lastCheckedAt": "2026-12-09T15:46:12.537Z"
+  },
+  {
+    "id": "ec167ff4a3a732d2",
+    "slug": "zen-wellness-morning",
+    "title": "Zen Wellness Morning",
+    "description": "",
+    "startAt": "2026-12-13T07:00:00+05:30",
+    "endAt": "2026-12-13T10:00:00+05:30",
+    "venue": {
+      "name": "Unison Centrio Mall",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 199,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/zen-wellness-morning-dec-13-2026",
+        "externalId": "6b16ad97bfec6e5eaf50e7af",
+        "checkedAt": "2026-12-12T17:03:03.755Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-08T03:39:27.356Z",
+    "lastSeenAt": "2026-12-12T17:03:03.755Z",
+    "lastCheckedAt": "2026-12-12T17:03:03.755Z"
+  },
+  {
     "id": "193e2f14b9089495",
     "slug": "bollywood-night-with-sujal-and-sakshi",
     "title": "Bollywood Night with Sujal And Sakshi",
