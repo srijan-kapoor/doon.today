@@ -2701,5 +2701,46 @@
     "firstSeenAt": "2026-12-13T17:43:46.540Z",
     "lastSeenAt": "2026-12-13T17:43:46.540Z",
     "lastCheckedAt": "2026-12-13T17:43:46.540Z"
+  },
+  {
+    "id": "9f165b9166023f8d",
+    "slug": "lead-2-profit-dehradun",
+    "title": "LEAD 2 PROFIT DEHRADUN",
+    "description": "LEAD 2 PROFIT – DEHRADUN 2027 is a practical, full-day Business Growth Event designed for entrepreneurs, business owners, startup founders, manufacturers, wholesalers, traders and professionals who want to take their businesses to the next level.",
+    "startAt": "2027-01-10",
+    "venue": {
+      "name": "LORDS ECO INN DEHRADUN",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 1999,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/lead-2-profit-dehradun-tickets/80008052806883",
+        "checkedAt": "2026-12-14T12:27:08.130Z",
+        "confidence": 1
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/lead-2-profit-dehradun-tickets/80008052806883",
+        "checkedAt": "2026-12-13T16:11:12.660Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-14T12:27:08.130Z",
+    "lastSeenAt": "2026-12-14T12:27:08.130Z",
+    "lastCheckedAt": "2026-12-14T12:27:08.130Z"
   }
 ]
