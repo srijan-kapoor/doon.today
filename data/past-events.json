@@ -6227,48 +6227,5 @@
     "firstSeenAt": "2026-11-12T22:20:13.604Z",
     "lastSeenAt": "2026-11-12T22:20:13.604Z",
     "lastCheckedAt": "2026-11-12T22:20:13.604Z"
-  },
-  {
-    "id": "9527441b3f929b4e",
-    "slug": "pizza-making-workshop",
-    "title": "Pizza Making Workshop",
-    "description": "Learn the art of making thin crust pizza with guidance from a professional chef. From preparing the base to perfecting the toppings, get hands-on experience and discover the techniques behind crafting your own pizza. A hands-on culinary experience for anyone who loves good pizza and wants to learn something new",
-    "startAt": "2026-11-14T16:00:00+05:30",
-    "endAt": "2026-11-14T18:00:00+05:30",
-    "venue": {
-      "name": "D9, Dehradun",
-      "address": "Khasra No. 766, Chakrata Rd, opposite LP Vilas, Nanda Ki Chowki, Sudhowala, Dehradun, Uttarakhand 248015, India Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.34456,
-        "lng": 77.94663
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 299,
-      "maxPrice": 399,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/pizza-making-workshop/4100030972198612",
-        "checkedAt": "2026-11-14T09:04:58.479Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-11-05T09:37:22.960Z",
-    "lastSeenAt": "2026-11-14T09:04:58.479Z",
-    "lastCheckedAt": "2026-11-14T09:04:58.479Z"
   }
 ]

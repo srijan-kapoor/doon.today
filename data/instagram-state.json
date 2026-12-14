@@ -20,7 +20,10 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8xefovm44qxp8",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "3494a3d5e69d": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -56,7 +59,10 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8xj2e5it5x3vi",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "e040d23c04b2": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -76,7 +82,10 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8xmraxfmwg060",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "1bdf78e536a6": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -118,7 +127,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8xri5keltvu9g",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "d86fbe036a59": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -128,7 +140,10 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8xxhjomda50hk",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "43d40805e62b": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -151,7 +166,10 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8y1l23sam4ml9i",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "e1613347e983": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -218,7 +236,10 @@
         "4017739628861659145",
         "4016575789293945148"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8y6i1o9vteibdp",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "20ae9c76aa25": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -256,7 +277,10 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8yaheypdq4iyj",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "7173ecff1e8a": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -272,7 +296,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8yfa1soqsgncgb",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "5e87e463fb91": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -309,7 +336,10 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8yl7ompml6m78",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "29511b8ce420": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -335,7 +365,10 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8yqv259pixfmws",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "e1953a317e5d": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -377,7 +410,10 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8yyk1omk73h0xz",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "06ad4fb7617a": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -426,7 +462,10 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8z443as3xkmlo",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "63e26dcd561c": {
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
@@ -435,10 +474,16 @@
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxnk8ze72cb8g6jtob",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      }
     },
     "cc84aaf7bef0": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxnk8zj6ws5fbn70y",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      },
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
       "lastError": "",
       "seen": [
@@ -495,7 +540,10 @@
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxnk8zo61k1nophfu4",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      },
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
       "lastError": "",
       "seen": [
@@ -522,7 +570,10 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxnk8ztj5373ynzei",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      },
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
       "lastError": "",
       "seen": [
@@ -533,7 +584,10 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxnk8zyu2g0gc8197x",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      },
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
       "lastError": "",
       "seen": [
@@ -560,7 +614,10 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxnk90497q8hvmzge",
+        "startedAt": "2026-12-14T17:42:37.661Z"
+      },
       "lastFetchedAt": "2026-12-13T16:12:40.969Z",
       "lastError": "",
       "seen": [
@@ -735,52 +792,6 @@
   ],
   "candidates": [
     {
-      "id": "684ce7ebc087ef02",
-      "slug": "nag-tibba-serpent-s-peak",
-      "title": "Nag Tibba: Serpent's Peak",
-      "description": "",
-      "startAt": "2026-12-12",
-      "endAt": "2026-12-13",
-      "venue": {
-        "name": "Nag Tibba",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Outdoors"
-      ],
-      "pricing": {
-        "type": "paid",
-        "minPrice": 2299,
-        "currency": "INR"
-      },
-      "howToJoin": "Contact @THE5AMCLUB or call/WhatsApp +91 9997876010 for details and itinerary",
-      "organizer": "the5amclub.in",
-      "posts": [
-        "https://www.instagram.com/p/DgY80vhToM9",
-        "https://www.instagram.com/p/DgrIbfVBIoV"
-      ],
-      "reading": {
-        "detailsFrom": "image",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/DgY80vhToM9",
-          "checkedAt": "2026-12-03T16:42:54.542Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-03T16:42:54.542Z",
-      "lastSeenAt": "2026-12-09T15:04:09.490Z",
-      "lastCheckedAt": "2026-12-09T15:04:09.490Z"
-    },
-    {
       "id": "59e44502addb1227",
       "slug": "resin-art-jewelry-making-workshop",
       "title": "Resin Art Jewelry Making Workshop",
@@ -919,140 +930,6 @@
       "firstSeenAt": "2026-12-09T15:04:09.490Z",
       "lastSeenAt": "2026-12-09T15:04:09.490Z",
       "lastCheckedAt": "2026-12-09T15:04:09.490Z"
-    },
-    {
-      "id": "57efd61def6cfb2e",
-      "slug": "sunday-breakfast-run-maldevta",
-      "title": "Sunday Breakfast Run: Maldevta",
-      "description": "Sunday sunshine, the Maldevta valley and a hot breakfast ☀️\n\nSun 13 Dec. Meet 8:30 at Maharana Pratap Chowk (Raipur), flag-off 9:00.\nMaldevta riverside → Kuwan road (views over Doon) → breakfast at Sahastradhara. 45 km, easy, done by 12:30.\n\nPerfect for your first REV ride. The lead shows the way, the sweep stays at the back, and you ride as slow as you like.\n\nWho are you bringing on their first ride? Tag them 👇\n\nRoute, plans and booking: revmc.in (link in bio)",
-      "startAt": "2026-12-13T09:00:00+05:30",
-      "endAt": "2026-12-13T12:30:00+05:30",
-      "venue": {
-        "name": "Maharana Pratap Chowk (Raipur), start point; route via Maldevta riverside, Kuwan road, breakfast at Sahastradhara",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Outdoors",
-        "Meetups"
-      ],
-      "pricing": {
-        "type": "unknown",
-        "currency": "INR"
-      },
-      "howToJoin": "Route, plans and booking at revmc.in (link in bio)",
-      "organizer": "rev_motoclub",
-      "posts": [
-        "https://www.instagram.com/p/DgsJs20G5Sj",
-        "https://www.instagram.com/p/Dgz4FZAAWyx"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/DgsJs20G5Sj",
-          "checkedAt": "2026-12-09T15:04:09.490Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-09T15:04:09.490Z",
-      "lastSeenAt": "2026-12-13T16:12:40.969Z",
-      "lastCheckedAt": "2026-12-13T16:12:40.969Z"
-    },
-    {
-      "id": "ba0a3a5438cbb9d2",
-      "slug": "book-hangout",
-      "title": "Book Hangout",
-      "description": "BOOK HANGOUT 📚 in Dehradun\n\n📍 Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala\n\n13th December 12 PM - 3 PM",
-      "startAt": "2026-12-13T12:00:00+05:30",
-      "endAt": "2026-12-13T15:00:00+05:30",
-      "venue": {
-        "name": "Masala Fever, One Tower, New Canal Road, Doon University Campus, Mothrowala",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Meetups"
-      ],
-      "pricing": {
-        "type": "unknown",
-        "currency": "INR"
-      },
-      "howToJoin": "",
-      "organizer": "dehradun_hangouts",
-      "posts": [
-        "https://www.instagram.com/p/DgvA2ZqvNbG"
-      ],
-      "reading": {
-        "detailsFrom": "caption",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/DgvA2ZqvNbG",
-          "checkedAt": "2026-12-11T18:23:02.389Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-11T18:23:02.389Z",
-      "lastSeenAt": "2026-12-11T18:23:02.389Z",
-      "lastCheckedAt": "2026-12-11T18:23:02.389Z"
-    },
-    {
-      "id": "cedff65ecac35773",
-      "slug": "soundgarden-superunknown-album-listening-session-and-jam",
-      "title": "Soundgarden Superunknown Album Listening Session and Jam",
-      "description": "🎸 DEHRADUN, GRUNGE LOVERS, THIS ONE'S FOR YOU!\n\nThis time at Melophile, we're listening to Soundgarden's Superunknown, front to back. No skipping, no distractions. Just great music and good company. 🖤\n\nAnd when the album ends? We're having a JAM SESSION! 🔥\n\nBring your instruments, meet fellow musicians, discover new music, or simply come hang out with other rock lovers.\n\n🎧 Meet people who share your music taste\n🎸 Connect with fellow musicians\n💿 Experience an entire album together\n🔥 Jam and make some music!\n\n📅 Sunday, 13 December\n🕓 4:00 PM\n📍 City Forest Park, Dehradun\n\nTHE BEST PART? ENTRY IS ABSOLUTELY FREE!\n\nOpen to everyone. You don't need to be a musician or even a Soundgarden fan. Just bring your love for music.\n\nWant to join? DM us or comment below!\n\nCome alone or bring a fr",
-      "startAt": "2026-12-13T16:00:00+05:30",
-      "venue": {
-        "name": "City Forest Park, Dehradun",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Music",
-        "Meetups"
-      ],
-      "pricing": {
-        "type": "free",
-        "currency": "INR"
-      },
-      "howToJoin": "DM us or comment below",
-      "organizer": "melophile.ddn",
-      "posts": [
-        "https://www.instagram.com/p/Dg1nbmruCzw"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/Dg1nbmruCzw",
-          "checkedAt": "2026-12-13T16:12:40.969Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-13T16:12:40.969Z",
-      "lastSeenAt": "2026-12-13T16:12:40.969Z",
-      "lastCheckedAt": "2026-12-13T16:12:40.969Z"
     },
     {
       "id": "2b898469682861b7",
