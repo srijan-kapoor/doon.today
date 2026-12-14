@@ -36,45 +36,5 @@
     "firstSeenAt": "2026-12-13T16:11:12.660Z",
     "lastSeenAt": "2026-12-13T16:11:12.660Z",
     "lastCheckedAt": "2026-12-13T16:11:12.660Z"
-  },
-  {
-    "id": "99f5a511f52a34c5",
-    "slug": "clay-modeling",
-    "title": "Clay Modeling",
-    "description": "",
-    "startAt": "2026-12-13",
-    "endAt": "2026-12-13",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/clay-modeling/3900031278973259",
-        "checkedAt": "2026-12-13T16:11:12.660Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "review",
-      "score": 2
-    },
-    "firstSeenAt": "2026-12-13T16:11:12.660Z",
-    "lastSeenAt": "2026-12-13T16:11:12.660Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.660Z"
   }
 ]

@@ -1,311 +1,5 @@
 [
   {
-    "id": "52610f8cf21af41b",
-    "slug": "nag-tibba-serpent-s-peak",
-    "title": "Nag Tibba: Serpent's Peak",
-    "description": "Organized by @the5amclub.in. How to join: Contact @THE5AMCLUB or call/WhatsApp +91 9997876010 for details and itinerary",
-    "startAt": "2026-12-12",
-    "endAt": "2026-12-13",
-    "venue": {
-      "name": "Nag Tibba",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Outdoors"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 2299,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://www.instagram.com/p/DgY80vhToM9",
-        "checkedAt": "2026-12-03T16:49:04.741Z",
-        "confidence": 1
-      },
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DgY80vhToM9",
-        "checkedAt": "2026-12-03T16:42:54.542Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 5
-    },
-    "firstSeenAt": "2026-12-03T16:49:04.741Z",
-    "lastSeenAt": "2026-12-03T16:49:04.741Z",
-    "lastCheckedAt": "2026-12-03T16:49:04.741Z"
-  },
-  {
-    "id": "99f5a511f52a34c5",
-    "slug": "clay-modeling",
-    "title": "Clay Modeling",
-    "description": "",
-    "startAt": "2026-12-13",
-    "endAt": "2026-12-13",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/clay-modeling/3900031278973259",
-        "checkedAt": "2026-12-13T16:11:12.660Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-13T16:11:12.660Z",
-    "lastSeenAt": "2026-12-13T16:11:12.660Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.660Z"
-  },
-  {
-    "id": "16066dd4eb029e78",
-    "slug": "darbuka-night",
-    "title": "DARBUKA NIGHT",
-    "description": "DARBUKA NIGHT - FEEL THE RHYTHM, LIVE THE BEAT! GET READY FOR A NIGHT OF RHYTHM, MUSIC AND UNSTOPPABLE ENERGY! Step into a world where powerful beats meet electrifying rhythms and every sound creates an unforgettable experience. DARBUKA NIGHT is here to turn an ordinary evening into an extraordinary celebration filled with music, excitement and high energy vibes! Experience the hypnotic magic of Darbuka beats as the powerful percussion takes over the atmosphere and sets your heartbeat in rhythm with the music. From traditional Middle Eastern rhythms to modern fusion beats, get ready for a musical journey that will keep you mesmerised and make you move! Feel the energy building with every beat, let the rhythm take control and lose yourself in an atmosphere where music speaks louder than words. WHAT TO EXPECT LIVE DARBUKA PERFORMANCE ELECTRIFYING MIDDLE EASTERN DRUM BEATS HIGH ENERGY PERCUSSION AND RHYTHMS AMAZING DJ MUSIC AND FUSION BEATS DELICIOUS FOOD AND REFRESHING DRINKS EXCITING PARTY ATMOSPHERE UNFORGETTABLE MOMENTS AND NON STOP ENTERTAINMENT COVER CHARGES FULLY REDEEMABLE AT VENUE 1500 SINGLE 2500 COUPLE MEN AND WOMEN This amount will be charged at the venue and is compulsory for everyone. LET THE BEATS TAKE OVER! Gather your friends, bring your energy and get ready to experience a night where every rhythm hits differently and every beat brings a new wave of excitement. Join us for DARBUKA NIGHT - WHERE THE RHYTHM IS WILD, THE ENERGY IS ELECTRIC AND THE CELEBRATION NEVER STOPS!",
-    "startAt": "2026-12-13T19:00:00+05:30",
-    "endAt": "2026-12-13T22:00:00+05:30",
-    "venue": {
-      "name": "Rumours: Dehradun",
-      "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3673,
-        "lng": 78.0718
-      }
-    },
-    "categories": [
-      "Music",
-      "Food"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/darbuka-night/3900031264632715",
-        "checkedAt": "2026-12-13T16:11:12.660Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-11T18:21:59.659Z",
-    "lastSeenAt": "2026-12-13T16:11:12.660Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.660Z"
-  },
-  {
-    "id": "987f41c3f0988edf",
-    "slug": "midnight-meteor-meet",
-    "title": "Midnight Meteor Meet",
-    "description": "One small step for Dehradun, one giant step for DAC! ☄️ We are excited to announce an exclusive Midnight Meteor Meet on 13th December, Sunday, starting 7.00 pm at @devraha2026, Bhauwala. Under the dark (and cold!) skies, we will catch some shooting stars from the Geminid meteor showers, enjoy cozy bonfire and stories, break bread with fellow stargazers and look at some celestial bodies through the telescope. 🪐 Since the location is at a distance from the city, we have the provision for overnight stay or a shared shuttle for drop back, available on a first-cum basis. DM us for details. We are opening this event only for 15 people to ensure that the experience remains enjoyable for everyone. ✨ DM for more details or register from the link in the bio. __________ FAQs about Midnight Me\n\nOrganized by @dehradun_astronomy_club. How to join: Register via the link in the bio or DM @dehradun_astronomy_club",
-    "startAt": "2026-12-13T19:00:00+05:30",
-    "endAt": "2026-12-14T01:00:00+05:30",
-    "venue": {
-      "name": "Dev Raha, Jagatpur, Bhauwala, Dehradun",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Outdoors",
-      "Meetups"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 1499,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://www.instagram.com/p/Dgh5k1REw_0",
-        "checkedAt": "2026-12-06T14:23:42.248Z",
-        "confidence": 1
-      },
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/Dgh5k1REw_0",
-        "checkedAt": "2026-12-06T10:33:49.322Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 5
-    },
-    "firstSeenAt": "2026-12-06T14:23:42.248Z",
-    "lastSeenAt": "2026-12-06T14:23:42.248Z",
-    "lastCheckedAt": "2026-12-06T14:23:42.248Z"
-  },
-  {
-    "id": "fc289a52592864e7",
-    "slug": "lath-dhara-bhittar-by-amit-mahrana-2026-12-13",
-    "title": "Amit Mahrana Live",
-    "description": "Get ready for a laughter filled evening with Amit Maharana as he brings his signature desi humor to the stage. Lath Dhara Bhittar is a one of a kind stand up comedy show that captures the essence of small town India, relatable family moments, cultural quirks and everyday experiences that everyone can connect with. With a perfect blend of witty storytelling, observational comedy and spontaneous crowd work, Amit creates an engaging and interactive atmosphere that keeps the audience entertained from start to finish. His clean yet impactful humor ensures that people of all age groups can enjoy the show. Whether it is desi traditions, hilarious family situations or the charm of local culture, this one hour comedy special promises non stop laughter and unforgettable moments.",
-    "startAt": "2026-12-13T19:00:00+05:30",
-    "endAt": "2026-12-13T20:15:00+05:30",
-    "venue": {
-      "name": "Pyramid",
-      "address": "Khasra No, 15, Rajpur Road, Near Mussorie, Diversion, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3707,
-        "lng": 78.0761
-      }
-    },
-    "categories": [
-      "Comedy",
-      "Culture"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 249,
-      "maxPrice": 399,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/lath-dhara-bhittar-by-amit-mahrana/ET00495752",
-        "externalId": "ET00495752",
-        "checkedAt": "2026-12-12T17:02:21.649Z",
-        "confidence": 0.95
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/lath-dhara-bhittar-by-amit-mahrana/3900031065155707",
-        "checkedAt": "2026-12-13T16:11:12.658Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-20T21:52:17.180Z",
-    "lastSeenAt": "2026-12-13T16:11:12.658Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.658Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-01T07:50:22.851Z"
-  },
-  {
-    "id": "1ef7c5c7231a9d4c",
-    "slug": "masquerade-night-party",
-    "title": "Masquerade Night Party",
-    "description": "Behind the mask, the night hits different. 🎭✨Leo Cafe & Restaurant presents The Masquerade Night—where velvet shadows, golden lights, and midnight beats collide. Start with live music, step up to the open mic, stay for the DJ till midnight, and keep the energy going with free snooker all night.👗 Dress Code: Black, gold, red, or full formals (your mask awaits at the door).🎤 Open Mic: Want to take the stage? Ask at the entry desk to reserve your slot.",
-    "startAt": "2026-12-13T14:30:00.000Z",
-    "endAt": "2026-12-13T19:30:00.000Z",
-    "venue": {
-      "name": "Leo Cafe & Restaurant",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.3519,
-        "lng": 78.0664
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 500,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/masquerade-night-party-dec13-2026-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.369Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-12-11T00:10:37.922Z",
-    "lastSeenAt": "2026-12-13T00:10:45.369Z",
-    "lastCheckedAt": "2026-12-13T00:10:45.369Z"
-  },
-  {
-    "id": "f3111e688c5176c8",
-    "slug": "pocket-diary-book-club-dehradun-edition",
-    "title": "Pocket Diary Book Club Dehradun Edition",
-    "description": "Pocket Diary Book Club is now in Dehra! Bring the book you wish to read from. Rules for PDBC Editions:Purchase the ticket (limited seats; for age 18 & above only, no +1)All books and passages are cur",
-    "startAt": "2026-12-13T15:00:00.000Z",
-    "endAt": "2026-12-13T16:00:00.000Z",
-    "venue": {
-      "name": "The Silent Bistro",
-      "address": "Sahastradhara Rd, opposite Petrol Pump, Chowk, Kirsali, Dehradun, Uttarakhand 248013 Dehradun",
-      "city": "Dehradun",
-      "area": "Sahastradhara",
-      "areaFrom": "text"
-    },
-    "categories": [
-      "Books"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 160,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/pocket-diary-book-club-dehradun-edition-tickets/80001535329023",
-        "checkedAt": "2026-12-13T16:11:12.660Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-06T21:57:06.326Z",
-    "lastSeenAt": "2026-12-13T16:11:12.660Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.660Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-13T16:13:17.624Z"
-  },
-  {
     "id": "a986ba63c959f749",
     "slug": "aws-community-meetup-dehradun-uu",
     "title": "AWS Community Meetup Dehradun UU",
@@ -376,7 +70,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-film-makers-meetup-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.364Z",
+        "checkedAt": "2026-12-14T00:10:54.442Z",
         "confidence": 0.95
       }
     ],
@@ -386,8 +80,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-05T00:08:25.642Z",
-    "lastSeenAt": "2026-12-13T00:10:45.364Z",
-    "lastCheckedAt": "2026-12-13T00:10:45.364Z"
+    "lastSeenAt": "2026-12-14T00:10:54.442Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.442Z"
   },
   {
     "id": "1a186f67bb8b462e",
@@ -419,7 +113,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/dehradun-marketing-professionals-mixer-dec18-2026-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.366Z",
+        "checkedAt": "2026-12-14T00:10:54.442Z",
         "confidence": 0.95
       },
       {
@@ -435,8 +129,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.270Z",
-    "lastSeenAt": "2026-12-13T16:11:12.660Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.660Z",
+    "lastSeenAt": "2026-12-14T00:10:54.442Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.442Z",
     "sequence": 1,
     "modifiedAt": "2026-12-05T21:58:28.149Z"
   },
@@ -793,7 +487,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/doon-ki-shaam-dec19-2026-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.368Z",
+        "checkedAt": "2026-12-14T00:10:54.443Z",
         "confidence": 0.95
       },
       {
@@ -809,8 +503,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-03T00:08:52.271Z",
-    "lastSeenAt": "2026-12-13T16:11:12.660Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.660Z",
+    "lastSeenAt": "2026-12-14T00:10:54.443Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.443Z",
     "sequence": 1,
     "modifiedAt": "2026-12-03T16:43:18.895Z"
   },
@@ -1065,7 +759,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-bel-awards-2026-dec20-2026-buy-tickets",
-        "checkedAt": "2026-12-09T00:07:43.521Z",
+        "checkedAt": "2026-12-14T00:10:54.443Z",
         "confidence": 0.95
       },
       {
@@ -1087,8 +781,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-05T09:37:22.961Z",
-    "lastSeenAt": "2026-12-13T16:11:12.658Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.658Z",
+    "lastSeenAt": "2026-12-14T00:10:54.443Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.443Z",
     "sequence": 2,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -1122,7 +816,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.368Z",
+        "checkedAt": "2026-12-14T00:10:54.442Z",
         "confidence": 0.95
       },
       {
@@ -1139,8 +833,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-13T16:12:22.738Z",
-    "lastCheckedAt": "2026-12-13T16:12:22.738Z",
+    "lastSeenAt": "2026-12-14T00:10:54.442Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.442Z",
     "sequence": 5,
     "modifiedAt": "2026-12-04T00:08:46.648Z"
   },
@@ -1459,7 +1153,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.367Z",
+        "checkedAt": "2026-12-14T00:10:54.442Z",
         "confidence": 0.95
       },
       {
@@ -1475,8 +1169,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-13T16:11:12.658Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.658Z",
+    "lastSeenAt": "2026-12-14T00:10:54.442Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.442Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -1562,7 +1256,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.368Z",
+        "checkedAt": "2026-12-14T00:10:54.442Z",
         "confidence": 0.95
       }
     ],
@@ -1572,8 +1266,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-13T00:10:45.368Z",
-    "lastCheckedAt": "2026-12-13T00:10:45.368Z"
+    "lastSeenAt": "2026-12-14T00:10:54.442Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.442Z"
   },
   {
     "id": "3ae319e7c4a8d2a0",
@@ -1894,10 +1588,10 @@
   {
     "id": "a106392fadf2f965",
     "slug": "new-year-s-eve",
-    "title": "New Year's Eve",
-    "description": "Step into a dazzling night of glamour, music, and high-energy celebration as we present New Year’s Eve 2026.Get ready for an electrifying countdown where immersive visuals, pulsating beats, and spectacular performances come together to welcome the New Year in unforgettable style.Dance the night away to a virtual DJ set and multiple artist DJs playing back-to-back, keeping the energy soaring till midnight and beyond. As the clock strikes twelve, witness a thrilling countdown celebration amplified by surprise acts and a breathtaking fire show that lights up the night.With an opulent ambience, vibrant crowd, and non-stop entertainment, this is not just a party—it’s a statement celebration. Ring in 2026, where every moment sparkles and every beat counts.",
-    "startAt": "2026-12-31T19:00:00+05:30",
-    "endAt": "2027-01-01T01:00:00+05:30",
+    "title": "New Year's Eve | Rumours | Dehradun",
+    "description": "Step into a dazzling night of glamour, music, and high-energy celebration as we present New Year’s Eve 2026. Get ready for an electrifying countdown where immersive visuals, pulsating beats, and spectacular performances come together to welcome the New Year in unforgettable style. Dance the night away to a virtual DJ set and multiple artist DJs playing back-to-back, keeping the energy soaring till midnight and beyond. As the clock strikes twelve, witness a thrilling countdown celebration amplified by surprise acts and a breathtaking fire show that lights up the night. With an opulent ambience, vibrant crowd, and non-stop entertainment, this is not just a party—it’s a statement celebration. Ring in 2026, where every moment sparkles and every beat counts.",
+    "startAt": "2026-12-31T13:30:00.000Z",
+    "endAt": "2026-12-31T19:30:00.000Z",
     "venue": {
       "name": "Rumours | Jakhan, Dehradun",
       "address": "Jakhan, Dehradun Dehradun",
@@ -1915,10 +1609,15 @@
     "pricing": {
       "type": "paid",
       "minPrice": 299,
-      "maxPrice": 999,
       "currency": "INR"
     },
     "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
+        "checkedAt": "2026-12-14T00:10:54.443Z",
+        "confidence": 0.95
+      },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve/4100031054343037",
@@ -1932,16 +1631,16 @@
         "confidence": 0.75
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
-      "score": 4
+      "score": 8
     },
     "firstSeenAt": "2026-12-12T16:59:51.104Z",
-    "lastSeenAt": "2026-12-13T16:11:12.658Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.658Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-13T16:13:17.624Z"
+    "lastSeenAt": "2026-12-14T00:10:54.443Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.443Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-14T00:11:01.022Z"
   },
   {
     "id": "bafb53cccfdafa60",
@@ -2525,7 +2224,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.368Z",
+        "checkedAt": "2026-12-14T00:10:54.443Z",
         "confidence": 0.95
       },
       {
@@ -2541,8 +2240,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-13T16:11:12.658Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.658Z",
+    "lastSeenAt": "2026-12-14T00:10:54.443Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.443Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -2576,7 +2275,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.368Z",
+        "checkedAt": "2026-12-14T00:10:54.442Z",
         "confidence": 0.95
       }
     ],
@@ -2586,8 +2285,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-13T00:10:45.368Z",
-    "lastCheckedAt": "2026-12-13T00:10:45.368Z",
+    "lastSeenAt": "2026-12-14T00:10:54.442Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.442Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2674,7 +2373,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.367Z",
+        "checkedAt": "2026-12-14T00:10:54.441Z",
         "confidence": 0.95
       },
       {
@@ -2690,8 +2389,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-13T16:11:12.658Z",
-    "lastCheckedAt": "2026-12-13T16:11:12.658Z",
+    "lastSeenAt": "2026-12-14T00:10:54.441Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.441Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -2988,7 +2687,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-13T00:10:45.368Z",
+        "checkedAt": "2026-12-14T00:10:54.439Z",
         "confidence": 0.95
       }
     ],
@@ -2998,8 +2697,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-13T00:10:45.368Z",
-    "lastCheckedAt": "2026-12-13T00:10:45.368Z"
+    "lastSeenAt": "2026-12-14T00:10:54.439Z",
+    "lastCheckedAt": "2026-12-14T00:10:54.439Z"
   },
   {
     "id": "4adc16d3d6234306",
