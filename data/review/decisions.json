@@ -555,5 +555,12 @@
     "title": "200-Hour Residential Yoga Teacher Training in Rishikesh",
     "at": "2026-12-13T17:43:46.542Z",
     "eventId": "66e67273e8ac7f34"
+  },
+  "99f5a511f52a34c5": {
+    "decision": "rejected",
+    "title": "Lead: Clay Modeling (2026-12-13)",
+    "at": "2026-12-14T12:25:33.598Z",
+    "sourceUrl": "https://allevents.in/dehradun/clay-modeling/3900031278973259",
+    "note": "closed on GitHub (#225)"
   }
 }

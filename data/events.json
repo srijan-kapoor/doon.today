@@ -1,46 +1,5 @@
 [
   {
-    "id": "a986ba63c959f749",
-    "slug": "aws-community-meetup-dehradun-uu",
-    "title": "AWS Community Meetup Dehradun UU",
-    "description": "Meetup event in Dehradun. Check the organizer page for the latest details.",
-    "startAt": "2026-12-14T04:30:00.000Z",
-    "endAt": "2026-12-14T11:30:00.000Z",
-    "venue": {
-      "name": "Uttaranchal University",
-      "address": "Prem Nagar, Dehradun, Uttarakhand 248007, India, Dehradun, UK",
-      "city": "Dehradun",
-      "area": "Prem Nagar",
-      "areaFrom": "text"
-    },
-    "categories": [
-      "Meetups"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "meetup",
-        "url": "https://www.meetup.com/aws-sbg-at-uttaranchal-university/events/317582281/",
-        "externalId": "317582281",
-        "checkedAt": "2026-12-09T00:50:11.996Z",
-        "confidence": 0.9
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-11-26T14:25:06.587Z",
-    "lastSeenAt": "2026-12-09T00:50:11.996Z",
-    "lastCheckedAt": "2026-12-09T00:50:11.996Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-01T02:39:17.340Z"
-  },
-  {
     "id": "a4cbc924b3338f57",
     "slug": "dehradun-film-makers-meetup",
     "title": "Dehradun Film Makers Meetup",
