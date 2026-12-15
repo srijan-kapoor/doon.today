@@ -1,1 +1,126 @@
-[]
+[
+  {
+    "id": "0f7ae43c220e00cf",
+    "slug": "new-year-s-eve-2027-the-ultimate-celebration",
+    "title": "NEW YEAR'S EVE 2027 THE ULTIMATE CELEBRATION",
+    "description": "",
+    "startAt": "2026-12-31",
+    "endAt": "2027-01-01",
+    "venue": {
+      "name": "Venue To Be Announced: Dehradun",
+      "address": "Dehradun, Uttarakhand India Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/new-years-eve-2027-the-ultimate-celebration/3900031290027159",
+        "checkedAt": "2026-12-15T21:50:13.381Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "review",
+      "score": 2
+    },
+    "firstSeenAt": "2026-12-15T21:50:13.381Z",
+    "lastSeenAt": "2026-12-15T21:50:13.381Z",
+    "lastCheckedAt": "2026-12-15T21:50:13.381Z"
+  },
+  {
+    "id": "59d55b34ac659ea6",
+    "slug": "the-x-mas-bakery-heritage-trail",
+    "title": "The X-Mas Bakery Heritage Trail",
+    "description": "🌲 Hi friends! A special walk and experience this week.\n🍰 Join us this SATURDAY evening, December 19, 2026 as we explore the legacy and history of the bakeries of Doon and taste their Christmas specials, curated specially for us :)\nThis walk is being conducted in association with Immersive Trails and Goya Journal.\n\n🥐🥖Since we will be tasting several items, the walk would be chargeable. Charges are mentioned on the link in the bio. You can register and pay the amount on the link.\nPlease click on December 19 and proceed.\n📍 Once you have paid, please share a screenshot of the registration and payment on 9871247566 so that we can confirm your presence and make the arrangements accordingly.\n- Amount is non-refundable once paid.\n\nSee you for this double celebration as we curate this special ",
+    "startAt": "2026-12-19T17:00:00+05:30",
+    "venue": {
+      "name": "See Instagram post",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Food",
+      "Culture"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "Register and pay via the link in the bio (click December 19), then share screenshot of registration and payment on 9871247566",
+    "organizer": "btdt_official",
+    "posts": [
+      "https://www.instagram.com/p/Dg74WSABXhe"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "medium"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dg74WSABXhe",
+        "checkedAt": "2026-12-15T21:52:13.304Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-15T21:52:13.304Z",
+    "lastSeenAt": "2026-12-15T21:52:13.304Z",
+    "lastCheckedAt": "2026-12-15T21:52:13.304Z"
+  },
+  {
+    "id": "bd9371fd08d2543f",
+    "slug": "catan-championship",
+    "title": "Catan Championship",
+    "description": "🎲 THE CATAN CHAMPIONSHIP IS HERE! 🏆\n\nThink you have what it takes to become the ultimate Catan champion? 🌍\n\nJoin us for an evening of strategy, trading, competition and fun at Board & Banter!\n\n🏆 Winner gets 1 Month Membership worth ₹1,500!\n📅 Sunday, December 20\n⏰ 5 PM onwards\n🎟️ Entry Fee: ₹200\n\nGather your resources, build your settlements and outsmart your opponents!\n\n📍 Board & Banter, Doon University Road, Mothrowala, Dehradun.\n\nLimited seats available! DM us to register.",
+    "startAt": "2026-12-20T17:00:00+05:30",
+    "venue": {
+      "name": "Board and Banter, Doon University Road, Mothrowala, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Games"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 200,
+      "currency": "INR"
+    },
+    "howToJoin": "DM @boardandbanter.ddn to register (limited seats)",
+    "organizer": "boardandbanter.ddn",
+    "posts": [
+      "https://www.instagram.com/p/Dg7Z07_Bk_U"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dg7Z07_Bk_U",
+        "checkedAt": "2026-12-15T21:52:13.304Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-15T21:52:13.304Z",
+    "lastSeenAt": "2026-12-15T21:52:13.304Z",
+    "lastCheckedAt": "2026-12-15T21:52:13.304Z"
+  }
+]
