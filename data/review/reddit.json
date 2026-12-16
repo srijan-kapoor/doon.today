@@ -78,49 +78,5 @@
     "firstSeenAt": "2026-12-15T21:52:13.304Z",
     "lastSeenAt": "2026-12-15T21:52:13.304Z",
     "lastCheckedAt": "2026-12-15T21:52:13.304Z"
-  },
-  {
-    "id": "bd9371fd08d2543f",
-    "slug": "catan-championship",
-    "title": "Catan Championship",
-    "description": "🎲 THE CATAN CHAMPIONSHIP IS HERE! 🏆\n\nThink you have what it takes to become the ultimate Catan champion? 🌍\n\nJoin us for an evening of strategy, trading, competition and fun at Board & Banter!\n\n🏆 Winner gets 1 Month Membership worth ₹1,500!\n📅 Sunday, December 20\n⏰ 5 PM onwards\n🎟️ Entry Fee: ₹200\n\nGather your resources, build your settlements and outsmart your opponents!\n\n📍 Board & Banter, Doon University Road, Mothrowala, Dehradun.\n\nLimited seats available! DM us to register.",
-    "startAt": "2026-12-20T17:00:00+05:30",
-    "venue": {
-      "name": "Board and Banter, Doon University Road, Mothrowala, Dehradun",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Games"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 200,
-      "currency": "INR"
-    },
-    "howToJoin": "DM @boardandbanter.ddn to register (limited seats)",
-    "organizer": "boardandbanter.ddn",
-    "posts": [
-      "https://www.instagram.com/p/Dg7Z07_Bk_U"
-    ],
-    "reading": {
-      "detailsFrom": "both",
-      "confidence": "high"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/Dg7Z07_Bk_U",
-        "checkedAt": "2026-12-15T21:52:13.304Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-15T21:52:13.304Z",
-    "lastSeenAt": "2026-12-15T21:52:13.304Z",
-    "lastCheckedAt": "2026-12-15T21:52:13.304Z"
   }
 ]
