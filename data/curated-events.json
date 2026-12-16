@@ -2825,5 +2825,40 @@
     "firstSeenAt": "2026-12-16T04:21:05.519Z",
     "lastSeenAt": "2026-12-16T04:21:05.519Z",
     "lastCheckedAt": "2026-12-16T04:21:05.519Z"
+  },
+  {
+    "id": "01d459c44388c9fb",
+    "slug": "300-hour-yoga-teacher-training-in-rishikesh-february-2027-batch",
+    "title": "300 Hour Yoga Teacher Training in Rishikesh (February 2027 batch)",
+    "description": "27-day residential course running 2 February 2027 to 28 February 2027 (06:00 to 19:00 daily) at Sri Yoga Ashram, Laxman Jhula, Rishikesh, Uttarakhand 249302. A 27-day advanced residential 300 hour yoga teacher training at Sri Yoga Ashram, Laxman Jhula, Rishikesh. The multi-style course covers Hatha, Kundalini and Ashtanga yoga and yoga therapy, with advanced asana, pranayama, mantra and Kundalini kriyas. A 200 hour certificate is not mandatory to join; graduates who already hold a 200 hour certificate can register as RYT 500 with Yoga Alliance. Tuition, room and meals are included. Small batches. Price: USD 1050-1450 early bird, USD 1250-1650 regular; includes tuition, room and meals. Details and booking: sriyogaashram.com\n\nOrganized by Sri Yoga Ashram. How to join: Details and booking: https://sriyogaashram.com/300-hour-yoga-teacher-training-in-rishikesh.html",
+    "startAt": "2027-02-02T06:00:00+05:30",
+    "endAt": "2027-02-02T19:00:00+05:30",
+    "venue": {
+      "name": "Sri Yoga Ashram, Laxman Jhula, Rishikesh",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Wellness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://sriyogaashram.com/300-hour-yoga-teacher-training-in-rishikesh.html",
+        "checkedAt": "2026-12-16T14:17:18.693Z",
+        "confidence": 1
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-16T14:17:18.693Z",
+    "lastSeenAt": "2026-12-16T14:17:18.693Z",
+    "lastCheckedAt": "2026-12-16T14:17:18.693Z"
   }
 ]
