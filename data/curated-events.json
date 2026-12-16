@@ -2783,5 +2783,47 @@
     "firstSeenAt": "2026-12-16T04:19:01.121Z",
     "lastSeenAt": "2026-12-16T04:19:01.121Z",
     "lastCheckedAt": "2026-12-16T04:19:01.121Z"
+  },
+  {
+    "id": "b5b7b92d0db5baa2",
+    "slug": "the-x-mas-bakery-heritage-trail",
+    "title": "The X-Mas Bakery Heritage Trail",
+    "description": "🌲 Hi friends! A special walk and experience this week. 🍰 Join us this SATURDAY evening, December 19, 2026 as we explore the legacy and history of the bakeries of Doon and taste their Christmas specials, curated specially for us :) This walk is being conducted in association with Immersive Trails and Goya Journal. 🥐🥖Since we will be tasting several items, the walk would be chargeable. Charges are mentioned on the link in the bio. You can register and pay the amount on the link. Please click on December 19 and proceed. 📍 Once you have paid, please share a screenshot of the registration and payment on 9871247566 so that we can confirm your presence and make the arrangements accordingly. - Amount is non-refundable once paid. See you for this double celebration as we curate this special\n\nOrganized by @btdt_official. How to join: Register and pay via the link in the bio (click December 19), then share screenshot of registration and payment on 9871247566",
+    "startAt": "2026-12-19T17:00:00+05:30",
+    "venue": {
+      "name": "Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Food",
+      "Culture"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 1500,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dg74WSABXhe",
+        "checkedAt": "2026-12-16T04:21:05.519Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dg74WSABXhe",
+        "checkedAt": "2026-12-15T21:52:13.304Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-16T04:21:05.519Z",
+    "lastSeenAt": "2026-12-16T04:21:05.519Z",
+    "lastCheckedAt": "2026-12-16T04:21:05.519Z"
   }
 ]
