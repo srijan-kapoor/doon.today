@@ -1,5 +1,45 @@
 [
   {
+    "id": "2ead8c86cab7f00a",
+    "slug": "sufi-night-ft-kunal-setia",
+    "title": "Sufi Night ft. Kunal Setia",
+    "description": "Get ready for an evening of soulful melodies and captivating rhythms as Studio XO Dehradun presents Kunal Setia Sufi Night Featuring Kunal Setia and his band, experience the magic of Sufi music through soulful vocals, enchanting melodies and live musical elements. Let the rhythm take over as traditional sounds and heartfelt music create an atmosphere filled with emotion and musical harmony. Set against an elegant and enchanting ambience, this evening is all about celebrating the beauty of Sufi music and enjoying an unforgettable live musical experience. Gather your friends and get ready to immerse yourself in an evening of music, melodies and soulful vibes. Join us at Studio XO Dehradun Kunal Setia Sufi Night, where every melody tells a story and every rhythm touches the soul.",
+    "startAt": "2026-12-16T21:00:00+05:30",
+    "endAt": "2026-12-16T23:00:00+05:30",
+    "venue": {
+      "name": "Studio XO Bar: Dehradun",
+      "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3722,
+        "lng": 78.0787
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/sufi-night-ft-kunal-setia/3900031300207628",
+        "checkedAt": "2026-12-16T13:34:08.632Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-16T13:34:08.632Z",
+    "lastSeenAt": "2026-12-16T13:34:08.632Z",
+    "lastCheckedAt": "2026-12-16T13:34:08.632Z"
+  },
+  {
     "id": "a4cbc924b3338f57",
     "slug": "dehradun-film-makers-meetup",
     "title": "Dehradun Film Makers Meetup",
