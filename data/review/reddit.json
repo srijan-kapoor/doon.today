@@ -22,7 +22,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve-2027-the-ultimate-celebration/3900031290027159",
-        "checkedAt": "2026-12-16T22:14:24.034Z",
+        "checkedAt": "2026-12-17T08:35:36.423Z",
         "confidence": 0.75
       }
     ],
@@ -31,8 +31,52 @@
       "status": "review",
       "score": 2
     },
-    "firstSeenAt": "2026-12-16T22:14:24.034Z",
-    "lastSeenAt": "2026-12-16T22:14:24.034Z",
-    "lastCheckedAt": "2026-12-16T22:14:24.034Z"
+    "firstSeenAt": "2026-12-17T08:35:36.423Z",
+    "lastSeenAt": "2026-12-17T08:35:36.423Z",
+    "lastCheckedAt": "2026-12-17T08:35:36.423Z"
+  },
+  {
+    "id": "a686d9e613d5233f",
+    "slug": "sunday-sunset-hike-to-dwara-hill-top",
+    "title": "Sunday Sunset Hike to Dwara Hill Top",
+    "description": "This Sunday 20/12/26\nSunday Sunset Hike 02:45 pm\nWe're back with another Sunset Hike\n\nThis Sunday morning we're occupied, so we're doing an Evening Hike instead.\n\nLocation is Dwara Hill Top - a beautiful spot most of you have visited, but this time we'll go via the trail. A little road walk + trails. Anyone can join, it's a really nice route.\n\nLet's make more Winter Hike memories, just like last time.\n\nSee you this Sunday\n\nRemaining details will be shared on Friday.\n\nThank you",
+    "startAt": "2026-12-20T14:45:00+05:30",
+    "venue": {
+      "name": "Dwara Hill Top, Dehradun (meeting point Maldevta - Shastradhara Chowk)",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "howToJoin": "Details will be shared in the WhatsApp group; meet at Maldevta - Shastradhara Chowk",
+    "organizer": "the5amclub.in",
+    "posts": [
+      "https://www.instagram.com/p/Dg9PW7YTYg1"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dg9PW7YTYg1",
+        "checkedAt": "2026-12-17T08:39:13.843Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-17T08:39:13.843Z",
+    "lastSeenAt": "2026-12-17T08:39:13.843Z",
+    "lastCheckedAt": "2026-12-17T08:39:13.843Z"
   }
 ]
