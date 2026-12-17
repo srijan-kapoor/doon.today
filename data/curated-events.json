@@ -2860,5 +2860,46 @@
     "firstSeenAt": "2026-12-16T14:17:18.693Z",
     "lastSeenAt": "2026-12-16T14:17:18.693Z",
     "lastCheckedAt": "2026-12-16T14:17:18.693Z"
+  },
+  {
+    "id": "433e74e3b61bf3bc",
+    "slug": "sunday-sunset-hike-to-dwara-hill-top",
+    "title": "Sunday Sunset Hike to Dwara Hill Top",
+    "description": "This Sunday 20/12/26 Sunday Sunset Hike 02:45 pm We're back with another Sunset Hike This Sunday morning we're occupied, so we're doing an Evening Hike instead. Location is Dwara Hill Top - a beautiful spot most of you have visited, but this time we'll go via the trail. A little road walk + trails. Anyone can join, it's a really nice route. Let's make more Winter Hike memories, just like last time. See you this Sunday Remaining details will be shared on Friday. Thank you\n\nOrganized by @the5amclub.in. How to join: Details will be shared in the WhatsApp group; meet at Maldevta - Shastradhara Chowk",
+    "startAt": "2026-12-20T14:45:00+05:30",
+    "venue": {
+      "name": "Dwara Hill Top, Dehradun (meeting point Maldevta - Shastradhara Chowk)",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dg9PW7YTYg1",
+        "checkedAt": "2026-12-17T08:53:44.166Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dg9PW7YTYg1",
+        "checkedAt": "2026-12-17T08:39:13.843Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-17T08:53:44.166Z",
+    "lastSeenAt": "2026-12-17T08:53:44.166Z",
+    "lastCheckedAt": "2026-12-17T08:53:44.166Z"
   }
 ]
