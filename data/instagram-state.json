@@ -1,7 +1,7 @@
 {
   "accounts": {
     "0ebeddf3e523": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4051140345352695181",
@@ -23,13 +23,10 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc5iz233qoi7nut",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "3494a3d5e69d": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4052735828161608808",
@@ -64,13 +61,10 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc5nr1clhqno6lg",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "e040d23c04b2": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4050316860665113840",
@@ -87,13 +81,10 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc5sn2l1d7b9fcs",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "1bdf78e536a6": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4052708844953341191",
@@ -136,13 +127,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc5xtzq75tlnve",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "d86fbe036a59": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4051103279009970933",
@@ -150,13 +138,10 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc63y2ic2x4o2a6",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "43d40805e62b": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4052688698947456455",
@@ -177,15 +162,14 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc69u1kgoyz0jhn",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "e1613347e983": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
+        "4053824578215910356",
+        "4054256269254230850",
         "4052370860366658122",
         "4052653474029958609",
         "4053525943443909917",
@@ -243,17 +227,12 @@
         "4021480814714840241",
         "4022021822765500962",
         "4021671559198300021",
-        "4021398360611329568",
-        "4020175142537514813",
-        "4020708370520394000"
+        "4021398360611329568"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc6e7w4hfs2bis",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "20ae9c76aa25": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4049081727820959655",
@@ -288,13 +267,10 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc6ju2fzj6lexnm",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "7173ecff1e8a": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4040857875156981311",
@@ -307,13 +283,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc6ph1z4eh4s98t",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "5e87e463fb91": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4050219486798938999",
@@ -349,13 +322,10 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc6v7dq7d5c4ib",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "29511b8ce420": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4049614816616225563",
@@ -378,13 +348,10 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc70u25utq46qsn",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "e1953a317e5d": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4051050298834848969",
@@ -424,13 +391,10 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc75t26gfw0674l",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "06ad4fb7617a": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4052787563662023130",
@@ -478,31 +442,23 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc7az1uduo7z8pl",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "63e26dcd561c": {
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": {
-        "id": "sd_mxsqc7g51juztb7jo6",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      }
+      "snapshot": null
     },
     "cc84aaf7bef0": {
-      "snapshot": {
-        "id": "sd_mxsqc7l71k6dqq95za",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      },
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
+        "4054660597123234969",
         "4052483838852450627",
         "4051057803607138158",
         "4049389694589419246",
@@ -558,13 +514,12 @@
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": {
-        "id": "sd_mxsqc7ql2kn4wps8w8",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      },
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
+        "4054611536613021089",
+        "4053888909600297311",
         "4052437212659435163",
         "4053161672884817490",
         "4053478801995572112",
@@ -594,11 +549,8 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": {
-        "id": "sd_mxsqc7vq1d7vr36rb1",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      },
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4053194466852135108",
@@ -609,13 +561,11 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": {
-        "id": "sd_mxsqc81e1lsnm5bfqg",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      },
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
+        "4054099465824488422",
         "4052567781546979204",
         "4049695956795417098",
         "4050408553897598149",
@@ -640,11 +590,8 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": {
-        "id": "sd_mxsqc87u18ikvrk8xd",
-        "startedAt": "2026-12-18T08:31:56.659Z"
-      },
-      "lastFetchedAt": "2026-12-17T08:39:13.843Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
       "lastError": "",
       "seen": [
         "4052627253755956204",
@@ -815,6 +762,82 @@
     {
       "id": "sd_mxqoxf7ep3wpz4n8p",
       "at": "2026-12-17T08:39:13.843Z"
+    },
+    {
+      "id": "sd_mxsqc5iz233qoi7nut",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc5nr1clhqno6lg",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc5sn2l1d7b9fcs",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc5xtzq75tlnve",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc63y2ic2x4o2a6",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc69u1kgoyz0jhn",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc6e7w4hfs2bis",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc6ju2fzj6lexnm",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc6ph1z4eh4s98t",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc6v7dq7d5c4ib",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc70u25utq46qsn",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc75t26gfw0674l",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc7az1uduo7z8pl",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc7g51juztb7jo6",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc7l71k6dqq95za",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc7ql2kn4wps8w8",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc7vq1d7vr36rb1",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc81e1lsnm5bfqg",
+      "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxsqc87u18ikvrk8xd",
+      "at": "2026-12-18T08:44:47.644Z"
     }
   ],
   "candidates": [
@@ -985,7 +1008,8 @@
         "https://www.instagram.com/p/Dg9JiyXI8ab",
         "https://www.instagram.com/p/Dg_uREhhw5S",
         "https://www.instagram.com/p/DhA2X6BhaOQ",
-        "https://www.instagram.com/p/Dg-LQ-pGrNe"
+        "https://www.instagram.com/p/Dg-LQ-pGrNe",
+        "https://www.instagram.com/p/DhCTnwfnxFf"
       ],
       "reading": {
         "detailsFrom": "both",
@@ -1005,8 +1029,8 @@
         "score": 3
       },
       "firstSeenAt": "2026-12-13T16:12:40.969Z",
-      "lastSeenAt": "2026-12-17T08:39:13.843Z",
-      "lastCheckedAt": "2026-12-17T08:39:13.843Z"
+      "lastSeenAt": "2026-12-18T08:44:47.644Z",
+      "lastCheckedAt": "2026-12-18T08:44:47.644Z"
     },
     {
       "id": "a35acf018bb48c08",
