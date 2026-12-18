@@ -1,5 +1,54 @@
 [
   {
+    "id": "1a186f67bb8b462e",
+    "slug": "dehradun-marketing-professionals-mixer",
+    "title": "Dehradun Marketing Professionals Mixer",
+    "description": "Good conversations can lead to great collaborations! The Dehradun Marketing Professionals Mixer brings together marketing professionals from across the city for an afternoon of networking, conversations and meaningful connections. Whether you're working in digital marketing, branding, advertising, content, social media, PR or any other marketing domain, this is your opportunity to meet like-minded professionals, exchange ideas, share industry perspectives and explore potential collaborations. Step away from your usual work routine, expand your professional",
+    "startAt": "2026-12-18T08:30:00.000Z",
+    "endAt": "2026-12-18T10:30:00.000Z",
+    "venue": {
+      "name": "Dehradun SOCIAL",
+      "address": "R-03 On Fifth Floor, Centrio Mall, 108/84, Rabindra Nath Tagore Marg, Vijay Colony, Shakti Colony, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3439,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/dehradun-marketing-professionals-mixer-dec18-2026-buy-tickets",
+        "checkedAt": "2026-12-15T00:10:41.496Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/dehradun-marketing-professionals-mixer/4100031219189739",
+        "checkedAt": "2026-12-18T08:43:25.451Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-03T00:08:52.270Z",
+    "lastSeenAt": "2026-12-18T08:43:25.451Z",
+    "lastCheckedAt": "2026-12-18T08:43:25.451Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-05T21:58:28.149Z"
+  },
+  {
     "id": "2ead8c86cab7f00a",
     "slug": "sufi-night-ft-kunal-setia",
     "title": "Sufi Night ft. Kunal Setia",
