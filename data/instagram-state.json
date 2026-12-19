@@ -1,7 +1,7 @@
 {
   "accounts": {
     "0ebeddf3e523": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4051140345352695181",
@@ -23,13 +23,10 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w6fwnde0r2dy0",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "3494a3d5e69d": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4052735828161608808",
@@ -64,13 +61,10 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w6m0229290kdt1",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "e040d23c04b2": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4050316860665113840",
@@ -87,15 +81,13 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w6rt2190z3x4co",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "1bdf78e536a6": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
+        "4054905513967106318",
         "4052708844953341191",
         "4052558709774354419",
         "4051025044301284489",
@@ -136,13 +128,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w6ye12gtaboz8",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "d86fbe036a59": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4051103279009970933",
@@ -150,15 +139,13 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w76m19vx0hgytw",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "43d40805e62b": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
+        "4055379082136617048",
         "4052688698947456455",
         "4048441009490341770",
         "4044767160102490100",
@@ -177,13 +164,10 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w7dd1nfbaxafff",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "e1613347e983": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4053824578215910356",
@@ -247,15 +231,13 @@
         "4021671559198300021",
         "4021398360611329568"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w7jpl0gwdcmoj",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "20ae9c76aa25": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
+        "4055295863177144208",
         "4049081727820959655",
         "4047652416760597817",
         "4047321719177385070",
@@ -288,13 +270,10 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w7q13kczxko0o",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "7173ecff1e8a": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4040857875156981311",
@@ -307,13 +286,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w7vg2fq21su366",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "5e87e463fb91": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4050219486798938999",
@@ -349,13 +325,10 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w81b286hsynj1p",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "29511b8ce420": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4049614816616225563",
@@ -378,13 +351,10 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w87iwaz5p8zx3",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "e1953a317e5d": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4051050298834848969",
@@ -424,13 +394,10 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w8cx22jv43b43x",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "06ad4fb7617a": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4052787563662023130",
@@ -478,29 +445,20 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w8ja2od0pmg0ra",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "63e26dcd561c": {
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": {
-        "id": "sd_mxu4w8r51exx4nlpky",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      }
+      "snapshot": null
     },
     "cc84aaf7bef0": {
-      "snapshot": {
-        "id": "sd_mxu4w8xb1pmfx91wwr",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      },
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4054660597123234969",
@@ -559,13 +517,12 @@
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": {
-        "id": "sd_mxu4w92s2rlsxo325j",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      },
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
+        "4054898059016191921",
+        "4054928311833763983",
         "4054611536613021089",
         "4053888909600297311",
         "4052437212659435163",
@@ -597,11 +554,8 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": {
-        "id": "sd_mxu4w99311trgubwa3",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      },
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4053194466852135108",
@@ -612,11 +566,8 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": {
-        "id": "sd_mxu4w9e7ugva1i44r",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      },
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4054099465824488422",
@@ -644,11 +595,8 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": {
-        "id": "sd_mxu4w9k01o1ky1ed79",
-        "startedAt": "2026-12-19T08:07:11.725Z"
-      },
-      "lastFetchedAt": "2026-12-18T08:44:47.644Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
         "4052627253755956204",
@@ -668,82 +616,6 @@
     }
   },
   "collected": [
-    {
-      "id": "sd_mxnk8xefovm44qxp8",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8xj2e5it5x3vi",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8xmraxfmwg060",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8xri5keltvu9g",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8xxhjomda50hk",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8y1l23sam4ml9i",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8y6i1o9vteibdp",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8yaheypdq4iyj",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8yfa1soqsgncgb",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8yl7ompml6m78",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8yqv259pixfmws",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8yyk1omk73h0xz",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8z443as3xkmlo",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8ze72cb8g6jtob",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8zj6ws5fbn70y",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8zo61k1nophfu4",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8ztj5373ynzei",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk8zyu2g0gc8197x",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "sd_mxnk90497q8hvmzge",
-      "at": "2026-12-15T21:52:13.304Z"
-    },
     {
       "id": "sd_mxqoxc6siuzsndf17",
       "at": "2026-12-17T08:39:13.843Z"
@@ -895,6 +767,82 @@
     {
       "id": "sd_mxsqc87u18ikvrk8xd",
       "at": "2026-12-18T08:44:47.644Z"
+    },
+    {
+      "id": "sd_mxu4w6fwnde0r2dy0",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w6m0229290kdt1",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w6rt2190z3x4co",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w6ye12gtaboz8",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w76m19vx0hgytw",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w7dd1nfbaxafff",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w7jpl0gwdcmoj",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w7q13kczxko0o",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w7vg2fq21su366",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w81b286hsynj1p",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w87iwaz5p8zx3",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w8cx22jv43b43x",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w8ja2od0pmg0ra",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w8r51exx4nlpky",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w8xb1pmfx91wwr",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w92s2rlsxo325j",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w99311trgubwa3",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w9e7ugva1i44r",
+      "at": "2026-12-19T18:36:51.186Z"
+    },
+    {
+      "id": "sd_mxu4w9k01o1ky1ed79",
+      "at": "2026-12-19T18:36:51.186Z"
     }
   ],
   "candidates": [
@@ -1133,50 +1081,6 @@
       "lastCheckedAt": "2026-12-13T16:12:40.969Z"
     },
     {
-      "id": "59d55b34ac659ea6",
-      "slug": "the-x-mas-bakery-heritage-trail",
-      "title": "The X-Mas Bakery Heritage Trail",
-      "description": "🌲 Hi friends! A special walk and experience this week.\n🍰 Join us this SATURDAY evening, December 19, 2026 as we explore the legacy and history of the bakeries of Doon and taste their Christmas specials, curated specially for us :)\nThis walk is being conducted in association with Immersive Trails and Goya Journal.\n\n🥐🥖Since we will be tasting several items, the walk would be chargeable. Charges are mentioned on the link in the bio. You can register and pay the amount on the link.\nPlease click on December 19 and proceed.\n📍 Once you have paid, please share a screenshot of the registration and payment on 9871247566 so that we can confirm your presence and make the arrangements accordingly.\n- Amount is non-refundable once paid.\n\nSee you for this double celebration as we curate this special ",
-      "startAt": "2026-12-19T17:00:00+05:30",
-      "venue": {
-        "name": "See Instagram post",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Food",
-        "Culture"
-      ],
-      "pricing": {
-        "type": "unknown",
-        "currency": "INR"
-      },
-      "howToJoin": "Register and pay via the link in the bio (click December 19), then share screenshot of registration and payment on 9871247566",
-      "organizer": "btdt_official",
-      "posts": [
-        "https://www.instagram.com/p/Dg74WSABXhe"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "medium"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/Dg74WSABXhe",
-          "checkedAt": "2026-12-15T21:52:13.304Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-15T21:52:13.304Z",
-      "lastSeenAt": "2026-12-15T21:52:13.304Z",
-      "lastCheckedAt": "2026-12-15T21:52:13.304Z"
-    },
-    {
       "id": "bd9371fd08d2543f",
       "slug": "catan-championship",
       "title": "Catan Championship",
@@ -1263,6 +1167,50 @@
       "firstSeenAt": "2026-12-17T08:39:13.843Z",
       "lastSeenAt": "2026-12-17T08:39:13.843Z",
       "lastCheckedAt": "2026-12-17T08:39:13.843Z"
+    },
+    {
+      "id": "8b5bc5de8938ee46",
+      "slug": "cosmic-conversations-supermoons-and-astronomy-research",
+      "title": "Cosmic Conversations: supermoons and astronomy research",
+      "description": "Dehradun Astronomy Club (DAC) invites you to an enriching discussion on supermoons and astronomy research at Cafe Laata on 24th December, from 5.00 to 6.30 pm.\n\nWith two astronomers in our midst, Dr. Sarah Ann Bird, Associate Professor of Astronomy, China Three Gorges University and Dr. Shivani Bhandari, Astrophysicist and Commissioning Scientist, Square Kilometre Array Observatory, Australia, we will discuss the wonders of the world of astronomy and invite questions from the audience.\n\nThis is your chance to learn about the latest developments in astronomy look at the night sky from a whole new perspective!\n\nInterested?\nCall at +91-7409038443",
+      "startAt": "2026-12-24T17:00:00+05:30",
+      "endAt": "2026-12-24T18:30:00+05:30",
+      "venue": {
+        "name": "Cafe Laata, Jakhan",
+        "city": "Dehradun"
+      },
+      "categories": [
+        "Meetups"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "currency": "INR"
+      },
+      "howToJoin": "Call +91-7409038443",
+      "organizer": "dehradun_astronomy_club",
+      "posts": [
+        "https://www.instagram.com/p/DhHmcn0TYBY"
+      ],
+      "reading": {
+        "detailsFrom": "both",
+        "confidence": "high"
+      },
+      "sources": [
+        {
+          "provider": "instagram",
+          "url": "https://www.instagram.com/p/DhHmcn0TYBY",
+          "checkedAt": "2026-12-19T18:36:51.186Z",
+          "confidence": 0.5
+        }
+      ],
+      "verificationStatus": "community-reported",
+      "curation": {
+        "status": "review",
+        "score": 3
+      },
+      "firstSeenAt": "2026-12-19T18:36:51.186Z",
+      "lastSeenAt": "2026-12-19T18:36:51.186Z",
+      "lastCheckedAt": "2026-12-19T18:36:51.186Z"
     }
   ]
 }
