@@ -1,7 +1,15 @@
 {
-  "ranAt": "2026-12-19T00:10:44.663Z",
+  "ranAt": "2026-12-19T08:04:35.215Z",
   "ran": [
-    "district"
+    "allevents",
+    "virasat",
+    "thrillzone",
+    "literaturefestival",
+    "meetup",
+    "gdg",
+    "bookmyshow",
+    "sortmyscene",
+    "instagram"
   ],
   "sources": {
     "district": {
@@ -26,32 +34,43 @@
     "allevents": {
       "status": "ok",
       "events": 45,
-      "review": 7,
+      "review": 9,
       "diagnostics": {
         "candidates": 45,
-        "flaggedForReview": 7,
+        "flaggedForReview": 9,
         "eventPagesFetched": 30,
         "pricesFound": 1,
-        "timesFound": 28,
+        "timesFound": 29,
         "eventPagesFailed": 0
       },
-      "lastAttemptAt": "2026-12-18T19:00:03.115Z",
-      "lastSuccessAt": "2026-12-18T19:00:03.115Z",
+      "lastAttemptAt": "2026-12-19T08:04:35.215Z",
+      "lastSuccessAt": "2026-12-19T08:04:35.215Z",
       "consecutiveFailures": 0
     },
     "virasat": {
-      "status": "failed",
-      "error": "TypeError: fetch failed\n    at node:internal/deps/undici/undici:15456:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchText (file:///home/runner/work/doon.today/doon.today/ingest/lib/http.mjs:14:13)\n    at async fetchVirasat (file:///home/runner/work/doon.today/doon.today/ingest/sources/virasat.mjs:84:32)\n    at async file:///home/runner/work/doon.today/doon.today/ingest/run.mjs:37:13",
-      "lastAttemptAt": "2026-12-18T19:00:03.115Z",
-      "lastSuccessAt": "2026-12-18T08:43:25.018Z",
-      "consecutiveFailures": 1
+      "status": "ok",
+      "events": 31,
+      "review": 0,
+      "diagnostics": {
+        "dayBlocks": 15,
+        "headlineCandidates": 31,
+        "eventsParsed": 31
+      },
+      "lastAttemptAt": "2026-12-19T08:04:35.215Z",
+      "lastSuccessAt": "2026-12-19T08:04:35.215Z",
+      "consecutiveFailures": 0
     },
     "thrillzone": {
-      "status": "failed",
-      "error": "TypeError: fetch failed\n    at node:internal/deps/undici/undici:15456:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchText (file:///home/runner/work/doon.today/doon.today/ingest/lib/http.mjs:14:13)\n    at async fetchThrillZone (file:///home/runner/work/doon.today/doon.today/ingest/sources/thrillzone.mjs:36:66)\n    at async file:///home/runner/work/doon.today/doon.today/ingest/run.mjs:37:13",
-      "lastAttemptAt": "2026-12-18T19:00:03.115Z",
-      "lastSuccessAt": "2026-12-18T08:43:25.018Z",
-      "consecutiveFailures": 1
+      "status": "ok",
+      "events": 2,
+      "review": 0,
+      "diagnostics": {
+        "cards": 12,
+        "eventsParsed": 2
+      },
+      "lastAttemptAt": "2026-12-19T08:04:35.215Z",
+      "lastSuccessAt": "2026-12-19T08:04:35.215Z",
+      "consecutiveFailures": 0
     },
     "literaturefestival": {
       "status": "ok",
@@ -61,8 +80,8 @@
         "festivalDates": "2026-11-27/2026-11-29",
         "sessionsParsed": 0
       },
-      "lastAttemptAt": "2026-12-18T19:00:03.115Z",
-      "lastSuccessAt": "2026-12-18T19:00:03.115Z",
+      "lastAttemptAt": "2026-12-19T08:04:35.215Z",
+      "lastSuccessAt": "2026-12-19T08:04:35.215Z",
       "consecutiveFailures": 0
     },
     "meetup": {
@@ -73,8 +92,8 @@
         "candidates": 5,
         "eventsParsed": 1
       },
-      "lastAttemptAt": "2026-12-18T19:00:03.115Z",
-      "lastSuccessAt": "2026-12-18T19:00:03.115Z",
+      "lastAttemptAt": "2026-12-19T08:04:35.215Z",
+      "lastSuccessAt": "2026-12-19T08:04:35.215Z",
       "consecutiveFailures": 0
     },
     "gdg": {
@@ -86,8 +105,8 @@
         "listed": 0,
         "eventsParsed": 0
       },
-      "lastAttemptAt": "2026-12-18T19:00:03.115Z",
-      "lastSuccessAt": "2026-12-18T19:00:03.115Z",
+      "lastAttemptAt": "2026-12-19T08:04:35.215Z",
+      "lastSuccessAt": "2026-12-19T08:04:35.215Z",
       "consecutiveFailures": 0
     },
     "instagram": {
@@ -97,7 +116,7 @@
       "diagnostics": {
         "handles": 19,
         "collected": 0,
-        "started": 0,
+        "started": 19,
         "abandoned": 0,
         "read": 0,
         "announcements": 0,
@@ -112,24 +131,22 @@
           "model": "claude-haiku-5-5"
         }
       },
-      "lastAttemptAt": "2026-12-18T19:00:03.115Z",
-      "lastSuccessAt": "2026-12-18T19:00:03.115Z",
+      "lastAttemptAt": "2026-12-19T08:04:35.215Z",
+      "lastSuccessAt": "2026-12-19T08:04:35.215Z",
       "consecutiveFailures": 0
     },
     "bookmyshow": {
-      "status": "ok",
-      "events": 5,
-      "review": 0,
+      "status": "failed",
+      "error": "Error: Web Unlocker 200 for https://in.bookmyshow.com/explore/events-dehradun?cat=CT: response body doesn't include required text: onwards\n    at file:///home/runner/work/doon.today/doon.today/ingest/sources/bookmyshow.mjs:109:44\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchBookMyShow (file:///home/runner/work/doon.today/doon.today/ingest/sources/bookmyshow.mjs:121:30)\n    at async file:///home/runner/work/doon.today/doon.today/ingest/run.mjs:37:13",
       "diagnostics": {
-        "cards": 31,
-        "dehradunLinks": 14,
-        "eventPagesFailed": 0,
-        "eventPagesSkipped": 0,
-        "eventsParsed": 5
+        "listingTries": [
+          "Web Unlocker 200 for https://in.bookmyshow.com/explore/events-dehradun?cat=CT: response body doesn't include required text: onwards",
+          "Web Unlocker 200 for https://in.bookmyshow.com/explore/events-dehradun?cat=CT: response body doesn't include required text: onwards"
+        ]
       },
-      "lastAttemptAt": "2026-12-18T19:00:03.115Z",
+      "lastAttemptAt": "2026-12-19T08:04:35.215Z",
       "lastSuccessAt": "2026-12-18T19:00:03.115Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     "sortmyscene": {
       "status": "ok",
@@ -140,14 +157,14 @@
         "listed": 12,
         "eventsParsed": 12
       },
-      "lastAttemptAt": "2026-12-18T19:00:03.115Z",
-      "lastSuccessAt": "2026-12-18T19:00:03.115Z",
+      "lastAttemptAt": "2026-12-19T08:04:35.215Z",
+      "lastSuccessAt": "2026-12-19T08:04:35.215Z",
       "consecutiveFailures": 0
     }
   },
   "output": {
-    "published": 79,
-    "review": 0,
+    "published": 80,
+    "review": 1,
     "dropped": 0
   },
   "health": "healthy",
@@ -160,7 +177,7 @@
   "primarySources": {
     "district": {
       "lastSuccessAt": "2026-12-19T00:10:44.663Z",
-      "ageHours": 0,
+      "ageHours": 7.9,
       "fresh": true
     }
   }
