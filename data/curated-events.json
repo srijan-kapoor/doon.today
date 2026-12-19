@@ -2901,5 +2901,46 @@
     "firstSeenAt": "2026-12-17T08:53:44.166Z",
     "lastSeenAt": "2026-12-17T08:53:44.166Z",
     "lastCheckedAt": "2026-12-17T08:53:44.166Z"
+  },
+  {
+    "id": "0c2b704175f93868",
+    "slug": "arz-kiya-hai-by-mukul-sharma",
+    "title": "Arz Kiya Hai By Mukul Sharma",
+    "description": "Some feelings are too deep for conversations, some stories too personal to tell, and some emotions find their way out only through poetry.\n\nArz Kiya Hai , by Mukul Sharma, is an intimate poetry and storytelling experience that brings to life the emotions we all carry within us. Through heartfelt poetry, relatable stories, wit and reflections on everyday life, Mukul take you on a journey through love, heartbreak, relationships, nostalgia and the beautiful complexities of being human. A show that make you smile, takes you back to memories your thought you had forgotten, and perhaps leaves you with a few words that fell like they were written just for you.\n\nWhether it's the laughter of a familiar moment, the ache of an unfinished story, or the comfort of knowing someone else feels the same, Arz Kiya Hai is an evening where words connect hearts and emotions find their voice.\n\nCome experience poetry beyond the page - live , heartfelt and unforgettable.",
+    "startAt": "2027-01-17T18:00:00+05:30",
+    "endAt": "2027-01-17T20:00:00+05:30",
+    "venue": {
+      "name": "Fluid - Rooftop Bar Lounge: Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/arz-kiya-hai-by-mukul-sharma/3900031117189008",
+        "checkedAt": "2026-12-19T09:25:52.270Z",
+        "confidence": 1
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/arz-kiya-hai-by-mukul-sharma/3900031117189008",
+        "checkedAt": "2026-12-19T08:04:35.464Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-19T09:25:52.270Z",
+    "lastSeenAt": "2026-12-19T09:25:52.270Z",
+    "lastCheckedAt": "2026-12-19T09:25:52.270Z"
   }
 ]

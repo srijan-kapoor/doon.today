@@ -1414,6 +1414,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
@@ -3222,48 +3223,6 @@
     "modifiedAt": "2026-11-02T09:30:37.863Z"
   },
   {
-    "id": "af17933bd81b8204",
-    "slug": "arz-kiya-hai-by-mukul-sharma",
-    "title": "Arz Kiya Hai By Mukul Sharma",
-    "description": "",
-    "startAt": "2027-01-17",
-    "endAt": "2027-01-17",
-    "venue": {
-      "name": "Fluid - Rooftop Bar Lounge: Dehradun",
-      "address": "Body Guard, 30/1, Canal Road, Saundhon wali, Chironwali, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Chironwali",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.3505,
-        "lng": 78.0655
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/arz-kiya-hai-by-mukul-sharma/3900031117189008",
-        "checkedAt": "2026-12-19T08:04:35.464Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-19T08:04:35.464Z",
-    "lastSeenAt": "2026-12-19T08:04:35.464Z",
-    "lastCheckedAt": "2026-12-19T08:04:35.464Z"
-  },
-  {
     "id": "e442ae3cea1757d1",
     "slug": "healthon-half-marathon-dehradun",
     "title": "Healthon Half Marathon Dehradun",
@@ -3359,6 +3318,56 @@
     "firstSeenAt": "2026-12-02T12:32:05.523Z",
     "lastSeenAt": "2026-12-19T08:04:35.463Z",
     "lastCheckedAt": "2026-12-19T08:04:35.463Z"
+  },
+  {
+    "id": "af17933bd81b8204",
+    "slug": "arz-kiya-hai-by-mukul-sharma",
+    "title": "Arz Kiya Hai By Mukul Sharma",
+    "description": "Some feelings are too deep for conversations, some stories too personal to tell, and some emotions find their way out only through poetry.\n\nArz Kiya Hai , by Mukul Sharma, is an intimate poetry and storytelling experience that brings to life the emotions we all carry within us. Through heartfelt poetry, relatable stories, wit and reflections on everyday life, Mukul take you on a journey through love, heartbreak, relationships, nostalgia and the beautiful complexities of being human. A show that make you smile, takes you back to memories your thought you had forgotten, and perhaps leaves you with a few words that fell like they were written just for you.\n\nWhether it's the laughter of a familiar moment, the ache of an unfinished story, or the comfort of knowing someone else feels the same, Arz Kiya Hai is an evening where words connect hearts and emotions find their voice.\n\nCome experience poetry beyond the page - live , heartfelt and unforgettable.",
+    "startAt": "2027-01-17T18:00:00+05:30",
+    "endAt": "2027-01-17T20:00:00+05:30",
+    "venue": {
+      "name": "Fluid - Rooftop Bar Lounge: Dehradun",
+      "address": "Body Guard, 30/1, Canal Road, Saundhon wali, Chironwali, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "area": "Chironwali",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.3505,
+        "lng": 78.0655
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/arz-kiya-hai-by-mukul-sharma/3900031117189008",
+        "checkedAt": "2026-12-19T09:25:52.270Z",
+        "confidence": 1
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/arz-kiya-hai-by-mukul-sharma/3900031117189008",
+        "checkedAt": "2026-12-19T08:04:35.464Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-19T08:04:35.464Z",
+    "lastSeenAt": "2026-12-19T09:25:52.270Z",
+    "lastCheckedAt": "2026-12-19T09:25:52.270Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-19T09:25:52.316Z"
   },
   {
     "id": "d5f6a21b7e497e9f",
