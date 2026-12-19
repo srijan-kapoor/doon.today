@@ -1,5 +1,45 @@
 [
   {
+    "id": "eba5d57ffe882ad1",
+    "slug": "j-one-live-bollywood-night",
+    "title": "J.ONE Live - Bollywood Night",
+    "description": "Get ready for a night of Bollywood beats, chart-topping hits and nonstop entertainment as Studio XO Dehradun presents J.ONE Bollywood Night. Featuring J.ONE, this Friday night promises an exciting musical experience filled with the best of Bollywood music, infectious rhythms and dance floor favourites. Get ready to groove to familiar melodies, sing along to your favourite tracks and enjoy an evening packed with music and vibrant energy. Whether you love Bollywood classics or the latest hits, this night is all about celebrating the music that brings everyone together. Join us on Friday, 18 December, from 8:00 PM onwards at Studio XO Dehradun for an unforgettable Bollywood night. Bring your friends, hit the dance floor and let the Bollywood vibes take over!",
+    "startAt": "2026-12-18T20:00:00+05:30",
+    "endAt": "2026-12-18T22:00:00+05:30",
+    "venue": {
+      "name": "Studio XO Bar: Dehradun",
+      "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3722,
+        "lng": 78.0787
+      }
+    },
+    "categories": [
+      "Live shows"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/jone-live-bollywood-night/3900031314251228",
+        "checkedAt": "2026-12-18T19:00:03.549Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-17T19:06:35.615Z",
+    "lastSeenAt": "2026-12-18T19:00:03.549Z",
+    "lastCheckedAt": "2026-12-18T19:00:03.549Z"
+  },
+  {
     "id": "1a186f67bb8b462e",
     "slug": "dehradun-marketing-professionals-mixer",
     "title": "Dehradun Marketing Professionals Mixer",
