@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-20T08:21:47.721Z",
+  "ranAt": "2026-12-20T18:35:14.756Z",
   "ran": [
     "allevents",
     "virasat",
@@ -34,17 +34,17 @@
     "allevents": {
       "status": "ok",
       "events": 45,
-      "review": 6,
+      "review": 10,
       "diagnostics": {
         "candidates": 45,
-        "flaggedForReview": 6,
+        "flaggedForReview": 10,
         "eventPagesFetched": 30,
         "pricesFound": 1,
-        "timesFound": 29,
+        "timesFound": 21,
         "eventPagesFailed": 0
       },
-      "lastAttemptAt": "2026-12-20T08:21:47.721Z",
-      "lastSuccessAt": "2026-12-20T08:21:47.721Z",
+      "lastAttemptAt": "2026-12-20T18:35:14.756Z",
+      "lastSuccessAt": "2026-12-20T18:35:14.756Z",
       "consecutiveFailures": 0
     },
     "virasat": {
@@ -56,8 +56,8 @@
         "headlineCandidates": 31,
         "eventsParsed": 31
       },
-      "lastAttemptAt": "2026-12-20T08:21:47.721Z",
-      "lastSuccessAt": "2026-12-20T08:21:47.721Z",
+      "lastAttemptAt": "2026-12-20T18:35:14.756Z",
+      "lastSuccessAt": "2026-12-20T18:35:14.756Z",
       "consecutiveFailures": 0
     },
     "thrillzone": {
@@ -68,8 +68,8 @@
         "cards": 12,
         "eventsParsed": 2
       },
-      "lastAttemptAt": "2026-12-20T08:21:47.721Z",
-      "lastSuccessAt": "2026-12-20T08:21:47.721Z",
+      "lastAttemptAt": "2026-12-20T18:35:14.756Z",
+      "lastSuccessAt": "2026-12-20T18:35:14.756Z",
       "consecutiveFailures": 0
     },
     "literaturefestival": {
@@ -80,8 +80,8 @@
         "festivalDates": "2026-11-27/2026-11-29",
         "sessionsParsed": 0
       },
-      "lastAttemptAt": "2026-12-20T08:21:47.721Z",
-      "lastSuccessAt": "2026-12-20T08:21:47.721Z",
+      "lastAttemptAt": "2026-12-20T18:35:14.756Z",
+      "lastSuccessAt": "2026-12-20T18:35:14.756Z",
       "consecutiveFailures": 0
     },
     "meetup": {
@@ -92,8 +92,8 @@
         "candidates": 5,
         "eventsParsed": 0
       },
-      "lastAttemptAt": "2026-12-20T08:21:47.721Z",
-      "lastSuccessAt": "2026-12-20T08:21:47.721Z",
+      "lastAttemptAt": "2026-12-20T18:35:14.756Z",
+      "lastSuccessAt": "2026-12-20T18:35:14.756Z",
       "consecutiveFailures": 0
     },
     "gdg": {
@@ -105,18 +105,18 @@
         "listed": 0,
         "eventsParsed": 0
       },
-      "lastAttemptAt": "2026-12-20T08:21:47.721Z",
-      "lastSuccessAt": "2026-12-20T08:21:47.721Z",
+      "lastAttemptAt": "2026-12-20T18:35:14.756Z",
+      "lastSuccessAt": "2026-12-20T18:35:14.756Z",
       "consecutiveFailures": 0
     },
     "instagram": {
       "status": "ok",
       "events": 0,
-      "review": 8,
+      "review": 4,
       "diagnostics": {
         "handles": 19,
         "collected": 0,
-        "started": 0,
+        "started": 19,
         "abandoned": 0,
         "read": 0,
         "announcements": 0,
@@ -131,43 +131,43 @@
           "model": "claude-haiku-5-5"
         }
       },
-      "lastAttemptAt": "2026-12-20T08:21:47.721Z",
-      "lastSuccessAt": "2026-12-20T08:21:47.721Z",
+      "lastAttemptAt": "2026-12-20T18:35:14.756Z",
+      "lastSuccessAt": "2026-12-20T18:35:14.756Z",
       "consecutiveFailures": 0
     },
     "bookmyshow": {
       "status": "ok",
-      "events": 8,
+      "events": 4,
       "review": 0,
       "diagnostics": {
-        "cards": 31,
-        "dehradunLinks": 14,
+        "cards": 21,
+        "dehradunLinks": 12,
         "eventPagesFailed": 0,
         "eventPagesSkipped": 0,
-        "eventsParsed": 8
+        "eventsParsed": 4
       },
-      "lastAttemptAt": "2026-12-20T08:21:47.721Z",
-      "lastSuccessAt": "2026-12-20T08:21:47.721Z",
+      "lastAttemptAt": "2026-12-20T18:35:14.756Z",
+      "lastSuccessAt": "2026-12-20T18:35:14.756Z",
       "consecutiveFailures": 0
     },
     "sortmyscene": {
       "status": "ok",
-      "events": 12,
+      "events": 10,
       "review": 0,
       "diagnostics": {
         "pages": 1,
-        "listed": 12,
-        "eventsParsed": 12
+        "listed": 10,
+        "eventsParsed": 10
       },
-      "lastAttemptAt": "2026-12-20T08:21:47.721Z",
-      "lastSuccessAt": "2026-12-20T08:21:47.721Z",
+      "lastAttemptAt": "2026-12-20T18:35:14.756Z",
+      "lastSuccessAt": "2026-12-20T18:35:14.756Z",
       "consecutiveFailures": 0
     }
   },
   "output": {
-    "published": 79,
+    "published": 67,
     "review": 0,
-    "dropped": 2
+    "dropped": 0
   },
   "health": "healthy",
   "primarySourcesAvailable": [
@@ -179,7 +179,7 @@
   "primarySources": {
     "district": {
       "lastSuccessAt": "2026-12-20T00:10:53.923Z",
-      "ageHours": 8.2,
+      "ageHours": 18.4,
       "fresh": true
     }
   }

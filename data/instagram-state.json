@@ -23,7 +23,10 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vlclmesomz81s",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "3494a3d5e69d": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -61,7 +64,10 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vlhd1cccrn6sy6",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "e040d23c04b2": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -81,7 +87,10 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vlm92f3ejzsssp",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "1bdf78e536a6": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -128,7 +137,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vlrv2ch01aveev",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "d86fbe036a59": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -139,7 +151,10 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vlwa1d14tgz9ob",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "43d40805e62b": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -164,7 +179,10 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vm152avw9fguxx",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "e1613347e983": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -231,7 +249,10 @@
         "4021671559198300021",
         "4021398360611329568"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vm5u1sikjbuftu",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "20ae9c76aa25": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -270,7 +291,10 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vma81fxfur3r0u",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "7173ecff1e8a": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -286,7 +310,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vmg48r3tvdzf4",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "5e87e463fb91": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -325,7 +352,10 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vml524hgiwujw3",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "29511b8ce420": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -351,7 +381,10 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vmq01re5r1h6n6",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "e1953a317e5d": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -394,7 +427,10 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vmuv1dgdtncdd3",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "06ad4fb7617a": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -445,7 +481,10 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vmzx1a6grx4a8x",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "63e26dcd561c": {
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
@@ -454,10 +493,16 @@
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_mxw6vn7r186hqd2pq0",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      }
     },
     "cc84aaf7bef0": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxw6vndk1ugqb5qr54",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      },
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
@@ -517,7 +562,10 @@
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxw6vnid1k0gupfgyx",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      },
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
@@ -554,7 +602,10 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxw6vnnkandry6gne",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      },
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
@@ -566,7 +617,10 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxw6vnsc1bwgsdyn4f",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      },
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
@@ -595,7 +649,10 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_mxw6vnwj1yjxhsnxm4",
+        "startedAt": "2026-12-20T18:38:16.023Z"
+      },
       "lastFetchedAt": "2026-12-19T18:36:51.186Z",
       "lastError": "",
       "seen": [
@@ -894,53 +951,6 @@
       "lastCheckedAt": "2026-12-11T18:23:02.389Z"
     },
     {
-      "id": "a8652d420fddc755",
-      "slug": "chapter-46-the-year-end-celebration",
-      "title": "Chapter 46 - The Year-End Celebration",
-      "description": "THE LAST CHAPTER OF 2026. 🏔️🌲\n\nSome journeys deserve a beautiful ending.\n\nThis December, Doon Walkers is heading to KANASAR × MOILA TOP for a two-day mountain escape filled with scenic trails, beautiful views, a cosy stay, bonfire nights, games and unforgettable community moments.\n\n✨ DOON WALKERS | CHAPTER 46 – THE YEAR-END CELEBRATION\n\n19–20 December 2026\n📍 Kanasar & Moila Top, Uttarakhand\n💰 ₹3,999 per person\n👥 Only 22 Seats Available\n\nWHAT’S INCLUDED?\n• Round-trip transport from Dehradun\n• 1-night stay (quad sharing)\n• 5 meals\n• Mountain trails & exploration\n• Bonfire, games & community time\n\nTwo days. One final adventure. One beautiful way to end 2026.\n\n⏳ Registrations close on 16 December or as soon as all 22 seats are filled — whichever comes first.\n\nReady to be part of our last ",
-      "startAt": "2026-12-19",
-      "endAt": "2026-12-20",
-      "venue": {
-        "name": "Kanasar & Moila Top, Uttarakhand",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Outdoors",
-        "Meetups"
-      ],
-      "pricing": {
-        "type": "paid",
-        "minPrice": 3999,
-        "currency": "INR"
-      },
-      "howToJoin": "Link in bio (registration)",
-      "organizer": "doon_walkers",
-      "posts": [
-        "https://www.instagram.com/p/DgsJm17RE05",
-        "https://www.instagram.com/p/Dgpe2XKSWW-"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/DgsJm17RE05",
-          "checkedAt": "2026-12-09T15:04:09.490Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-09T15:04:09.490Z",
-      "lastSeenAt": "2026-12-09T15:04:09.490Z",
-      "lastCheckedAt": "2026-12-09T15:04:09.490Z"
-    },
-    {
       "id": "2b898469682861b7",
       "slug": "a-christmas-carol-movie-screening",
       "title": "A Christmas Carol movie screening",
@@ -987,57 +997,6 @@
       "lastCheckedAt": "2026-12-13T16:12:40.969Z"
     },
     {
-      "id": "7a3c7d6e3606373a",
-      "slug": "echoes-of-chamba",
-      "title": "Echoes of Chamba",
-      "description": "Another post (https://www.instagram.com/p/Dg-LQ-pGrNe) gives the time as 10:00.\n\nAnother post (https://www.instagram.com/p/Dg-LQ-pGrNe) gives the venue as Torque Tales Moto Cafe, Kothal Gate, Mussoorie Road.\n\nAnother post (https://www.instagram.com/p/DhA2X6BhaOQ) gives the time as 20:00.\n\nAnother post (https://www.instagram.com/p/DhA2X6BhaOQ) gives the venue as Bonfire in Chamba, Uttarakhand.\n\nAnother post (https://www.instagram.com/p/Dg_uREhhw5S) gives the time as 10:00.\n\nAnother post (https://www.instagram.com/p/Dg_uREhhw5S) gives the venue as Torque Tales Moto Cafe, Dehradun (meet 9:30 am).\n\nAnother post (https://www.instagram.com/p/Dg7sx06TOJV) gives the time as 20:00.\n\nAnother post (https://www.instagram.com/p/Dg7sx06TOJV) gives the venue as Bonfire in Chamba, Uttarakhand.\n\n210 km. 2 days. 1 bonfire. Echoes of Chamba is back in its winter coat 🏔️\n\nSat–Sun, 19–20 Dec. 210 km, overnight.\nDay 1: REV HQ → Mussoorie → Suwakholi → Dhanaulti (breakfast) → Kanatal → Chamba. Bonfire at night 🔥\nDay 2: Tehri lake viewpoint → Narendranagar → Rishikesh → Doon, home by 4 pm.\n\nMeet 7:00, flag-off 7:30 from Al Fresco (REV HQ). Mornings up top are 0–5°C, so layer up.\nBeginner? Come along. Lead in front, sweep at the back, regroup at every stop.\n\nWho was on the last one? 👇\n\nRoute, plans and booking: revmc.in (link in bio)",
-      "startAt": "2026-12-19T07:30:00+05:30",
-      "endAt": "2026-12-20T16:00:00+05:30",
-      "venue": {
-        "name": "REV HQ, Ballupur (Al Fresco), Dehradun",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Outdoors",
-        "Meetups"
-      ],
-      "pricing": {
-        "type": "unknown",
-        "currency": "INR"
-      },
-      "howToJoin": "Route, plans and booking at revmc.in (link in bio)",
-      "organizer": "rev_motoclub",
-      "posts": [
-        "https://www.instagram.com/p/Dg1bpS9Cvss",
-        "https://www.instagram.com/p/Dg7sx06TOJV",
-        "https://www.instagram.com/p/Dg9JiyXI8ab",
-        "https://www.instagram.com/p/Dg_uREhhw5S",
-        "https://www.instagram.com/p/DhA2X6BhaOQ",
-        "https://www.instagram.com/p/Dg-LQ-pGrNe",
-        "https://www.instagram.com/p/DhCTnwfnxFf"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/Dg1bpS9Cvss",
-          "checkedAt": "2026-12-13T16:12:40.969Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-13T16:12:40.969Z",
-      "lastSeenAt": "2026-12-18T08:44:47.644Z",
-      "lastCheckedAt": "2026-12-18T08:44:47.644Z"
-    },
-    {
       "id": "a35acf018bb48c08",
       "slug": "rev-lohri-night",
       "title": "REV Lohri Night",
@@ -1079,94 +1038,6 @@
       "firstSeenAt": "2026-12-13T16:12:40.969Z",
       "lastSeenAt": "2026-12-13T16:12:40.969Z",
       "lastCheckedAt": "2026-12-13T16:12:40.969Z"
-    },
-    {
-      "id": "bd9371fd08d2543f",
-      "slug": "catan-championship",
-      "title": "Catan Championship",
-      "description": "🎲 THE CATAN CHAMPIONSHIP IS HERE! 🏆\n\nThink you have what it takes to become the ultimate Catan champion? 🌍\n\nJoin us for an evening of strategy, trading, competition and fun at Board & Banter!\n\n🏆 Winner gets 1 Month Membership worth ₹1,500!\n📅 Sunday, December 20\n⏰ 5 PM onwards\n🎟️ Entry Fee: ₹200\n\nGather your resources, build your settlements and outsmart your opponents!\n\n📍 Board & Banter, Doon University Road, Mothrowala, Dehradun.\n\nLimited seats available! DM us to register.",
-      "startAt": "2026-12-20T17:00:00+05:30",
-      "venue": {
-        "name": "Board and Banter, Doon University Road, Mothrowala, Dehradun",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Games"
-      ],
-      "pricing": {
-        "type": "paid",
-        "minPrice": 200,
-        "currency": "INR"
-      },
-      "howToJoin": "DM @boardandbanter.ddn to register (limited seats)",
-      "organizer": "boardandbanter.ddn",
-      "posts": [
-        "https://www.instagram.com/p/Dg7Z07_Bk_U"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/Dg7Z07_Bk_U",
-          "checkedAt": "2026-12-15T21:52:13.304Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-15T21:52:13.304Z",
-      "lastSeenAt": "2026-12-15T21:52:13.304Z",
-      "lastCheckedAt": "2026-12-15T21:52:13.304Z"
-    },
-    {
-      "id": "a686d9e613d5233f",
-      "slug": "sunday-sunset-hike-to-dwara-hill-top",
-      "title": "Sunday Sunset Hike to Dwara Hill Top",
-      "description": "This Sunday 20/12/26\nSunday Sunset Hike 02:45 pm\nWe're back with another Sunset Hike\n\nThis Sunday morning we're occupied, so we're doing an Evening Hike instead.\n\nLocation is Dwara Hill Top - a beautiful spot most of you have visited, but this time we'll go via the trail. A little road walk + trails. Anyone can join, it's a really nice route.\n\nLet's make more Winter Hike memories, just like last time.\n\nSee you this Sunday\n\nRemaining details will be shared on Friday.\n\nThank you",
-      "startAt": "2026-12-20T14:45:00+05:30",
-      "venue": {
-        "name": "Dwara Hill Top, Dehradun (meeting point Maldevta - Shastradhara Chowk)",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Outdoors",
-        "Fitness"
-      ],
-      "pricing": {
-        "type": "free",
-        "currency": "INR"
-      },
-      "howToJoin": "Details will be shared in the WhatsApp group; meet at Maldevta - Shastradhara Chowk",
-      "organizer": "the5amclub.in",
-      "posts": [
-        "https://www.instagram.com/p/Dg9PW7YTYg1"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/Dg9PW7YTYg1",
-          "checkedAt": "2026-12-17T08:39:13.843Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-17T08:39:13.843Z",
-      "lastSeenAt": "2026-12-17T08:39:13.843Z",
-      "lastCheckedAt": "2026-12-17T08:39:13.843Z"
     },
     {
       "id": "8b5bc5de8938ee46",
