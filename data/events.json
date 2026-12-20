@@ -43,48 +43,6 @@
     "lastCheckedAt": "2026-12-09T15:47:22.275Z"
   },
   {
-    "id": "081bace4eaba4692",
-    "slug": "chica-s-first-anniversary-ft-sahil-gulati",
-    "title": "CHICA's First Anniversary ft. Sahil Gulati",
-    "description": "Book online tickets for CHICA's First Anniversary ft. Sahil Gulati in Dehradun on BookMyShow which is nightlife event",
-    "startAt": "2026-12-19T21:00:00+05:30",
-    "endAt": "2026-12-20T00:00:00+05:30",
-    "venue": {
-      "name": "Chica: Dehradun",
-      "address": "Pranav Tower, 210, Rajpur Road, Opposite GRD, IAS Officers Colony, Rajpur, Dehradun, Uttarakhand 248009, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3855,
-        "lng": 78.0905
-      }
-    },
-    "categories": [
-      "Books"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/chicas-first-anniversary-ft-sahil-gulati/3900031243453355",
-        "checkedAt": "2026-12-19T18:33:13.736Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-09T00:49:44.942Z",
-    "lastSeenAt": "2026-12-19T18:33:13.736Z",
-    "lastCheckedAt": "2026-12-19T18:33:13.736Z"
-  },
-  {
     "id": "ee2752d51b7cadc1",
     "slug": "pottery-date-workshop-2026-12-20",
     "title": "Pottery Date Workshop",
@@ -485,7 +443,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/ghar-an-open-mic-for-words-by-tape-a-tale-dehradun-apr19-2026-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.880Z",
+        "checkedAt": "2026-12-20T00:10:55.213Z",
         "confidence": 0.95
       },
       {
@@ -502,8 +460,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-18T07:29:45.462Z",
-    "lastSeenAt": "2026-12-19T18:35:50.186Z",
-    "lastCheckedAt": "2026-12-19T18:35:50.186Z",
+    "lastSeenAt": "2026-12-20T00:10:55.213Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.213Z",
     "sequence": 5,
     "modifiedAt": "2026-12-04T00:08:46.648Z"
   },
@@ -740,7 +698,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/play-n-learn-christmas-magic-mall-of-dehradun-dec24-2026-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.883Z",
+        "checkedAt": "2026-12-20T00:10:55.214Z",
         "confidence": 0.95
       }
     ],
@@ -750,8 +708,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-18T08:42:14.148Z",
-    "lastSeenAt": "2026-12-19T00:10:45.883Z",
-    "lastCheckedAt": "2026-12-19T00:10:45.883Z",
+    "lastSeenAt": "2026-12-20T00:10:55.214Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.214Z",
     "occurrences": [
       "2026-12-24T05:30:00.000Z",
       "2026-12-25T05:30:00.000Z"
@@ -968,6 +926,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
@@ -1154,7 +1113,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.882Z",
+        "checkedAt": "2026-12-20T00:10:55.212Z",
         "confidence": 0.95
       },
       {
@@ -1170,8 +1129,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-19T18:33:13.736Z",
-    "lastCheckedAt": "2026-12-19T18:33:13.736Z",
+    "lastSeenAt": "2026-12-20T00:10:55.212Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.212Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -1241,7 +1200,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/kanha-kamboj-live-in-dehradun-doon-ki-mehfil-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.881Z",
+        "checkedAt": "2026-12-20T00:10:55.213Z",
         "confidence": 0.95
       }
     ],
@@ -1251,8 +1210,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-18T08:42:14.147Z",
-    "lastSeenAt": "2026-12-19T00:10:45.881Z",
-    "lastCheckedAt": "2026-12-19T00:10:45.881Z"
+    "lastSeenAt": "2026-12-20T00:10:55.213Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.213Z"
   },
   {
     "id": "de274f2df69578b8",
@@ -1336,7 +1295,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.882Z",
+        "checkedAt": "2026-12-20T00:10:55.213Z",
         "confidence": 0.95
       }
     ],
@@ -1346,8 +1305,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastCheckedAt": "2026-12-19T00:10:45.882Z"
+    "lastSeenAt": "2026-12-20T00:10:55.213Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.213Z"
   },
   {
     "id": "2be40eb63c73de54",
@@ -1738,7 +1697,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/never-have-i-ever-new-years-eve-party-dehradun-social-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.882Z",
+        "checkedAt": "2026-12-20T00:10:55.211Z",
         "confidence": 0.95
       }
     ],
@@ -1748,8 +1707,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastCheckedAt": "2026-12-19T00:10:45.882Z"
+    "lastSeenAt": "2026-12-20T00:10:55.211Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.211Z"
   },
   {
     "id": "2f5a047309a18b6c",
@@ -1887,7 +1846,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.883Z",
+        "checkedAt": "2026-12-20T00:10:55.214Z",
         "confidence": 0.95
       },
       {
@@ -1909,8 +1868,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-12T16:59:51.104Z",
-    "lastSeenAt": "2026-12-19T18:33:13.736Z",
-    "lastCheckedAt": "2026-12-19T18:33:13.736Z",
+    "lastSeenAt": "2026-12-20T00:10:55.214Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.214Z",
     "sequence": 2,
     "modifiedAt": "2026-12-14T00:11:01.022Z"
   },
@@ -2233,6 +2192,49 @@
     "firstSeenAt": "2026-12-17T19:06:35.615Z",
     "lastSeenAt": "2026-12-19T18:33:13.735Z",
     "lastCheckedAt": "2026-12-19T18:33:13.735Z"
+  },
+  {
+    "id": "9ec97d4349348362",
+    "slug": "the-deli-s-year-end-affair-dehradun",
+    "title": "The Deli's Year-End Affair | Dehradun",
+    "description": "As the year comes to a close, it's time to gather your favourite people, raise a toast to the memories made, and welcome everything that lies ahead. Join us at Smoke House Deli for an evening of good food, great company, and celebrations that carry on into the new year. Whether you're catching up with old friends, planning a much-needed evening out, or simply looking for a reason to celebrate, expect an experience filled with delicious food, easy conversations, laughter, and moments worth remembering. Settle in, enjoy the company around your table, share stories from the year gone by, and make room for new memories. From intimate dinners to lively get-togethers, it's all about celebrating the little things that make an evening special. Because the best celebrations don't always need an occasion. Sometimes, all you need is good food, your favourite people, and the right atmosphere. So bring your gang, come hungry, and get ready to toast to new beginnings, familiar faces, and many more reasons to celebrate. Here's to good times, great conversations, and a year that deserves one last celebration!",
+    "startAt": "2026-12-31T15:30:00.000Z",
+    "endAt": "2026-12-31T18:30:00.000Z",
+    "venue": {
+      "name": "Smoke House Deli | Hathibarkala Salwala, Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "area": "Hathibarkala",
+      "areaFrom": "text",
+      "geo": {
+        "lat": 30.3431,
+        "lng": 78.0482
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 1000,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/the-delis-yearend-affair-dehradun-copy-dec31-2026-buy-tickets",
+        "checkedAt": "2026-12-20T00:10:55.213Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-20T00:10:55.213Z",
+    "lastSeenAt": "2026-12-20T00:10:55.213Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.213Z"
   },
   {
     "id": "ea8c502be46fb1f2",
@@ -2703,7 +2705,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.883Z",
+        "checkedAt": "2026-12-20T00:10:55.214Z",
         "confidence": 0.95
       },
       {
@@ -2719,8 +2721,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-19T18:33:13.737Z",
-    "lastCheckedAt": "2026-12-19T18:33:13.737Z",
+    "lastSeenAt": "2026-12-20T00:10:55.214Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.214Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -2754,7 +2756,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.882Z",
+        "checkedAt": "2026-12-20T00:10:55.213Z",
         "confidence": 0.95
       }
     ],
@@ -2764,8 +2766,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastCheckedAt": "2026-12-19T00:10:45.882Z",
+    "lastSeenAt": "2026-12-20T00:10:55.213Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.213Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2890,7 +2892,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.881Z",
+        "checkedAt": "2026-12-20T00:10:55.208Z",
         "confidence": 0.95
       },
       {
@@ -2906,8 +2908,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-19T18:33:13.737Z",
-    "lastCheckedAt": "2026-12-19T18:33:13.737Z",
+    "lastSeenAt": "2026-12-20T00:10:55.208Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.208Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -3166,7 +3168,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-19T00:10:45.878Z",
+        "checkedAt": "2026-12-20T00:10:55.213Z",
         "confidence": 0.95
       }
     ],
@@ -3176,8 +3178,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-19T00:10:45.878Z",
-    "lastCheckedAt": "2026-12-19T00:10:45.878Z"
+    "lastSeenAt": "2026-12-20T00:10:55.213Z",
+    "lastCheckedAt": "2026-12-20T00:10:55.213Z"
   },
   {
     "id": "4adc16d3d6234306",

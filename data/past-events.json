@@ -1,5 +1,45 @@
 [
   {
+    "id": "081bace4eaba4692",
+    "slug": "chica-s-first-anniversary-ft-sahil-gulati",
+    "title": "CHICA's First Anniversary ft. Sahil Gulati",
+    "description": "Book online tickets for CHICA's First Anniversary ft. Sahil Gulati in Dehradun on BookMyShow which is nightlife event",
+    "startAt": "2026-12-19T21:00:00+05:30",
+    "endAt": "2026-12-20T00:00:00+05:30",
+    "venue": {
+      "name": "Chica: Dehradun",
+      "address": "Pranav Tower, 210, Rajpur Road, Opposite GRD, IAS Officers Colony, Rajpur, Dehradun, Uttarakhand 248009, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3855,
+        "lng": 78.0905
+      }
+    },
+    "categories": [
+      "Books"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/chicas-first-anniversary-ft-sahil-gulati/3900031243453355",
+        "checkedAt": "2026-12-19T18:33:13.736Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-09T00:49:44.942Z",
+    "lastSeenAt": "2026-12-19T18:33:13.736Z",
+    "lastCheckedAt": "2026-12-19T18:33:13.736Z"
+  },
+  {
     "id": "88f3e495468307b4",
     "slug": "doon-ki-shaam",
     "title": "Doon Ki Shaam",
