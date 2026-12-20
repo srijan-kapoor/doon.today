@@ -792,6 +792,49 @@
     "lastCheckedAt": "2026-12-19T18:36:51.186Z"
   },
   {
+    "id": "8986c534f0c7fb93",
+    "slug": "cosmic-conversations-supermoons-and-astronomy-research",
+    "title": "Cosmic Conversations: supermoons and astronomy research",
+    "description": "Dehradun Astronomy Club (DAC) invites you to an enriching discussion on supermoons and astronomy research at Cafe Laata on 24th December, from 5.00 to 6.30 pm. With two astronomers in our midst, Dr. Sarah Ann Bird, Associate Professor of Astronomy, China Three Gorges University and Dr. Shivani Bhandari, Astrophysicist and Commissioning Scientist, Square Kilometre Array Observatory, Australia, we will discuss the wonders of the world of astronomy and invite questions from the audience. This is your chance to learn about the latest developments in astronomy look at the night sky from a whole new perspective! Interested? Call at +91-7409038443\n\nOrganized by @dehradun_astronomy_club. How to join: Call +91-7409038443",
+    "startAt": "2026-12-24T17:00:00+05:30",
+    "endAt": "2026-12-24T18:30:00+05:30",
+    "venue": {
+      "name": "Cafe Laata, Jakhan",
+      "city": "Dehradun",
+      "area": "Jakhan",
+      "areaFrom": "text"
+    },
+    "categories": [
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhHmcn0TYBY",
+        "checkedAt": "2026-12-20T04:09:44.781Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhHmcn0TYBY",
+        "checkedAt": "2026-12-19T18:36:51.186Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-20T04:09:44.781Z",
+    "lastSeenAt": "2026-12-20T04:09:44.781Z",
+    "lastCheckedAt": "2026-12-20T04:09:44.781Z"
+  },
+  {
     "id": "03cd7a7f3e8a5f05",
     "slug": "alboe-hybrid-live-dehradun-24th-december",
     "title": "Alboe (Hybrid Live) :: Dehradun :: 24th December",
