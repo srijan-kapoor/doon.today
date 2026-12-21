@@ -1,5 +1,47 @@
 [
   {
+    "id": "3e68c7e746736458",
+    "slug": "zumba-instructor-training-with-steve-frank-in-uttarakhand-in",
+    "title": "Zumba Instructor Training with Steve Frank in Uttarakhand, IN",
+    "description": "Included with Session: Instructor Training Manual + Review Videos Certificate of Completion Fitness Certification Credits (varies by country) CEC/CEUs: AFAA 8, ACE 0.7, CANFITPRO 4, AEA 4, REPS NZ 5, AUSACTIVE 5, NCTRC 0.85 What to Expect: Pre-Training Session Optional to join/Highly recommended (Your Zumba Education Specialist will send you an email notification with the date and time). Learn how to teach the basic steps to the four Zumba® core rhythms: Merengue, Salsa, Cumbia, and Reggaeton. Using the Zumba® formula, learn how to identify different parts of a song and apply the basic steps to build an effective Zumba class. Practice live with a Zumba Education Specialist to gain confidence to teach sooner. Receive your license to begin teaching Zumba® classes immediately. Get access to even more tools to help you start teaching faster and changing lives sooner. Get the opportunity to receive monthly choreo and music + ongoing support. You may also like the following events from Zumba Fitness : Happening on, 12th April, 08:30 am, Zumba Instructor Training with Lucrecia Venosta in Union City, NJ, US in Union City Happening on, 24th October, 07:00 am, Zumba Instructor Training with Laura Angel in Saint Louis, MO, US in St. Louis Happening on, 25th October, 08:00 am, Formación de instructores de Zumba con Karla Mead en Miami, Florida, EE. UU. in Miami Also check out other Dance events in Dehradun , Entertainment events in Dehradun , Health & Wellness events in Dehradun .",
+    "startAt": "2026-12-20T19:00:00+05:30",
+    "endAt": "2026-12-21T04:30:00+05:30",
+    "venue": {
+      "name": "The Creative Hub 88 MIG Building, Near Hotel Him Palace, , Nehru Colong, Dehra Dun, Uttarakhand, IN 248001",
+      "address": "484 Haridwar Road, Dronpuri, Ajabpur Kalan, Dehradun 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.30009,
+        "lng": 78.04996
+      }
+    },
+    "categories": [
+      "Music",
+      "Workshop",
+      "Wellness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/zumba-instructor-training-with-steve-frank-in-uttarakhand-in/200031276561653",
+        "checkedAt": "2026-12-20T18:35:14.990Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-20T08:21:47.936Z",
+    "lastSeenAt": "2026-12-20T18:35:14.990Z",
+    "lastCheckedAt": "2026-12-20T18:35:14.990Z"
+  },
+  {
     "id": "b667fd3ef837c94d",
     "slug": "christmas-market",
     "title": "Christmas Market",
@@ -90,6 +132,46 @@
     "lastCheckedAt": "2026-12-20T08:21:47.933Z",
     "sequence": 2,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
+  },
+  {
+    "id": "930dd0a0ae6c4e49",
+    "slug": "sufi-night-ft-sana-khan",
+    "title": "Sufi Night ft. Sana Khan",
+    "description": "Get ready for an enchanting evening of soulful melodies and captivating Sufi music as Studio XO Dehradun presents Sana Khan Sufi Night. Featuring Sana Khan, The Voice of Nooran Sisters, this evening promises a beautiful musical experience filled with heartfelt vocals, powerful melodies and the timeless essence of Sufi music. Let yourself get immersed in the magic of soulful singing as the music creates an atmosphere of emotion, devotion and musical harmony. Experience an evening where every melody touches the heart and every rhythm brings you closer to the spirit of Sufi music. Join us on Sunday, 20 December, at 8:00 PM at Studio XO Dehradun for an unforgettable night of music and soulful vibes. Gather your friends and be part of an evening that celebrates the beauty and magic of Sufi music.",
+    "startAt": "2026-12-20T20:00:00+05:30",
+    "endAt": "2026-12-20T22:00:00+05:30",
+    "venue": {
+      "name": "Studio XO Bar: Dehradun",
+      "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3722,
+        "lng": 78.0787
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/sufi-night-ft-sana-khan/3900031307499944",
+        "checkedAt": "2026-12-20T18:35:14.990Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-17T08:35:36.423Z",
+    "lastSeenAt": "2026-12-20T18:35:14.990Z",
+    "lastCheckedAt": "2026-12-20T18:35:14.990Z"
   },
   {
     "id": "5ab15f9dba73af7e",
@@ -6880,43 +6962,5 @@
     "firstSeenAt": "2026-11-01T16:21:08.545Z",
     "lastSeenAt": "2026-11-19T04:11:39.124Z",
     "lastCheckedAt": "2026-11-19T04:11:39.124Z"
-  },
-  {
-    "id": "ba8c96074151b881",
-    "slug": "the-real-shutdown",
-    "title": "The Real Shutdown",
-    "description": "",
-    "startAt": "2026-11-20T20:00:00+05:30",
-    "endAt": "2026-11-21T01:30:00+05:30",
-    "venue": {
-      "name": "Romeo Lane",
-      "address": "",
-      "city": "Dehradun",
-      "area": "Malsi"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/the-real-shutdown-nov-20-2026",
-        "externalId": "6afb1c6a7c09ee5f41df8a80",
-        "checkedAt": "2026-11-20T10:12:05.753Z",
-        "confidence": 0.85
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-11-16T23:28:53.769Z",
-    "lastSeenAt": "2026-11-20T10:12:05.753Z",
-    "lastCheckedAt": "2026-11-20T10:12:05.753Z"
   }
 ]
