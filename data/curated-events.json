@@ -2983,5 +2983,47 @@
     "firstSeenAt": "2026-12-20T04:09:44.781Z",
     "lastSeenAt": "2026-12-20T04:09:44.781Z",
     "lastCheckedAt": "2026-12-20T04:09:44.781Z"
+  },
+  {
+    "id": "44526c590b71cc91",
+    "slug": "christmas-hangout-by-dehradun-hangouts-nosibello",
+    "title": "Christmas Hangout by Dehradun Hangouts × Nosibello",
+    "description": "Another post (https://www.instagram.com/p/DhIXnVdEZoU) gives the venue as Nosibello, Mussoorie Road, Purkull, Dehradun. 🎄 Skip the boring Christmas parties! This Christmas, make memories with strangers who might become your favourite people. ❤️ Dehradun, we’re bringing you a full day of Christmas magic at Christmas Hangout by Dehradun Hangouts × Nosibello! 🎅🏻 ✨ What’s happening? 🎨 12 PM – 3 PM: Vision Board Workshop 🎁 4 PM – 6 PM: Secret Santa & Book Hangout 🎤 7 PM onwards: Karaoke & Bonfire 📍 Nosibello, Mussoorie Road, Purkul, Dehradun 📅 Friday, 25 December ⏰ 12 PM – 9 PM Come solo, bring your friends, meet new people, exchange books, sing your heart out and celebrate Christmas the Dehradun Hangout way! 🫶 Comment “CHRISTMAS” or DM us to know more! Keywords: Christmas events in Dehradun, Christmas party Dehradun 2026, things to do in Dehradun, Christmas celebration in Dehradun, Secret Santa e\n\nOrganized by @dehradun_hangouts. How to join: Comment CHRISTMAS or DM @dehradun_hangouts",
+    "startAt": "2026-12-25T12:00:00+05:30",
+    "endAt": "2026-12-25T21:00:00+05:30",
+    "venue": {
+      "name": "Nosibello, Mussoorie Road, Purkul, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups",
+      "Art"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhLCRTUINb3",
+        "checkedAt": "2026-12-21T10:26:41.577Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhLCRTUINb3",
+        "checkedAt": "2026-12-21T09:10:09.610Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-21T10:26:41.577Z",
+    "lastSeenAt": "2026-12-21T10:26:41.577Z",
+    "lastCheckedAt": "2026-12-21T10:26:41.577Z"
   }
 ]
