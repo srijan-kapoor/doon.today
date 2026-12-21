@@ -496,6 +496,47 @@
     "lastCheckedAt": "2026-12-21T10:26:41.577Z"
   },
   {
+    "id": "8bff69b7a5a00f37",
+    "slug": "rev-christmas-bonfire-and-easter-egg-hunt",
+    "title": "REV Christmas bonfire and Easter egg hunt",
+    "description": "We have a Christmas plan. It is hidden. 🎄🔥 Fri 25 Dec, from 4 PM: REV at The Hidden Cafe, Jamniwala, Dehradun. Bonfire, guitar, road stories and an Easter egg hunt. Yes, an Easter egg hunt at Christmas. The eggs are hidden, like the cafe. Free entry. Food and drinks a la carte: pay for what you order. Riders and non-riders welcome. Stay as long as you like (stay option on request). Who are you bringing? 👇 Details: revmc.in (link in bio)\n\nOrganized by @rev_motoclub. How to join: Walk-in; details at revmc.in (link in bio)",
+    "startAt": "2026-12-25T16:00:00+05:30",
+    "venue": {
+      "name": "The Hidden Cafe, Jamniwala, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups",
+      "Games"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhKBculRPnd",
+        "checkedAt": "2026-12-21T10:27:05.115Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhKBculRPnd",
+        "checkedAt": "2026-12-21T09:10:09.610Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-21T10:27:05.115Z",
+    "lastSeenAt": "2026-12-21T10:27:05.115Z",
+    "lastCheckedAt": "2026-12-21T10:27:05.115Z"
+  },
+  {
     "id": "54042fa081e2c796",
     "slug": "the-ixmas-party",
     "title": "The IXMAS Party",
