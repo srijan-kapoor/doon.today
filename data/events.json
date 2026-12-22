@@ -67,7 +67,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/play-n-learn-christmas-magic-mall-of-dehradun-dec24-2026-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.975Z",
+        "checkedAt": "2026-12-22T00:10:41.144Z",
         "confidence": 0.95
       }
     ],
@@ -77,8 +77,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-18T08:42:14.148Z",
-    "lastSeenAt": "2026-12-21T00:10:47.975Z",
-    "lastCheckedAt": "2026-12-21T00:10:47.975Z",
+    "lastSeenAt": "2026-12-22T00:10:41.144Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.144Z",
     "occurrences": [
       "2026-12-24T05:30:00.000Z",
       "2026-12-25T05:30:00.000Z"
@@ -338,6 +338,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
@@ -608,7 +609,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.973Z",
+        "checkedAt": "2026-12-22T00:10:41.143Z",
         "confidence": 0.95
       },
       {
@@ -624,8 +625,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-21T22:07:48.719Z",
-    "lastCheckedAt": "2026-12-21T22:07:48.719Z",
+    "lastSeenAt": "2026-12-22T00:10:41.143Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.143Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -695,7 +696,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/kanha-kamboj-live-in-dehradun-doon-ki-mehfil-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.974Z",
+        "checkedAt": "2026-12-22T00:10:41.144Z",
         "confidence": 0.95
       }
     ],
@@ -705,8 +706,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-18T08:42:14.147Z",
-    "lastSeenAt": "2026-12-21T00:10:47.974Z",
-    "lastCheckedAt": "2026-12-21T00:10:47.974Z"
+    "lastSeenAt": "2026-12-22T00:10:41.144Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.144Z"
   },
   {
     "id": "de274f2df69578b8",
@@ -893,7 +894,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.975Z",
+        "checkedAt": "2026-12-22T00:10:41.144Z",
         "confidence": 0.95
       }
     ],
@@ -903,8 +904,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-21T00:10:47.975Z",
-    "lastCheckedAt": "2026-12-21T00:10:47.975Z"
+    "lastSeenAt": "2026-12-22T00:10:41.144Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.144Z"
   },
   {
     "id": "2be40eb63c73de54",
@@ -1334,7 +1335,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/never-have-i-ever-new-years-eve-party-dehradun-social-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.970Z",
+        "checkedAt": "2026-12-22T00:10:41.142Z",
         "confidence": 0.95
       },
       {
@@ -1350,8 +1351,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastSeenAt": "2026-12-21T22:07:48.720Z",
-    "lastCheckedAt": "2026-12-21T22:07:48.720Z",
+    "lastSeenAt": "2026-12-22T00:10:41.142Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.142Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T09:10:36.701Z"
   },
@@ -1534,7 +1535,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.974Z",
+        "checkedAt": "2026-12-22T00:10:41.143Z",
         "confidence": 0.95
       },
       {
@@ -1556,8 +1557,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-12T16:59:51.104Z",
-    "lastSeenAt": "2026-12-21T22:07:48.718Z",
-    "lastCheckedAt": "2026-12-21T22:07:48.718Z",
+    "lastSeenAt": "2026-12-22T00:10:41.143Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.143Z",
     "sequence": 2,
     "modifiedAt": "2026-12-14T00:11:01.022Z"
   },
@@ -1642,7 +1643,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-year-eve-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.975Z",
+        "checkedAt": "2026-12-22T00:10:41.144Z",
         "confidence": 0.95
       },
       {
@@ -1665,8 +1666,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T00:08:41.223Z",
-    "lastSeenAt": "2026-12-21T22:07:48.718Z",
-    "lastCheckedAt": "2026-12-21T22:07:48.718Z",
+    "lastSeenAt": "2026-12-22T00:10:41.144Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.144Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
@@ -1911,7 +1912,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-delis-yearend-affair-dehradun-copy-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.972Z",
+        "checkedAt": "2026-12-22T00:10:41.143Z",
         "confidence": 0.95
       },
       {
@@ -1927,8 +1928,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T00:10:55.213Z",
-    "lastSeenAt": "2026-12-21T22:07:48.719Z",
-    "lastCheckedAt": "2026-12-21T22:07:48.719Z",
+    "lastSeenAt": "2026-12-22T00:10:41.143Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.143Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T22:10:03.033Z"
   },
@@ -2528,7 +2529,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.973Z",
+        "checkedAt": "2026-12-22T00:10:41.144Z",
         "confidence": 0.95
       },
       {
@@ -2544,8 +2545,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-21T22:07:48.719Z",
-    "lastCheckedAt": "2026-12-21T22:07:48.719Z",
+    "lastSeenAt": "2026-12-22T00:10:41.144Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.144Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -2579,7 +2580,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.973Z",
+        "checkedAt": "2026-12-22T00:10:41.143Z",
         "confidence": 0.95
       }
     ],
@@ -2589,8 +2590,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-21T00:10:47.973Z",
-    "lastCheckedAt": "2026-12-21T00:10:47.973Z",
+    "lastSeenAt": "2026-12-22T00:10:41.143Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.143Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2714,7 +2715,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.973Z",
+        "checkedAt": "2026-12-22T00:10:41.143Z",
         "confidence": 0.95
       },
       {
@@ -2730,8 +2731,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-21T22:07:48.719Z",
-    "lastCheckedAt": "2026-12-21T22:07:48.719Z",
+    "lastSeenAt": "2026-12-22T00:10:41.143Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.143Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -3075,7 +3076,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-21T00:10:47.973Z",
+        "checkedAt": "2026-12-22T00:10:41.140Z",
         "confidence": 0.95
       }
     ],
@@ -3085,8 +3086,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-21T00:10:47.973Z",
-    "lastCheckedAt": "2026-12-21T00:10:47.973Z"
+    "lastSeenAt": "2026-12-22T00:10:41.140Z",
+    "lastCheckedAt": "2026-12-22T00:10:41.140Z"
   },
   {
     "id": "4adc16d3d6234306",
