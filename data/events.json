@@ -1550,6 +1550,47 @@
     "lastCheckedAt": "2026-12-22T20:27:33.977Z"
   },
   {
+    "id": "277f9809693bc575",
+    "slug": "friends-of-majlis",
+    "title": "Friends of Majlis",
+    "description": "FRIENDS OF MAJLIS 27 December 2026 18:00 Onwards Meet the artists. 5 sets. Many Artists. Different stories. One evening at Majlis. *ONLY 50 SPOTS* Registration link in bio. Creatives : @unnati_3047 @zey_konn The Footloose Trio @_story_of_the_footloose A musical collaboration featuring @prashant_nawani_ (guitars and vocals), @metta.prabhav (bass), and @__divyanshu_thapa_duiz__ (drums). Moving between original compositions, instrumental passages, spoken word, and improvisation, the trio explores an intimate and spontaneous expression of music. An evolving conversation between three musicians, where rhythm, words, and sounds find their own way. @bikanervaala Bikanervaala (Sourabh Gahlot) is an indie-folk travelling musician whose music bridges the worlds of classic Hindi and Urdu li\n\nOrganized by @iamguldar. How to join: Registration link in bio",
+    "startAt": "2026-12-27T18:00:00+05:30",
+    "venue": {
+      "name": "Majlis",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Live shows",
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhPdxGao5XA",
+        "checkedAt": "2026-12-23T02:20:06.322Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhPdxGao5XA",
+        "checkedAt": "2026-12-22T20:30:55.962Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-23T02:20:06.322Z",
+    "lastSeenAt": "2026-12-23T02:20:06.322Z",
+    "lastCheckedAt": "2026-12-23T02:20:06.322Z"
+  },
+  {
     "id": "5a0be2a175cd6a49",
     "slug": "halki-halki-fati-by-vikas-kush-sharma",
     "title": "Halki Halki Fati? By Vikas Kush Sharma",
