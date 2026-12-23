@@ -1,49 +1,5 @@
 [
   {
-    "id": "0edd25a08a5265bf",
-    "slug": "the-last-hike-of-2026-sunday-adventure-hike",
-    "title": "The Last Hike of 2026 - Sunday Adventure Hike",
-    "description": "Get Ready",
-    "startAt": "2026-12-27",
-    "venue": {
-      "name": "See Instagram post",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Outdoors",
-      "Fitness"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "howToJoin": "Details will be shared in our WhatsApp group",
-    "organizer": "the5amclub.in",
-    "posts": [
-      "https://www.instagram.com/p/DhNEq3tTmug"
-    ],
-    "reading": {
-      "detailsFrom": "both",
-      "confidence": "medium"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DhNEq3tTmug",
-        "checkedAt": "2026-12-22T20:30:55.962Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-22T20:30:55.962Z",
-    "lastSeenAt": "2026-12-22T20:30:55.962Z",
-    "lastCheckedAt": "2026-12-22T20:30:55.962Z"
-  },
-  {
     "id": "891c8dd9315927a4",
     "slug": "friends-of-majlis",
     "title": "Friends of Majlis",

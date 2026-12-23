@@ -3148,5 +3148,46 @@
     "firstSeenAt": "2026-12-23T02:20:06.322Z",
     "lastSeenAt": "2026-12-23T02:20:06.322Z",
     "lastCheckedAt": "2026-12-23T02:20:06.322Z"
+  },
+  {
+    "id": "12ea8f52981fca91",
+    "slug": "the-last-hike-of-2026-sunday-adventure-hike",
+    "title": "The Last Hike of 2026 - Sunday Adventure Hike",
+    "description": "Get Ready\n\nOrganized by @the5amclub.in. How to join: Details will be shared in our WhatsApp group",
+    "startAt": "2026-12-27",
+    "venue": {
+      "name": "TBD",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhNEq3tTmug",
+        "checkedAt": "2026-12-23T02:21:29.266Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhNEq3tTmug",
+        "checkedAt": "2026-12-22T20:30:55.962Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-23T02:21:29.266Z",
+    "lastSeenAt": "2026-12-23T02:21:29.266Z",
+    "lastCheckedAt": "2026-12-23T02:21:29.266Z"
   }
 ]
