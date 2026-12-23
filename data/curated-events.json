@@ -3066,5 +3066,46 @@
     "firstSeenAt": "2026-12-21T10:27:05.115Z",
     "lastSeenAt": "2026-12-21T10:27:05.115Z",
     "lastCheckedAt": "2026-12-21T10:27:05.115Z"
+  },
+  {
+    "id": "6d64fff49727f16d",
+    "slug": "mussoorie-winterline-carnival-2026-dehradun-to-mussoorie-cycle-rally",
+    "title": "Mussoorie Winterline Carnival 2026 - Dehradun to Mussoorie Cycle Rally",
+    "description": "Mussoorie Winterline Carnival 2026 Join an exciting Dehradun to Mussoorie Cycle Rally at Mussoorie Winterline Carnival 2026. 📅 27 December 2026 Limited registrations. Link in bio Come ride, explore and celebrate the mountains!\n\nOrganized by @pahadipedallers. How to join: Link in bio (limited registrations)",
+    "startAt": "2026-12-27",
+    "venue": {
+      "name": "Dehradun to Mussoorie",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness",
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhPayh8TUfj",
+        "checkedAt": "2026-12-23T02:19:26.912Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhPayh8TUfj",
+        "checkedAt": "2026-12-22T20:30:55.962Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-23T02:19:26.912Z",
+    "lastSeenAt": "2026-12-23T02:19:26.912Z",
+    "lastCheckedAt": "2026-12-23T02:19:26.912Z"
   }
 ]
