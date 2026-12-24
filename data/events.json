@@ -1684,6 +1684,48 @@
     "lastCheckedAt": "2026-12-24T09:01:02.440Z"
   },
   {
+    "id": "81facac1a5c39210",
+    "slug": "stretch-play",
+    "title": "Stretch & Play",
+    "description": "We’re doing something a little different this Sunday! 🌿 For the last Sunday of 2026, Doon Outdoors Club is collaborating with Kedar Yogshala for a morning of yoga, fun games, group activities and plenty of laughter. A chance to meet new people, move a little and wrap up the year together. 🧘 STRETCH & PLAY Doon Outdoors Club × Kedar Yogshala 📅 Sunday, 27 December 2026 ⏰ 7:30 AM 📍 Kedar Yogshala, Dehradun 🎟️ Entry Fee: ₹50 per person What to bring: • Water bottle • Towel • Comfortable clothing No yoga mat required. We’ve got you covered! 📝 Registration link in bio Come along, bring a friend and let’s make the last Sunday of the year a good one! 🙌 SundayPlans\n\nOrganized by @doonoutdoorsclub. How to join: Registration link in bio",
+    "startAt": "2026-12-27T07:30:00+05:30",
+    "venue": {
+      "name": "Kedar Yogshala, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 50,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhR0ofjknLF",
+        "checkedAt": "2026-12-24T09:21:23.548Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhR0ofjknLF",
+        "checkedAt": "2026-12-24T09:01:02.440Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-24T09:21:23.548Z",
+    "lastSeenAt": "2026-12-24T09:21:23.548Z",
+    "lastCheckedAt": "2026-12-24T09:21:23.548Z"
+  },
+  {
     "id": "3ae319e7c4a8d2a0",
     "slug": "resin-art-jewelry-making-workshop",
     "title": "Resin Art Jewelry Making Workshop",
