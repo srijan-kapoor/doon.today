@@ -1,7 +1,7 @@
 {
   "accounts": {
     "0ebeddf3e523": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
         "4056078166736877291",
@@ -25,15 +25,14 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": {
-        "id": "sd_my0k6njq18zcfoezpu",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "3494a3d5e69d": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4058493311936777380",
+        "4057812722522898597",
         "4052735828161608808",
         "4053442832513033229",
         "4050558622092802473",
@@ -66,13 +65,10 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": {
-        "id": "sd_my0k6nsf2barwa8wx7",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "e040d23c04b2": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
         "4055504048735225270",
@@ -90,15 +86,14 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": {
-        "id": "sd_my0k6nxigss3tb1oz",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "1bdf78e536a6": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4058604810319438888",
+        "4057881000560966172",
         "4055548117784010995",
         "4054905513967106318",
         "4052708844953341191",
@@ -141,13 +136,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": {
-        "id": "sd_my0k6o1wz3yydwtj9",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "d86fbe036a59": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
         "4051103279009970933",
@@ -155,13 +147,10 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": {
-        "id": "sd_my0k6o6921c6zgbk7t",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "43d40805e62b": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
         "4055379082136617048",
@@ -183,15 +172,15 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": {
-        "id": "sd_my0k6oi21dcgt4n2tf",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "e1613347e983": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4058584914848603820",
+        "4057901740262763106",
+        "4058611145656666383",
         "4057138751955800451",
         "4056735306865901193",
         "4056919377550666656",
@@ -248,20 +237,15 @@
         "4027049004521201118",
         "4026462366409279979",
         "4025571144824096261",
-        "4025767370446273238",
-        "4022665751005457633",
-        "4022302969361825277",
-        "4022713392267318004"
+        "4025767370446273238"
       ],
-      "snapshot": {
-        "id": "sd_my0k6omz3ar2c88o",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "20ae9c76aa25": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4058595095883693360",
         "4057474725728988705",
         "4057445703107298654",
         "4057579110573598678",
@@ -302,15 +286,13 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": {
-        "id": "sd_my0k6orv29b5xc231q",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "7173ecff1e8a": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4058256220317971141",
         "4040857875156981311",
         "4039505456724139459",
         "4022742430386372413",
@@ -321,13 +303,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": {
-        "id": "sd_my0k6ow82pqrgumfrc",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "5e87e463fb91": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
         "4050219486798938999",
@@ -363,15 +342,13 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": {
-        "id": "sd_my0k6p042iy966dbrb",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "29511b8ce420": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4057670401064211473",
         "4049614816616225563",
         "4047640322316330837",
         "4046190523698081901",
@@ -392,15 +369,13 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": {
-        "id": "sd_my0k6p4kjqot1z1nf",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "e1953a317e5d": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4057771538630923808",
         "4057005097967296897",
         "4056325639342158962",
         "4051050298834848969",
@@ -440,15 +415,15 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": {
-        "id": "sd_my0k6payux7waxlr6",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "06ad4fb7617a": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4057679935144595057",
+        "4058548813194229709",
+        "4057754498796667638",
         "4057135233772693083",
         "4055643975266113556",
         "4056345874440181495",
@@ -498,31 +473,24 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": {
-        "id": "sd_my0k6pfz1d6hva0n51",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "63e26dcd561c": {
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": {
-        "id": "sd_my0k6pkn2jphi0i7ge",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      }
+      "snapshot": null
     },
     "cc84aaf7bef0": {
-      "snapshot": {
-        "id": "sd_my0k6pqw2bed2ov7su",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      },
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4058369331028577525",
+        "4058348489699877540",
         "4057579610912409571",
         "4056154221178270386",
         "4055502916076547285",
@@ -582,13 +550,14 @@
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": {
-        "id": "sd_my0k6puwnhmr8p3oq",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      },
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4058235450277500264",
+        "4058521972067686834",
+        "4057827537032599427",
+        "4058522312872397898",
         "4056786022309443876",
         "4057102671266766999",
         "4056060786609813981",
@@ -625,13 +594,11 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": {
-        "id": "sd_my0k6pzeqarvfu4a7",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      },
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4057706448519217474",
         "4057592706776667584",
         "4056196920321598195",
         "4055753707001550616",
@@ -643,13 +610,11 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": {
-        "id": "sd_my0k6q591026il5gen",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      },
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
+        "4057679984672761353",
         "4056918162804067347",
         "4056374909612992248",
         "4054099465824488422",
@@ -677,11 +642,8 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": {
-        "id": "sd_my0k6qb11gnaie1q6r",
-        "startedAt": "2026-12-23T20:01:51.961Z"
-      },
-      "lastFetchedAt": "2026-12-22T20:30:55.962Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-24T09:01:02.440Z",
       "lastError": "",
       "seen": [
         "4057592706776667584",
@@ -853,6 +815,82 @@
     {
       "id": "sd_mxyhgf4w2a7t10dncc",
       "at": "2026-12-22T20:30:55.962Z"
+    },
+    {
+      "id": "sd_my0k6njq18zcfoezpu",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6nsf2barwa8wx7",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6nxigss3tb1oz",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6o1wz3yydwtj9",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6o6921c6zgbk7t",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6oi21dcgt4n2tf",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6omz3ar2c88o",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6orv29b5xc231q",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6ow82pqrgumfrc",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6p042iy966dbrb",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6p4kjqot1z1nf",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6payux7waxlr6",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6pfz1d6hva0n51",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6pkn2jphi0i7ge",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6pqw2bed2ov7su",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6puwnhmr8p3oq",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6pzeqarvfu4a7",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6q591026il5gen",
+      "at": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "sd_my0k6qb11gnaie1q6r",
+      "at": "2026-12-24T09:01:02.440Z"
     }
   ],
   "candidates": [
@@ -1040,7 +1078,7 @@
       "id": "b9bc9dac7b3499c4",
       "slug": "christmas-hangout-by-dehradun-hangouts-nosibello",
       "title": "Christmas Hangout by Dehradun Hangouts × Nosibello",
-      "description": "Another post (https://www.instagram.com/p/DhN1v_eviZb) gives the time as 16:00.\n\nAnother post (https://www.instagram.com/p/DhIXnVdEZoU) gives the venue as Nosibello, Mussoorie Road, Purkull, Dehradun.\n\n🎄 Skip the boring Christmas parties! This Christmas, make memories with strangers who might become your favourite people. ❤️\n\nDehradun, we’re bringing you a full day of Christmas magic at Christmas Hangout by Dehradun Hangouts × Nosibello! 🎅🏻\n\n✨ What’s happening?\n🎨 12 PM – 3 PM: Vision Board Workshop\n🎁 4 PM – 6 PM: Secret Santa & Book Hangout\n🎤 7 PM onwards: Karaoke & Bonfire\n\n📍 Nosibello, Mussoorie Road, Purkul, Dehradun\n📅 Friday, 25 December\n⏰ 12 PM – 9 PM\n\nCome solo, bring your friends, meet new people, exchange books, sing your heart out and celebrate Christmas the Dehradun Hangout way! 🫶\n\nComment “CHRISTMAS” or DM us to know more!\n\nKeywords: Christmas events in Dehradun, Christmas party Dehradun 2026, things to do in Dehradun, Christmas celebration in Dehradun, Secret Santa e",
+      "description": "Another post (https://www.instagram.com/p/DhPxmcKhg5x) gives the time as 16:00.\n\nAnother post (https://www.instagram.com/p/DhN1v_eviZb) gives the time as 16:00.\n\nAnother post (https://www.instagram.com/p/DhIXnVdEZoU) gives the venue as Nosibello, Mussoorie Road, Purkull, Dehradun.\n\n🎄 Skip the boring Christmas parties! This Christmas, make memories with strangers who might become your favourite people. ❤️\n\nDehradun, we’re bringing you a full day of Christmas magic at Christmas Hangout by Dehradun Hangouts × Nosibello! 🎅🏻\n\n✨ What’s happening?\n🎨 12 PM – 3 PM: Vision Board Workshop\n🎁 4 PM – 6 PM: Secret Santa & Book Hangout\n🎤 7 PM onwards: Karaoke & Bonfire\n\n📍 Nosibello, Mussoorie Road, Purkul, Dehradun\n📅 Friday, 25 December\n⏰ 12 PM – 9 PM\n\nCome solo, bring your friends, meet new people, exchange books, sing your heart out and celebrate Christmas the Dehradun Hangout way! 🫶\n\nComment “CHRISTMAS” or DM us to know more!\n\nKeywords: Christmas events in Dehradun, Christmas party Dehradun 2026, things to do in Dehradun, Christmas celebration in Dehradun, Secret Santa e",
       "startAt": "2026-12-25T12:00:00+05:30",
       "endAt": "2026-12-25T21:00:00+05:30",
       "venue": {
@@ -1060,7 +1098,9 @@
       "posts": [
         "https://www.instagram.com/p/DhLCRTUINb3",
         "https://www.instagram.com/p/DhIXnVdEZoU",
-        "https://www.instagram.com/p/DhN1v_eviZb"
+        "https://www.instagram.com/p/DhN1v_eviZb",
+        "https://www.instagram.com/p/DhPxmcKhg5x",
+        "https://www.instagram.com/p/DhS3KR6BnfN"
       ],
       "reading": {
         "detailsFrom": "both",
@@ -1080,8 +1120,8 @@
         "score": 3
       },
       "firstSeenAt": "2026-12-21T09:10:09.610Z",
-      "lastSeenAt": "2026-12-22T20:30:55.962Z",
-      "lastCheckedAt": "2026-12-22T20:30:55.962Z"
+      "lastSeenAt": "2026-12-24T09:01:02.440Z",
+      "lastCheckedAt": "2026-12-24T09:01:02.440Z"
     },
     {
       "id": "80f6dde5e07c422a",
@@ -1302,6 +1342,137 @@
       "firstSeenAt": "2026-12-22T20:30:55.962Z",
       "lastSeenAt": "2026-12-22T20:30:55.962Z",
       "lastCheckedAt": "2026-12-22T20:30:55.962Z"
+    },
+    {
+      "id": "bca398f8ee5c8edd",
+      "slug": "stretch-play",
+      "title": "Stretch & Play",
+      "description": "We’re doing something a little different this Sunday! 🌿\n\nFor the last Sunday of 2026, Doon Outdoors Club is collaborating with Kedar Yogshala for a morning of yoga, fun games, group activities and plenty of laughter.\n\nA chance to meet new people, move a little and wrap up the year together.\n\n🧘 STRETCH & PLAY\nDoon Outdoors Club × Kedar Yogshala\n\n📅 Sunday, 27 December 2026\n⏰ 7:30 AM\n📍 Kedar Yogshala, Dehradun\n🎟️ Entry Fee: ₹50 per person\n\nWhat to bring:\n• Water bottle\n• Towel\n• Comfortable clothing\n\nNo yoga mat required. We’ve got you covered!\n\n📝 Registration link in bio\n\nCome along, bring a friend and let’s make the last Sunday of the year a good one! 🙌\n\n SundayPlans",
+      "startAt": "2026-12-27T07:30:00+05:30",
+      "venue": {
+        "name": "Kedar Yogshala, Dehradun",
+        "city": "Dehradun"
+      },
+      "categories": [
+        "Fitness",
+        "Meetups"
+      ],
+      "pricing": {
+        "type": "paid",
+        "minPrice": 50,
+        "currency": "INR"
+      },
+      "howToJoin": "Registration link in bio",
+      "organizer": "doonoutdoorsclub",
+      "posts": [
+        "https://www.instagram.com/p/DhR0ofjknLF"
+      ],
+      "reading": {
+        "detailsFrom": "both",
+        "confidence": "high"
+      },
+      "sources": [
+        {
+          "provider": "instagram",
+          "url": "https://www.instagram.com/p/DhR0ofjknLF",
+          "checkedAt": "2026-12-24T09:01:02.440Z",
+          "confidence": 0.5
+        }
+      ],
+      "verificationStatus": "community-reported",
+      "curation": {
+        "status": "review",
+        "score": 3
+      },
+      "firstSeenAt": "2026-12-24T09:01:02.440Z",
+      "lastSeenAt": "2026-12-24T09:01:02.440Z",
+      "lastCheckedAt": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "f5b2737ef10f478a",
+      "slug": "3ill-house-party",
+      "title": "3ILL House Party",
+      "description": "if you received an invite,\nrsvp asap\nguest list locking tonight.\n\nArt by : @lil_negi01",
+      "startAt": "2026-12-26",
+      "venue": {
+        "name": "See Instagram post",
+        "city": "Dehradun"
+      },
+      "categories": [
+        "Meetups"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "currency": "INR"
+      },
+      "howToJoin": "Invite only: RSVP asap if you received an invite, guest list locks soon",
+      "organizer": "dooncult",
+      "posts": [
+        "https://www.instagram.com/p/DhQGbcjyVYg"
+      ],
+      "reading": {
+        "detailsFrom": "both",
+        "confidence": "medium"
+      },
+      "sources": [
+        {
+          "provider": "instagram",
+          "url": "https://www.instagram.com/p/DhQGbcjyVYg",
+          "checkedAt": "2026-12-24T09:01:02.440Z",
+          "confidence": 0.5
+        }
+      ],
+      "verificationStatus": "community-reported",
+      "curation": {
+        "status": "review",
+        "score": 3
+      },
+      "firstSeenAt": "2026-12-24T09:01:02.440Z",
+      "lastSeenAt": "2026-12-24T09:01:02.440Z",
+      "lastCheckedAt": "2026-12-24T09:01:02.440Z"
+    },
+    {
+      "id": "ebd9118984bd6fdc",
+      "slug": "lambi-dehar",
+      "title": "Lambi Dehar",
+      "description": "We checked the time all weekend. Here is every clock. ⏱️\n\n10:23 Torque Tales. 13:38 that view. 16:35 the river. 17:10 football. 18:36 fire. 19:45 one very big pot. Sunday 15:52, home.\n\nEchoes of Chamba, 19-20 Dec, REV Moto Club, Dehradun.\n\nTag the one who made us leave late. 👇\n\nNext clock starts Sun 10 Jan: Lambi Dehar. revmc.in (link in bio)",
+      "startAt": "2027-01-10",
+      "venue": {
+        "name": "Lambi Dehar",
+        "city": "Dehradun"
+      },
+      "categories": [
+        "Outdoors"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "currency": "INR"
+      },
+      "howToJoin": "revmc.in (link in bio)",
+      "organizer": "rev_motoclub",
+      "posts": [
+        "https://www.instagram.com/p/DhSxIpjwYxK"
+      ],
+      "reading": {
+        "detailsFrom": "caption",
+        "confidence": "medium"
+      },
+      "sources": [
+        {
+          "provider": "instagram",
+          "url": "https://www.instagram.com/p/DhSxIpjwYxK",
+          "checkedAt": "2026-12-24T09:01:02.440Z",
+          "confidence": 0.5
+        }
+      ],
+      "verificationStatus": "community-reported",
+      "curation": {
+        "status": "review",
+        "score": 3
+      },
+      "firstSeenAt": "2026-12-24T09:01:02.440Z",
+      "lastSeenAt": "2026-12-24T09:01:02.440Z",
+      "lastCheckedAt": "2026-12-24T09:01:02.440Z"
     }
   ]
 }

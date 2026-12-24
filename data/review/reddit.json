@@ -42,5 +42,136 @@
     "firstSeenAt": "2026-12-22T20:30:55.962Z",
     "lastSeenAt": "2026-12-22T20:30:55.962Z",
     "lastCheckedAt": "2026-12-22T20:30:55.962Z"
+  },
+  {
+    "id": "bca398f8ee5c8edd",
+    "slug": "stretch-play",
+    "title": "Stretch & Play",
+    "description": "We’re doing something a little different this Sunday! 🌿\n\nFor the last Sunday of 2026, Doon Outdoors Club is collaborating with Kedar Yogshala for a morning of yoga, fun games, group activities and plenty of laughter.\n\nA chance to meet new people, move a little and wrap up the year together.\n\n🧘 STRETCH & PLAY\nDoon Outdoors Club × Kedar Yogshala\n\n📅 Sunday, 27 December 2026\n⏰ 7:30 AM\n📍 Kedar Yogshala, Dehradun\n🎟️ Entry Fee: ₹50 per person\n\nWhat to bring:\n• Water bottle\n• Towel\n• Comfortable clothing\n\nNo yoga mat required. We’ve got you covered!\n\n📝 Registration link in bio\n\nCome along, bring a friend and let’s make the last Sunday of the year a good one! 🙌\n\n SundayPlans",
+    "startAt": "2026-12-27T07:30:00+05:30",
+    "venue": {
+      "name": "Kedar Yogshala, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 50,
+      "currency": "INR"
+    },
+    "howToJoin": "Registration link in bio",
+    "organizer": "doonoutdoorsclub",
+    "posts": [
+      "https://www.instagram.com/p/DhR0ofjknLF"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhR0ofjknLF",
+        "checkedAt": "2026-12-24T09:01:02.440Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-24T09:01:02.440Z",
+    "lastSeenAt": "2026-12-24T09:01:02.440Z",
+    "lastCheckedAt": "2026-12-24T09:01:02.440Z"
+  },
+  {
+    "id": "f5b2737ef10f478a",
+    "slug": "3ill-house-party",
+    "title": "3ILL House Party",
+    "description": "if you received an invite,\nrsvp asap\nguest list locking tonight.\n\nArt by : @lil_negi01",
+    "startAt": "2026-12-26",
+    "venue": {
+      "name": "See Instagram post",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "Invite only: RSVP asap if you received an invite, guest list locks soon",
+    "organizer": "dooncult",
+    "posts": [
+      "https://www.instagram.com/p/DhQGbcjyVYg"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "medium"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhQGbcjyVYg",
+        "checkedAt": "2026-12-24T09:01:02.440Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-24T09:01:02.440Z",
+    "lastSeenAt": "2026-12-24T09:01:02.440Z",
+    "lastCheckedAt": "2026-12-24T09:01:02.440Z"
+  },
+  {
+    "id": "ebd9118984bd6fdc",
+    "slug": "lambi-dehar",
+    "title": "Lambi Dehar",
+    "description": "We checked the time all weekend. Here is every clock. ⏱️\n\n10:23 Torque Tales. 13:38 that view. 16:35 the river. 17:10 football. 18:36 fire. 19:45 one very big pot. Sunday 15:52, home.\n\nEchoes of Chamba, 19-20 Dec, REV Moto Club, Dehradun.\n\nTag the one who made us leave late. 👇\n\nNext clock starts Sun 10 Jan: Lambi Dehar. revmc.in (link in bio)",
+    "startAt": "2027-01-10",
+    "venue": {
+      "name": "Lambi Dehar",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "revmc.in (link in bio)",
+    "organizer": "rev_motoclub",
+    "posts": [
+      "https://www.instagram.com/p/DhSxIpjwYxK"
+    ],
+    "reading": {
+      "detailsFrom": "caption",
+      "confidence": "medium"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhSxIpjwYxK",
+        "checkedAt": "2026-12-24T09:01:02.440Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-24T09:01:02.440Z",
+    "lastSeenAt": "2026-12-24T09:01:02.440Z",
+    "lastCheckedAt": "2026-12-24T09:01:02.440Z"
   }
 ]
