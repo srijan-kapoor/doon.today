@@ -3189,5 +3189,45 @@
     "firstSeenAt": "2026-12-23T02:21:29.266Z",
     "lastSeenAt": "2026-12-23T02:21:29.266Z",
     "lastCheckedAt": "2026-12-23T02:21:29.266Z"
+  },
+  {
+    "id": "c578cbe21ca35210",
+    "slug": "lambi-dehar",
+    "title": "Lambi Dehar",
+    "description": "We checked the time all weekend. Here is every clock. ⏱️ 10:23 Torque Tales. 13:38 that view. 16:35 the river. 17:10 football. 18:36 fire. 19:45 one very big pot. Sunday 15:52, home. Echoes of Chamba, 19-20 Dec, REV Moto Club, Dehradun. Tag the one who made us leave late. 👇 Next clock starts Sun 10 Jan: Lambi Dehar. revmc.in (link in bio)\n\nOrganized by @rev_motoclub. How to join: revmc.in (link in bio)",
+    "startAt": "2027-01-10",
+    "venue": {
+      "name": "Lambi Dehar",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhSxIpjwYxK",
+        "checkedAt": "2026-12-24T09:20:34.035Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhSxIpjwYxK",
+        "checkedAt": "2026-12-24T09:01:02.440Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-24T09:20:34.035Z",
+    "lastSeenAt": "2026-12-24T09:20:34.035Z",
+    "lastCheckedAt": "2026-12-24T09:20:34.035Z"
   }
 ]
