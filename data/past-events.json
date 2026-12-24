@@ -1,5 +1,166 @@
 [
   {
+    "id": "03cd7a7f3e8a5f05",
+    "slug": "alboe-hybrid-live-dehradun-24th-december",
+    "title": "Alboe (Hybrid Live) :: Dehradun :: 24th December",
+    "description": "",
+    "startAt": "2026-12-24T19:00:00+05:30",
+    "endAt": "2026-12-24T23:30:00+05:30",
+    "venue": {
+      "name": "The Gaia Gourmet",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 499,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/alboe-hybrid-live-dehradun-24th-december-dec-24-2026",
+        "externalId": "6b1d35229bdad129d0bd3669",
+        "checkedAt": "2026-12-24T09:01:02.439Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-12T17:03:03.755Z",
+    "lastSeenAt": "2026-12-24T09:01:02.439Z",
+    "lastCheckedAt": "2026-12-24T09:01:02.439Z"
+  },
+  {
+    "id": "8399aface1dcb34e",
+    "slug": "christmas-bash-at-retro-fine-dine",
+    "title": "Christmas Bash at RETRO Fine Dine",
+    "description": "This Christmas, the magic comes to your table. Meet Santa Claus, experience a little magic right before your eyes, sing along to live Christmas carols and indulge in a traditional Christmas roast, followed by an evening of music and dancing. Welcome to Christmas at RETRO Fine Dine. This Christmas Eve and Christmas Day, gather your loved ones for an evening filled with festive traditions, extraordinary flavours and a little old-world Christmas charm. Watch in wonder as our magician personally visits every table , performing incredible tricks just inches away from you. Enjoy a special appearance by Santa Claus , immerse yourself in the beautiful melodies of live Christmas carols and dance the evening away as the celebrations continue with music and dancing. And then, there is the feast. A whole golden roasted chicken, seasoned with rosemary, thyme and our secret blend of herbs , filled with traditional herb stuffing and served with an elaborate selection of Christmas sides and sauces. Pair it with a steaming Hot Toddy and finish with traditional Christmas Pudding with Brandy Butter, rich Fruitcake and a classic Chocolate Yule Log. A Christmas dinner straight out of a Christmas movie. The more, the merrier. The bigger, the feast. Whether it is a romantic Christmas dinner for two, a gathering of friends or a celebration with the entire family, choose from four specially curated packages , each offering more festive indulgences as you upgrade. All entertainment is included with every ticket. Food and beverage inclusions vary according to the package selected. Additional food and beverages can be ordered from our a la carte menu and will be charged separately. Join us on the 24th and 25th of December, from 7 PM to 11:30 PM , and rediscover the magic of Christmas at RETRO Fine Dine. THREE REASONS TO ATTEND 1. Christmas Magic at Your Table Enjoy a personalised, up-close magic performance as our magician visits every table, bringing the magic of Christmas directly to you. 2. A Traditional Christmas Feast Experience the flavours of Christmas with steaming hot toddies, a whole roasted chicken with rosemary, thyme and our secret blend of herbs, traditional accompaniments and classic Christmas desserts, available with our Grand Christmas Feast package. 3. An Evening for Everyone From meeting Santa Claus and singing along to live Christmas carols to an evening of music and dancing, there is something for every generation. All entertainment is included with every ticket.",
+    "startAt": "2026-12-24T19:00:00+05:30",
+    "endAt": "2026-12-24T23:30:00+05:30",
+    "venue": {
+      "name": "Retro - Fine Dine Restaurant: Dehradun",
+      "address": "Siddharth Regal, 182, Rajpur Road, IAS Officers Colony, Rajpur, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3774,
+        "lng": 78.0852
+      }
+    },
+    "categories": [
+      "Music",
+      "Food"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/christmas-bash-at-retro-fine-dine/3900031317688643",
+        "checkedAt": "2026-12-24T08:58:58.528Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-18T08:27:53.703Z",
+    "lastSeenAt": "2026-12-24T08:58:58.528Z",
+    "lastCheckedAt": "2026-12-24T08:58:58.528Z"
+  },
+  {
+    "id": "caac9b6c619821b3",
+    "slug": "christmas-jingle-night-with-dj-sehra",
+    "title": "CHRISTMAS JINGLE NIGHT WITH DJ SEHRA",
+    "description": "CHRISTMAS BASH - LETS JINGLE WILD This Christmas, forget the stress and get ready for a night full of music, glamour, festive vibes and unlimited celebration Step into a magical Christmas wonderland where amazing music, delicious food, refreshing drinks and non stop entertainment come together for an unforgettable night DJ JINGLE BEATS WITH DJ SEHRA Get ready to groove as DJ SEHRA takes over the dance floor with Bollywood hits, commercial music, party anthems and festive mashups FESTIVE DRINKS AND MERRY MUNCHIES Enjoy specially curated festive cocktails, refreshing drinks and delicious food to make your Christmas celebration even more special HOLIDAY PHOTO BOOTH Capture your best moments at our specially designed Christmas photo booth, strike a pose and create memories worth sharing DANCE TILL MIDNIGHT Get ready for a night of non stop dancing, exciting music and endless celebration, bring your best moves and festive energy ENTRY CHARGES - FULLY REDEEMABLE AT VENUE 500 - Single Entry 800 - Couple Entry, Men and Women Entry charges are compulsory for everyone Dress up in your festive best and get ready to jingle, mingle and celebrate the most happening Christmas night CHRISTMAS BASH - WHERE THE NIGHT SHINES BRIGHTER THAN THE CHRISTMAS TREE",
+    "startAt": "2026-12-24T19:00:00+05:30",
+    "endAt": "2026-12-24T22:00:00+05:30",
+    "venue": {
+      "name": "Rumours: Dehradun",
+      "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3673,
+        "lng": 78.0718
+      }
+    },
+    "categories": [
+      "Music",
+      "Food"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/christmas-jingle-night-with-dj-sehra/3900031065643920",
+        "checkedAt": "2026-12-24T08:58:58.528Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-11-17T22:28:58.976Z",
+    "lastSeenAt": "2026-12-24T08:58:58.528Z",
+    "lastCheckedAt": "2026-12-24T08:58:58.528Z"
+  },
+  {
+    "id": "8986c534f0c7fb93",
+    "slug": "cosmic-conversations-supermoons-and-astronomy-research",
+    "title": "Cosmic Conversations: supermoons and astronomy research",
+    "description": "Dehradun Astronomy Club (DAC) invites you to an enriching discussion on supermoons and astronomy research at Cafe Laata on 24th December, from 5.00 to 6.30 pm. With two astronomers in our midst, Dr. Sarah Ann Bird, Associate Professor of Astronomy, China Three Gorges University and Dr. Shivani Bhandari, Astrophysicist and Commissioning Scientist, Square Kilometre Array Observatory, Australia, we will discuss the wonders of the world of astronomy and invite questions from the audience. This is your chance to learn about the latest developments in astronomy look at the night sky from a whole new perspective! Interested? Call at +91-7409038443\n\nOrganized by @dehradun_astronomy_club. How to join: Call +91-7409038443",
+    "startAt": "2026-12-24T17:00:00+05:30",
+    "endAt": "2026-12-24T18:30:00+05:30",
+    "venue": {
+      "name": "Cafe Laata, Jakhan",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhHmcn0TYBY",
+        "checkedAt": "2026-12-20T04:09:44.781Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhHmcn0TYBY",
+        "checkedAt": "2026-12-19T18:36:51.186Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-20T04:09:44.781Z",
+    "lastSeenAt": "2026-12-20T04:09:44.781Z",
+    "lastCheckedAt": "2026-12-20T04:09:44.781Z"
+  },
+  {
     "id": "3e68c7e746736458",
     "slug": "zumba-instructor-training-with-steve-frank-in-uttarakhand-in",
     "title": "Zumba Instructor Training with Steve Frank in Uttarakhand, IN",
@@ -6177,46 +6338,5 @@
     "firstSeenAt": "2026-11-25T14:18:11.214Z",
     "lastSeenAt": "2026-11-25T14:18:11.214Z",
     "lastCheckedAt": "2026-11-25T14:18:11.214Z"
-  },
-  {
-    "id": "6b41c142fd4e1d11",
-    "slug": "death-tere-ki-live-comedy-show",
-    "title": "DEATH TERE KI.......(Live comedy show)",
-    "description": "Maut Kyu Raat Bhar Nahi Aati AKA DEATH TERE Ki is a dark comedy blended with sharp satire, exploring the struggles, frustrations and ironies of an ordinary middle-class man's life. The play revolves around Amit Khanna, an ordinary man crushed under financial difficulties, mounting debts and the burden of family responsibilities. Exhausted by life's endless struggles and unable to find a way out, Amit decides to end his life. What follows is a series of hilarious yet thought-provoking situations as Amit desperately tries to find different ways to die. However, fate seems to have other plans, and every attempt ends in an unexpected comic twist. Through dark humour, situational comedy and biting social satire, the play explores the absurdities of human existence, financial insecurity and the unpredictable nature of life. It leaves the audience laughing at the circumstances while reflecting on a deeper question: Are we really living our lives, or are we simply waiting for life to change",
-    "startAt": "2026-11-24T18:30:00+05:30",
-    "endAt": "2026-11-24T19:40:00+05:30",
-    "venue": {
-      "name": "Cultural Department Auditorium: Dehradun",
-      "address": "Haridwar Bypass Road, Vidhan Sabha Colony, Ajabpur Kalan, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Ajabpur Kalan",
-      "geo": {
-        "lat": 30.2924,
-        "lng": 78.053
-      }
-    },
-    "categories": [
-      "Comedy"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/death-tere-kilive-comedy-show/3900031026001953",
-        "checkedAt": "2026-11-24T12:37:45.454Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-11-12T09:56:33.110Z",
-    "lastSeenAt": "2026-11-24T12:37:45.454Z",
-    "lastCheckedAt": "2026-11-24T12:37:45.454Z"
   }
 ]
