@@ -42,5 +42,135 @@
     "firstSeenAt": "2026-12-22T20:30:55.962Z",
     "lastSeenAt": "2026-12-22T20:30:55.962Z",
     "lastCheckedAt": "2026-12-22T20:30:55.962Z"
+  },
+  {
+    "id": "9af13f43982c01bb",
+    "slug": "event-by-zen-runclub",
+    "title": "Event by @zen_runclub",
+    "description": "DM to register or drop a comment below!\n🏃‍♂️🏃‍♀️💨\n\n(coffee raves, dehradun, morning activities, rajpur road, running, fitness lifestyle, morning parties, run club in dehradun, best run clubs in India)",
+    "startAt": "2026-12-27",
+    "venue": {
+      "name": "See Instagram post",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "DM to register or drop a comment on the post",
+    "organizer": "zen_runclub",
+    "posts": [
+      "https://www.instagram.com/p/DhVb0d4S0YH"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "medium"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhVb0d4S0YH",
+        "checkedAt": "2026-12-25T19:57:43.645Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-25T19:57:43.645Z",
+    "lastSeenAt": "2026-12-25T19:57:43.645Z",
+    "lastCheckedAt": "2026-12-25T19:57:43.645Z"
+  },
+  {
+    "id": "2dc1e598de1384cb",
+    "slug": "new-year-camping-under-a-million-stars",
+    "title": "New Year Camping Under a Million Stars",
+    "description": "",
+    "startAt": "2026-12-31",
+    "venue": {
+      "name": "George Everest",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "Call 9997876010 for details",
+    "organizer": "the5amclub.in",
+    "posts": [
+      "https://www.instagram.com/p/DhWyGOAqgVF"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "medium"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhWyGOAqgVF",
+        "checkedAt": "2026-12-25T19:57:43.645Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-25T19:57:43.645Z",
+    "lastSeenAt": "2026-12-25T19:57:43.645Z",
+    "lastCheckedAt": "2026-12-25T19:57:43.645Z"
+  },
+  {
+    "id": "aa447a1861945b0a",
+    "slug": "the-grand-step-challenge",
+    "title": "The Grand Step Challenge",
+    "description": "26 → 27 | THE GRAND STEP CHALLENGE 🏔️\n\nOne community. Two days. One collective goal — 27 LAKH STEPS.\n\nAs we step towards 2027, let’s come together, get moving and make every step count.\n\n📅 26–27 December 2026\n🎯 27,00,000 Collective Steps\n🏆 Special recognition for Top 27 Walkers\n📍 Participate from anywhere.\n\nWhether you walk 2,000 or 20,000 steps, every step contributes to our collective goal.\n\nLet’s make this year-end count.\n\n🔗 LINK IN BIO TO REGISTER.\n\nTag your walking buddies and invite them to be a part of this journey.\n\n— DOON WALKERS\nCommunity • Commitment • Movement\n\n #2627Challenge #27LakhSteps EveryStepCounts WalkingChallenge FitnessCommunity Dehradun Uttarakhand WalkTogether CommunityMovement",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27",
+    "venue": {
+      "name": "See Instagram post",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "Link in bio to register",
+    "organizer": "doon_walkers",
+    "posts": [
+      "https://www.instagram.com/p/DhW1FB8yc9d"
+    ],
+    "reading": {
+      "detailsFrom": "both",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhW1FB8yc9d",
+        "checkedAt": "2026-12-25T19:57:43.645Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-25T19:57:43.645Z",
+    "lastSeenAt": "2026-12-25T19:57:43.645Z",
+    "lastCheckedAt": "2026-12-25T19:57:43.645Z"
   }
 ]

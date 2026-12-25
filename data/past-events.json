@@ -1,5 +1,472 @@
 [
   {
+    "id": "65e9a1e8c34bda0a",
+    "slug": "vandana-ki-sufi-baithak-christmas-special-at-mos",
+    "title": "Vandana Ki Sufi Baithak – Christmas Special at Ministry of Sound",
+    "description": "Celebrate the magic of Christmas with an evening of soulful music, mesmerising melodies and festive vibes at Ministry of Sound, Dehradun. ❤️✨Experience the beautiful charm of Sufi music with Vandana Ki Sufi Baithak, bringing together soulful performances and the warmth of the festive season for an unforgettable Christmas celebration.🎤 Featuring: Vandana Ki Sufi Baithak✨ Event Highlights:Live Sufi music and soulful melodiesSpecial Christmas celebrationMesmerising musical performancesA festive evening filled with music and good vibesCelebrate Christmas with soulful music, festive cheer and an evening to remember!",
+    "startAt": "2026-12-25T13:30:00.000Z",
+    "endAt": "2026-12-25T18:29:00.000Z",
+    "venue": {
+      "name": "Ministry of Sound Dehradun",
+      "address": "Level 6, Centrio Mall, Ministry of Sound, New Cantonment Road, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3437,
+        "lng": 78.048
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 3000,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
+        "checkedAt": "2026-12-25T00:10:52.912Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/vandana-ki-sufi-baithak-christmas-special-at-mos/3900031176753127",
+        "checkedAt": "2026-12-25T09:10:44.393Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-01T02:37:03.071Z",
+    "lastSeenAt": "2026-12-25T09:10:44.393Z",
+    "lastCheckedAt": "2026-12-25T09:10:44.393Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-02T00:08:57.838Z"
+  },
+  {
+    "id": "9c40156d221eff1e",
+    "slug": "christmas-market-2026-12-25",
+    "title": "Christmas Market",
+    "description": "",
+    "startAt": "2026-12-25T11:00:00+05:30",
+    "endAt": "2026-12-25T22:00:00+05:30",
+    "venue": {
+      "name": "Suvidha Supermarket , Mall of Dehradun | Best Supermarket in Dehradun",
+      "address": "",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.26686,
+        "lng": 78.0821
+      },
+      "geoFrom": "table"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/christmas-market-dec-25-2026",
+        "externalId": "6b250320b2e0031ec28ae1c7",
+        "checkedAt": "2026-12-25T09:11:46.946Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-18T19:03:27.950Z",
+    "lastSeenAt": "2026-12-25T09:11:46.946Z",
+    "lastCheckedAt": "2026-12-25T09:11:46.946Z"
+  },
+  {
+    "id": "d6e307f35c678070",
+    "slug": "the-doon-winterland",
+    "title": "The Doon Winterland",
+    "description": "",
+    "startAt": "2026-12-24T11:00:00+05:30",
+    "endAt": "2026-12-25T22:00:00+05:30",
+    "venue": {
+      "name": "Lychee Bagh by Moniack Garden",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 50,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/the-doon-winterland-dec-24-2026",
+        "externalId": "6b1a9b15464c1620d17444df",
+        "checkedAt": "2026-12-25T09:11:46.946Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-10T16:59:56.659Z",
+    "lastSeenAt": "2026-12-25T09:11:46.946Z",
+    "lastCheckedAt": "2026-12-25T09:11:46.946Z"
+  },
+  {
+    "id": "44526c590b71cc91",
+    "slug": "christmas-hangout-by-dehradun-hangouts-nosibello",
+    "title": "Christmas Hangout by Dehradun Hangouts × Nosibello",
+    "description": "Another post (https://www.instagram.com/p/DhIXnVdEZoU) gives the venue as Nosibello, Mussoorie Road, Purkull, Dehradun. 🎄 Skip the boring Christmas parties! This Christmas, make memories with strangers who might become your favourite people. ❤️ Dehradun, we’re bringing you a full day of Christmas magic at Christmas Hangout by Dehradun Hangouts × Nosibello! 🎅🏻 ✨ What’s happening? 🎨 12 PM – 3 PM: Vision Board Workshop 🎁 4 PM – 6 PM: Secret Santa & Book Hangout 🎤 7 PM onwards: Karaoke & Bonfire 📍 Nosibello, Mussoorie Road, Purkul, Dehradun 📅 Friday, 25 December ⏰ 12 PM – 9 PM Come solo, bring your friends, meet new people, exchange books, sing your heart out and celebrate Christmas the Dehradun Hangout way! 🫶 Comment “CHRISTMAS” or DM us to know more! Keywords: Christmas events in Dehradun, Christmas party Dehradun 2026, things to do in Dehradun, Christmas celebration in Dehradun, Secret Santa e\n\nOrganized by @dehradun_hangouts. How to join: Comment CHRISTMAS or DM @dehradun_hangouts",
+    "startAt": "2026-12-25T12:00:00+05:30",
+    "endAt": "2026-12-25T21:00:00+05:30",
+    "venue": {
+      "name": "Nosibello, Mussoorie Road, Purkul, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups",
+      "Art"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhLCRTUINb3",
+        "checkedAt": "2026-12-21T10:26:41.577Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhLCRTUINb3",
+        "checkedAt": "2026-12-21T09:10:09.610Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-21T10:26:41.577Z",
+    "lastSeenAt": "2026-12-21T10:26:41.577Z",
+    "lastCheckedAt": "2026-12-21T10:26:41.577Z"
+  },
+  {
+    "id": "a7c371c3604951f4",
+    "slug": "karaoke-hangout",
+    "title": "Karaoke Hangout",
+    "description": "",
+    "startAt": "2026-12-25T19:00:00+05:30",
+    "endAt": "2026-12-25T21:00:00+05:30",
+    "venue": {
+      "name": "Nosibello cafe-restaurant-bar",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 199,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/karaoke-hangout-dec-25-2026",
+        "externalId": "6b2a58e97dc7613080901e7c",
+        "checkedAt": "2026-12-25T09:11:46.946Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-22T20:30:55.961Z",
+    "lastSeenAt": "2026-12-25T09:11:46.946Z",
+    "lastCheckedAt": "2026-12-25T09:11:46.946Z"
+  },
+  {
+    "id": "192cfe68d6af61f0",
+    "slug": "play-n-learn-christmas-magic-mall-of-dehradun",
+    "title": "Play 'N' Learn Christmas Magic | Mall of Dehradun",
+    "description": "Step into a world of festive fun and Christmas cheer at Play ‘N’ Learn on 24th & 25th December! Celebrate the most wonderful time of the year with a magical experience filled with exciting playtime, playful moments and holiday surprises. Let your little ones explore our play zone, paint and take home their very own Christmas ornaments, enjoy festive DIY activities, and capture beautiful memories at our Christmas-themed photo booth. Bring your little ones along for a celebration filled with laughter, creativity and unforgettable festive memories! 🎄✨Valid for children up to 8 years of age only.",
+    "startAt": "2026-12-24T05:30:00.000Z",
+    "endAt": "2026-12-25T14:30:00.000Z",
+    "venue": {
+      "name": "Play ‘N’ Learn, Mall Of Dehradun Uttarakhand",
+      "address": "Level 4, Play N Learn, IIP, Mohkampur, Dehradun, Mohkam Pur Khurd, Uttarakhand 248005, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.267,
+        "lng": 78.0821
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 699,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/play-n-learn-christmas-magic-mall-of-dehradun-dec24-2026-buy-tickets",
+        "checkedAt": "2026-12-24T00:10:49.231Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/play-n-learn-christmas-magic/4100031355182958",
+        "checkedAt": "2026-12-24T20:01:35.415Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-18T08:42:14.148Z",
+    "lastSeenAt": "2026-12-24T20:01:35.415Z",
+    "lastCheckedAt": "2026-12-24T20:01:35.415Z",
+    "occurrences": [
+      "2026-12-24T05:30:00.000Z",
+      "2026-12-25T05:30:00.000Z"
+    ],
+    "sequence": 1,
+    "modifiedAt": "2026-12-23T08:57:19.929Z"
+  },
+  {
+    "id": "54042fa081e2c796",
+    "slug": "the-ixmas-party",
+    "title": "The IXMAS Party",
+    "description": "Ideal for squads, students & friends coming for the DJ floor, crowd games & winter vibe. Full entry 5 :00 10:00 PM to the open air DJ turf & main-stage games Chilled soft drinks & festive hot chocolate refreshment included Santa entry experience, photo wall props & free event reel dump link Access to PS5 & Snooker Hub 5:00 8:15 PM first-come rotation",
+    "startAt": "2026-12-25T17:00:00+05:30",
+    "endAt": "2026-12-25T20:00:00+05:30",
+    "venue": {
+      "name": "D9: Dehradun",
+      "address": "Khasra No. 766, Chakrata Road, Opposite LP Vilas, Nanda Ki Chowki, Sudhowala, Dehradun, Uttarakhand 248015, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3446,
+        "lng": 77.9466
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/the-ixmas-party/3900031319838818",
+        "checkedAt": "2026-12-25T09:10:44.394Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-18T19:00:03.552Z",
+    "lastSeenAt": "2026-12-25T09:10:44.394Z",
+    "lastCheckedAt": "2026-12-25T09:10:44.394Z"
+  },
+  {
+    "id": "f9a82df861d3b92d",
+    "slug": "book-hangout-with-secret-santa",
+    "title": "Book hangout with Secret Santa",
+    "description": "",
+    "startAt": "2026-12-25T16:00:00+05:30",
+    "endAt": "2026-12-25T18:00:00+05:30",
+    "venue": {
+      "name": "Nosibello cafe-restaurant-bar",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Books",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 79,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/book-hangout-with-secret-santa-dec-25-2026",
+        "externalId": "6b2a5a067dc7613080903b51",
+        "checkedAt": "2026-12-25T09:11:46.946Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-22T20:30:55.961Z",
+    "lastSeenAt": "2026-12-25T09:11:46.946Z",
+    "lastCheckedAt": "2026-12-25T09:11:46.946Z"
+  },
+  {
+    "id": "34c4b5d6118fa412",
+    "slug": "japanese-kintsugi-2026-12-25",
+    "title": "Japanese Kintsugi",
+    "description": "",
+    "startAt": "2026-12-25T15:30:00+05:30",
+    "endAt": "2026-12-25T16:30:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 649,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/japanese-kintsugi/ET00464856",
+        "externalId": "ET00464856",
+        "checkedAt": "2026-12-23T08:55:44.895Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-23T08:55:44.895Z",
+    "lastSeenAt": "2026-12-23T08:55:44.895Z",
+    "lastCheckedAt": "2026-12-23T08:55:44.895Z"
+  },
+  {
+    "id": "d0831ea794d33764",
+    "slug": "alien-pottery",
+    "title": "Alien Pottery",
+    "description": "Alien Pottery - Build Your Own Ceramic Creature What if your next pottery piece came from another planet? Forget everything you know about making a \"normal\" ceramic piece. In this playful pottery experience, you will create your own alien creature from clay - with strange shapes, curious expressions, extra eyes, tiny antennas or whatever your imagination decides belongs on another planet. Start with a lump of clay and let the creature reveal itself. Shape it, build it up, add personality and create a little being that could not exist anywhere else. What to Expect: Build your own alien-inspired ceramic creature Experiment with unusual shapes, faces and textures Add your own quirky details and personality A fun, imaginative way to explore pottery Take home your one-of-a-kind ceramic alien No rules. No Earthly design standards. Just clay, imagination and a creature waiting to be discovered.",
+    "startAt": "2026-12-25T15:01:00+05:30",
+    "endAt": "2026-12-25T16:01:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 699,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/alien-pottery/ET00520902",
+        "externalId": "ET00520902",
+        "checkedAt": "2026-12-24T09:00:55.147Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-22T20:30:39.578Z",
+    "lastSeenAt": "2026-12-24T09:00:55.147Z",
+    "lastCheckedAt": "2026-12-24T09:00:55.147Z"
+  },
+  {
+    "id": "8bff69b7a5a00f37",
+    "slug": "rev-christmas-bonfire-and-easter-egg-hunt",
+    "title": "REV Christmas bonfire and Easter egg hunt",
+    "description": "We have a Christmas plan. It is hidden. 🎄🔥 Fri 25 Dec, from 4 PM: REV at The Hidden Cafe, Jamniwala, Dehradun. Bonfire, guitar, road stories and an Easter egg hunt. Yes, an Easter egg hunt at Christmas. The eggs are hidden, like the cafe. Free entry. Food and drinks a la carte: pay for what you order. Riders and non-riders welcome. Stay as long as you like (stay option on request). Who are you bringing? 👇 Details: revmc.in (link in bio)\n\nOrganized by @rev_motoclub. How to join: Walk-in; details at revmc.in (link in bio)",
+    "startAt": "2026-12-25T16:00:00+05:30",
+    "venue": {
+      "name": "The Hidden Cafe, Jamniwala, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups",
+      "Games"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhKBculRPnd",
+        "checkedAt": "2026-12-21T10:27:05.115Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhKBculRPnd",
+        "checkedAt": "2026-12-21T09:10:09.610Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-21T10:27:05.115Z",
+    "lastSeenAt": "2026-12-21T10:27:05.115Z",
+    "lastCheckedAt": "2026-12-21T10:27:05.115Z"
+  },
+  {
     "id": "22a36b8f2b20e236",
     "slug": "vision-board-workshop",
     "title": "Vision Board Workshop",
@@ -39,6 +506,48 @@
     "lastCheckedAt": "2026-12-25T09:11:46.946Z"
   },
   {
+    "id": "d85ab771b4dd48b5",
+    "slug": "potteryy",
+    "title": "POTTERYY",
+    "description": "",
+    "startAt": "2026-12-25T13:15:00+05:30",
+    "endAt": "2026-12-25T14:45:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 500,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-date-delhi-ncr-workshop/ET00514874",
+        "externalId": "ET00514874",
+        "checkedAt": "2026-12-23T08:56:42.044Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-22T09:09:32.269Z",
+    "lastSeenAt": "2026-12-23T08:56:42.044Z",
+    "lastCheckedAt": "2026-12-23T08:56:42.044Z"
+  },
+  {
     "id": "aee2320d8d0a92e7",
     "slug": "naughty-santa",
     "title": "Naughty Santa",
@@ -74,6 +583,51 @@
     "firstSeenAt": "2026-12-22T20:30:55.961Z",
     "lastSeenAt": "2026-12-24T20:05:23.008Z",
     "lastCheckedAt": "2026-12-24T20:05:23.008Z"
+  },
+  {
+    "id": "5567c2c10800cd8b",
+    "slug": "the-great-sakya-monlam-for-universal-peace-and-harmony",
+    "title": "The great sakya monlam for universal peace and harmony !",
+    "description": "Organized by The Great Sakya Monlam Foundation.",
+    "startAt": "2026-12-25",
+    "venue": {
+      "name": "65/66 CHHOTA KIRSALI SAHASTRADHARA RD. OM COLONY , DED, UK, INDIA, Dehra Dun, Uttarakhand, India",
+      "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.34084,
+        "lng": 78.07154
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/the-great-sakya-monlam-for-universal-peace-and-harmony/200031185330626",
+        "checkedAt": "2026-12-02T13:02:20.636Z",
+        "confidence": 1
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/the-great-sakya-monlam-for-universal-peace-and-harmony/200031185330626",
+        "checkedAt": "2026-12-02T12:32:05.523Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-02T12:32:05.523Z",
+    "lastSeenAt": "2026-12-25T09:10:44.394Z",
+    "lastCheckedAt": "2026-12-25T09:10:44.394Z"
   },
   {
     "id": "ac5e247c5643fbe1",
