@@ -3307,5 +3307,45 @@
     "firstSeenAt": "2026-12-25T13:20:49.366Z",
     "lastSeenAt": "2026-12-25T13:20:49.366Z",
     "lastCheckedAt": "2026-12-25T13:20:49.366Z"
+  },
+  {
+    "id": "d48d30eeb1213e12",
+    "slug": "3ill-house-party",
+    "title": "3ILL House Party",
+    "description": "if you received an invite, rsvp asap guest list locking tonight. Art by : @lil_negi01\n\nOrganized by @dooncult. How to join: Invite only: RSVP asap if you received an invite, guest list locks soon",
+    "startAt": "2026-12-26",
+    "venue": {
+      "name": "dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhQGbcjyVYg",
+        "checkedAt": "2026-12-25T13:21:28.431Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhQGbcjyVYg",
+        "checkedAt": "2026-12-24T09:01:02.440Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-25T13:21:28.431Z",
+    "lastSeenAt": "2026-12-25T13:21:28.431Z",
+    "lastCheckedAt": "2026-12-25T13:21:28.431Z"
   }
 ]
