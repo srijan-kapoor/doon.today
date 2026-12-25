@@ -169,87 +169,6 @@
     "lastCheckedAt": "2026-12-24T20:05:23.008Z"
   },
   {
-    "id": "ac5e247c5643fbe1",
-    "slug": "christmas-eve-dj-sin-pyramid-dehradun",
-    "title": "Christmas Eve - DJ Sin Pyramid Dehradun",
-    "description": "🎄✨ Celebrate Christmas Eve at Pyramid Dehradun! Get ready to kick off the holiday celebrations with an unforgettable night of music, dancing and festive vibes! Join us at Pyramid Dehradun for a special Christmas Eve party featuring an electrifying DJ set by DJ Sin, with DJ Guri bringing the supporting beats.🎧 Artist Line-up:DJ SinSupporting Artist: DJ Guri🍻 What's in Store:Fresh microbrewery beer. Special Christmas Eve celebrations. Non-stop music and dancing. A vibrant festive atmosphere.🥂 Gather your friends, hit the dance floor and celebrate Christmas Eve with an exciting night of music, fun and festivities!🎅 See you on the dance floor!",
-    "startAt": "2026-12-24T14:30:00.000Z",
-    "endAt": "2026-12-24T18:29:00.000Z",
-    "venue": {
-      "name": "Pyramid Cafe Lounge | Rajpur, Dehradun",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3707,
-        "lng": 78.0759
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "free",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/christmas-eve-dj-sin_pyramid-dehradun-dec24-2026-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.231Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-12-23T00:10:52.148Z",
-    "lastSeenAt": "2026-12-24T00:10:49.231Z",
-    "lastCheckedAt": "2026-12-24T00:10:49.231Z"
-  },
-  {
-    "id": "aee2320d8d0a92e7",
-    "slug": "naughty-santa",
-    "title": "Naughty Santa",
-    "description": "",
-    "startAt": "2026-12-24T20:00:00+05:30",
-    "endAt": "2026-12-25T01:30:00+05:30",
-    "venue": {
-      "name": "Romeo Lane",
-      "address": "",
-      "city": "Dehradun",
-      "area": "Malsi",
-      "areaFrom": "table"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/naughty-santa-dec-24-2026",
-        "externalId": "6b2aaf0f68a02d3a9ccf9386",
-        "checkedAt": "2026-12-24T20:05:23.008Z",
-        "confidence": 0.85
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-12-22T20:30:55.961Z",
-    "lastSeenAt": "2026-12-24T20:05:23.008Z",
-    "lastCheckedAt": "2026-12-24T20:05:23.008Z"
-  },
-  {
     "id": "5567c2c10800cd8b",
     "slug": "the-great-sakya-monlam-for-universal-peace-and-harmony",
     "title": "The great sakya monlam for universal peace and harmony !",
@@ -260,6 +179,7 @@
       "address": "Kirsali Electricals, Sahastradhara Road, Mayur Vihar, Kandoli, Dehradun 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Sahastradhara",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.34084,
         "lng": 78.07154
@@ -744,7 +664,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/vandana-ki-sufi-baithak-christmas-special-at-ministry-of-sound-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.227Z",
+        "checkedAt": "2026-12-25T00:10:52.912Z",
         "confidence": 0.95
       },
       {
@@ -760,8 +680,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T02:37:03.071Z",
-    "lastSeenAt": "2026-12-24T20:01:35.415Z",
-    "lastCheckedAt": "2026-12-24T20:01:35.415Z",
+    "lastSeenAt": "2026-12-25T00:10:52.912Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.912Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
   },
@@ -883,7 +803,8 @@
     },
     "firstSeenAt": "2026-12-24T00:10:49.230Z",
     "lastSeenAt": "2026-12-24T00:10:49.230Z",
-    "lastCheckedAt": "2026-12-24T00:10:49.230Z"
+    "lastCheckedAt": "2026-12-24T00:10:49.230Z",
+    "missedRuns": 1
   },
   {
     "id": "68a8e0581259c011",
@@ -913,7 +834,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/kanha-kamboj-live-in-dehradun-doon-ki-mehfil-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.230Z",
+        "checkedAt": "2026-12-25T00:10:52.913Z",
         "confidence": 0.95
       }
     ],
@@ -923,8 +844,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-18T08:42:14.147Z",
-    "lastSeenAt": "2026-12-24T00:10:49.230Z",
-    "lastCheckedAt": "2026-12-24T00:10:49.230Z"
+    "lastSeenAt": "2026-12-25T00:10:52.913Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.913Z"
   },
   {
     "id": "81e4b18ae43e7d0d",
@@ -1363,7 +1284,7 @@
     "firstSeenAt": "2026-11-12T00:09:45.383Z",
     "lastSeenAt": "2026-12-23T00:10:52.146Z",
     "lastCheckedAt": "2026-12-23T00:10:52.146Z",
-    "missedRuns": 1
+    "missedRuns": 2
   },
   {
     "id": "2be40eb63c73de54",
@@ -2041,7 +1962,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/never-have-i-ever-new-years-eve-party-dehradun-social-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-23T00:10:52.144Z",
+        "checkedAt": "2026-12-25T00:10:52.912Z",
         "confidence": 0.95
       },
       {
@@ -2057,8 +1978,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastSeenAt": "2026-12-24T20:01:35.414Z",
-    "lastCheckedAt": "2026-12-24T20:01:35.414Z",
+    "lastSeenAt": "2026-12-25T00:10:52.912Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.912Z",
     "sequence": 2,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -2198,7 +2119,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.230Z",
+        "checkedAt": "2026-12-25T00:10:52.913Z",
         "confidence": 0.95
       },
       {
@@ -2220,8 +2141,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-12T16:59:51.104Z",
-    "lastSeenAt": "2026-12-24T20:01:35.415Z",
-    "lastCheckedAt": "2026-12-24T20:01:35.415Z",
+    "lastSeenAt": "2026-12-25T00:10:52.913Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.913Z",
     "sequence": 2,
     "modifiedAt": "2026-12-14T00:11:01.022Z"
   },
@@ -2496,7 +2417,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/a-new-years-eve-mehfil-at-ministry-of-sound-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.223Z",
+        "checkedAt": "2026-12-25T00:10:52.911Z",
         "confidence": 0.95
       },
       {
@@ -2512,8 +2433,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T08:21:47.932Z",
-    "lastSeenAt": "2026-12-24T20:01:35.414Z",
-    "lastCheckedAt": "2026-12-24T20:01:35.414Z",
+    "lastSeenAt": "2026-12-25T00:10:52.911Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.911Z",
     "sequence": 1,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -2554,6 +2475,47 @@
     "firstSeenAt": "2026-12-16T13:35:56.216Z",
     "lastSeenAt": "2026-12-24T20:05:23.009Z",
     "lastCheckedAt": "2026-12-24T20:05:23.009Z"
+  },
+  {
+    "id": "6380a41371178c90",
+    "slug": "new-year-party-bollywood-dj-night",
+    "title": "New Year Party | Bollywood DJ Night",
+    "description": "New Year 2027 Eve: Bollywood DJ Night at Bollywood Bar and Lounge Step into the midnight spotlight at Bollywood Bar and Lounge as we ring in 2027 with a high-voltage DJ Night built for dancing till dawn. Expect velvet-lounge luxury, warm golden spotlights, crafted pours, and non-stop Bollywood, commercial, and remix sets that keep the energy peaking from the first drop to the countdown toast. Event Highlights Live DJ Sets: High-energy Bollywood anthems, club edits, and late-night remixes. Midnight Countdown & Sparklers. Raise a coupe glass as the clock strikes 2027. Lounge & Bar Service: Signature cocktails, mocktails, and shareable small plates. Dress Code: Festive glam, smart ethnic, or cocktail chic with a touch of gold.",
+    "startAt": "2026-12-31T14:30:00.000Z",
+    "endAt": "2026-12-31T18:30:00.000Z",
+    "venue": {
+      "name": "Bollywood Bar & lounge",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3389,
+        "lng": 78.0193
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 799,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/new-year-party-bollywood-dj-night-dec31-2026-buy-tickets",
+        "checkedAt": "2026-12-25T00:10:52.911Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-25T00:10:52.911Z",
+    "lastSeenAt": "2026-12-25T00:10:52.911Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.911Z"
   },
   {
     "id": "699546689fdbd8d0",
@@ -2810,7 +2772,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-delis-yearend-affair-dehradun-copy-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.230Z",
+        "checkedAt": "2026-12-25T00:10:52.910Z",
         "confidence": 0.95
       },
       {
@@ -2826,8 +2788,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T00:10:55.213Z",
-    "lastSeenAt": "2026-12-24T20:01:35.416Z",
-    "lastCheckedAt": "2026-12-24T20:01:35.416Z",
+    "lastSeenAt": "2026-12-25T00:10:52.910Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.910Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T22:10:03.033Z"
   },
@@ -3159,6 +3121,47 @@
     "modifiedAt": "2026-11-02T09:30:37.866Z"
   },
   {
+    "id": "ece590a715206921",
+    "slug": "katha-ek-kans-ki",
+    "title": "Katha Ek Kans Ki",
+    "description": "1. Psychological DepthThe play explores Kansa’s internal struggle as a man desperate to prove his worth, secure his identity and hold on to a dynasty he feels compelled to rule. Revealing the human vulnerability and paranoia behind the tyrant makes him a compelling, multidimensional character.2. Modern Political AllegoryRather than depicting King Kansa simply as a traditional demon, the play portrays him as an insecure and ruthless dictator, comparable to modern tyrants such as Hitler, Stalin and Mussolini. It invites audiences to reflect on the recurring cycles of power, fear and authoritarianism.3. Theatrical StyleThe production uses sharp, modern dramatic techniques and intense physical performances instead of traditional religious pageantry. This contemporary approach makes an ancient story feel urgent and relevant to today’s audiences.",
+    "startAt": "2027-01-09T12:30:00.000Z",
+    "endAt": "2027-01-09T14:30:00.000Z",
+    "venue": {
+      "name": "SCERT Auditorium",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3275,
+        "lng": 78.0772
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 200,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/katha-ek-kans-ki-jan9-2027-buy-tickets",
+        "checkedAt": "2026-12-25T00:10:52.912Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-25T00:10:52.912Z",
+    "lastSeenAt": "2026-12-25T00:10:52.912Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.912Z"
+  },
+  {
     "id": "0a5a5297bdd99d9e",
     "slug": "lead-2-profit-dehradun",
     "title": "LEAD 2 PROFIT DEHRADUN",
@@ -3312,7 +3315,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.230Z",
+        "checkedAt": "2026-12-25T00:10:52.913Z",
         "confidence": 0.95
       },
       {
@@ -3328,8 +3331,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-24T20:01:35.415Z",
-    "lastCheckedAt": "2026-12-24T20:01:35.415Z",
+    "lastSeenAt": "2026-12-25T00:10:52.913Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.913Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -3363,7 +3366,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.230Z",
+        "checkedAt": "2026-12-25T00:10:52.913Z",
         "confidence": 0.95
       }
     ],
@@ -3373,8 +3376,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-24T00:10:49.230Z",
-    "lastCheckedAt": "2026-12-24T00:10:49.230Z",
+    "lastSeenAt": "2026-12-25T00:10:52.913Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.913Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -3499,7 +3502,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.229Z",
+        "checkedAt": "2026-12-25T00:10:52.908Z",
         "confidence": 0.95
       },
       {
@@ -3515,8 +3518,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-24T20:01:35.416Z",
-    "lastCheckedAt": "2026-12-24T20:01:35.416Z",
+    "lastSeenAt": "2026-12-25T00:10:52.908Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.908Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -3904,7 +3907,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-24T00:10:49.230Z",
+        "checkedAt": "2026-12-25T00:10:52.911Z",
         "confidence": 0.95
       }
     ],
@@ -3914,8 +3917,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-24T00:10:49.230Z",
-    "lastCheckedAt": "2026-12-24T00:10:49.230Z"
+    "lastSeenAt": "2026-12-25T00:10:52.911Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.911Z"
   },
   {
     "id": "4adc16d3d6234306",

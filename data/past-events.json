@@ -1,5 +1,82 @@
 [
   {
+    "id": "aee2320d8d0a92e7",
+    "slug": "naughty-santa",
+    "title": "Naughty Santa",
+    "description": "",
+    "startAt": "2026-12-24T20:00:00+05:30",
+    "endAt": "2026-12-25T01:30:00+05:30",
+    "venue": {
+      "name": "Romeo Lane",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/naughty-santa-dec-24-2026",
+        "externalId": "6b2aaf0f68a02d3a9ccf9386",
+        "checkedAt": "2026-12-24T20:05:23.008Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-22T20:30:55.961Z",
+    "lastSeenAt": "2026-12-24T20:05:23.008Z",
+    "lastCheckedAt": "2026-12-24T20:05:23.008Z"
+  },
+  {
+    "id": "ac5e247c5643fbe1",
+    "slug": "christmas-eve-dj-sin-pyramid-dehradun",
+    "title": "Christmas Eve - DJ Sin Pyramid Dehradun",
+    "description": "🎄✨ Celebrate Christmas Eve at Pyramid Dehradun! Get ready to kick off the holiday celebrations with an unforgettable night of music, dancing and festive vibes! Join us at Pyramid Dehradun for a special Christmas Eve party featuring an electrifying DJ set by DJ Sin, with DJ Guri bringing the supporting beats.🎧 Artist Line-up:DJ SinSupporting Artist: DJ Guri🍻 What's in Store:Fresh microbrewery beer. Special Christmas Eve celebrations. Non-stop music and dancing. A vibrant festive atmosphere.🥂 Gather your friends, hit the dance floor and celebrate Christmas Eve with an exciting night of music, fun and festivities!🎅 See you on the dance floor!",
+    "startAt": "2026-12-24T14:30:00.000Z",
+    "endAt": "2026-12-24T18:29:00.000Z",
+    "venue": {
+      "name": "Pyramid Cafe Lounge | Rajpur, Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3707,
+        "lng": 78.0759
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/christmas-eve-dj-sin_pyramid-dehradun-dec24-2026-buy-tickets",
+        "checkedAt": "2026-12-24T00:10:49.231Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-23T00:10:52.148Z",
+    "lastSeenAt": "2026-12-24T00:10:49.231Z",
+    "lastCheckedAt": "2026-12-24T00:10:49.231Z"
+  },
+  {
     "id": "03cd7a7f3e8a5f05",
     "slug": "alboe-hybrid-live-dehradun-24th-december",
     "title": "Alboe (Hybrid Live) :: Dehradun :: 24th December",
