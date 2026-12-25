@@ -3271,5 +3271,41 @@
     "firstSeenAt": "2026-12-24T09:21:23.548Z",
     "lastSeenAt": "2026-12-24T09:21:23.548Z",
     "lastCheckedAt": "2026-12-24T09:21:23.548Z"
+  },
+  {
+    "id": "018ebc90dbcd7c1f",
+    "slug": "under-the-sky-nye-2027",
+    "title": "Under The Sky NYE 2027",
+    "description": "Hey! \n\nWe're hosting a special New Year's Eve celebration at Ananda Resort – Under The Stars 2027! 🎉\n\nAn evening full of DJ, bonfire, delicious food (Veg & Non-Veg), music and midnight celebrations!\n\n📍 Ananda Resort, Dehradun\n🎟️ Couple: ₹3,499 | Stag: ₹2,499\n\nWould love to see you there! ❤️\nAlso, please share this poster in your friends' and family groups. It would really help us spread the word!\n\nFor bookings: 8077379792\n\nOrganized by swati. How to join: 8077379792",
+    "startAt": "2026-12-31T18:00:00+05:30",
+    "endAt": "2026-12-31T01:00:00+05:30",
+    "venue": {
+      "name": "ananda resort",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 3499,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://github.com/srijan-kapoor/doon.today/issues/247",
+        "checkedAt": "2026-12-25T13:20:49.366Z",
+        "confidence": 1
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-25T13:20:49.366Z",
+    "lastSeenAt": "2026-12-25T13:20:49.366Z",
+    "lastCheckedAt": "2026-12-25T13:20:49.366Z"
   }
 ]
