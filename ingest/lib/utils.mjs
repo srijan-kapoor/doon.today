@@ -160,6 +160,7 @@ export function wordMatcher(terms) {
 
 const DEHRADUN_RE = wordMatcher(DEHRADUN_TERMS);
 const OUTSIDE_RE = wordMatcher(OUTSIDE_TERMS);
+const DOON_RE = wordMatcher(['doon']);
 
 export function isDehradunText(text='') {
   return DEHRADUN_RE.test(text);
@@ -208,7 +209,9 @@ export function isLikelyDehradunEvent({title='', description='', venueName='', a
 
   // A structured city that names somewhere else wins over loose text matches.
   if (city && !isDehradunText(city) && hasOutsideGeo(city)) return false;
-  if (hasOutsideGeo(semantic) && !isDehradunText(semantic)) return false;
+  // A title can use the city's short name against another city's ("Dubai to Doon"). Only here: on its own, "Doon"
+  // in a venue or description doesn't place an event.
+  if (hasOutsideGeo(semantic) && !isDehradunText(semantic) && !DOON_RE.test(title)) return false;
   return isDehradunText(venue) || isAreaVenue(venue) || isDehradunText(semantic);
 }
 
