@@ -89,11 +89,32 @@ test('the title tag has the day and the city, and always fits in 60 characters',
   assert.equal(eventTitleTag(ev({title:'Open Mic',startAt:'2026-12-31T20:30:00.000Z'})),'Open Mic in Dehradun · 1 Jan — doon.today','the day in Dehradun, not in UTC');
   const long=eventTitleTag(ev({title:'Virasat 2026: A very long programme title that goes on and on and on for far too long'}));
   assert.ok(long.length<=60);
-  assert.match(long,/… · 18 Oct — doon\.today$/,'the name is cut, the day stays');
+  assert.match(long,/… · 18 Oct$/,'the name is cut, the day stays, and the site name makes room');
   const near=eventTitleTag(ev({title:'A title of exactly the right length for it'}));
   assert.ok(near.length<=60&&near.includes(' · 18 Oct')&&!near.includes('in Dehradun'),'the city is left out when it does not fit');
   assert.equal(eventTitleTag(ev({title:'NYE Edit at goSTOPS',venue:{name:'goSTOPS Mussoorie, Clock Tower',address:'Mussoorie',city:'Dehradun'}})),'NYE Edit at goSTOPS · 18 Oct — doon.today','an event in Mussoorie is not placed in Dehradun');
   assert.equal(eventTitleTag(ev({title:'Trail walk',venue:{name:'Trail',area:'Matogi',city:'Dehradun'}})),'Trail walk · 18 Oct — doon.today');
   const series=eventTitleTag(ev({title:'Quiz Night',startAt:'2026-10-01T09:30:00.000Z',endAt:'2026-12-20T12:30:00.000Z',occurrences:['2026-10-01T09:30:00.000Z','2099-11-22T10:30:00.000Z']}),60);
   assert.match(series,/ · 22 Nov — doon\.today$/,'a multi-session event shows its next session');
+});
+
+test('the structured data names the organizer, the right town and only real venue names',()=>{
+  assert.deepEqual(eventJsonLd(ev({organizer:'Doon Runners'}),opts).organizer,{'@type':'Organization',name:'Doon Runners'});
+  assert.equal('organizer' in eventJsonLd(ev(),opts),false);
+  const at=(venue)=>eventJsonLd(ev({venue:{city:'Dehradun',...venue}}),opts).location;
+  assert.equal(at({name:'goSTOPS Mussoorie'}).address.addressLocality,'Mussoorie');
+  assert.equal(at({name:'Char Dukan',area:'Landour'}).address.addressLocality,'Mussoorie');
+  assert.equal(at({name:'Studio XO',address:'Mussoorie Diversion, Rajpur Road'}).address.addressLocality,'Dehradun');
+  assert.equal(at({name:'Cafe',address:'12 Mussoorie Road, Dehradun'}).address.addressLocality,'Dehradun');
+  assert.equal(at({name:'Regal Manor: Dehradun',address:'Diversion Road, Malsi, Mussoorie, Dehradun',area:'Malsi'}).address.addressLocality,'Dehradun');
+  assert.equal(at({name:'Dehradun to Mussoorie'}).address.addressLocality,'Dehradun');
+  for(const name of ['Dehradun','Venue To Be Announced: Dehradun','TBA']) assert.equal('name' in at({name}),false,name);
+});
+
+test('a long name drops the site suffix before it is cut',()=>{
+  const title=eventTitleTag(ev({title:'An Evening of Ghazals and Old Film Songs by Candlelight'}));
+  assert.equal(title,'An Evening of Ghazals and Old Film Songs by… · 18 Oct');
+  assert.ok(title.length<=60);
+  assert.ok(!title.includes('doon.today'));
+  assert.ok(eventTitleTag(ev({title:'Sunday Social Run Club Meet at the Park'})).startsWith('Sunday Social Run Club Meet at the Park'),'not cut when it fits without the suffix');
 });
