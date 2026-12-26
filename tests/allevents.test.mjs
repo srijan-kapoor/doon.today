@@ -31,9 +31,9 @@ test('the full description comes from the page, not the 300 characters cut mid-w
   const html = await fixture('allevents-event-cut-description.html');
   const details = await detailsFromEventPage(RAJAT, { title: 'Rajat Chauhan Live : A Solo Standup Comedy Show', fetchPage: async () => html });
   assert.ok(details.description.startsWith('Get ready for an evening of sharp, effortless and feel-good comedy'));
-  assert.ok(details.description.includes('keeps you hooked from start to finish. A perfect plan for a chill night out'));
+  assert.ok(details.description.includes('keeps you hooked from start to finish.\n\nA perfect plan for a chill night out'));
   assert.ok(details.description.endsWith('Book your seats now!'), 'AllEvents\' own "Also check out other events" links are left off');
-  assert.ok(details.description.includes('acts! Catch him'), 'paragraphs stay apart');
+  assert.ok(details.description.includes('acts!\nCatch him'), 'paragraphs stay apart');
   const e = { title: 'Rajat', description: 'Get ready for an evening of sharp, effortless and feel-good comedy as rajat chauhan takes the stage with a lineup of exciting acts!Catch him live at Hideout Comedy Club along with some of the finest comics in the scene, bringing fresh stories, quick wit, and the kind of relatable humour that keeps y', venue: { name: 'Hideout' }, pricing: { type: 'unknown' }, categories: [], startAt: '2026-11-01' };
   applyEventDetails(e, details);
   assert.equal(e.description, details.description, 'the cut description is replaced');
@@ -305,4 +305,13 @@ test('a thin listing goes to review only while its event is ahead and the event 
 
   await fs.rm('data', { recursive: true, force: true });
   assert.deepEqual(await run(listing({ startAt: '2020-11-01T17:05:00+05:30', endAt: '2099-11-01T18:00:00+05:30' })), [], 'an event that has started is past reviewing');
+});
+
+test('a list near the top of the page does not stop the full description being taken', async () => {
+  const url = 'https://allevents.in/dehradun/fair/1';
+  const cut = 'A winter fair in the hills. Live band from six';
+  const html = `<script type="application/ld+json">${JSON.stringify({ '@type': 'Event', name: 'Fair', url, description: cut })}</script>
+    <div class="event-description-html"><p>A winter fair in the hills.</p><ul><li>Live band from six</li><li>Food stalls</li></ul></div>`;
+  const details = await detailsFromEventPage(url, { fetchPage: async () => html });
+  assert.equal(details.description, 'A winter fair in the hills.\n\n\u2022 Live band from six\n\u2022 Food stalls');
 });

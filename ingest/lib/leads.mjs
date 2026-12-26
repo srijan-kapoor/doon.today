@@ -5,7 +5,7 @@
 // Everything in a lead comes from the public, so it is treated as text: it stays inside the fenced block
 // (where "@name" and "#12" don't notify or link anyone), loses backticks, and is cut to a sane length.
 import { buildCuratedEvent, parsePrice, parseWhen } from './review.mjs';
-import { CATEGORY_NAMES, areaFromText, categoryFromText, decodeEntities, stripHtml, RENAMED_CATEGORIES } from './utils.mjs';
+import { CATEGORY_NAMES, areaFromText, categoryFromText, decodeEntities, htmlToText, RENAMED_CATEGORIES } from './utils.mjs';
 import { sourceLabel } from '../../src/lib/sources.mjs';
 import { overnightEnd } from '../../src/lib/dates.mjs';
 
@@ -130,7 +130,7 @@ export function sourceLead(candidate) {
     repeats: '',
     post: kind === 'listing' ? '' : url,
     // Leads queued before the adapter decoded Reddit's escaped HTML still carry it, so clean it here too.
-    description: cleanText(stripHtml(decodeEntities(candidate.description || ''))),
+    description: cleanText(htmlToText(decodeEntities(candidate.description || ''))),
     // What made the Reddit filter flag the post, so a reviewer can tell why a non-event got through.
     why: (candidate.flaggedFor || []).map((w) => cleanLine(w)).join(', ')
   };

@@ -1,6 +1,6 @@
 import {fetchText} from '../lib/http.mjs';
 import {eventLikeObjects} from '../lib/jsonld.mjs';
-import {stableId,slugify,stripHtml,nowIso,categoryFromText} from '../lib/utils.mjs';
+import {stableId,slugify,stripHtml, htmlToText,nowIso,categoryFromText} from '../lib/utils.mjs';
 
 const DISCOVERY='https://www.meetup.com/find/in--dehra-dun/';
 
@@ -22,7 +22,7 @@ export function parseMeetupDiscovery(html,checkedAt=nowIso()) {
     const startAt=item.startDate;
     events.push({
       id:stableId('meetup',url.pathname),slug:slugify(title),title,
-      description:stripHtml(item.description||'Meetup event in Dehradun. Check the organizer page for the latest details.'),
+      description:htmlToText(item.description||'Meetup event in Dehradun. Check the organizer page for the latest details.'),
       startAt,...(item.endDate && !Number.isNaN(Date.parse(item.endDate)) ? {endAt:item.endDate} : {}),
       venue:{name:stripHtml(location.name||'Venue TBA'),address:stripHtml(address.streetAddress||''),city:'Dehradun'},
       categories:categoryFromText(title+' '+(item.description||'')),pricing:{type:'unknown',currency:'INR'},

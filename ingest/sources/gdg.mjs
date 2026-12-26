@@ -1,5 +1,5 @@
 import { fetchText } from '../lib/http.mjs';
-import { stableId, slugify, categoryFromText, isLikelyDehradunEvent, stripHtml, nowIso, geoFrom } from '../lib/utils.mjs';
+import { stableId, slugify, categoryFromText, isLikelyDehradunEvent, stripHtml, htmlToText, nowIso, geoFrom } from '../lib/utils.mjs';
 
 // Google Developer Groups in Dehradun, on Google's community platform. Its public JSON API is what the chapter
 // pages themselves read: each chapter's upcoming ("Live") events, then each event's own record for the venue and
@@ -29,7 +29,7 @@ export function toEvent(e, chapterName = 'GDG Dehradun') {
   if (e.is_virtual_event || e.audience_type === 'VIRTUAL' || /cancel/i.test(e.status || '')) return null;
   const title = stripHtml(e.title);
   // The short description is cut off mid-word by the platform (about 120 characters), so the full one comes first.
-  const description = stripHtml(e.description || e.description_short || '');
+  const description = htmlToText(e.description || e.description_short || '');
   const venueName = stripHtml(e.venue_name || '');
   const address = stripHtml([e.venue_address, e.venue_city, e.venue_zip_code].filter(Boolean).join(', '));
   const city = e.venue_city || e.chapter?.city || '';

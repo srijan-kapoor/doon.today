@@ -1,7 +1,7 @@
 import {fetchText} from '../lib/http.mjs';
 import {eventLikeObjects,flattenObjects} from '../lib/jsonld.mjs';
 import {istDay,toInstant} from '../../src/lib/dates.mjs';
-import {stableId,slugify,parseMoney,categoryFromText,isDehradunText,isAreaVenue,stripHtml,nowIso,geoFrom} from '../lib/utils.mjs';
+import {stableId,slugify,parseMoney,categoryFromText,isDehradunText,isAreaVenue,stripHtml,htmlToText,nowIso,geoFrom} from '../lib/utils.mjs';
 const LIST='https://www.district.in/events/upcoming-events-in-dehradun';
 // The pages of events listed as a run of days that are read for their own dates; a few at most.
 const MAX_SESSION_PAGES=10;
@@ -14,7 +14,7 @@ function toEvent(o,url=LIST){
   const text=[title,o.description,loc.name,addr,o.city,o.locationName].filter(Boolean).join(' ');
   if(!title||!start||!(isDehradunText(text)||isAreaVenue(`${loc.name||''} ${addr}`))) return null;
   const checkedAt=nowIso(); const offers=Array.isArray(o.offers)?o.offers[0]:o.offers; const geo=geoFrom(loc);
-  return {id:stableId('district',o.url||o.slug||title,start),slug:slugify(title),title:stripHtml(title),description:stripHtml(o.description||''),startAt:start,endAt:o.endDate||o.end_at,venue:{name:loc.name||o.locationName||'Venue TBA',address:stripHtml(addr),city:'Dehradun',...(geo&&{geo})},categories:categoryFromText(text),pricing:offers?.price?{type:Number(offers.price)===0?'free':'paid',minPrice:Number(offers.price)||undefined,currency:'INR'}:parseMoney(JSON.stringify(o)),sources:[{provider:'district',url:o.url||url,externalId:String(o.id||o.eventId||'' )||undefined,checkedAt,confidence:.95}],verificationStatus:'verified',curation:{status:'published',score:8},firstSeenAt:checkedAt,lastSeenAt:checkedAt,lastCheckedAt:checkedAt};
+  return {id:stableId('district',o.url||o.slug||title,start),slug:slugify(title),title:stripHtml(title),description:htmlToText(o.description||''),startAt:start,endAt:o.endDate||o.end_at,venue:{name:loc.name||o.locationName||'Venue TBA',address:stripHtml(addr),city:'Dehradun',...(geo&&{geo})},categories:categoryFromText(text),pricing:offers?.price?{type:Number(offers.price)===0?'free':'paid',minPrice:Number(offers.price)||undefined,currency:'INR'}:parseMoney(JSON.stringify(o)),sources:[{provider:'district',url:o.url||url,externalId:String(o.id||o.eventId||'' )||undefined,checkedAt,confidence:.95}],verificationStatus:'verified',curation:{status:'published',score:8},firstSeenAt:checkedAt,lastSeenAt:checkedAt,lastCheckedAt:checkedAt};
 }
 // The listing gives an event held on specific dates as one entry from the first session to the end of the last
 // (31 Oct to 20 Dec), so it reads as a run of days. The event's own page has an Event per session, each with its
@@ -56,10 +56,11 @@ async function addSessions(events,fetchPage){
   return {sessionPages:pages,sessionPagesFailed:failed,withOccurrences:filled};
 }
 // What an event's own page says about it. The listing gives no description; the page's structured data has all of it,
-// with its paragraphs run together ("night out.Featuring"), so a space goes back after a sentence that ends in one.
-const spaced=text=>text.replace(/([a-z0-9][.!?])(?=[A-Z])/g,'$1 ');
+// with its paragraphs run together ("night out.Featuring"), so the break goes back where a sentence ends in one.
+// After an abbreviation ("Dr.Rao") only the space is missing.
+const spaced=text=>text.replace(/\b(Dr|Mr|Mrs|Ms|St|Rs|No|Prof|Pt|Smt|Shri|Sr|Jr|Lt|Col|Capt|Mt|ft|feat|vs)\.(?=[A-Z])/g,'$1. ').replace(/([a-z0-9][.!?])(?=[A-Z](?:[a-z]|\s))/g,'$1\n\n').replace(/([a-z0-9][.!?])(?=[A-Z])/g,'$1 ');
 export function descriptionFromPage(html,url){
-  const own=eventLikeObjects(html).filter(o=>sameUrl(o.url||o['@id'],url)&&o.description).map(o=>spaced(stripHtml(o.description)));
+  const own=eventLikeObjects(html).filter(o=>sameUrl(o.url||o['@id'],url)&&o.description).map(o=>spaced(htmlToText(o.description)));
   return own.sort((a,b)=>b.length-a.length)[0]||'';
 }
 // Fills in descriptions the listing left out, from each event's own page: soonest first, capped per run.

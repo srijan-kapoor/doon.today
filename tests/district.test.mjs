@@ -118,7 +118,7 @@ const music={...gharListing,name:'Doon Music Night',url:musicUrl,startDate:'2026
 test('an event the listing gives no description for gets it from its own page',async t=>{
   await withFetch(t,async url=>response(url===listingUrl?listingWith(music):ownPage(musicUrl,'An evening of live music.<br>Doors open at six &amp; food is served.Dress warm!Bring a friend. Visit U.S.A. fans.'),200,url));
   const {events,diagnostics}=await fetchDistrict();
-  assert.equal(events[0].description,'An evening of live music. Doors open at six & food is served. Dress warm! Bring a friend. Visit U.S.A. fans.','paragraphs the page ran together get their space back');
+  assert.equal(events[0].description,'An evening of live music.\nDoors open at six & food is served.\n\nDress warm!\n\nBring a friend. Visit U.S.A. fans.','paragraphs the page ran together get their break back');
   assert.equal(diagnostics.withDescriptions,1);
 });
 
@@ -141,4 +141,9 @@ test('an event on specific dates has its page fetched once for both its sessions
   assert.deepEqual(calls,[listingUrl,gharUrl]);
   assert.equal(events[0].description,'Open mic for words.');
   assert.equal(events[0].occurrences.length,3,'the page\'s own Event does not count as another session');
+});
+
+test('an abbreviation before a name gets its space back, not a new paragraph', async t => {
+  await withFetch(t, async url => response(url === listingUrl ? listingWith(music) : ownPage(musicUrl, 'Sung by Pt.Ravi and Smt.Devi, ft.Nucleya.'), 200, url));
+  assert.equal((await fetchDistrict()).events[0].description, 'Sung by Pt. Ravi and Smt. Devi, ft. Nucleya.');
 });

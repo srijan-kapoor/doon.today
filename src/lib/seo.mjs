@@ -117,5 +117,5 @@ export function eventSummary(e) {
   const price = priceLabel(e.pricing);
   const head = [...new Set([`${when} at ${e.venue.name}`, e.venue.area, venueTown(e.venue)].filter(Boolean))].join(', ');
   const base = price ? `${head}. ${price}.` : `${head}.`;
-  return e.description ? clipSentence(`${base} ${e.description}`, 200, base.length) : base;
+  return e.description ? clipSentence(`${base} ${e.description.replace(/\s+/g, ' ')}`, 200, base.length) : base;
 }
