@@ -3537,41 +3537,5 @@
     "firstSeenAt": "2026-12-26T05:10:53.771Z",
     "lastSeenAt": "2026-12-26T05:10:53.771Z",
     "lastCheckedAt": "2026-12-26T05:10:53.771Z"
-  },
-  {
-    "id": "55c3c2444b02aed8",
-    "slug": "dehradun-half-marathon-2027-14th-edition",
-    "title": "Dehradun Half Marathon 2027 (14th Edition)",
-    "description": "Thrill Zone running event in Dehradun. Check the organizer for route, venue and registration details.",
-    "startAt": "2027-09-26T05:30:00+05:30",
-    "venue": {
-      "name": "Maharana Pratap Sports College",
-      "address": "Raipur, Dehradun, Uttarakhand",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Outdoors"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 699,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "manual",
-        "url": "https://sportifiindia.com/events/dhm-2027",
-        "checkedAt": "2026-12-26T09:00:00.000Z",
-        "confidence": 1
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 7
-    },
-    "firstSeenAt": "2026-11-08T09:08:48.927Z",
-    "lastSeenAt": "2026-12-26T09:00:00.000Z",
-    "lastCheckedAt": "2026-12-26T09:00:00.000Z"
   }
 ]

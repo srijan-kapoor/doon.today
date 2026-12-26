@@ -2880,7 +2880,9 @@
     },
     "firstSeenAt": "2026-12-24T09:20:34.035Z",
     "lastSeenAt": "2026-12-24T09:20:34.035Z",
-    "lastCheckedAt": "2026-12-24T09:20:34.035Z"
+    "lastCheckedAt": "2026-12-24T09:20:34.035Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-27T04:00:00.000Z"
   },
   {
     "id": "ef854a091576de89",
@@ -3666,8 +3668,11 @@
     "description": "Thrill Zone running event in Dehradun. Check the organizer for route, venue and registration details.",
     "startAt": "2027-09-26T05:30:00+05:30",
     "venue": {
-      "name": "Venue TBA",
-      "city": "Dehradun"
+      "name": "Maharana Pratap Sports College",
+      "address": "Raipur, Dehradun, Uttarakhand",
+      "city": "Dehradun",
+      "area": "Raipur",
+      "areaFrom": "text"
     },
     "categories": [
       "Outdoors"
@@ -3692,6 +3697,8 @@
     },
     "firstSeenAt": "2026-11-08T09:08:48.927Z",
     "lastSeenAt": "2026-12-26T18:56:46.043Z",
-    "lastCheckedAt": "2026-12-26T18:56:46.043Z"
+    "lastCheckedAt": "2026-12-26T18:56:46.043Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-27T04:00:00.000Z"
   }
 ]
