@@ -549,3 +549,22 @@ test('an area stored before the areaFrom mark that the rules would give again is
   const two = JSON.parse(await fs.readFile('data/events.json', 'utf8')).find((e) => e.id === 'g3');
   assert.equal(two.venue.area, 'Selaqui', 'kept: nothing derives it');
 });
+
+test('a saved SortMyScene /events/ link is replaced, not listed beside the new one, on upcoming and ended events',async t=>{
+  await inTempDir(t);
+  const old=(slug)=>({provider:'sortmyscene',url:`https://sortmyscene.com/events/${slug}`,externalId:slug});
+  const stored=ev({id:'keep',slug:'keep',sources:[old('night')],sequence:2});
+  const ended=ev({id:'gone',slug:'gone',startAt:new Date(Date.now()-3*86400_000).toISOString(),sources:[old('gone')]});
+  const read=async (file)=>JSON.parse(await fs.readFile(`data/${file}.json`,'utf8'));
+  await fs.writeFile('data/events.json',JSON.stringify([stored]));
+  await fs.writeFile('data/past-events.json',JSON.stringify([ended]));
+  await mergeAndWrite([]);
+  assert.equal((await read('events'))[0].sources[0].url,'https://sortmyscene.com/event/night','corrected even when the source did not run');
+  assert.equal((await read('past-events'))[0].sources[0].url,'https://sortmyscene.com/event/gone');
+  await fs.writeFile('data/events.json',JSON.stringify([stored]));
+  const listed=ev({id:'new',slug:'new',sources:[{...old('night'),url:'https://sortmyscene.com/event/night'}]});
+  await mergeAndWrite([{source:'sortmyscene',events:[listed]}]);
+  const out=await read('events');
+  assert.equal(out.length,1);
+  assert.deepEqual([out[0].id,out[0].slug,out[0].sequence,out[0].sources.map(s=>s.url)],['keep','keep',2,['https://sortmyscene.com/event/night']]);
+});

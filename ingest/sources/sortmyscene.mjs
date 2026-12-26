@@ -1,7 +1,7 @@
 // SortMyScene's Dehradun events: mostly club nights and parties, with the odd run or market. Its own listing
 // loads them from a JSON endpoint, which refuses plain requests, so it is fetched through the same Web Unlocker
-// zone as BookMyShow (BRIGHTDATA_API_TOKEN and BRIGHTDATA_UNLOCKER_ZONE). Event pages say nothing more without
-// signing in, so the list is all there is. Without the settings the source fetches nothing.
+// zone as BookMyShow (BRIGHTDATA_API_TOKEN and BRIGHTDATA_UNLOCKER_ZONE). Only the list is read, not each event's
+// own page. Without the settings the source fetches nothing.
 import { stableId, slugify, categoryFromText, stripHtml, nowIso } from '../lib/utils.mjs';
 
 export const API = 'https://sortmyscene.com/events/all-v2';
@@ -25,7 +25,7 @@ function pricing(e) {
 export function toEvent(e) {
   if (!e?.event_name || !Number.isFinite(e.rawStartTime) || e.displayEvent === false) return null;
   if (!/dehradun|mussoorie/i.test(e.location || '')) return null;
-  const url = `https://sortmyscene.com/events/${e.event_url}`;
+  const url = `https://sortmyscene.com/event/${e.event_url}`;
   const title = stripHtml(e.event_name);
   const venue = stripHtml(e.club || '').replace(/\s*-\s*dehradun$/i, '') || 'Venue TBA';
   const genres = (e.event_category || []).map(String);
@@ -34,7 +34,8 @@ export function toEvent(e) {
   const categories = found.length === 1 && found[0] === 'Other' && genres.length ? ['Music'] : found;
   const checkedAt = nowIso();
   return {
-    id: stableId('sortmyscene', url, e.rawStartTime),
+    // Seeded with the address as first written (/events/), so an event keeps the id it already has.
+    id: stableId('sortmyscene', `https://sortmyscene.com/events/${e.event_url}`, e.rawStartTime),
     slug: slugify(title),
     title,
     // The list carries no description; the genres only inform the category, so a fuller copy from another

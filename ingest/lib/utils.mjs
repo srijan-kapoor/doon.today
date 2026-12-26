@@ -222,6 +222,19 @@ export const CATEGORY_NAMES = [...CATEGORY_RULES.map(([category]) => category), 
 export const RENAMED_CATEGORIES = { Community: 'Meetups' };
 export const currentCategories = (categories = []) => [...new Set(categories.map((c) => RENAMED_CATEGORIES[c] || c))];
 
+// SortMyScene links were saved under /events/, which is a missing page: an event's page is under /event/. Like a
+// renamed category, a saved link reads as the right one.
+const OLD_SORTMYSCENE_LINK = /^(https:\/\/sortmyscene\.com)\/events\//;
+/**
+ * @template T
+ * @param {T & { sources?: { provider: string, url?: string }[] }} event
+ * @returns {T}
+ */
+export function withCurrentLinks(event) {
+  if (!event.sources?.some((s) => s.provider === 'sortmyscene' && OLD_SORTMYSCENE_LINK.test(s.url || ''))) return event;
+  return { ...event, sources: event.sources.map((s) => (s.provider === 'sortmyscene' ? { ...s, url: s.url?.replace(OLD_SORTMYSCENE_LINK, '$1/event/') } : s)) };
+}
+
 // Categories added after events were already checked by hand. A hand-checked event keeps the categories it
 // was saved with, and gains one of these when the rules find it; "Other" goes once it has a real one.
 const ADDED_CATEGORIES = ['Fitness', 'Games'];

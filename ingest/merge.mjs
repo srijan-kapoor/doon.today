@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-import { slugify, eventPassesGeo, areaFromText, isPlaceholderVenue, isPlaceholderDescription, currentCategories, withAddedCategories } from './lib/utils.mjs';
+import { slugify, eventPassesGeo, areaFromText, isPlaceholderVenue, isPlaceholderDescription, currentCategories, withAddedCategories, withCurrentLinks } from './lib/utils.mjs';
 import { readJson, CURATED_PATH, DECISIONS_PATH, QUEUE_PATH, pendingCandidates } from './lib/review.mjs';
 import { isThinListing } from './sources/allevents.mjs';
 import { PAST_PATH, pastEvents } from './lib/past.mjs';
@@ -342,7 +342,7 @@ export async function mergeAndWrite(sourceResults) {
   let previous=[];
   try { previous=JSON.parse(await fs.readFile('data/events.json','utf8')); } catch {}
 
-  previous = previous.filter(eventPassesGeo);
+  previous = previous.filter(eventPassesGeo).map(withCurrentLinks);
 
   // A stored event keeps the `manual` source it got when it was approved. Once its entry is gone from the curated
   // list (dropped on purpose), that source no longer says a person checked it: left in, it would keep the event
@@ -486,7 +486,7 @@ export async function mergeAndWrite(sourceResults) {
   await fs.writeFile('data/events.json',JSON.stringify(out,null,2)+'\n');
   // Ended events keep their page for a while (see ingest/lib/past.mjs).
   // A rejected link shared by several past events (a listing site's city page) identifies none of them either.
-  const keptPast=await readJson(PAST_PATH,[]);
+  const keptPast=(await readJson(PAST_PATH,[])).map(withCurrentLinks);
   const pastLinks=new Map(linkCount);
   for (const e of keptPast) for (const u of new Set((e.sources||[]).map(s=>normalizeUrl(s.url)))) pastLinks.set(u,(pastLinks.get(u)||0)+1);
   const rejectedPast=e=>!isHandChecked(e) && (e.sources||[]).some(s=>rejectedLinks.has(normalizeUrl(s.url)) && (pastLinks.get(normalizeUrl(s.url))||0)<=1);
