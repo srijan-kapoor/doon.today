@@ -1,5 +1,197 @@
 [
   {
+    "id": "ef5ad51d53f2e323",
+    "slug": "alien-pottery-2026-12-26",
+    "title": "Alien Pottery",
+    "description": "",
+    "startAt": "2026-12-26T15:46:00+05:30",
+    "endAt": "2026-12-26T16:46:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 699,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/alien-pottery/ET00520902",
+        "externalId": "ET00520902",
+        "checkedAt": "2026-12-26T05:36:01.778Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-26T05:36:01.778Z",
+    "lastSeenAt": "2026-12-26T05:36:01.778Z",
+    "lastCheckedAt": "2026-12-26T05:36:01.778Z"
+  },
+  {
+    "id": "be9733258fb91ff3",
+    "slug": "perfumery-workshop",
+    "title": "Perfumery Workshop",
+    "description": "",
+    "startAt": "2026-12-26T15:15:00+05:30",
+    "endAt": "2026-12-26T16:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/perfumery-workshop/ET00507253",
+        "externalId": "ET00507253",
+        "checkedAt": "2026-12-26T08:49:22.508Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-22T20:29:59.123Z",
+    "lastSeenAt": "2026-12-26T08:49:22.508Z",
+    "lastCheckedAt": "2026-12-26T08:49:22.508Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
+  },
+  {
+    "id": "d0cdd09e43af6cb2",
+    "slug": "perfume-making-workshop-2026-12-20",
+    "title": "Perfume Making Workshop",
+    "description": "🌸 Perfume Making Workshop – Craft Your Signature Scent ✨🍫 Dive into the world of fragrances and design a perfume that’s as unique as your personality! Choose from warm, delicious Vanilla and rich Chocolate notes—or blend them together to create a scent that feels cozy, sweet, and unforgettable. 🤎✨ Our experts will guide you step-by-step—perfect for complete beginners who simply want to explore, enjoy, and get creative. 🎁 Take home your own 20ml handcrafted perfume in a stylish bottle 🧪 Learn how fragrances are layered: Top, Middle & Base notes 🎨 Customize the scent intensity to match your vibe 👫 Great for individuals, friends, and couples We’ll provide everything—premium oils, tools, and cozy vibes. You just show up ready to sniff, blend, and create memories! Note: Customers are required to pay an additional ₹500(Per Person) at the venue, which will be redeemable as a food coupon on their order.",
+    "startAt": "2026-12-26T13:15:00+05:30",
+    "endAt": "2026-12-26T14:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop",
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 550,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/perfume-making-workshop/ET00475021",
+        "externalId": "ET00475021",
+        "checkedAt": "2026-12-20T18:36:19.455Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/perfume-making-workshop/3900031357488237",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-20T08:23:16.941Z",
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-20T18:38:19.937Z"
+  },
+  {
+    "id": "88e14c5adb6cf331",
+    "slug": "japanese-kintsugi-2026-12-26",
+    "title": "Japanese Kintsugi Workshop",
+    "description": "✨ Japanese Kintsugi Art – Embrace the Beauty of Broken Things 🥣💛 Relax and reconnect through the ancient Japanese art of Kintsugi—the mindful practice of mending broken pottery with gold. Discover how flaws can become beauty, and cracks can tell a story. We’ll provide everything you need—you just come as you are and enjoy this soulful, creative journey. It’s a calming and meaningful activity for everyone—kids, adults, couples, or anyone looking to try something unique and reflective. 🌿 Mindful & artistic | 🌟 No prior experience needed | 🍽️ Includes redeemable food coupon Note: Customers are required to pay an additional ₹400 Per Person at the venue, which will be redeemable as a food coupon on their order.",
+    "startAt": "2026-12-26T13:20:00+05:30",
+    "endAt": "2026-12-26T14:05:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop",
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/japanese-kintsugi-art/ET00450480",
+        "externalId": "ET00450480",
+        "checkedAt": "2026-12-24T09:00:58.762Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/japanese-kintsugi-workshop/ET00483090",
+        "externalId": "ET00483090",
+        "checkedAt": "2026-12-24T20:05:19.062Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-22T09:09:36.840Z",
+    "lastSeenAt": "2026-12-24T20:05:19.062Z",
+    "lastCheckedAt": "2026-12-24T20:05:19.062Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-24T20:05:23.303Z"
+  },
+  {
     "id": "11382c92a622ba38",
     "slug": "masques-and-mistletoe-christmas-party",
     "title": "Masques and Mistletoe Christmas Party",
@@ -110,6 +302,46 @@
     "firstSeenAt": "2026-12-23T20:01:51.960Z",
     "lastSeenAt": "2026-12-25T19:57:43.644Z",
     "lastCheckedAt": "2026-12-25T19:57:43.644Z"
+  },
+  {
+    "id": "d48d30eeb1213e12",
+    "slug": "3ill-house-party",
+    "title": "3ILL House Party",
+    "description": "if you received an invite, rsvp asap guest list locking tonight. Art by : @lil_negi01\n\nOrganized by @dooncult. How to join: Invite only: RSVP asap if you received an invite, guest list locks soon",
+    "startAt": "2026-12-26",
+    "venue": {
+      "name": "dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhQGbcjyVYg",
+        "checkedAt": "2026-12-25T13:21:28.431Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhQGbcjyVYg",
+        "checkedAt": "2026-12-24T09:01:02.440Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-25T13:21:28.431Z",
+    "lastSeenAt": "2026-12-25T13:21:28.431Z",
+    "lastCheckedAt": "2026-12-25T13:21:28.431Z"
   },
   {
     "id": "65e9a1e8c34bda0a",

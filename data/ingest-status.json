@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-26T08:46:50.393Z",
+  "ranAt": "2026-12-26T18:56:21.072Z",
   "ran": [
     "allevents",
     "virasat",
@@ -39,12 +39,12 @@
         "candidates": 45,
         "flaggedForReview": 4,
         "eventPagesFetched": 30,
-        "pricesFound": 1,
-        "timesFound": 26,
+        "pricesFound": 2,
+        "timesFound": 28,
         "eventPagesFailed": 0
       },
-      "lastAttemptAt": "2026-12-26T08:46:50.393Z",
-      "lastSuccessAt": "2026-12-26T08:46:50.393Z",
+      "lastAttemptAt": "2026-12-26T18:56:21.072Z",
+      "lastSuccessAt": "2026-12-26T18:56:21.072Z",
       "consecutiveFailures": 0
     },
     "virasat": {
@@ -56,8 +56,8 @@
         "headlineCandidates": 0,
         "offSeason": "festival over"
       },
-      "lastAttemptAt": "2026-12-26T08:46:50.393Z",
-      "lastSuccessAt": "2026-12-26T08:46:50.393Z",
+      "lastAttemptAt": "2026-12-26T18:56:21.072Z",
+      "lastSuccessAt": "2026-12-26T18:56:21.072Z",
       "consecutiveFailures": 0
     },
     "thrillzone": {
@@ -68,8 +68,8 @@
         "cards": 12,
         "eventsParsed": 2
       },
-      "lastAttemptAt": "2026-12-26T08:46:50.393Z",
-      "lastSuccessAt": "2026-12-26T08:46:50.393Z",
+      "lastAttemptAt": "2026-12-26T18:56:21.072Z",
+      "lastSuccessAt": "2026-12-26T18:56:21.072Z",
       "consecutiveFailures": 0
     },
     "literaturefestival": {
@@ -80,8 +80,8 @@
         "festivalDates": "2026-11-27/2026-11-29",
         "sessionsParsed": 0
       },
-      "lastAttemptAt": "2026-12-26T08:46:50.393Z",
-      "lastSuccessAt": "2026-12-26T08:46:50.393Z",
+      "lastAttemptAt": "2026-12-26T18:56:21.072Z",
+      "lastSuccessAt": "2026-12-26T18:56:21.072Z",
       "consecutiveFailures": 0
     },
     "meetup": {
@@ -92,8 +92,8 @@
         "candidates": 3,
         "eventsParsed": 1
       },
-      "lastAttemptAt": "2026-12-26T08:46:50.393Z",
-      "lastSuccessAt": "2026-12-26T08:46:50.393Z",
+      "lastAttemptAt": "2026-12-26T18:56:21.072Z",
+      "lastSuccessAt": "2026-12-26T18:56:21.072Z",
       "consecutiveFailures": 0
     },
     "gdg": {
@@ -105,18 +105,18 @@
         "listed": 0,
         "eventsParsed": 0
       },
-      "lastAttemptAt": "2026-12-26T08:46:50.393Z",
-      "lastSuccessAt": "2026-12-26T08:46:50.393Z",
+      "lastAttemptAt": "2026-12-26T18:56:21.072Z",
+      "lastSuccessAt": "2026-12-26T18:56:21.072Z",
       "consecutiveFailures": 0
     },
     "instagram": {
       "status": "ok",
       "events": 0,
-      "review": 13,
+      "review": 12,
       "diagnostics": {
         "handles": 19,
         "collected": 0,
-        "started": 0,
+        "started": 19,
         "abandoned": 0,
         "read": 0,
         "announcements": 0,
@@ -131,8 +131,8 @@
           "model": "claude-haiku-5-5"
         }
       },
-      "lastAttemptAt": "2026-12-26T08:46:50.393Z",
-      "lastSuccessAt": "2026-12-26T08:46:50.393Z",
+      "lastAttemptAt": "2026-12-26T18:56:21.072Z",
+      "lastSuccessAt": "2026-12-26T18:56:21.072Z",
       "consecutiveFailures": 0
     },
     "bookmyshow": {
@@ -140,14 +140,14 @@
       "events": 6,
       "review": 0,
       "diagnostics": {
-        "cards": 26,
-        "dehradunLinks": 15,
+        "cards": 31,
+        "dehradunLinks": 12,
         "eventPagesFailed": 0,
         "eventPagesSkipped": 0,
         "eventsParsed": 6
       },
-      "lastAttemptAt": "2026-12-26T08:46:50.393Z",
-      "lastSuccessAt": "2026-12-26T08:46:50.393Z",
+      "lastAttemptAt": "2026-12-26T18:56:21.072Z",
+      "lastSuccessAt": "2026-12-26T18:56:21.072Z",
       "consecutiveFailures": 0
     },
     "sortmyscene": {
@@ -163,13 +163,13 @@
         "addressesFound": 9,
         "eventPageError": "403 Forbidden from https://sortmyscene.com/event/christmas-new-year-celebration-2026-27-dec-24-2026"
       },
-      "lastAttemptAt": "2026-12-26T08:46:50.393Z",
-      "lastSuccessAt": "2026-12-26T08:46:50.393Z",
+      "lastAttemptAt": "2026-12-26T18:56:21.072Z",
+      "lastSuccessAt": "2026-12-26T18:56:21.072Z",
       "consecutiveFailures": 0
     }
   },
   "output": {
-    "published": 81,
+    "published": 82,
     "review": 0,
     "dropped": 0
   },
@@ -183,7 +183,7 @@
   "primarySources": {
     "district": {
       "lastSuccessAt": "2026-12-26T00:10:45.392Z",
-      "ageHours": 8.6,
+      "ageHours": 18.8,
       "fresh": true
     }
   }
