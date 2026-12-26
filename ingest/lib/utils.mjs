@@ -203,6 +203,15 @@ export function hasOutsidePin(address='') {
   return Boolean(pin) && !/^248[01]\d{2}$/.test(pin);
 }
 
+// A checked venue vouches for the place only while its name and address don't say otherwise: with the matched
+// phrase taken out, "Romeo Lane Gurugram" still names another city, and "Cafe Delhi Heights" doesn't.
+function isCheckedHere(venue, venues) {
+  const known = knownVenueFor(venue, venues);
+  if (!known) return false;
+  const rest = known.match.reduce((text, phrase) => text.replaceAll(spaced(phrase), ' '), spaced(venue.name) + spaced(venue.address));
+  return !hasOutsideGeo(rest) || isDehradunText(rest);
+}
+
 export function isLikelyDehradunEvent({title='', description='', venueName='', address='', city='', checkedVenue=false}) {
   const semantic = `${title} ${description}`;
   const venue = `${venueName} ${address} ${city}`;
@@ -222,7 +231,7 @@ export function isLikelyDehradunEvent({title='', description='', venueName='', a
 
 export function eventPassesGeo(e, { venues = [] } = {}) {
   return isLikelyDehradunEvent({
-    checkedVenue: Boolean(knownVenueFor(e?.venue, venues)),
+    checkedVenue: isCheckedHere(e?.venue, venues),
     title: e?.title,
     description: e?.description,
     venueName: e?.venue?.name,
