@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-26", "tag": "Improved", "text": "The home page and event pages say more clearly what is on in Dehradun, so they are easier to find in search." },
   { "date": "2026-12-26", "tag": "New", "text": "A New Year's Eve page brings together the parties and plans for 31 December." },
   { "date": "2026-12-26", "tag": "Fixed", "text": "A party that runs past midnight no longer shows as ending before it starts." },
   { "date": "2026-12-26", "tag": "Fixed", "text": "New Year's Eve parties listed by several sources appear once, and a ticket link no longer shows on another venue's event." },

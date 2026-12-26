@@ -2,6 +2,7 @@
 import { toInstant } from './ics.mjs';
 import { occurrencesOf, nextOccurrence, DATE_ONLY, HAS_ZONE } from './dates.mjs';
 import { priceLabel } from './sources.mjs';
+import { isPlaceholderVenue } from '../../ingest/lib/utils.mjs';
 
 
 // schema.org wants an offset on date-times. The event's own time zone is Dehradun's, so an instant is written as
@@ -27,23 +28,40 @@ const clipSentence = (text, max, keep) => {
 const SITE_SUFFIX = ' — doon.today';
 
 // Towns near Dehradun that events are listed from, which the site covers as venues but which are not Dehradun.
-const OTHER_PLACES = /\b(mussoorie|landour|matogi|dhanaulti|chakrata|rishikesh|haridwar|kempty)\b/i;
+// "Mussoorie Road" and "Mussoorie Diversion" are in Dehradun, so they don't count.
+const OTHER_PLACES = /\b(mussoorie|landour|matogi|dhanaulti|chakrata|rishikesh|haridwar|kempty)\b(?!\s+(?:road|rd|diversion|bypass)\b)/i;
+// Names that are part of a bigger town.
+const TOWN_OF = { landour: 'Mussoorie', kempty: 'Mussoorie' };
+
+/**
+ * The town the venue is in: Dehradun, unless its name or area names a nearby one. The address is not read: city
+ * addresses often mention Mussoorie ("Malsi, Mussoorie, Dehradun"), and so does a trip "Dehradun to Mussoorie".
+ */
+const venueTown = (venue = {}) => {
+  const own = /\b(dehradun|dehra dun)\b/i.test(venue.name || '') ? venue.area : `${venue.name || ''} ${venue.area || ''}`;
+  const place = own?.match(OTHER_PLACES)?.[1]?.toLowerCase();
+  return place ? TOWN_OF[place] || place[0].toUpperCase() + place.slice(1) : 'Dehradun';
+};
+// Stand-ins ("Venue To Be Announced", just "Dehradun") are not the name of a place.
+const placeName = (name = '') => (isPlaceholderVenue(name) || /^\s*(dehradun|dehra dun)\s*$/i.test(name) ? '' : name);
 const titleDay = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
 
 /**
  * The title tag for an event's page: "New Year Eve in Dehradun · 31 Dec — doon.today". The date always fits (the
  * name is shortened to leave room for it); "in Dehradun" is added when the name doesn't say a place and there is
- * still room. People search for an event with its city and its day, and search results show about 60 characters.
+ * still room. People search for an event with its city and its day, and search results show about 60 characters,
+ * so a long name takes the site's name off the end before it is cut.
  */
 export function eventTitleTag(e, max = 60) {
-  const budget = max - SITE_SUFFIX.length;
   const start = nextOccurrence(e);
   const day = ` \u00b7 ${titleDay.format(DATE_ONLY.test(start) ? new Date(`${start}T12:00:00+05:30`) : toInstant(start))}`;
+  const suffix = e.title.length + day.length <= max - SITE_SUFFIX.length ? SITE_SUFFIX : '';
+  const budget = max - suffix.length;
   const name = clip(e.title, budget - day.length);
   // Not for an event held in another town (Mussoorie, Matogi ...): the title would name the wrong place.
-  const elsewhere = OTHER_PLACES.test(`${e.title} ${e.venue?.name || ''} ${e.venue?.address || ''} ${e.venue?.area || ''}`);
+  const elsewhere = OTHER_PLACES.test(e.title) || venueTown(e.venue) !== 'Dehradun';
   const city = elsewhere || /\b(dehradun|dehra dun|doon)\b/i.test(e.title) ? '' : ' in Dehradun';
-  return `${name}${name.length + city.length + day.length <= budget ? city : ''}${day}${SITE_SUFFIX}`;
+  return `${name}${name.length + city.length + day.length <= budget ? city : ''}${day}${suffix}`;
 }
 
 /** schema.org Event for Google's event rich results. */
@@ -57,12 +75,12 @@ export function eventJsonLd(e, { pageUrl, imageUrl }) {
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: {
       '@type': 'Place',
-      name: e.venue.name,
+      ...(placeName(e.venue.name) ? { name: e.venue.name } : {}),
       address: {
         '@type': 'PostalAddress',
         // Many sources only give "Dehradun" as the address, which is the locality, not a street.
         ...(e.venue.address && e.venue.address.trim().toLowerCase() !== 'dehradun' ? { streetAddress: e.venue.address } : {}),
-        addressLocality: 'Dehradun',
+        addressLocality: venueTown(e.venue),
         addressRegion: 'Uttarakhand',
         addressCountry: 'IN'
       },
@@ -75,6 +93,7 @@ export function eventJsonLd(e, { pageUrl, imageUrl }) {
   // startAt..endAt is only the outer span of an event on specific dates, so it is not offered as one run.
   if (e.endAt && !occurrencesOf(e)) ld.endDate = schemaDate(e.endAt);
   if (e.description) ld.description = e.description;
+  if (e.organizer) ld.organizer = { '@type': 'Organization', name: e.organizer };
   const sourceUrl = e.sources?.[0]?.url;
   if (e.pricing?.type === 'free') {
     ld.isAccessibleForFree = true;
@@ -96,7 +115,7 @@ export function eventSummary(e) {
   const dateOnly = DATE_ONLY.test(startAt);
   const when = dateOnly ? summaryDay.format(new Date(`${startAt}T12:00:00+05:30`)) : summaryDayTime.format(toInstant(startAt));
   const price = priceLabel(e.pricing);
-  const head = [`${when} at ${e.venue.name}`, e.venue.area, 'Dehradun'].filter(Boolean).join(', ');
+  const head = [...new Set([`${when} at ${e.venue.name}`, e.venue.area, venueTown(e.venue)].filter(Boolean))].join(', ');
   const base = price ? `${head}. ${price}.` : `${head}.`;
   return e.description ? clipSentence(`${base} ${e.description}`, 200, base.length) : base;
 }

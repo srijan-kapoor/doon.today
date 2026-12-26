@@ -17,9 +17,9 @@ export default defineConfig({
   site: 'https://doon.today',
   output: 'static',
   // Generates sitemap-index.xml, which public/robots.txt points at.
-  // The thank-you pages after the submit and feedback forms are not worth indexing.
+  // The feedback form, and the thank-you pages after it and the submit form, are not worth indexing.
   integrations: [sitemap({
-    filter: (page) => !/\/(submit|feedback)\/thanks\/$/.test(page) && !pastPages.has(page) && (newYearListed || !page.endsWith('/new-years-eve/')),
+    filter: (page) => !/\/(submit\/thanks|feedback(\/thanks)?)\/$/.test(page) && !pastPages.has(page) && (newYearListed || !page.endsWith('/new-years-eve/')),
     serialize: (item) => (eventChanged.get(item.url) ? { ...item, lastmod: eventChanged.get(item.url) } : item)
   })]
 });
