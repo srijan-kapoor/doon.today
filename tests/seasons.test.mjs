@@ -18,6 +18,12 @@ test('a season can run over the year end, or be given for one year only', () => 
   assert.deepEqual(['2027-03-22', '2028-03-15'].map((day) => on(day, holi)), [true, false]);
 });
 
+test('a season is given today, so one over the year end can tell which year its events are in', () => {
+  const asked = [];
+  currentSeason([], '2026-12-28', [{ from: '12-26', until: '01-13', events: (_, today) => { asked.push(today); return []; } }]);
+  assert.deepEqual(asked, ['2026-12-28']);
+});
+
 test('a season with nothing to show gives way to the next', () => {
   const seasons = [season('12-01', '12-31', []), { ...season('12-01', '12-31'), href: '/next/' }];
   assert.equal(currentSeason([], '2026-12-05', seasons).href, '/next/');
