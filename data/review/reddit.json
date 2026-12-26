@@ -42,49 +42,5 @@
     "firstSeenAt": "2026-12-22T20:30:55.962Z",
     "lastSeenAt": "2026-12-22T20:30:55.962Z",
     "lastCheckedAt": "2026-12-22T20:30:55.962Z"
-  },
-  {
-    "id": "aa447a1861945b0a",
-    "slug": "the-grand-step-challenge",
-    "title": "The Grand Step Challenge",
-    "description": "26 → 27 | THE GRAND STEP CHALLENGE 🏔️\n\nOne community. Two days. One collective goal — 27 LAKH STEPS.\n\nAs we step towards 2027, let’s come together, get moving and make every step count.\n\n📅 26–27 December 2026\n🎯 27,00,000 Collective Steps\n🏆 Special recognition for Top 27 Walkers\n📍 Participate from anywhere.\n\nWhether you walk 2,000 or 20,000 steps, every step contributes to our collective goal.\n\nLet’s make this year-end count.\n\n🔗 LINK IN BIO TO REGISTER.\n\nTag your walking buddies and invite them to be a part of this journey.\n\n— DOON WALKERS\nCommunity • Commitment • Movement\n\n #2627Challenge #27LakhSteps EveryStepCounts WalkingChallenge FitnessCommunity Dehradun Uttarakhand WalkTogether CommunityMovement",
-    "startAt": "2026-12-26",
-    "endAt": "2026-12-27",
-    "venue": {
-      "name": "See Instagram post",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Fitness"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "howToJoin": "Link in bio to register",
-    "organizer": "doon_walkers",
-    "posts": [
-      "https://www.instagram.com/p/DhW1FB8yc9d"
-    ],
-    "reading": {
-      "detailsFrom": "both",
-      "confidence": "high"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DhW1FB8yc9d",
-        "checkedAt": "2026-12-25T19:57:43.645Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-25T19:57:43.645Z",
-    "lastSeenAt": "2026-12-25T19:57:43.645Z",
-    "lastCheckedAt": "2026-12-25T19:57:43.645Z"
   }
 ]

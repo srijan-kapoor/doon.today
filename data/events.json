@@ -161,6 +161,47 @@
     "lastCheckedAt": "2026-12-25T13:21:28.431Z"
   },
   {
+    "id": "f478e34bbad0a40d",
+    "slug": "the-grand-step-challenge",
+    "title": "The Grand Step Challenge",
+    "description": "26 → 27 | THE GRAND STEP CHALLENGE 🏔️ One community. Two days. One collective goal — 27 LAKH STEPS. As we step towards 2027, let’s come together, get moving and make every step count. 📅 26–27 December 2026 🎯 27,00,000 Collective Steps 🏆 Special recognition for Top 27 Walkers 📍 Participate from anywhere. Whether you walk 2,000 or 20,000 steps, every step contributes to our collective goal. Let’s make this year-end count. 🔗 LINK IN BIO TO REGISTER. Tag your walking buddies and invite them to be a part of this journey. — DOON WALKERS Community • Commitment • Movement #2627Challenge #27LakhSteps EveryStepCounts WalkingChallenge FitnessCommunity Dehradun Uttarakhand WalkTogether CommunityMovement\n\nOrganized by @doon_walkers. How to join: Link in bio to register",
+    "startAt": "2026-12-26",
+    "endAt": "2026-12-27",
+    "venue": {
+      "name": "Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhW1FB8yc9d",
+        "checkedAt": "2026-12-26T02:34:57.759Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhW1FB8yc9d",
+        "checkedAt": "2026-12-25T19:57:43.645Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-26T02:34:57.759Z",
+    "lastSeenAt": "2026-12-26T02:34:57.759Z",
+    "lastCheckedAt": "2026-12-26T02:34:57.759Z"
+  },
+  {
     "id": "a35d34d56d2762b8",
     "slug": "the-magic-table-menu-at-cafe-delhi-heights-dehradun",
     "title": "The Magic Table Menu at Cafe Delhi Heights | Dehradun",
