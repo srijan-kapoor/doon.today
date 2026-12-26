@@ -16,7 +16,7 @@ const listed = (over = {}) => ({
 });
 const page = (events, hasMore = false) => JSON.stringify({ events, pastEvents: [], hasMore });
 // No event page is read for real in tests.
-const noPage = { fetchEventPage: async () => '<html></html>', delayMs: 0, stored: [] };
+const noPage = { fetchEventPage: async (url) => eventPage(url, {}), delayMs: 0, stored: [] };
 // An event's own page, as far as the reader looks at it.
 const eventPage = (url, location) => `<script type="application/ld+json">${JSON.stringify({ '@type': 'Event', url, location })}</script>`;
 
@@ -116,6 +116,26 @@ test('an unread page keeps what the page gave, through the merge', async (t) => 
   for (const fetchEventPage of [unreadable, reads(sudhowala), unreadable, unreadable]) assert.deepEqual(shown(await run(fetchEventPage)), shown(read));
   const moved = await run(unreadable, { listing: { club: 'Another Hall' } });
   assert.notEqual(moved.venue.address, read.venue.address, 'a moved event does not keep the old address');
+});
+
+test('a rescheduled event with a new link keeps its latest page answer', async (t) => {
+  await inTempDir(t);
+  const run = runs(t);
+  const at = (streetAddress) => ({ address: { streetAddress } });
+  await run(reads(at('Old Lane, Rajpur Road')), { address: '' });
+  const listing = { event_url: 'diwali-night-nov-07-2030' };
+  const moved = `https://sortmyscene.com/event/${listing.event_url}`;
+  const read = await run(async () => eventPage(moved, at('New Lane, Jakhan')), { address: '', listing });
+  const unread = await run(unreadable, { address: '', listing });
+  assert.deepEqual([unread.venue.address, unread.sequence], [read.venue.address, read.sequence]);
+});
+
+test('a page with no event data was not read, and a relative link still matches', async () => {
+  const read = async (html) => fetchSortMyScene({ fetchPage: async () => page([listed()]), fetchEventPage: async () => html, delayMs: 0, stored: [] });
+  const challenge = await read('<html>Just a moment...</html>');
+  assert.equal(challenge.diagnostics.eventPagesFailed, 1);
+  const relative = await read(eventPage('/event/diwali-night-nov-06-2026', { address: { streetAddress: 'Rajpur Road' } }));
+  assert.equal(relative.events[0].venue.address, 'Rajpur Road');
 });
 
 test('a hand-checked name for the venue does not make the address flip', async (t) => {

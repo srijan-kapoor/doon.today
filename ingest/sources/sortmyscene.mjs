@@ -80,12 +80,16 @@ function unlocker(token, zone) {
   };
 }
 
-const pagePath = (value = '') => { try { return new URL(value).pathname.replace(/\/+$/, '').toLowerCase(); } catch { return ''; } };
+const pagePath = (value = '', base) => { try { return new URL(value, base).pathname.replace(/\/+$/, '').toLowerCase(); } catch { return ''; } };
 
-/** The venue's address and map position as an event's own page gives them; either can be missing. */
+/**
+ * The venue's address and map position as an event's own page gives them; either can be missing. Null when the
+ * page has no event data at all, as a bot challenge answers: that page wasn't read.
+ */
 export function venueFromPage(html, url) {
-  const own = flattenObjects(extractJsonLd(html))
-    .find((o) => [].concat(o?.['@type'] || []).some((t) => /Event$/.test(String(t))) && pagePath(o.url || o['@id']) === pagePath(url));
+  const events = flattenObjects(extractJsonLd(html)).filter((o) => [].concat(o?.['@type'] || []).some((t) => /Event$/.test(String(t))));
+  if (!events.length) return null;
+  const own = events.find((o) => pagePath(o.url || o['@id'], url) === pagePath(url));
   const address = own?.location?.address;
   const text = stripHtml((typeof address === 'string' ? address : address?.streetAddress) || '');
   return {
@@ -114,7 +118,9 @@ async function addVenueDetails(listed, fetchPage, delayMs) {
     fetched++;
     const { url } = event.sources[0];
     try {
-      details.set(url, venueFromPage(await fetchPage(url, { timeoutMs: EVENT_PAGE_TIMEOUT_MS }), url));
+      const found = venueFromPage(await fetchPage(url, { timeoutMs: EVENT_PAGE_TIMEOUT_MS }), url);
+      if (!found) throw new Error('no event data on the page');
+      details.set(url, found);
       failedInARow = 0;
     } catch (error) {
       failed++; failedInARow++;
@@ -144,7 +150,10 @@ const readStored = async () => { try { return JSON.parse(await fs.readFile('data
  */
 function withPageVenue(e, found, stored) {
   const [source] = e.sources;
-  const before = stored.flatMap((s) => s.sources || []).find((x) => x.provider === 'sortmyscene' && x.externalId && x.externalId === source.externalId)?.venuePage;
+  // A rescheduled event gets a new link and the stored copy keeps both, so this link's answer wins, then the newest.
+  const before = stored.flatMap((s) => s.sources || [])
+    .filter((x) => x.provider === 'sortmyscene' && x.externalId && x.externalId === source.externalId && x.venuePage)
+    .sort((a, b) => Number(b.url === source.url) - Number(a.url === source.url) || String(b.checkedAt).localeCompare(String(a.checkedAt)))[0]?.venuePage;
   const prior = before?.name === e.venue.name ? before : undefined;
   const address = found?.address || prior?.address || '';
   const geo = found?.geo || prior?.geo;
