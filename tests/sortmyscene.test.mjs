@@ -95,23 +95,63 @@ test('event pages stop being asked for after several failures in a row', async (
   assert.deepEqual([asked, r.events.length, r.diagnostics.eventPageError], [3, 5, '403']);
 });
 
-test('an unread page keeps what was stored, through the merge', async (t) => {
+const next = { event_url: 'diwali-night-nov-06-2030', rawStartTime: Date.parse('2030-11-06T18:00:00+05:30'), rawEndTime: Date.parse('2030-11-06T23:30:00+05:30') };
+const nextUrl = `https://sortmyscene.com/event/${next.event_url}`;
+const sudhowala = { address: { streetAddress: 'Sai Tower, Sudhowala, Dehradun 248015' }, geo: { latitude: 30.3455, longitude: 77.9382 } };
+const unreadable = async () => { throw new Error('403'); };
+const reads = (location) => async () => eventPage(nextUrl, location);
+// The same party as another source lists it.
+const listedElsewhere = (address, over = {}) => ({ ...toEvent(listed(next)), id: 'ae', venue: { name: 'Romeo Lane', address, city: 'Dehradun' }, sources: [{ provider: 'allevents', url: 'https://allevents.in/dehradun/diwali/1' }], curation: { status: 'published', score: 4 }, ...over });
+const runs = (t) => async (fetchEventPage, { address = 'Sudhowala', listing = {}, others = [] } = {}) => {
+  const mine = await fetchSortMyScene({ fetchPage: async () => page([listed({ ...next, ...listing })]), fetchEventPage, delayMs: 0 });
+  await mergeAndWrite([...(address ? [{ source: 'allevents', events: [listedElsewhere(address)] }] : []), ...others, mine]);
+  return JSON.parse(await fs.readFile('data/events.json', 'utf8'))[0];
+};
+const shown = (e) => [e.venue.address, e.venue.geo, e.sequence || 0];
+
+test('an unread page keeps what the page gave, through the merge', async (t) => {
   await inTempDir(t);
-  const url = 'https://sortmyscene.com/event/diwali-night-nov-06-2030';
-  const next = { event_url: 'diwali-night-nov-06-2030', rawStartTime: Date.parse('2030-11-06T18:00:00+05:30'), rawEndTime: Date.parse('2030-11-06T23:30:00+05:30') };
-  const location = { address: { streetAddress: 'Sai Tower, Sudhowala, Dehradun 248015' }, geo: { latitude: 30.3455, longitude: 77.9382 } };
-  // Another source lists the same party with its own, thinner address.
-  const other = { ...toEvent(listed(next)), id: 'ae', venue: { name: 'Romeo Lane', address: 'Sudhowala', city: 'Dehradun' }, sources: [{ provider: 'allevents', url: 'https://allevents.in/dehradun/diwali/1' }], curation: { status: 'published', score: 4 } };
-  const run = async (fetchEventPage, over = {}) => {
-    const mine = await fetchSortMyScene({ fetchPage: async () => page([listed({ ...next, ...over })]), fetchEventPage, delayMs: 0 });
-    await mergeAndWrite([{ source: 'allevents', events: [structuredClone(other)] }, mine]);
-    return JSON.parse(await fs.readFile('data/events.json', 'utf8'))[0];
-  };
-  const read = await run(async () => eventPage(url, location));
-  const unread = await run(async () => { throw new Error('403'); });
-  assert.deepEqual([unread.venue.address, unread.venue.geo, unread.sequence], [read.venue.address, read.venue.geo, read.sequence]);
-  const moved = await run(async () => { throw new Error('403'); }, { club: 'Another Hall' });
+  const run = runs(t);
+  const read = await run(reads(sudhowala));
+  for (const fetchEventPage of [unreadable, reads(sudhowala), unreadable, unreadable]) assert.deepEqual(shown(await run(fetchEventPage)), shown(read));
+  const moved = await run(unreadable, { listing: { club: 'Another Hall' } });
   assert.notEqual(moved.venue.address, read.venue.address, 'a moved event does not keep the old address');
+});
+
+test('a hand-checked name for the venue does not make the address flip', async (t) => {
+  await inTempDir(t);
+  const run = runs(t);
+  const checked = { source: 'manual', events: [listedElsewhere('', { id: 'm', venue: { name: 'Romeo Lane Dehradun', address: '', city: 'Dehradun' }, sources: [{ provider: 'manual', url: 'https://example.test/1' }] })] };
+  const options = { others: [checked] };
+  const read = await run(reads(sudhowala), options);
+  for (const fetchEventPage of [unreadable, reads(sudhowala), unreadable]) assert.deepEqual(shown(await run(fetchEventPage, options)), shown(read));
+});
+
+test("another source's address is never frozen by a page that isn't read", async (t) => {
+  await inTempDir(t);
+  const run = runs(t);
+  await run(unreadable, { address: 'Old Road, Jakhan' });
+  assert.equal((await run(unreadable, { address: 'New Road, Malsi' })).venue.address, 'New Road, Malsi');
+});
+
+test('a fresh pin wins, and a pin with no address is kept', async (t) => {
+  await inTempDir(t);
+  const run = runs(t);
+  const pinOnly = (latitude) => reads({ geo: { latitude, longitude: 77.9382 } });
+  await run(pinOnly(30.3455), { address: '' });
+  assert.deepEqual((await run(unreadable, { address: '' })).venue.geo, { lat: 30.3455, lng: 77.9382 });
+  assert.deepEqual((await run(pinOnly(30.35), { address: '' })).venue.geo, { lat: 30.35, lng: 77.9382 });
+});
+
+test('an address that only names the city is not used, and no punctuation is left by the PIN', async () => {
+  const url = 'https://sortmyscene.com/event/diwali-night-nov-06-2026';
+  const read = async (streetAddress) => (await fetchSortMyScene({
+    fetchPage: async () => page([listed()]), delayMs: 0, stored: [],
+    fetchEventPage: async () => eventPage(url, { address: { streetAddress }, geo: { latitude: 30.358908, longitude: 78.1404448 } })
+  })).events[0].venue.address;
+  assert.equal(await read('Dehradun, Uttarakhand 248001, India'), '');
+  assert.equal(await read('Kheri Mansingh, Uttarakhand, 249145, India'), 'Kheri Mansingh, Uttarakhand, India');
+  assert.equal(await read('Kheri Mansingh, Uttarakhand - 249145'), 'Kheri Mansingh, Uttarakhand');
 });
 
 test('without settings it fetches nothing; an answer without a list is an error', async () => {

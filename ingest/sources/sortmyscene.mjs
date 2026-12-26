@@ -2,7 +2,8 @@
 // loads them from a JSON endpoint, which refuses plain requests, so it is fetched through the same Web Unlocker
 // zone as BookMyShow (BRIGHTDATA_API_TOKEN and BRIGHTDATA_UNLOCKER_ZONE). Without the settings the source fetches
 // nothing. The list names only the venue, so each event's own page is read for its address and map position,
-// with a plain request. A page that isn't read leaves the venue as it was stored last run.
+// with a plain request. What a page gave is kept on the event's source entry (`venuePage`), so a page that isn't
+// read this time leaves the venue as it was.
 import fs from 'node:fs/promises';
 import { fetchText } from '../lib/http.mjs';
 import { extractJsonLd, flattenObjects } from '../lib/jsonld.mjs';
@@ -86,11 +87,16 @@ export function venueFromPage(html, url) {
   const own = flattenObjects(extractJsonLd(html))
     .find((o) => [].concat(o?.['@type'] || []).some((t) => /Event$/.test(String(t))) && pagePath(o.url || o['@id']) === pagePath(url));
   const address = own?.location?.address;
+  const text = stripHtml((typeof address === 'string' ? address : address?.streetAddress) || '');
   return {
-    address: stripHtml((typeof address === 'string' ? address : address?.streetAddress) || ''),
+    // An address that only names the city says nothing, and would replace another source's fuller one.
+    address: text.replace(/\b\d{6}\b|dehra ?dun|uttarakhand|india|[\s,.-]/gi, '') ? text : '',
     geo: geoFrom(own?.location)
   };
 }
+
+// The last six-digit number, which is the PIN, and the punctuation it leaves behind.
+const withoutPin = (address) => address.replace(/\s*-?\s*\b\d{6}\b(?!.*\b\d{6}\b)/, '').replace(/,(?:\s*,)+/g, ',').replace(/[\s,-]+$/, '');
 
 // Fills in each venue's address and map position, soonest event first, one page at a time. A venue the list
 // says is still to be revealed is left alone.
@@ -125,25 +131,26 @@ async function addVenueDetails(listed, fetchPage, delayMs) {
  */
 export function withVenueDetails(e, { address, geo }) {
   const at = (text) => ({ ...e, venue: { ...e.venue, address: text, ...(geo && { geo }) } });
-  const usable = [address, ...(geo ? [address.replace(/\s*\b\d{6}\b(?!.*\b\d{6}\b)/, '')] : [])].find((text) => eventPassesGeo(at(text)));
+  const usable = [address, ...(geo ? [withoutPin(address)] : [])].find((text) => eventPassesGeo(at(text)));
   return at(usable ?? e.venue.address);
 }
 
 const readStored = async () => { try { return JSON.parse(await fs.readFile('data/events.json', 'utf8')); } catch { return []; } };
-const sameName = (a, b) => String(a || '').trim().toLowerCase() === String(b || '').trim().toLowerCase();
 
 /**
- * The event with the venue address and map position stored for it last run, for one whose page gave nothing
- * this time. Without them another source's copy would fill the gap, and the next good read would change it back.
- * Only while the venue's name is the same, so an event that moved never keeps the old address.
+ * The event with what its page says about the venue: what was read now, and for anything missing what the page
+ * gave before, while the list still names the same venue. Only the page's own answers are remembered, never the
+ * stored venue, which may be another source's.
  */
-function withStoredVenue(e, stored) {
-  const { externalId } = e.sources[0];
-  const venue = stored.find((s) => externalId && s.sources?.some((x) => x.provider === 'sortmyscene' && x.externalId === externalId))?.venue;
-  if (!venue?.address || !sameName(venue.name, e.venue.name)) return e;
-  // A position the venue table filled in is left for the table to fill again.
-  const geo = venue.geoFrom === 'table' ? undefined : venue.geo;
-  return { ...e, venue: { ...e.venue, address: venue.address, ...(geo && { geo }) } };
+function withPageVenue(e, found, stored) {
+  const [source] = e.sources;
+  const before = stored.flatMap((s) => s.sources || []).find((x) => x.provider === 'sortmyscene' && x.externalId && x.externalId === source.externalId)?.venuePage;
+  const prior = before?.name === e.venue.name ? before : undefined;
+  const address = found?.address || prior?.address || '';
+  const geo = found?.geo || prior?.geo;
+  if (!address && !geo) return e;
+  const venuePage = { name: e.venue.name, address, ...(geo && { geo }) };
+  return withVenueDetails({ ...e, sources: [{ ...source, venuePage }] }, { address, geo });
 }
 
 // The options are for tests: stand-ins for the Web Unlocker fetcher and the plain one.
@@ -169,10 +176,7 @@ export async function fetchSortMyScene({ fetchPage, fetchEventPage = fetchText, 
   let events = listed.map(toEvent).filter(Boolean);
   const { details, diagnostics } = await addVenueDetails(listed, fetchEventPage, delayMs);
   const before = stored || await readStored();
-  events = events.map((e) => {
-    const found = details.get(e.sources[0].url);
-    return found?.address ? withVenueDetails(e, found) : withStoredVenue(found?.geo ? withVenueDetails(e, found) : e, before);
-  });
+  events = events.map((e) => withPageVenue(e, details.get(e.sources[0].url), before));
   // The whole list was read, so an empty answer means nothing is on. A list cut off by the page cap isn't
   // complete, and neither is one whose every event was unreadable (a format change, say): stored events stay.
   const whole = !more && (listed.length === 0 || events.length > 0);
