@@ -44,9 +44,10 @@ const itemList = {
     <p class="weekend-more"><a class="primary-link" href="/">See all upcoming events</a> · <a class="primary-link" href="/submit/">Submit an event</a></p>
   </section>
   <script is:inline>
-    // The page is rebuilt twice a day, so just after the night it can still hold the list: hide it once over.
+    // The page is rebuilt twice a day, so after the night it can still hold the list: hide it once over. Parties run
+    // past midnight, so the night counts until 6 am.
     (function () {
-      var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
+      var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date(Date.now() - 6 * 3600000));
       var list = document.querySelector('.weekend-page .day-group[data-date]');
       if (list && list.dataset.date < today) { list.hidden = true; document.getElementById('night-over').hidden = false; }
     })();

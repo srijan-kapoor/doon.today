@@ -39,10 +39,10 @@ function venueSimilarity(a='', b='') {
   let common=0; for (const t of A) if (B.has(t)) common++;
   return Math.max(base, common / smaller);
 }
-// Venue names without the city, for steps that must not treat "Phoenix Dehradun" and "Rumours, Dehradun" as one place
-// because both say Dehradun.
+// Similar venue names that share more than the city, for steps that must not treat "Phoenix Dehradun" and
+// "Rumours, Dehradun" as one place because both say Dehradun.
 const withoutCity = (name='') => name.replace(/\b(dehradun|dehra dun|doon)\b/gi,' ');
-const sharesVenue = (a,b) => venueSimilarity(withoutCity(a),withoutCity(b)) >= 0.5;
+const sharesVenue = (a,b) => venueSimilarity(a,b) >= 0.5 && [...tokens(withoutCity(a))].some(t => tokens(withoutCity(b)).has(t));
 function sourceRank(e) {
   return Math.max(0, ...(e.sources || []).map(s => SOURCE_RANK[s.provider] || 0));
 }

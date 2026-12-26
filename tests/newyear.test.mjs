@@ -58,6 +58,29 @@ test('other New Year parties stay separate', () => {
   assert.equal(sameEvent(ev('New Year Party in Dehradun', 'Rumours', tenth), ev("New Year's Eve | Rumours", 'Rumours | Jakhan', tenth)), false, 'not New Year’s Eve');
 });
 
+test('generic titles and venues that name no place do not merge two parties', () => {
+  const apart = (a, b) => assert.equal(sameEvent(a, b), false, `${a.title} @ ${a.venue.name} / ${b.title} @ ${b.venue.name}`);
+  apart(ev('New Year Gala Dinner', 'Madhuban Hotel'), ev('New Year Gala Dinner', 'Softel Plaza'));
+  apart(ev('New Year Party 31st December', 'Madhuban Hotel'), ev('New Year Eve 31st December with Live Music', 'Softel Plaza'));
+  for (const venue of ['TBA', 'Venue to be announced', 'See community post', 'Rajpur Road, Dehradun', 'Dehradun']) {
+    apart(ev('New Year Trek to Nag Tibba', venue), ev('New Year Comedy Hour', venue));
+  }
+  apart(ev('New Year Pool Splash', 'Hotel X, Poolside'), ev('New Year Ballroom Ball', 'Hotel X, Ballroom'));
+});
+
+test('a venue of one word still matches its longer spelling, but not another venue in the same city', async (t) => {
+  await inTempDir(t);
+  const at = { startAt: '2030-01-10T19:00:00+05:30' };
+  const links = [{ provider: 'district', url: 'https://example.test/d' }, { provider: 'allevents', url: 'https://example.test/a' }];
+  const stored = ev('Quiz Evening', 'Dehradun Social', { ...at, sources: links });
+  await fs.writeFile('data/events.json', JSON.stringify([stored]));
+  await mergeAndWrite([
+    { source: 'district', events: [ev('Quiz Evening', 'Dehradun Social', { ...at, sources: [links[0]] })] },
+    { source: 'allevents', events: [ev('Pub Trivia Showdown', 'Dehradun Social | Hathibarkala Salwala, Dehradun', { ...at, sources: [links[1]] })] }
+  ]);
+  assert.equal(JSON.parse(await fs.readFile('data/events.json', 'utf8')).length, 1);
+});
+
 test('a link listed for one venue comes off a stored event at another', async (t) => {
   await inTempDir(t);
   const link = { provider: 'allevents', url: 'https://example.test/rumours' };
