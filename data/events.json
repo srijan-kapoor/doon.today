@@ -2559,46 +2559,6 @@
     "lastCheckedAt": "2026-12-21T22:07:48.720Z"
   },
   {
-    "id": "920f274b84fd8ea0",
-    "slug": "discover-the-art-of-yoga-100-hour-yoga-teacher-training-in-india",
-    "title": "Discover the Art of Yoga – 100 Hour Yoga Teacher Training in India",
-    "description": "",
-    "startAt": "2027-01-04",
-    "endAt": "2027-01-15",
-    "venue": {
-      "name": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand, India. 248001",
-      "address": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur Dehradun",
-      "city": "Dehradun",
-      "area": "Dharampur",
-      "areaFrom": "text"
-    },
-    "categories": [
-      "Art",
-      "Workshop",
-      "Wellness"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/discover-the-art-of-yoga-100-hour-yoga-teacher-training-in-india-tickets/80002500666770",
-        "checkedAt": "2026-12-22T09:08:04.443Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-21T09:07:54.459Z",
-    "lastSeenAt": "2026-12-22T09:08:04.443Z",
-    "lastCheckedAt": "2026-12-22T09:08:04.443Z"
-  },
-  {
     "id": "e2af44b5b53dad04",
     "slug": "yoga-teacher-training-in-dehradun-india",
     "title": "Yoga Teacher Training in Dehradun, India",
