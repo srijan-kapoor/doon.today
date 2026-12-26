@@ -91,17 +91,16 @@ export function sameEvent(a,b) {
   if (sameMinute(a.startAt,b.startAt) && sameNewYearParty(a,b)) return true;
   // Two hand-written copies match on the exact start and end, one shared word in the title and one in the venue.
   if (isFreeform(a) && isFreeform(b) && sameTimes(a,b) && shareWord(a.title,b.title) && shareWord(a.venue?.name,b.venue?.name)) return true;
-  if (listedApart(a,b)) return false;
   const titleScore=similarity(a.title,b.title);
   const venueScore=venueSimilarity(a.venue?.name,b.venue?.name);
   const venueMatches=venueScore >= 0.5 || isPlaceholderVenue(a.venue?.name) || isPlaceholderVenue(b.venue?.name);
-  if (titleScore >= 0.72 && venueMatches) return true;
+  if (titleScore >= 0.72 && venueMatches && !listedApart(a,b)) return true;
   // Two posts about one event are often titled differently ("Melophile Session 02: Daft Punk's Random Access
   // Memories" and "Melophile - Daft Punk Random Access Memories Album Listening Meet"). Starting at the same
   // minute at the same venue, half the words and at least three of them in common is enough, unless they end on
   // different days or their titles name different numbers (a 100-hour and a 200-hour course).
   if (venueScore >= 0.5 && sameMinute(a.startAt,b.startAt) && titleScore >= 0.5 && commonWords(a.title,b.title) >= 3
-    && !endsOnDifferentDays(a,b) && !conflictingNumbers(a.title,b.title)) return true;
+    && !endsOnDifferentDays(a,b) && !conflictingNumbers(a.title,b.title) && !listedApart(a,b)) return true;
   // Two sources can title one event with no word in common ("New Year Eve" and "New Year Party 2027 Dehradun -
   // NYE EVE MAYA FARM") and start it an hour apart, yet copy the organizer's description. Starting within an hour
   // at the same venue with the same first 100 characters of a description is one event.

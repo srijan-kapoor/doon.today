@@ -113,6 +113,9 @@ test('two listings of one source that each name something else stay two events',
   assert.equal(sameEvent(kedar, trek('Gulabi Kantha', 80001266109330)), false);
   assert.equal(sameEvent(kedar, trek('Kedarkantha Winter', 80001266109330)), true, 'a repeated listing is still one');
   assert.equal(sameEvent(kedar, trek('Gulabi Kantha', 80003090158308)), true, 'one listing, renamed');
+  const about = 'Pour, mould and decorate your own lighter at our hands-on workshop, with every material, a guide and a warm cup of coffee included.';
+  const repost = (title, number) => event({ title, description: about, sources: [{ provider: 'allevents', url: `https://allevents.in/dehradun/${number}/${number}` }] });
+  assert.equal(sameEvent(repost('Craft Your Lighter', 100002003111111), repost('DIY Lighter Making', 100002003222222)), true, 'a re-post with the same description');
 });
 
 test('redirects follow a target that moves and drop out when they lead nowhere', () => {
