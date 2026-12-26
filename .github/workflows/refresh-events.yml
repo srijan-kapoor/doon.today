@@ -65,7 +65,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/sync-lead-issues.mjs
-      - name: Check primary sources are fresh
+      - name: Check primary sources and the live site are fresh
         # Last on purpose: the data above is already committed. This turns the run red when District has
-        # not refreshed for 48h, so a dead self-hosted runner is not silent.
+        # not refreshed for 48h, so a dead self-hosted runner is not silent, or when the live site's data is
+        # more than 30h old, so failing deploys are not either.
         run: npm run check:health

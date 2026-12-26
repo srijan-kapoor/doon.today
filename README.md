@@ -32,7 +32,7 @@ Other scripts:
 | `npm run ingest:primary` | Fetch District only |
 | `npm run validate:data` | Check `data/events.json` for missing fields, duplicates and events outside Dehradun |
 | `npm run review` | Go through community leads: approve one to publish it as a hand-checked event, or reject it for good (or use the GitHub issues, below) |
-| `npm run check:health` | Fail if District has gone too long without a successful refresh |
+| `npm run check:health` | Fail if District has gone too long without a successful refresh, or the live site's data is too old |
 
 `INGEST_ONLY=name1,name2` and `INGEST_SKIP=name1,name2` choose which sources `npm run ingest` runs.
 
@@ -111,7 +111,7 @@ Both jobs share one concurrency group so they never commit at the same time.
 
 ## Health and alerts
 
-A source counts as fresh for 36 hours after its last success (`PRIMARY_MAX_AGE_HOURS`). The last step of the hosted refresh runs `npm run check:health`, which turns the run red, and so sends GitHub's failure email, when District has gone 48 hours without a success (`HEALTH_MAX_AGE_HOURS`). A source that has never succeeded only produces a warning.
+A source counts as fresh for 36 hours after its last success (`PRIMARY_MAX_AGE_HOURS`). The last step of the hosted refresh runs `npm run check:health`, which turns the run red, and so sends GitHub's failure email, when District has gone 48 hours without a success (`HEALTH_MAX_AGE_HOURS`). A source that has never succeeded only produces a warning. The same step reads `/status.json` from the live site and fails when its data is more than 30 hours old (`HEALTH_MAX_SITE_AGE_HOURS`, `SITE_STATUS_URL`), which means deploys have stopped reaching it.
 
 ## Project layout
 
