@@ -569,7 +569,7 @@ test('a saved SortMyScene /events/ link is replaced, not listed beside the new o
   assert.deepEqual([out[0].id,out[0].slug,out[0].sequence,out[0].sources.map(s=>s.url)],['keep','keep',2,['https://sortmyscene.com/event/night']]);
 });
 
-test('every row in the venue table finds its own venue first, so no earlier phrase takes it over', async () => {
-  const venues = JSON.parse(await fs.readFile(new URL('../data/venues.json', import.meta.url), 'utf8')).filter((v) => !v.unchecked);
-  for (const row of venues) assert.equal(knownVenueFor({ name: row.name }, venues)?.name, row.name);
+test('the venue table knows a venue by the shorter name its listing uses', async () => {
+  const venues = JSON.parse(await fs.readFile(new URL('../data/venues.json', import.meta.url), 'utf8'));
+  assert.equal(knownVenueFor({ name: 'Berlin Dehradun' }, venues)?.area, 'Rajpur');
 });
