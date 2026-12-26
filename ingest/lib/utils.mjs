@@ -313,7 +313,13 @@ const AREAS = [
   ['Chandrabani', ['chandrabani']],
   ['Majra', ['majra']],
   ['Ajabpur Kalan', ['ajabpur kalan']],
-  ['Saheshpur', ['saheshpur']]
+  ['Saheshpur', ['saheshpur']],
+  ['Karanpur', ['karanpur']],
+  ['Prince Chowk', ['prince chowk']],
+  ['Pondha', ['pondha']],
+  ['Santla Devi', ['santla devi']],
+  // "Suddowala" is how one listing site spells it.
+  ['Sudhowala', ['sudhowala', 'suddowala']]
 ].map(([name, terms]) => [name, wordMatcher(terms)]);
 
 /** Area names, for the suggestions on the submit form. */

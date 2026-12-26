@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {sameEvent,istDay,mergeAndWrite} from '../ingest/merge.mjs';
+import {sameEvent,istDay,mergeAndWrite,knownVenueFor} from '../ingest/merge.mjs';
 import { inTempDir } from './helpers.mjs';
 
 const ev=(over={})=>({
@@ -567,4 +567,9 @@ test('a saved SortMyScene /events/ link is replaced, not listed beside the new o
   const out=await read('events');
   assert.equal(out.length,1);
   assert.deepEqual([out[0].id,out[0].slug,out[0].sequence,out[0].sources.map(s=>s.url)],['keep','keep',2,['https://sortmyscene.com/event/night']]);
+});
+
+test('the venue table knows a venue by the shorter name its listing uses', async () => {
+  const venues = JSON.parse(await fs.readFile(new URL('../data/venues.json', import.meta.url), 'utf8'));
+  assert.equal(knownVenueFor({ name: 'Berlin Dehradun' }, venues)?.area, 'Rajpur');
 });
