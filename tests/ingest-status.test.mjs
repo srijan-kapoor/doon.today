@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {adapterName,selectAdapters,knownSources,recordAttempt,computeHealth,primaryFreshness,stuckSources} from '../ingest/lib/status.mjs';
+import {adapterName,selectAdapters,knownSources,recordAttempt,computeHealth,primaryFreshness,stuckSources,siteFreshness} from '../ingest/lib/status.mjs';
 
 async function fetchDistrict(){}
 async function fetchMeetup(){}
@@ -97,4 +97,19 @@ test('stuckSources lists non-primary sources that failed many runs in a row, wor
   assert.deepEqual(stuckSources(sources,{threshold:29}),[]);
   assert.deepEqual(stuckSources(undefined),[]);
   assert.deepEqual(stuckSources({reddit:{status:'ok',consecutiveFailures:12}}),[],'a source that works again is not stuck');
+});
+
+test('the live site is stale when its data is old, and unreadable after retries',async()=>{
+  const now=Date.parse('2026-12-26T12:00:00Z');
+  const answer=(body,ok=true)=>async()=>({ok,status:ok?200:503,json:async()=>body});
+  const read=(fetchImpl)=>siteFreshness('https://example.test/status.json',{now,fetchImpl,delayMs:0});
+  assert.deepEqual(await read(answer({ranAt:'2026-12-25T21:00:00Z'})),{ranAt:'2026-12-25T21:00:00Z',ageHours:15,fresh:true});
+  assert.equal((await read(answer({ranAt:'2026-12-25T05:00:00Z'}))).fresh,false,'31 hours old');
+  let calls=0;
+  const down=await read(async()=>{calls++;return {ok:false,status:503}});
+  assert.deepEqual([calls,down.fresh,down.error],[3,false,'HTTP 503']);
+  assert.equal((await read(answer({}))).error,'no refresh time in the answer');
+  calls=0;
+  const flaky=await read(async()=>(++calls===1?Promise.reject(new Error('reset')):answer({ranAt:'2026-12-26T11:00:00Z'})()));
+  assert.equal(flaky.fresh,true,'one failed request is tried again');
 });

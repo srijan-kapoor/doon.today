@@ -57,6 +57,8 @@ District, validate, commit `data/`, push. Try it first with `DRY_RUN=1`. Example
   has refreshed before has gone 48h without a success (`HEALTH_MAX_AGE_HOURS`), and GitHub emails you about a
   failed scheduled workflow. A primary source that has never succeeded only raises a warning
   annotation, so it does not keep every run red.
+- The same step fails when the live site's `/status.json` is more than 30h old (`HEALTH_MAX_SITE_AGE_HOURS`) or
+  cannot be read: deploys are failing or stuck. It cannot catch a refresh that never starts.
 - A `200` response that yields no events (a challenge page, changed markup) is recorded as a failure, not
   as `ok`.
 

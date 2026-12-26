@@ -66,6 +66,29 @@ export function primaryFreshness(sources, { now, maxAgeHours = DEFAULT_MAX_AGE_H
   return out;
 }
 
+// Every refresh commits data and so redeploys the site. Live data this old means deploys have stopped reaching it:
+// refreshes are about 12 hours apart, and this leaves room for late runs and one that failed.
+export const DEFAULT_MAX_SITE_AGE_HOURS = 30;
+
+/** How old the data on the live site is, from its /status.json. A request that fails is tried again. */
+export async function siteFreshness(url, { now, maxAgeHours = DEFAULT_MAX_SITE_AGE_HOURS, fetchImpl = fetch, attempts = 3, delayMs = 5000 } = {}) {
+  let error;
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    try {
+      const res = await fetchImpl(url, { signal: AbortSignal.timeout(15_000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const { ranAt } = await res.json();
+      const age = ageHours(ranAt, now);
+      if (age === null) throw new Error('no refresh time in the answer');
+      return { ranAt, ageHours: Math.round(age * 10) / 10, fresh: age <= maxAgeHours };
+    } catch (e) {
+      error = e.message;
+      if (attempt < attempts && delayMs) await new Promise((done) => setTimeout(done, delayMs));
+    }
+  }
+  return { ranAt: null, ageHours: null, fresh: false, error };
+}
+
 // Sources other than the primary ones that have failed this many runs in a row (two a day: five days). A failing
 // community source doesn't fail the refresh, so without this a dead one goes unnoticed (r/Dehradun failed 28 runs
 // before anyone looked).
