@@ -230,5 +230,24 @@
     "match": ["rev hq"],
     "area": "Ballupur",
     "source": "https://revmc.in/events/rev_lohri_night_bonfire_rewri_road_stories"
+  },
+  {
+    "name": "Kedar Yogshala",
+    "match": ["kedar yogshala"],
+    "area": "Nehrugram",
+    "source": "https://github.com/srijan-kapoor/doon.today/issues/267#issuecomment-8087603429"
+  },
+  {
+    "name": "Splashit",
+    "match": ["splashit"],
+    "area": "Karanpur",
+    "source": "https://github.com/srijan-kapoor/doon.today/issues/267#issuecomment-8087603429"
+  },
+  {
+    "name": "Granny's Den Resort",
+    "match": ["granny's den"],
+    "area": "Maldevta",
+    "geo": { "lat": 30.358908, "lng": 78.140445 },
+    "source": "https://sortmyscene.com/event/new-year-package-dec-31-2026"
   }
 ]
