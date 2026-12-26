@@ -108,6 +108,8 @@ test('the structured data names the organizer, the right town and only real venu
   assert.equal(at({name:'Cafe',address:'12 Mussoorie Road, Dehradun'}).address.addressLocality,'Dehradun');
   assert.equal(at({name:'Regal Manor: Dehradun',address:'Diversion Road, Malsi, Mussoorie, Dehradun',area:'Malsi'}).address.addressLocality,'Dehradun');
   assert.equal(at({name:'Dehradun to Mussoorie'}).address.addressLocality,'Dehradun');
+  assert.equal(at({name:'Gateway, Haridwar Bypass'}).address.addressLocality,'Dehradun');
+  assert.match(eventSummary(ev({venue:{name:'goSTOPS',area:'Mussoorie',city:'Dehradun'}})),/at goSTOPS, Mussoorie\. /,'the description names the same town');
   for(const name of ['Dehradun','Venue To Be Announced: Dehradun','TBA']) assert.equal('name' in at({name}),false,name);
 });
 

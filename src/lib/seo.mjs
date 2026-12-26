@@ -29,7 +29,7 @@ const SITE_SUFFIX = ' — doon.today';
 
 // Towns near Dehradun that events are listed from, which the site covers as venues but which are not Dehradun.
 // "Mussoorie Road" and "Mussoorie Diversion" are in Dehradun, so they don't count.
-const OTHER_PLACES = /\b(mussoorie|landour|matogi|dhanaulti|chakrata|rishikesh|haridwar|kempty)\b(?!\s+(?:road|rd|diversion)\b)/i;
+const OTHER_PLACES = /\b(mussoorie|landour|matogi|dhanaulti|chakrata|rishikesh|haridwar|kempty)\b(?!\s+(?:road|rd|diversion|bypass)\b)/i;
 // Names that are part of a bigger town.
 const TOWN_OF = { landour: 'Mussoorie', kempty: 'Mussoorie' };
 
@@ -115,7 +115,7 @@ export function eventSummary(e) {
   const dateOnly = DATE_ONLY.test(startAt);
   const when = dateOnly ? summaryDay.format(new Date(`${startAt}T12:00:00+05:30`)) : summaryDayTime.format(toInstant(startAt));
   const price = priceLabel(e.pricing);
-  const head = [`${when} at ${e.venue.name}`, e.venue.area, 'Dehradun'].filter(Boolean).join(', ');
+  const head = [...new Set([`${when} at ${e.venue.name}`, e.venue.area, venueTown(e.venue)].filter(Boolean))].join(', ');
   const base = price ? `${head}. ${price}.` : `${head}.`;
   return e.description ? clipSentence(`${base} ${e.description}`, 200, base.length) : base;
 }
