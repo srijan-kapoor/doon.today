@@ -14,3 +14,9 @@ test('the message carries the name, time, place and page, whatever characters th
 test('a venue still to be announced is left out', () => {
   assert.doesNotMatch(textOf({ ...event, venue: { name: 'Venue TBA' } }), /TBA/);
 });
+
+test('an event over several days gives its first and last day, an overnight party just its start', () => {
+  const when = (startAt, endAt) => textOf({ ...event, startAt, endAt }).split('\n')[1];
+  assert.match(when('2026-12-24T11:00:00+05:30', '2027-01-03T23:00:00+05:30'), /^Thu, 24 Dec – Sun, 3 Jan · Cafe Laata/);
+  assert.match(when('2026-12-31T20:00:00+05:30', '2027-01-01T01:00:00+05:30'), /^Thu, 31 Dec · 8:00\s?pm · /);
+});
