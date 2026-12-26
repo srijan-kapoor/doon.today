@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { API, fetchSortMyScene, istTime, toEvent } from '../ingest/sources/sortmyscene.mjs';
 import { isCommunityEvent } from '../src/lib/community.mjs';
+import { stableId, withCurrentLinks } from '../ingest/lib/utils.mjs';
 
 // The shape of one listed event, as the endpoint gives it.
 const listed = (over = {}) => ({
@@ -20,7 +21,8 @@ test('a listed event becomes an aggregator listing, not a community pick', () =>
   assert.deepEqual(e.pricing, { type: 'paid', minPrice: 399, currency: 'INR' });
   assert.deepEqual(e.categories, ['Music'], 'a party with music genres is a music night');
   assert.equal(e.description, '', 'no made-up description to replace a fuller copy');
-  assert.equal(e.sources[0].url, 'https://sortmyscene.com/events/diwali-night-nov-06-2026');
+  assert.equal(e.sources[0].url, 'https://sortmyscene.com/event/diwali-night-nov-06-2026');
+  assert.equal(e.id, stableId('sortmyscene', 'https://sortmyscene.com/events/diwali-night-nov-06-2026', listed().rawStartTime), 'the id it had before the link was corrected');
   assert.equal(isCommunityEvent(e), false);
   assert.equal(istTime(Date.parse('2026-11-06T20:00:00Z')), '2026-11-07T01:30:00+05:30');
 });
@@ -57,4 +59,12 @@ test('a list whose every event is unreadable is partial, so stored events stay',
   assert.deepEqual([r.events.length, r.complete, r.partial], [0, false, true]);
   const empty = await fetchSortMyScene({ fetchPage: async () => page([]) });
   assert.deepEqual([empty.complete, empty.partial], [true, false], 'an empty list is a complete answer');
+});
+
+test('a saved /events/ link reads as the event page, and other sources are left alone', () => {
+  const other = { provider: 'allevents', url: 'https://allevents.in/events/x' };
+  const e = { id: 'a', sources: [{ provider: 'sortmyscene', url: 'https://sortmyscene.com/events/diwali-night' }, other] };
+  const fixed = withCurrentLinks(e);
+  assert.deepEqual(fixed.sources, [{ provider: 'sortmyscene', url: 'https://sortmyscene.com/event/diwali-night' }, other]);
+  assert.equal(withCurrentLinks(fixed), fixed, 'a right link is left as it is');
 });
