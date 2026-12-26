@@ -44,49 +44,6 @@
     "lastCheckedAt": "2026-12-22T20:30:55.962Z"
   },
   {
-    "id": "2dc1e598de1384cb",
-    "slug": "new-year-camping-under-a-million-stars",
-    "title": "New Year Camping Under a Million Stars",
-    "description": "",
-    "startAt": "2026-12-31",
-    "venue": {
-      "name": "George Everest",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Outdoors"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "howToJoin": "Call 9997876010 for details",
-    "organizer": "the5amclub.in",
-    "posts": [
-      "https://www.instagram.com/p/DhWyGOAqgVF"
-    ],
-    "reading": {
-      "detailsFrom": "both",
-      "confidence": "medium"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DhWyGOAqgVF",
-        "checkedAt": "2026-12-25T19:57:43.645Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-25T19:57:43.645Z",
-    "lastSeenAt": "2026-12-25T19:57:43.645Z",
-    "lastCheckedAt": "2026-12-25T19:57:43.645Z"
-  },
-  {
     "id": "aa447a1861945b0a",
     "slug": "the-grand-step-challenge",
     "title": "The Grand Step Challenge",

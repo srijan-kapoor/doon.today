@@ -3387,5 +3387,45 @@
     "firstSeenAt": "2026-12-26T02:03:49.157Z",
     "lastSeenAt": "2026-12-26T02:03:49.157Z",
     "lastCheckedAt": "2026-12-26T02:03:49.157Z"
+  },
+  {
+    "id": "c53a0727f282ab7c",
+    "slug": "new-year-camping-under-a-million-stars",
+    "title": "New Year Camping Under a Million Stars",
+    "description": "Organized by @the5amclub.in. How to join: Call 9997876010 for details",
+    "startAt": "2026-12-31",
+    "venue": {
+      "name": "George Everest",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhWyGOAqgVF",
+        "checkedAt": "2026-12-26T02:34:02.290Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhWyGOAqgVF",
+        "checkedAt": "2026-12-25T19:57:43.645Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-26T02:34:02.290Z",
+    "lastSeenAt": "2026-12-26T02:34:02.290Z",
+    "lastCheckedAt": "2026-12-26T02:34:02.290Z"
   }
 ]
