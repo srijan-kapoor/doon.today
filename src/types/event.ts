@@ -11,6 +11,8 @@ export type EventSourceProvider =
   | 'manual';
 
 export interface EventSource {
+  /** SortMyScene: what the event's own page said about the venue (ingest/sources/sortmyscene.mjs). */
+  venuePage?: { name: string; address: string; geo?: { lat: number; lng: number } };
   provider: EventSourceProvider;
   url: string;
   externalId?: string;
