@@ -12,21 +12,33 @@ const TO_BE_ANNOUNCED=/^(to be announced|tba)\b/i;
 const DANCE=/\b(kathak|bharatnatyam|bharatanatyam|odissi|kuchipudi|dance|tridhara)\b/i;
 const MONTHS={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
 
-// The festival runs for a few weeks a year. Outside it the programme page lists no days: before the line-up is
-// published it says so, and after the last day it may be taken down. Neither is a failure. A page with no days for
-// any other reason still is, so a changed page during the festival gets noticed.
+// The festival runs for a few weeks a year. Outside it the programme page lists no days: after the last day, or
+// before the line-up is published, when it says it is being finalised. Neither is a failure. The page seems to show
+// that line whenever it has no days, so during the festival's own dates it doesn't count: a page with no days then,
+// or one that changed, still fails and gets noticed.
 const NOT_PUBLISHED=/programme is being finalised/i;
-// "23 Oct – 6 Nov 2026"; group 1 is the last day, its month and the year.
-const DATE_RANGE=/\b\d{1,2}\s+[A-Za-z]{3,}\s*(?:-|–|to)\s*(\d{1,2}\s+[A-Za-z]{3,}\s+20\d{2})\b/;
+// "23 Oct – 6 Nov 2026", or "3 – 17 Oct 2027" within one month.
+const DATE_RANGE=/\b(\d{1,2})(?:\s+([A-Za-z]{3,}))?\s*(?:-|–|—|to)\s*(\d{1,2})\s+([A-Za-z]{3,}),?\s+(20\d{2})\b/;
+
+const monthNumber=(name)=>Object.entries(MONTHS).find(([full])=>full.startsWith(name.toLowerCase()))?.[1];
+
+// The festival's first and last moments in India, from the dates the page shows; null when it shows none.
+function festivalDates(text) {
+  const [,firstDay,firstMonth,lastDay,lastMonth,year]=text.match(DATE_RANGE) ?? [];
+  if(!year) return null;
+  const at=(day,monthName,time)=>Date.parse(`${year}-${String(monthNumber(monthName)).padStart(2,'0')}-${day.padStart(2,'0')}T${time}+05:30`);
+  const from=at(firstDay,firstMonth ?? lastMonth,'00:00:00');
+  const until=at(lastDay,lastMonth,'23:59:59');
+  return Number.isNaN(from) || Number.isNaN(until) ? null : {from,until};
+}
 
 function offSeason(programme,checkedAt) {
   const text=stripHtml(programme);
-  if(NOT_PUBLISHED.test(text)) return 'programme not published';
-  const [day,monthName,year]=text.match(DATE_RANGE)?.[1].split(/\s+/) ?? [];
-  const month=monthName && Object.entries(MONTHS).find(([name])=>name.startsWith(monthName.toLowerCase()))?.[1];
-  if(!month) return null;
-  const lastDayEnds=Date.parse(`${year}-${String(month).padStart(2,'0')}-${day.padStart(2,'0')}T23:59:59+05:30`);
-  return Date.parse(checkedAt)>lastDayEnds ? 'festival over' : null;
+  const dates=festivalDates(text);
+  const now=Date.parse(checkedAt);
+  if(dates && now>dates.until) return 'festival over';
+  if(NOT_PUBLISHED.test(text) && !(dates && now>=dates.from)) return 'programme not published';
+  return null;
 }
 
 function localDateTime(year,month,day,time) {
