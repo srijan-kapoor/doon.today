@@ -12,6 +12,23 @@ const TO_BE_ANNOUNCED=/^(to be announced|tba)\b/i;
 const DANCE=/\b(kathak|bharatnatyam|bharatanatyam|odissi|kuchipudi|dance|tridhara)\b/i;
 const MONTHS={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
 
+// The festival runs for a few weeks a year. Outside it the programme page lists no days: before the line-up is
+// published it says so, and after the last day it may be taken down. Neither is a failure. A page with no days for
+// any other reason still is, so a changed page during the festival gets noticed.
+const NOT_PUBLISHED=/programme is being finalised/i;
+// "23 Oct – 6 Nov 2026"; group 1 is the last day, its month and the year.
+const DATE_RANGE=/\b\d{1,2}\s+[A-Za-z]{3,}\s*(?:-|–|to)\s*(\d{1,2}\s+[A-Za-z]{3,}\s+20\d{2})\b/;
+
+function offSeason(programme,checkedAt) {
+  const text=stripHtml(programme);
+  if(NOT_PUBLISHED.test(text)) return 'programme not published';
+  const [day,monthName,year]=text.match(DATE_RANGE)?.[1].split(/\s+/) ?? [];
+  const month=monthName && Object.entries(MONTHS).find(([name])=>name.startsWith(monthName.toLowerCase()))?.[1];
+  if(!month) return null;
+  const lastDayEnds=Date.parse(`${year}-${String(month).padStart(2,'0')}-${day.padStart(2,'0')}T23:59:59+05:30`);
+  return Date.parse(checkedAt)>lastDayEnds ? 'festival over' : null;
+}
+
 function localDateTime(year,month,day,time) {
   const match=time.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
   if(!match) return null;
@@ -22,6 +39,8 @@ function localDateTime(year,month,day,time) {
 export function parseVirasatProgramme(programme,checkedAt=nowIso()) {
   const year=Number(programme.match(/Virasat\s+(20\d{2})/i)?.[1]);
   const venue=programme.includes('Himalayan Cultural Centre') ? 'Himalayan Cultural Centre' : null;
+  const closed=year && !/class=["'][^"']*day-block/i.test(programme) && offSeason(programme,checkedAt);
+  if(closed) return {source:'virasat',events:[],diagnostics:{dayBlocks:0,headlineCandidates:0,offSeason:closed}};
   if(!year || !venue) throw new Error('Virasat year or official venue could not be verified');
 
   const events=[];

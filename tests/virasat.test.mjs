@@ -35,3 +35,25 @@ test('Virasat rejects an unverified venue or empty programme',async()=>{
   assert.throws(()=>parseVirasatProgramme(programme.replace('Himalayan Cultural Centre','Unconfirmed venue')),/venue could not be verified/);
   assert.throws(()=>parseVirasatProgramme('<h1>Virasat 2026</h1><p>Himalayan Cultural Centre</p>'),/no dated headline performances/);
 });
+
+// The page between festivals: the heading and dates stay, the days are gone.
+const emptyProgramme=(body='')=>`<h1>Virasat 2026</h1><div class="dates">31st edition ·
+  23 Oct – 6 Nov 2026 · Dehradun</div>${body}`;
+const finalising='<div class="prog-tbd">The 2026 programme is being finalised. Please check back.</div>';
+
+test('Virasat lists nothing, without failing, while the programme is not published',()=>{
+  const result=parseVirasatProgramme(emptyProgramme(finalising),'2026-10-01T00:00:00.000Z');
+  assert.deepEqual(result.events,[]);
+  assert.equal(result.diagnostics.offSeason,'programme not published');
+});
+
+test('Virasat lists nothing, without failing, after the last day',()=>{
+  const result=parseVirasatProgramme(emptyProgramme(),'2026-12-26T00:00:00.000Z');
+  assert.deepEqual(result.events,[]);
+  assert.equal(result.diagnostics.offSeason,'festival over');
+});
+
+test('Virasat still fails on a page without days up to the end of the last day',()=>{
+  // 6 Nov, 23:00 in India.
+  assert.throws(()=>parseVirasatProgramme(emptyProgramme(),'2026-11-06T17:30:00.000Z'),/venue could not be verified|no dated headline performances/);
+});
