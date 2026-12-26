@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { splitDescription, descriptionParagraphs, isHeading } from '../src/lib/details.mjs';
-import { stripHashtags, htmlToText, categoryFromText } from '../ingest/lib/utils.mjs';
+import { stripHashtags, htmlToText, categoryFromText, decodeEntities } from '../ingest/lib/utils.mjs';
 import { communityHandle } from '../src/lib/community.mjs';
 
 test('hashtags and bracketed keyword lists are removed, the rest is kept', () => {
@@ -99,4 +99,12 @@ test('a description saved as one block is split at headings and between sentence
   assert.equal(parts.join('').replace(/\s+/g, ''), block.replace(/\s+/g, ''), 'no words are added or lost');
   assert.ok(parts.every((p) => p.length <= 500));
   assert.deepEqual(descriptionParagraphs('A short one. It stays whole.'), ['A short one. It stays whole.']);
+});
+
+test('a listing\u2019s own paragraphs are not taken for the form footer, and odd markup is kept', () => {
+  assert.equal(splitDescription('Intro.\n\nOrganizer: Zed', { footer: false }).text, 'Intro.\n\nOrganizer: Zed');
+  assert.equal(htmlToText('<p>One.</p><p>Two.</p><p></p>'), 'One.\n\nTwo.', 'a bare empty paragraph is not the editor\u2019s blank line');
+  assert.equal(decodeEntities('A &#99999999; B &#x110000;'), 'A &#99999999; B &#x110000;');
+  const block = `${'This sentence is here to make the block long enough to split. '.repeat(9)}GET READY FOR A NIGHT of rhythm.`;
+  assert.ok(!descriptionParagraphs(block).includes('GET READY FOR'), 'a sentence is not cut in two');
 });

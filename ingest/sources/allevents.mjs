@@ -85,8 +85,9 @@ export function pageDescription(html) {
   return htmlToText(block.replace(/<p\b[^>]*>\s*(?:<br\s*\/?>\s*)?Also check out other[\s\S]*$/i, ''));
 }
 
-// The two texts are the same description when the shorter one, ignoring spaces, is the start of the longer one.
-const squash = (text) => text.replace(/\s+/g, '');
+// The two texts are the same description when the shorter one, ignoring spaces and the bullets htmlToText gives list
+// items, is the start of the longer one.
+const squash = (text) => text.replace(/[\s•]+/g, '');
 // A structured-data text too short to tell descriptions apart (or missing) proves nothing, so it keeps the structured data's.
 const continues = (full, cut) => squash(cut).length >= 20 && squash(full).startsWith(squash(cut));
 

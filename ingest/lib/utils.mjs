@@ -24,10 +24,12 @@ export function stableId(...parts) {
 // Undoes one layer of HTML/XML escaping. Feeds like Reddit's Atom send a post's HTML escaped ("&lt;p&gt;"),
 // so it has to be decoded before stripHtml can remove the tags. "&amp;" goes last so "&amp;lt;" stays "&lt;".
 const NAMED_ENTITIES = { ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', hellip: '…', bull: '•', middot: '·', times: '×' };
+// A number past the last character is left as it was written.
+const fromCodePoint = (n, code) => (n <= 0x10ffff ? String.fromCodePoint(n) : code);
 export function decodeEntities(s='') {
   return String(s)
-    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+    .replace(/&#x([0-9a-f]+);/gi, (code, h) => fromCodePoint(parseInt(h, 16), code))
+    .replace(/&#(\d+);/g, (code, d) => fromCodePoint(Number(d), code))
     .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;|&#39;/g, "'").replace(/&nbsp;/g, ' ')
     .replace(/&(ndash|mdash|lsquo|rsquo|ldquo|rdquo|hellip|bull|middot|times);/g, (_, name) => NAMED_ENTITIES[name])
     .replace(/&amp;/g, '&');
@@ -45,14 +47,14 @@ export function stripHtml(s='') {
   return decodeEntities(text).replace(/[\u200b-\u200d\ufeff]/g,'').replace(/\s+/g,' ').trim();
 }
 /**
- * Like stripHtml, for a description: paragraphs stay apart and list items keep their own lines. An empty
- * paragraph (`<p><br></p>`) is how listing editors leave a blank line; where a text has none, every paragraph is
+ * Like stripHtml, for a description: paragraphs stay apart and list items keep their own lines. A paragraph holding
+ * only a break (`<p><br></p>`) is how listing editors leave a blank line; where a text has none, every paragraph is
  * set apart. Plain text keeps the line breaks it came with.
  */
 export function htmlToText(s='') {
   let text = String(s).replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<style[\s\S]*?<\/style>/gi,' ');
   if (/<(?:p|br|li|div|ul|ol|h\d)\b/i.test(text)) {
-    const blank = /<p\b[^>]*>(?:\s|&nbsp;|<br\s*\/?>)*<\/p>/gi;
+    const blank = /<p\b[^>]*>\s*(?:(?:&nbsp;|<br\s*\/?>)\s*)+<\/p>/gi;
     const spaced = blank.test(text);
     text = text.replace(/\s+/g,' ')
       .replace(blank,'\n')

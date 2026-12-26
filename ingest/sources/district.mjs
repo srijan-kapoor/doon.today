@@ -58,7 +58,7 @@ async function addSessions(events,fetchPage){
 // What an event's own page says about it. The listing gives no description; the page's structured data has all of it,
 // with its paragraphs run together ("night out.Featuring"), so the break goes back where a sentence ends in one.
 // After an abbreviation ("Dr.Rao") only the space is missing.
-const spaced=text=>text.replace(/\b(Dr|Mr|Mrs|Ms|St|Rs|No|Prof)\.(?=[A-Z])/g,'$1. ').replace(/([a-z0-9][.!?])(?=[A-Z](?:[a-z]|\s))/g,'$1\n\n').replace(/([a-z0-9][.!?])(?=[A-Z])/g,'$1 ');
+const spaced=text=>text.replace(/\b(Dr|Mr|Mrs|Ms|St|Rs|No|Prof|Pt|Smt|Shri|Sr|Jr|Lt|Col|Capt|Mt|ft|feat|vs)\.(?=[A-Z])/g,'$1. ').replace(/([a-z0-9][.!?])(?=[A-Z](?:[a-z]|\s))/g,'$1\n\n').replace(/([a-z0-9][.!?])(?=[A-Z])/g,'$1 ');
 export function descriptionFromPage(html,url){
   const own=eventLikeObjects(html).filter(o=>sameUrl(o.url||o['@id'],url)&&o.description).map(o=>spaced(htmlToText(o.description)));
   return own.sort((a,b)=>b.length-a.length)[0]||'';

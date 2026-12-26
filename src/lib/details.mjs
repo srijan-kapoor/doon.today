@@ -23,7 +23,7 @@ function breakCaptionItems(text) {
 // headings written in capitals ("WHAT TO EXPECT"), then into groups of whole sentences.
 const BLOCK_CHARS = 500;
 const GROUP_CHARS = 280;
-const HEADING = /(?<=[.!?”"’)]\s)[A-Z][A-Z’'&\/-]+(?:\s[A-Z][A-Z’'&\/-]+){1,5}(?=\s(?:[A-Z][a-z’']|A\s))/g;
+const HEADING = /(?<=[.!?”"’)]\s)[A-Z][A-Z’'&\/-]+(?:\s[A-Z][A-Z’'&\/-]+){1,5}(?=\s(?:[A-Z][a-z’']|A\s[a-z]))/g;
 const sentences = new Intl.Segmenter('en', { granularity: 'sentence' });
 // A full stop that doesn't end a sentence.
 const ABBREVIATION = /(?:\b(?:Dr|Mr|Mrs|Ms|St|Rs|No|Prof|vs|approx)|\b\d{1,2})\.\s*$/i;
@@ -62,11 +62,12 @@ export function descriptionParagraphs(description = '') {
 const ORGANIZER = /^Organized by (.+?)\.(?=\s+(?:How to join: |Organizer: )|\s*$)/s;
 const DETAILS = /^(?:Organized by .+?\.(?=\s+(?:How to join: |Organizer: )|\s*$))?\s*(?:How to join: .+?)?\s*(?:Organizer: \S+)?$/s;
 
-export function splitDescription(description = '') {
+// Only an approved lead or form entry has that line, so a listing's own "Organizer: ..." paragraph is left in place.
+export function splitDescription(description = '', { footer = true } = {}) {
   const paragraphs = String(description).split(/\n{2,}/);
   const last = paragraphs.at(-1)?.trim() || '';
   let organizer = '', howToJoin = '';
-  if (paragraphs.length && /^(Organized by |How to join: |Organizer: )/.test(last) && DETAILS.test(last)) {
+  if (footer && paragraphs.length && /^(Organized by |How to join: |Organizer: )/.test(last) && DETAILS.test(last)) {
     paragraphs.pop();
     organizer = last.match(ORGANIZER)?.[1]?.trim() || '';
     howToJoin = last.match(/How to join: (.+?)(?:\s+Organizer: \S+)?$/s)?.[1]?.trim() || '';

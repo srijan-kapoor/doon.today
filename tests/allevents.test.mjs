@@ -306,3 +306,12 @@ test('a thin listing goes to review only while its event is ahead and the event 
   await fs.rm('data', { recursive: true, force: true });
   assert.deepEqual(await run(listing({ startAt: '2020-11-01T17:05:00+05:30', endAt: '2099-11-01T18:00:00+05:30' })), [], 'an event that has started is past reviewing');
 });
+
+test('a list near the top of the page does not stop the full description being taken', async () => {
+  const url = 'https://allevents.in/dehradun/fair/1';
+  const cut = 'A winter fair in the hills. Live band from six';
+  const html = `<script type="application/ld+json">${JSON.stringify({ '@type': 'Event', name: 'Fair', url, description: cut })}</script>
+    <div class="event-description-html"><p>A winter fair in the hills.</p><ul><li>Live band from six</li><li>Food stalls</li></ul></div>`;
+  const details = await detailsFromEventPage(url, { fetchPage: async () => html });
+  assert.equal(details.description, 'A winter fair in the hills.\n\n\u2022 Live band from six\n\u2022 Food stalls');
+});

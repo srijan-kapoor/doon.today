@@ -142,3 +142,8 @@ test('an event on specific dates has its page fetched once for both its sessions
   assert.equal(events[0].description,'Open mic for words.');
   assert.equal(events[0].occurrences.length,3,'the page\'s own Event does not count as another session');
 });
+
+test('an abbreviation before a name gets its space back, not a new paragraph', async t => {
+  await withFetch(t, async url => response(url === listingUrl ? listingWith(music) : ownPage(musicUrl, 'Sung by Pt.Ravi and Smt.Devi, ft.Nucleya.'), 200, url));
+  assert.equal((await fetchDistrict()).events[0].description, 'Sung by Pt. Ravi and Smt. Devi, ft. Nucleya.');
+});
