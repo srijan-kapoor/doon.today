@@ -79,17 +79,23 @@ const detailsLabel = detailsLinkLabel(primarySource);
       <div><dt>Where</dt><dd>{event.venue.name}{address ? <><br />{address}</> : null}{event.venue.area && !`${event.venue.name} ${address ?? ''}`.toLowerCase().includes(event.venue.area.toLowerCase()) ? <><br />{event.venue.area}</> : null}</dd></div>
       {event.organizer && <div><dt>Organizer</dt><dd>{event.organizer}</dd></div>}
       {event.howToJoin && <div><dt>How to join</dt><dd>{event.howToJoin}</dd></div>}
-      <div><dt>Price</dt><dd>{priceLabel(event.pricing) || (detailsLabel && primarySource?.url ? <>Not listed. <a href={primarySource.url} target="_blank" rel="noreferrer">{detailsLabel}</a></> : 'Not listed.')}</dd></div>
+      {/* An upcoming event has the details link in its actions below; only an ended one needs it here. */}
+      <div><dt>Price</dt><dd>{priceLabel(event.pricing) || (ended && detailsLabel && primarySource?.url ? <>Not listed. <a href={primarySource.url} target="_blank" rel="noreferrer">{detailsLabel}</a></> : 'Not listed.')}</dd></div>
     </dl>
 
-    {event.description && <div class="event-description">{descriptionParagraphs(event.description).map((paragraph) => <p>{isHeading(paragraph) ? <strong>{paragraph}</strong> : paragraph}</p>)}</div>}
-
-    {!ended && <div class="event-actions" style="display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 2rem">
-      <a class="primary-link" href={`/events/${event.slug}.ics`} rel="nofollow">Add to calendar</a>
-      <a class="primary-link" href={googleCalendarUrl} target="_blank" rel="noreferrer">Google Calendar ↗</a>
-      <a class="primary-link" href={whatsappShareUrl(event, pageUrl)} target="_blank" rel="noreferrer">Share on WhatsApp ↗</a>
-      {detailsLabel && <a class="primary-link" href={primarySource.url} target="_blank" rel="noreferrer">{detailsLabel} ↗</a>}
+    {!ended && <div class="event-actions">
+      {detailsLabel && <a class="action action-main" href={primarySource.url} target="_blank" rel="noreferrer">{detailsLabel} ↗</a>}
+      <details class="calendar-menu" data-menu>
+        <summary class="action">Add to calendar</summary>
+        <div class="calendar-panel">
+          <a href={googleCalendarUrl} target="_blank" rel="noreferrer">Google Calendar</a>
+          <a href={`/events/${event.slug}.ics`} rel="nofollow">Apple or Outlook</a>
+        </div>
+      </details>
+      <a class="action" href={whatsappShareUrl(event, pageUrl)} target="_blank" rel="noreferrer">Share on WhatsApp</a>
     </div>}
+
+    {event.description && <div class="event-description">{descriptionParagraphs(event.description).map((paragraph) => <p>{isHeading(paragraph) ? <strong>{paragraph}</strong> : paragraph}</p>)}</div>}
 
     <div class="source-block">
       <h2>Where this comes from</h2>

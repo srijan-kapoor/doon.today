@@ -130,6 +130,18 @@ dl { margin: 38px 0; }
 dl div { display: grid; grid-template-columns: 100px 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
 dt { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
 dd { margin: 0; }
+/* An upcoming event's actions, under its facts: the way to the tickets first, then calendar and sharing. */
+.event-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: -16px 0 32px; }
+.action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--line); border-radius: 999px; color: var(--green); font-size: .9rem; font-weight: 600; text-decoration: none; white-space: nowrap; cursor: pointer; }
+/* A long source name wraps rather than running off a narrow screen. */
+.action-main { background: var(--green); border-color: var(--green); color: var(--on-green); padding: 8px 20px; white-space: normal; text-align: center; }
+.calendar-menu { position: relative; }
+.calendar-menu summary { list-style: none; width: 100%; }
+.calendar-menu summary::-webkit-details-marker { display: none; }
+.calendar-menu summary::after { content: '⌄' / ''; margin-left: 6px; position: relative; top: -3px; }
+.calendar-panel { position: absolute; left: 0; top: calc(100% + 6px); min-width: 210px; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 6px 0; z-index: 4; }
+.calendar-panel a { display: block; padding: 12px 18px; font-size: .95rem; text-decoration: none; }
+.action:focus-visible, .calendar-panel a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
 .source-block { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--line); }
 .related { margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--line); }
 .related h2 { font-family: Georgia, serif; }
@@ -181,6 +193,9 @@ dd { margin: 0; }
   .festival-summary { grid-template-columns: 72px 1fr auto; gap: 10px; padding: 13px 0; }
   .event-title { font-size: 1.125rem; }
   .calendar-grid { grid-template-columns: 1fr; }
+  /* The main link takes a row; the other two share the next. */
+  .action-main { width: 100%; }
+  .event-actions > :not(.action-main) { flex: 1 1 0; padding-inline: 12px; }
 }
 
 .empty-state { padding: 28px 0; color: var(--muted); border-bottom: 1px solid var(--line); }

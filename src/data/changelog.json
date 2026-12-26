@@ -1,4 +1,5 @@
 [
+  { "date": "2026-12-26", "tag": "Improved", "text": "Event pages put tickets, calendar and sharing together, right under the event's details." },
   { "date": "2026-12-26", "tag": "New", "text": "Each event page has a button to share the event on WhatsApp." },
   { "date": "2026-12-26", "tag": "Improved", "text": "Long event descriptions are split into paragraphs and lists, so they are easier to read." },
   { "date": "2026-12-26", "tag": "Fixed", "text": "SortMyScene ticket links open the event's page instead of a missing one." },
