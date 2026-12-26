@@ -152,5 +152,83 @@
     "match": ["gostops mussoorie"],
     "area": "Mussoorie",
     "source": "https://www.district.in/events/nye-edit-2027-the-ultimate-new-year-eve-at-gostops-mussoorie-clock-tower-dec31-2026-buy-tickets"
+  },
+  {
+    "name": "Phoenix Dehradun",
+    "match": ["phoenix dehradun"],
+    "area": "Sudhowala",
+    "source": "https://allevents.in/dehradun/new-year-celebration-dehradun-tickets/80001271077884"
+  },
+  {
+    "name": "Sidus Galaxy Resort & Spa",
+    "match": ["sidus galaxy"],
+    "area": "Chakrata",
+    "source": "https://sortmyscene.com/event/christmas-new-year-celebration-2026-27-dec-24-2026"
+  },
+  {
+    "name": "Cafe Delhi Heights",
+    "match": ["cafe delhi heights"],
+    "area": "Rajpur",
+    "source": "https://www.eazydiner.com/dehradun/cafe-delhi-heights-pacific-mall-rajpur-road-691014"
+  },
+  {
+    "name": "Berlin Haus de Gourmet",
+    "match": ["berlin dehradun", "berlin haus de gourmet"],
+    "area": "Rajpur",
+    "source": "https://sortmyscene.com/event/sound-sunsets-dec-27-2026"
+  },
+  {
+    "name": "Daia's Cafe & Bakery",
+    "match": ["daia s cafe"],
+    "area": "Dalanwala",
+    "source": "https://www.instagram.com/p/Dgb5rMLPXiL"
+  },
+  {
+    "name": "Bollywood Bar & Lounge",
+    "match": ["bollywood bar"],
+    "area": "Kaulagarh",
+    "source": "https://yappe.in/uttarakhand/dehradun/bollywood-bar-lounge/140690"
+  },
+  {
+    "name": "SCERT Auditorium",
+    "match": ["scert auditorium"],
+    "area": "Nanoor Khera",
+    "source": "https://scert.uk.gov.in/contact-us"
+  },
+  {
+    "name": "Lords Eco Inn Dehradun",
+    "match": ["lords eco inn dehradun"],
+    "area": "Patel Nagar",
+    "source": "https://www.lordshotels.com/eco-inn-dehradun/"
+  },
+  {
+    "name": "Kunwar Yoga",
+    "match": ["kunwar yoga"],
+    "area": "Dharampur",
+    "source": "https://allevents.in/dehradun/awaken-your-inner-teacher-200-hour-yoga-teacher-training-in-dehradun-india-tickets/80003600862002"
+  },
+  {
+    "name": "George Everest",
+    "match": ["george everest"],
+    "area": "Mussoorie",
+    "source": "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/sir-george-everests-house"
+  },
+  {
+    "name": "Majlis",
+    "match": ["majlis"],
+    "area": "Dalanwala",
+    "source": "https://www.instagram.com/p/DhPdxGao5XA"
+  },
+  {
+    "name": "Ananda Resort",
+    "match": ["ananda resort"],
+    "area": "Herbertpur",
+    "source": "https://allevents.in/dehradun/under-the-sky-newyear-party-2027-tickets/80001005459392"
+  },
+  {
+    "name": "REV HQ",
+    "match": ["rev hq"],
+    "area": "Ballupur",
+    "source": "https://revmc.in/events/rev_lohri_night_bonfire_rewri_road_stories"
   }
 ]

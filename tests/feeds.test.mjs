@@ -54,4 +54,9 @@ test('areas are read from addresses on whole words',()=>{
   assert.equal(areaFromText('Solaris MMA Academy, Rajpur Road, Raipur'),'Rajpur','earlier names keep winning');
   assert.equal(areaFromText('Flag-off at Mussoorie Diversion, breakfast stop at Dhanaulti'),undefined,'Mussoorie is not read from an address');
   assert.equal(areaFromText('Forest Edge, Mussoorie Rd, Salan Gaon, Malsi, Dehradun'),'Malsi');
+  assert.equal(areaFromText('13, EC Road, Survey Chowk, Irrigation Colony, Karanpur, Dehradun'),'Karanpur');
+  assert.equal(areaFromText('Prince Chowk, near Dehradun Railway Station'),'Prince Chowk');
+  assert.equal(areaFromText('Kandoli, Pondha, Near UPES University, Dehradun'),'Pondha');
+  assert.equal(areaFromText('Mauja Galjwadi, Khabarwala, Santla Devi Mandir Marg'),'Santla Devi');
+  assert.equal(areaFromText('Sai tower, 2nd floor,suddowala, Dehradun'),'Sudhowala');
 });
