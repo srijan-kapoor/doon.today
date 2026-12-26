@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { splitDescription } from '../src/lib/details.mjs';
-import { stripHashtags } from '../ingest/lib/utils.mjs';
+import { splitDescription, descriptionParagraphs, isHeading } from '../src/lib/details.mjs';
+import { stripHashtags, htmlToText, categoryFromText } from '../ingest/lib/utils.mjs';
 import { communityHandle } from '../src/lib/community.mjs';
 
 test('hashtags and bracketed keyword lists are removed, the rest is kept', () => {
@@ -78,4 +78,25 @@ test('all saved descriptions preserve their text through presentation formatting
     const text = splitDescription(event.description).text;
     assert.equal(normalize(descriptionParagraphs(text).join(' ')), normalize(text), event.title);
   }
+});
+
+test('a listing\u2019s paragraphs, blank lines and list items survive', () => {
+  assert.equal(htmlToText('<p>Run into a new year.</p><p><br /></p><p>WHAT TO EXPECT</p><p><br></p><p>Wristbands.</p><p>Music &ndash; all night.</p>'),
+    'Run into a new year.\n\nWHAT TO EXPECT\n\nWristbands.\nMusic \u2013 all night.');
+  assert.equal(htmlToText('<p>Bring:</p><ul><li><p>Water</p></li><li>Shoes</li></ul>'), 'Bring:\n\n\u2022 Water\n\u2022 Shoes');
+  assert.equal(htmlToText('<p>One.</p>\n  <p>Two.</p>'), 'One.\n\nTwo.', 'with no blank lines, each paragraph is set apart');
+  assert.equal(htmlToText('Plain line one\nline two'), 'Plain line one\nline two');
+  assert.equal(categoryFromText('Join our open\nmic night').join(), categoryFromText('Join our open mic night').join());
+});
+
+test('a description saved as one block is split at headings and between sentences', () => {
+  const sentence = 'This sentence is here to make the block long enough to split up. ';
+  const block = `${sentence.repeat(9)}WHAT TO EXPECT A night run with Dr. Rao. ${sentence.repeat(2)}`.trim();
+  const parts = descriptionParagraphs(block);
+  assert.ok(parts.length >= 3);
+  assert.ok(parts.includes('WHAT TO EXPECT'));
+  assert.ok(isHeading('WHAT TO EXPECT') && !isHeading('NEW.') && !isHeading('A night run'));
+  assert.equal(parts.join('').replace(/\s+/g, ''), block.replace(/\s+/g, ''), 'no words are added or lost');
+  assert.ok(parts.every((p) => p.length <= 500));
+  assert.deepEqual(descriptionParagraphs('A short one. It stays whole.'), ['A short one. It stays whole.']);
 });

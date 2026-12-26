@@ -5,7 +5,7 @@
 // - each event's own page carries the event as structured data.
 // Without these settings the source fetches nothing and its stored events stay as they are.
 import { extractJsonLd, flattenObjects } from '../lib/jsonld.mjs';
-import { stableId, slugify, priceFromOffers, categoryFromText, isDehradunText, isAreaVenue, stripHtml, nowIso, geoFrom, sleep } from '../lib/utils.mjs';
+import { stableId, slugify, priceFromOffers, categoryFromText, isDehradunText, isAreaVenue, stripHtml, htmlToText, nowIso, geoFrom, sleep } from '../lib/utils.mjs';
 
 export const LIST = 'https://in.bookmyshow.com/explore/events-dehradun?cat=CT';
 const UNLOCKER = 'https://api.brightdata.com/request';
@@ -49,7 +49,7 @@ export function dehradunLinks(cards) {
 export function aboutText(html) {
   const m = html.match(/"styleId":"desktop-about-the-event-description-text","text":"((?:[^"\\]|\\.)*)"/);
   if (!m) return '';
-  try { return stripHtml(JSON.parse(`"${m[1]}"`).replace(/<\/p>|<br\s*\/?>/gi, ' ')); } catch { return ''; }
+  try { return htmlToText(JSON.parse(`"${m[1]}"`)); } catch { return ''; }
 }
 
 /**
@@ -73,7 +73,7 @@ function showEvent(o, url, about, genre) {
   const start = Date.parse(o.startDate);
   if (o.endDate && Date.parse(o.endDate) - start > MAX_RUN_DAYS * 86400_000) return null;
   const title = stripHtml(o.name);
-  const summary = BOILERPLATE.test(o.description || '') ? '' : stripHtml(o.description || '');
+  const summary = BOILERPLATE.test(o.description || '') ? '' : htmlToText(o.description || '');
   const description = about || summary;
   const geo = geoFrom(loc);
   const checkedAt = nowIso();

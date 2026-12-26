@@ -1,6 +1,6 @@
 import { fetchText } from '../lib/http.mjs';
 import { eventLikeObjects, extractJsonLd, flattenObjects } from '../lib/jsonld.mjs';
-import { stableId, slugify, priceFromOffers, priceFromText, categoryFromText, isLikelyDehradunEvent, stripHtml, nowIso, sleep, geoFrom } from '../lib/utils.mjs';
+import { stableId, slugify, priceFromOffers, priceFromText, categoryFromText, isLikelyDehradunEvent, stripHtml, htmlToText, nowIso, sleep, geoFrom } from '../lib/utils.mjs';
 import { istDay, toInstant, DATE_ONLY } from '../../src/lib/dates.mjs';
 
 // The full upcoming list. The plain city page (allevents.in/dehradun) shows only about half of it.
@@ -33,7 +33,7 @@ function toEvent(o, url = LIST) {
     ? loc.address
     : [loc.address?.streetAddress, loc.address?.addressLocality].filter(Boolean).join(' ');
   const title = stripHtml(o.name || o.title || '');
-  const description = stripHtml(o.description || '');
+  const description = htmlToText(o.description || '');
   const start = o.startDate || o.start_time || o.startAt;
   const venueName = stripHtml(loc.name || o.locationName || 'Venue TBA');
 
@@ -81,8 +81,8 @@ export function pageDescription(html) {
   const from = open.index + open[0].length;
   const end = html.indexOf('</div>', from);
   if (end < 0) return '';
-  const block = html.slice(from, end).replace(/<p\b[^>]*>\s*<br\s*\/?>\s*<\/p>/gi, '');
-  return stripHtml(block.replace(/<p\b[^>]*>\s*(?:<br\s*\/?>\s*)?Also check out other[\s\S]*$/i, '').replace(/<\/p>|<br\s*\/?>/gi, ' '));
+  const block = html.slice(from, end);
+  return htmlToText(block.replace(/<p\b[^>]*>\s*(?:<br\s*\/?>\s*)?Also check out other[\s\S]*$/i, ''));
 }
 
 // The two texts are the same description when the shorter one, ignoring spaces, is the start of the longer one.
@@ -103,7 +103,7 @@ export async function detailsFromEventPage(url, { title = '', fetchPage = fetchT
     || events.find((o) => title && stripHtml(o.name || '').toLowerCase() === title.toLowerCase())
     || (events.length === 1 ? events[0] : null);
   if (!own) return null;
-  const cut = stripHtml(own.description || '');
+  const cut = htmlToText(own.description || '');
   const full = pageDescription(html);
   // The page's text wins only when it carries on from the structured data's, so a block about something else can't replace it.
   const description = full.length > cut.length && continues(full, cut) ? full : cut;

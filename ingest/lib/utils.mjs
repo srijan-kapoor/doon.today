@@ -23,11 +23,13 @@ export function stableId(...parts) {
 }
 // Undoes one layer of HTML/XML escaping. Feeds like Reddit's Atom send a post's HTML escaped ("&lt;p&gt;"),
 // so it has to be decoded before stripHtml can remove the tags. "&amp;" goes last so "&amp;lt;" stays "&lt;".
+const NAMED_ENTITIES = { ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', hellip: '…', bull: '•', middot: '·', times: '×' };
 export function decodeEntities(s='') {
   return String(s)
     .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
     .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
     .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;|&#39;/g, "'").replace(/&nbsp;/g, ' ')
+    .replace(/&(ndash|mdash|lsquo|rsquo|ldquo|rdquo|hellip|bull|middot|times);/g, (_, name) => NAMED_ENTITIES[name])
     .replace(/&amp;/g, '&');
 }
 // Stand-ins sources use when they don't know the venue or have no real description. A merge never lets
@@ -41,6 +43,27 @@ export function stripHtml(s='') {
   const text = String(s).replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<style[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/<[^>]*$/,' ');
   // Entities are decoded after the tags are gone, so an escaped "&lt;b&gt;" in the text stays text.
   return decodeEntities(text).replace(/[\u200b-\u200d\ufeff]/g,'').replace(/\s+/g,' ').trim();
+}
+/**
+ * Like stripHtml, for a description: paragraphs stay apart and list items keep their own lines. An empty
+ * paragraph (`<p><br></p>`) is how listing editors leave a blank line; where a text has none, every paragraph is
+ * set apart. Plain text keeps the line breaks it came with.
+ */
+export function htmlToText(s='') {
+  let text = String(s).replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<style[\s\S]*?<\/style>/gi,' ');
+  if (/<(?:p|br|li|div|ul|ol|h\d)\b/i.test(text)) {
+    const blank = /<p\b[^>]*>(?:\s|&nbsp;|<br\s*\/?>)*<\/p>/gi;
+    const spaced = blank.test(text);
+    text = text.replace(/\s+/g,' ')
+      .replace(blank,'\n')
+      .replace(/<li\b[^>]*>\s*(?:<p\b[^>]*>)?/gi,'\n• ')
+      .replace(/(?:<\/p>\s*)?<\/li>/gi,'')
+      .replace(/<\/p>/gi, spaced ? '\n' : '\n\n')
+      .replace(/<br\s*\/?>|<\/(?:div|ul|ol|h\d)>|<h\d\b[^>]*>/gi,'\n');
+  }
+  text = text.replace(/<[^>]+>/g,' ').replace(/<[^>]*$/,' ');
+  return decodeEntities(text).replace(/[\u200b-\u200d\ufeff]/g,'').replace(/\r\n?/g,'\n')
+    .replace(/[^\S\n]+/g,' ').replace(/ ?\n ?/g,'\n').replace(/\n{3,}/g,'\n\n').trim();
 }
 /**
  * The price that schema.org offers give, in rupees, or null when they give none. Offers may be one object,
@@ -250,6 +273,8 @@ export function withAddedCategories(categories = [], text = '') {
 const LIVE_RE = new RegExp(`(?<![a-z0-9])live(?![a-z0-9])|(?<!walking |heritage |city |food |bus |temple |village )(?<![a-z0-9])tours?(?![a-z0-9])`, 'i');
 
 export function categoryFromText(text='') {
+  // Descriptions keep their line breaks; a phrase split over two lines still counts.
+  text = String(text).replace(/\s+/g, ' ');
   const out = CATEGORY_RULES.filter(([, re]) => re.test(text)).map(([category]) => category);
   if (out.length === 0 && LIVE_RE.test(text)) out.push('Live shows');
   return out.length ? out : ['Other'];

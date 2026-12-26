@@ -169,7 +169,7 @@ test('Reddit text arrives as plain words, not escaped HTML', async () => {
   assert.equal(decodeEntities('Tom &amp;amp; Jerry'), 'Tom &amp; Jerry', 'one layer at a time');
   assert.equal(stripHtml(decodeEntities('&lt;p&gt;Starting point: Delhi&lt;/p&gt; &lt;p&gt;&lt;stro')), 'Starting point: Delhi', 'a tag cut off at the end is dropped');
   const lead = redditLead({ id: 'abc123', title: 'Trip', startAt: '2026-10-24', description: escaped, sources: [] });
-  assert.equal(lead.description, 'Hi everyone! Dates: 24–25 October', 'old queued leads are cleaned too');
+  assert.equal(lead.description, 'Hi everyone!\n\nDates: 24–25 October', 'old queued leads are cleaned too');
 });
 
 test('a lead issue whose assignee GitHub refuses is opened without one, and other errors still fail', async (t) => {

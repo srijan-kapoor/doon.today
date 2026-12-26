@@ -36,7 +36,7 @@ test('an event page gives the event, with its About text instead of the booking 
   assert.equal(e.startAt, '2030-11-22T16:00:00+05:30');
   assert.equal(e.venue.name, 'D9', 'the city suffix is left off the venue');
   assert.deepEqual(e.pricing, { type: 'paid', minPrice: 299, maxPrice: 399, currency: 'INR' });
-  assert.equal(e.description, 'Learn to make thin crust pizza with a chef. 299 per person');
+  assert.equal(e.description, 'Learn to make thin crust pizza with a chef.\n\n299 per person');
   assert.equal(e.sources[0].externalId, 'ET00524545');
   assert.equal(aboutText('<p>nothing here</p>'), '');
 });

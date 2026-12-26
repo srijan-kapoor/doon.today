@@ -31,9 +31,9 @@ test('the full description comes from the page, not the 300 characters cut mid-w
   const html = await fixture('allevents-event-cut-description.html');
   const details = await detailsFromEventPage(RAJAT, { title: 'Rajat Chauhan Live : A Solo Standup Comedy Show', fetchPage: async () => html });
   assert.ok(details.description.startsWith('Get ready for an evening of sharp, effortless and feel-good comedy'));
-  assert.ok(details.description.includes('keeps you hooked from start to finish. A perfect plan for a chill night out'));
+  assert.ok(details.description.includes('keeps you hooked from start to finish.\n\nA perfect plan for a chill night out'));
   assert.ok(details.description.endsWith('Book your seats now!'), 'AllEvents\' own "Also check out other events" links are left off');
-  assert.ok(details.description.includes('acts! Catch him'), 'paragraphs stay apart');
+  assert.ok(details.description.includes('acts!\nCatch him'), 'paragraphs stay apart');
   const e = { title: 'Rajat', description: 'Get ready for an evening of sharp, effortless and feel-good comedy as rajat chauhan takes the stage with a lineup of exciting acts!Catch him live at Hideout Comedy Club along with some of the finest comics in the scene, bringing fresh stories, quick wit, and the kind of relatable humour that keeps y', venue: { name: 'Hideout' }, pricing: { type: 'unknown' }, categories: [], startAt: '2026-11-01' };
   applyEventDetails(e, details);
   assert.equal(e.description, details.description, 'the cut description is replaced');

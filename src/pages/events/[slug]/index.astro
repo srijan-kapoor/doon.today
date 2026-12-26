@@ -9,7 +9,7 @@ import { cardWhen, relatedWhere } from '../../../lib/og.mjs';
 import { relatedEvents } from '../../../lib/related.mjs';
 import { sourceLabel, detailsLinkLabel, priceLabel } from '../../../lib/sources.mjs';
 import { eventAbout } from '../../../lib/feedback.mjs';
-import { descriptionParagraphs } from '../../../lib/details.mjs';
+import { descriptionParagraphs, isHeading } from '../../../lib/details.mjs';
 
 export function getStaticPaths() {
   const listed = events.filter(e => e.curation.status === 'published');
@@ -81,7 +81,7 @@ const detailsLabel = detailsLinkLabel(primarySource);
       <div><dt>Price</dt><dd>{priceLabel(event.pricing) || (detailsLabel && primarySource?.url ? <>Not listed. <a href={primarySource.url} target="_blank" rel="noreferrer">{detailsLabel}</a></> : 'Not listed.')}</dd></div>
     </dl>
 
-    {event.description && <div class="event-description">{descriptionParagraphs(event.description).map((paragraph) => <p>{paragraph}</p>)}</div>}
+    {event.description && <div class="event-description">{descriptionParagraphs(event.description).map((paragraph) => <p>{isHeading(paragraph) ? <strong>{paragraph}</strong> : paragraph}</p>)}</div>}
 
     {!ended && <div class="event-actions" style="display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 2rem">
       <a class="primary-link" href={`/events/${event.slug}.ics`} rel="nofollow">Add to calendar</a>
