@@ -44,7 +44,7 @@ sources ──> ingest/sources/*.mjs ──> ingest/merge.mjs ──> data/event
 ```
 
 - **Adapters** (`ingest/sources/`) read one source each, mostly from the JSON-LD `Event` data on its pages. They fail closed: a page that loads but yields no events is recorded as a failure, not as a healthy empty fetch.
-- **Merge** (`ingest/merge.mjs`) keeps only Dehradun events, merges the same event from several sources, keeps each event's id stable when its source moves it, and drops an event after three successful runs of its sources without it. It also fills in the neighbourhood from the address.
+- **Merge** (`ingest/merge.mjs`) keeps only Dehradun events, merges the same event from several sources, keeps each event's id stable when its source moves it, and drops an event after three successful runs of its sources without it. AllEvents and District list only part of what is on, so before dropping one of theirs it reads the event's own page and keeps it if that still shows it on the same date. An event that changes address is noted in `data/redirects.json`, and the old address redirects. It also fills in the neighbourhood from the address.
 - **Status** (`data/ingest-status.json`) records, per source, the last attempt, the last success and the failure count. The site and the health check read it.
 - **Static data** means the site has no server: every page is built from `data/` and deployed on each push to `main`.
 

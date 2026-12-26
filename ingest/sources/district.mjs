@@ -2,7 +2,7 @@ import {fetchText} from '../lib/http.mjs';
 import {eventLikeObjects,flattenObjects} from '../lib/jsonld.mjs';
 import {istDay,toInstant} from '../../src/lib/dates.mjs';
 import {stableId,slugify,parseMoney,categoryFromText,isDehradunText,isAreaVenue,stripHtml,htmlToText,nowIso,geoFrom} from '../lib/utils.mjs';
-const LIST='https://www.district.in/events/upcoming-events-in-dehradun';
+export const LIST='https://www.district.in/events/upcoming-events-in-dehradun';
 // The pages of events listed as a run of days that are read for their own dates; a few at most.
 const MAX_SESSION_PAGES=10;
 // The listing gives no description, so each event's own page is read for one: soonest first, a few at most per run.
