@@ -10,6 +10,7 @@ import {fetchInstagram} from './sources/instagram.mjs';
 import {fetchBookMyShow} from './sources/bookmyshow.mjs';
 import {fetchSortMyScene} from './sources/sortmyscene.mjs';
 import {mergeAndWrite} from './merge.mjs';
+import {createPageCheck} from './lib/own-page.mjs';
 import {adapterName,selectAdapters,recordAttempt,computeHealth,DEFAULT_MAX_AGE_HOURS,knownSources} from './lib/status.mjs';
 
 const allAdapters=[fetchDistrict,fetchAllEvents,fetchVirasat,fetchThrillZone,fetchLiteratureFestival,fetchMeetup,fetchGdg,fetchBookMyShow,fetchSortMyScene,fetchInstagram];
@@ -51,7 +52,7 @@ for(const fn of adapters){
   }
 }
 
-const counts=await mergeAndWrite(results);
+const counts=await mergeAndWrite(results,{checkPage:createPageCheck()});
 
 const status={
   ranAt:nowIso,

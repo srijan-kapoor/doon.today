@@ -1,5 +1,45 @@
 [
   {
+    "id": "13b5b96165b9acb9",
+    "slug": "bookmafiya-s-dream-book-fair-dehradun-24th-27th-dec-2026",
+    "title": "BookMafiya's Dream Book Fair - DEHRADUN | 24th - 27th Dec, 2026",
+    "description": "BookMafiya's Dream Book Fair - DEHRADUN | 24th - 27th Dec, 2026 | Dehradun's biggest and favourite book fair coming back with more than 3,00,000 books ranging in over 20+ genre. No booklover should miss this book fair. What to Expect: Over 3,00,000 books under one roof Buy books by weight Free Entry Premium section for newly released and different price books (hindi books and new books comes under this section) Selfie point to click your bookish photos Dates:- 24th - 27th Dec, 2026 Timings:- 11:00 AM - 08:00 PM Venue:- Aggarwal Dharamshala 65, Gandhi Road, Near Prince Chowk, Govind Nagar, Dehradun 248001 We are returning to Dehradun for our upcoming Dream Book Fair and this time, it promises to be bigger than ever! Get ready for an expanded collection of books and exciting offers that you won't want to miss. Spread the word, tag your friends in Dehradun and make plans to join us for a literary adventure! Don't miss out on this incredible opportunity to indulge in your love for books. See you at the BookMafiya's Dream Book Fair in Dehradun!",
+    "startAt": "2026-12-24T11:00:00+05:30",
+    "endAt": "2026-12-27T20:00:00+05:30",
+    "venue": {
+      "name": "Aggarwal Dharamshala, Gandhi Road, near Prince Chowk, Govind Nagar, Khurbura Mohalla, Dehradun, Uttarakhand, India",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.31532,
+        "lng": 78.03523
+      }
+    },
+    "categories": [
+      "Books"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/bookmafiyas-dream-book-fair-dehradun-24th-27th-dec-2026-tickets/80002859209631",
+        "checkedAt": "2026-12-24T20:01:35.417Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-15T21:50:13.377Z",
+    "lastSeenAt": "2026-12-24T20:01:35.417Z",
+    "lastCheckedAt": "2026-12-24T20:01:35.417Z"
+  },
+  {
     "id": "7a1c93e13fa525df",
     "slug": "christmas-new-year-celebration-2026-27",
     "title": "Christmas & New Year Celebration 2026–27",
@@ -471,6 +511,49 @@
     "firstSeenAt": "2026-12-26T05:36:01.778Z",
     "lastSeenAt": "2026-12-26T05:36:01.778Z",
     "lastCheckedAt": "2026-12-26T05:36:01.778Z"
+  },
+  {
+    "id": "a2ad6ec0c7a35048",
+    "slug": "vvvv-india-tour-dehradun",
+    "title": "VVVV India Tour | Dehradun",
+    "description": "Dehradun, Vichaar is bringing the VVVV energy your way. The home-base rapper has carved out his own lane in Indian hip-hop with quicksilver flows, crisp vocals and bars that reward a closer listen. From the breakout track “3 DRAGS” to VVVV VOL. 2, his sound keeps evolving while staying unmistakably his. Catch Vichaar live in his (and your own) very city for a set packed with sharp writing, bold production and the tracks that have been building his following. Bring your crew and come ready for the bars.",
+    "startAt": "2026-12-26T13:30:00.000Z",
+    "endAt": "2026-12-26T17:30:00.000Z",
+    "venue": {
+      "name": "Playboy Beer Garden",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "area": "Jakhan",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.3624,
+        "lng": 78.0685
+      }
+    },
+    "categories": [
+      "Live shows"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 599,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
+        "checkedAt": "2026-12-23T00:10:52.146Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-12T00:09:45.383Z",
+    "lastSeenAt": "2026-12-23T00:10:52.146Z",
+    "lastCheckedAt": "2026-12-23T00:10:52.146Z"
   },
   {
     "id": "2be40eb63c73de54",

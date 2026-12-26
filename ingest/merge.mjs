@@ -1,8 +1,9 @@
 import fs from 'node:fs/promises';
-import { slugify, eventPassesGeo, areaFromText, isPlaceholderVenue, isPlaceholderDescription, currentCategories, withAddedCategories, withCurrentLinks } from './lib/utils.mjs';
+import { slugify, eventPassesGeo, areaFromText, isPlaceholderVenue, isPlaceholderDescription, currentCategories, withAddedCategories, withCurrentLinks, listingNumber } from './lib/utils.mjs';
 import { readJson, CURATED_PATH, DECISIONS_PATH, QUEUE_PATH, pendingCandidates } from './lib/review.mjs';
 import { isThinListing } from './sources/allevents.mjs';
 import { PAST_PATH, pastEvents } from './lib/past.mjs';
+import { updateRedirects } from '../src/lib/moves.mjs';
 import { DATE_ONLY, istDay, compareEventStarts, isUnexpiredEvent, occurrencesOf, overnightEnd, toInstant } from '../src/lib/dates.mjs';
 import { sameNewYearParty } from '../src/lib/newyear.mjs';
 export { istDay } from '../src/lib/dates.mjs';
@@ -74,6 +75,14 @@ const COMMON_WORDS = new Set(['dehradun','doon','dehra','mussoorie','landour','r
   'centre','center','studio','school','park','hotel','resort','venue','announced']);
 const longWords = (s='') => new Set([...tokens(s)].filter(w => w.length >= 4 && !/^\d+$/.test(w) && !COMMON_WORDS.has(w)));
 const shareWord = (a,b) => { const B=longWords(b); return [...longWords(a)].some(w => B.has(w)); };
+// One source listing both separately, with each title naming something the other doesn't ("Kedarkantha Winter
+// Trek" and "Gulabi Kantha Trek"): two events, however alike the rest of the titles are.
+function listedApart(a,b) {
+  const ids=(e,provider) => (e.sources||[]).filter(s => s.provider === provider).map(s => listingNumber(s.url) || s.externalId || s.url);
+  const shared=[...new Set((a.sources||[]).map(s => s.provider))].filter(p => p !== 'manual' && ids(b,p).length);
+  const names=(x,y) => { const Y=longWords(y.title); return [...longWords(x.title)].some(w => !Y.has(w)); };
+  return shared.length > 0 && shared.every(p => !ids(a,p).some(id => ids(b,p).includes(id))) && names(a,b) && names(b,a);
+}
 const sameTimes = (a,b) => sameMinute(a.startAt,b.startAt) && (a.endAt ? Boolean(b.endAt) && sameMinute(a.endAt,b.endAt) : !b.endAt);
 
 export function sameEvent(a,b) {
@@ -85,13 +94,13 @@ export function sameEvent(a,b) {
   const titleScore=similarity(a.title,b.title);
   const venueScore=venueSimilarity(a.venue?.name,b.venue?.name);
   const venueMatches=venueScore >= 0.5 || isPlaceholderVenue(a.venue?.name) || isPlaceholderVenue(b.venue?.name);
-  if (titleScore >= 0.72 && venueMatches) return true;
+  if (titleScore >= 0.72 && venueMatches && !listedApart(a,b)) return true;
   // Two posts about one event are often titled differently ("Melophile Session 02: Daft Punk's Random Access
   // Memories" and "Melophile - Daft Punk Random Access Memories Album Listening Meet"). Starting at the same
   // minute at the same venue, half the words and at least three of them in common is enough, unless they end on
   // different days or their titles name different numbers (a 100-hour and a 200-hour course).
   if (venueScore >= 0.5 && sameMinute(a.startAt,b.startAt) && titleScore >= 0.5 && commonWords(a.title,b.title) >= 3
-    && !endsOnDifferentDays(a,b) && !conflictingNumbers(a.title,b.title)) return true;
+    && !endsOnDifferentDays(a,b) && !conflictingNumbers(a.title,b.title) && !listedApart(a,b)) return true;
   // Two sources can title one event with no word in common ("New Year Eve" and "New Year Party 2027 Dehradun -
   // NYE EVE MAYA FARM") and start it an hour apart, yet copy the organizer's description. Starting within an hour
   // at the same venue with the same first 100 characters of a description is one event.
@@ -139,6 +148,8 @@ function fingerprint(e) {
 // names its venue but gives no coordinates. Coordinates from the table are marked `geoFrom: 'table'` and worked
 // out again on every run, so a corrected or removed entry takes effect instead of sticking to stored events.
 const VENUES_PATH = 'data/venues.json';
+// Old event addresses and where each one is now (see src/lib/moves.mjs).
+const REDIRECTS_PATH = 'data/redirects.json';
 export function knownVenueFor(venue, venues = []) {
   const name = ` ${norm(venue?.name)} `;
   return venues.find(v => v && !v.unchecked && (v.match || []).some(phrase => name.includes(` ${norm(phrase)} `)));
@@ -333,7 +344,9 @@ function mergePair(a,b,{combinePrices=false}={}) {
   return merged;
 }
 
-export async function mergeAndWrite(sourceResults) {
+// `checkPage` asks an event's own page before the event is removed (ingest/lib/own-page.mjs). Without it, an
+// event is removed as soon as it has been missing for MISSED_RUNS_LIMIT runs.
+export async function mergeAndWrite(sourceResults, { checkPage } = {}) {
   // Events a person checked by hand always take part, like another source that returned them.
   const curated=(await readJson(CURATED_PATH,[])).map(withOvernightEnd);
   const table=await readJson(VENUES_PATH,[]);
@@ -438,9 +451,17 @@ export async function mergeAndWrite(sourceResults) {
     const dup=retained.findIndex(x => same(x,e));
     if (dup >= 0) { retained[dup]=mergePair(retained[dup],e); continue; }
     // Stored events their sources no longer list (removed or moved) go after a few successful runs.
-    const missed=missedRunsAfter(e,answered);
-    if (missed >= MISSED_RUNS_LIMIT) { dropped++; continue; }
-    const kept={...e, verificationStatus: verificationStatus(e.sources)};
+    let missed=missedRunsAfter(e,answered);
+    let checkedAt;
+    // Only a run that counts a miss asks or removes: one that says nothing about this event (a lead being
+    // published, another source's run) leaves a held event as it is.
+    if (missed >= MISSED_RUNS_LIMIT && missed > (e.missedRuns||0)) {
+      const page=checkPage ? await checkPage(e) : 'gone';
+      if (page === 'gone') { dropped++; continue; }
+      // Still on: the count starts again, so the page is next asked after as many missed runs. Unread: ask next run.
+      if (page === 'on') { missed=0; checkedAt=new Date(now).toISOString(); }
+    }
+    const kept={...e, verificationStatus: verificationStatus(e.sources), ...(checkedAt && {lastCheckedAt: checkedAt})};
     if (missed > 0) kept.missedRuns=missed; else delete kept.missedRuns;
     retained.push(kept);
   }
@@ -492,6 +513,15 @@ export async function mergeAndWrite(sourceResults) {
   const rejectedPast=e=>!isHandChecked(e) && (e.sources||[]).some(s=>rejectedLinks.has(normalizeUrl(s.url)) && (pastLinks.get(normalizeUrl(s.url))||0)<=1);
   const past=pastEvents({ kept: keptPast, previous, listed: out, rejected: rejectedPast, now });
   await fs.writeFile(PAST_PATH,JSON.stringify(past,null,2)+'\n');
+
+  // A stored event now listed under another address, because it was joined into another listing of itself.
+  const pages=new Set([...out,...past].map(e => e.slug));
+  const moved=previous.filter(e => !pages.has(e.slug) && !rejected(e)).flatMap(e => {
+    const successor=out.find(x => x.id === e.id) || out.find(x => same(x,e));
+    return successor ? [[e.slug, successor.slug]] : [];
+  });
+  const redirects=updateRedirects({ kept: await readJson(REDIRECTS_PATH,{}), moved, pages });
+  await fs.writeFile(REDIRECTS_PATH,JSON.stringify(redirects,null,2)+'\n');
 
   // The review queue holds candidates from several sources (Reddit posts, thin AllEvents listings). Each
   // source that ran replaces its own candidates; a source that didn't run (a District-only run, a failed
