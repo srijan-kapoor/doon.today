@@ -16,6 +16,9 @@ for(const [i,e] of events.entries()){
   if(Number.isNaN(new Date(e.startAt).getTime())) errors.push(`[${i}] invalid startAt`);
   if(e.endAt!==undefined && e.endAt!==null && Number.isNaN(new Date(e.endAt).getTime())) errors.push(`[${i}] invalid endAt`);
   if(e.occurrences!==undefined && !occurrencesOf(e)) errors.push(`[${i}] invalid occurrences (needs two or more ascending timestamps in the form of startAt, the first equal to startAt): ${JSON.stringify(e.occurrences)}`);
+  // A warning, not an error: an entry saved before the form moved after-midnight ends to the next day must not
+  // block a refresh, and the merge puts it right.
+  if(e.endAt?.includes('T') && e.startAt?.includes('T') && new Date(e.endAt)<new Date(e.startAt)) warnings.push(`[${i}] ends before it starts: ${e.title}`);
   if(occurrencesOf(e) && e.endAt && new Date(occurrencesOf(e).at(-1))>new Date(e.endAt)) errors.push(`[${i}] last occurrence is after endAt`);
   if(e.venue?.geo!==undefined && !isInDehradun(e.venue.geo)) errors.push(`[${i}] venue coordinates missing or far from Dehradun: ${JSON.stringify(e.venue.geo)}`);
 

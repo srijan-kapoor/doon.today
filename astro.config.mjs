@@ -2,11 +2,16 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import events from './data/events.json' with { type: 'json' };
 import pastEvents from './data/past-events.json' with { type: 'json' };
+import { newYearsEveEvents } from './src/lib/newyear.mjs';
+import { istDay } from './src/lib/dates.mjs';
 
 // Ended events keep their page (marked noindex), but don't belong in the sitemap.
 const pastPages = new Set(pastEvents.map((e) => `https://doon.today/events/${e.slug}/`));
 // An event page's lastmod is when its details last changed, so search engines know which pages to re-read.
 const eventChanged = new Map(events.map((e) => [`https://doon.today/events/${e.slug}/`, e.modifiedAt || e.firstSeenAt]));
+
+// The New Year's Eve page is empty, and marked noindex, outside its season.
+const newYearListed = newYearsEveEvents(events, istDay(new Date().toISOString()).slice(0, 4)).length > 0;
 
 export default defineConfig({
   site: 'https://doon.today',
@@ -14,7 +19,7 @@ export default defineConfig({
   // Generates sitemap-index.xml, which public/robots.txt points at.
   // The thank-you pages after the submit and feedback forms are not worth indexing.
   integrations: [sitemap({
-    filter: (page) => !/\/(submit|feedback)\/thanks\/$/.test(page) && !pastPages.has(page),
+    filter: (page) => !/\/(submit|feedback)\/thanks\/$/.test(page) && !pastPages.has(page) && (newYearListed || !page.endsWith('/new-years-eve/')),
     serialize: (item) => (eventChanged.get(item.url) ? { ...item, lastmod: eventChanged.get(item.url) } : item)
   })]
 });

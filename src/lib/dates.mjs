@@ -15,6 +15,23 @@ export function istDay(value = '') {
   return Number.isFinite(time) ? new Date(time + 5.5 * 3600_000).toISOString().slice(0, 10) : value.slice(0, 10);
 }
 
+const MAX_OVERNIGHT_MS = 12 * 3600_000;
+
+/**
+ * The end of an event whose end time was written against its start date although it falls after midnight
+ * ("6 pm to 1 am"): moved to the next day. Any other value is returned as it is, including an end that would
+ * still be more than 12 hours after the start, which is a typo rather than a late night.
+ */
+export function overnightEnd(startAt, endAt) {
+  const timed = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}/.test(v);
+  if (!timed(startAt) || !timed(endAt) || startAt.slice(0, 10) !== endAt.slice(0, 10)) return endAt;
+  const at = (v) => toInstant(v.replace(' ', 'T')).getTime();
+  const length = at(endAt) - at(startAt);
+  if (!(length < 0 && length + DAY_MS <= MAX_OVERNIGHT_MS)) return endAt;
+  const nextDay = new Date(Date.parse(`${endAt.slice(0, 10)}T00:00:00Z`) + DAY_MS).toISOString().slice(0, 10);
+  return `${nextDay}${endAt.slice(10)}`;
+}
+
 export const compareEventStarts = (a, b) => toInstant(a.startAt).getTime() - toInstant(b.startAt).getTime();
 
 /**

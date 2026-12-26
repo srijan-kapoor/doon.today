@@ -1,4 +1,7 @@
 [
+  { "date": "2026-12-26", "tag": "New", "text": "A New Year's Eve page brings together the parties and plans for 31 December." },
+  { "date": "2026-12-26", "tag": "Fixed", "text": "A party that runs past midnight no longer shows as ending before it starts." },
+  { "date": "2026-12-26", "tag": "Fixed", "text": "New Year's Eve parties listed by several sources appear once, and a ticket link no longer shows on another venue's event." },
   { "date": "2026-12-01", "tag": "Improved", "text": "Each event page ends with a few other events to look at next." },
   { "date": "2026-12-01", "tag": "Improved", "text": "A venue one source lists with only a city now takes its neighbourhood and address from another listing of the same venue." },
   { "date": "2026-12-01", "tag": "Removed", "text": "r/Dehradun as a source: Reddit ended its feeds on 13 November." },
