@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { promises as fs } from 'node:fs';
 import { createPageCheck, pageShowsEvent } from '../ingest/lib/own-page.mjs';
 import { updateRedirects, redirectLines } from '../src/lib/moves.mjs';
-import { mergeAndWrite, MISSED_RUNS_LIMIT } from '../ingest/merge.mjs';
+import { mergeAndWrite, sameEvent, MISSED_RUNS_LIMIT } from '../ingest/merge.mjs';
 import { LIST } from '../ingest/sources/allevents.mjs';
 import { inTempDir } from './helpers.mjs';
 
@@ -28,7 +28,9 @@ test('a page shows an event while it is scheduled on the stored day', () => {
   assert.equal(pageShowsEvent(page({ startDate: undefined, endDate: undefined }), event(), URL_A), false, 'no date, as District shows an event not on sale');
   const similar = page({ name: 'Another', url: `${URL_A}0` });
   assert.equal(pageShowsEvent(similar + page({ name: 'Third', url: `${URL_A}1` }), event(), URL_A), false, "similar events' blocks prove nothing");
-  assert.equal(pageShowsEvent(similar, event(), URL_A), true, "a renamed event's page has its one event");
+  assert.equal(pageShowsEvent(similar, event(), URL_A), false, 'a page that forwards to another listing');
+  const renamed = page({ name: 'New Name', url: 'https://allevents.in/dehradun/new-name/80002859209631' });
+  assert.equal(pageShowsEvent(renamed, event(), URL_A), true, "a renamed event keeps its listing's number");
   assert.equal(pageShowsEvent(page({ url: `${URL_A}0` }), event(), URL_A), true, 'the title is enough');
   assert.equal(pageShowsEvent(page({ startDate: '2030-12-25T11:00:00+05:30' }), event(), URL_A), true, 'the dates still overlap');
   assert.equal(pageShowsEvent('<html>Just a moment...</html>', event(), URL_A), null, 'no event data says nothing');
@@ -103,6 +105,14 @@ test('a stored event joined into another listing redirects to it', async (t) => 
   await mergeAndWrite([{ source: 'allevents', events: [event()] }]);
   assert.deepEqual((await read('data/events.json')).map((e) => e.slug), ['book-fair']);
   assert.deepEqual(await read('data/redirects.json'), { 'book-fair-dehradun': 'book-fair' });
+});
+
+test('two listings of one source that each name something else stay two events', () => {
+  const trek = (name, number) => event({ title: `${name} Trek 2027: 5-Day Snow Trek from Dehradun`, sources: [{ provider: 'allevents', url: `https://allevents.in/dehradun/${number}/${number}` }] });
+  const kedar = trek('Kedarkantha Winter', 80003090158308);
+  assert.equal(sameEvent(kedar, trek('Gulabi Kantha', 80001266109330)), false);
+  assert.equal(sameEvent(kedar, trek('Kedarkantha Winter', 80001266109330)), true, 'a repeated listing is still one');
+  assert.equal(sameEvent(kedar, trek('Gulabi Kantha', 80003090158308)), true, 'one listing, renamed');
 });
 
 test('redirects follow a target that moves and drop out when they lead nowhere', () => {

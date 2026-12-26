@@ -2,7 +2,7 @@
 // on. Before the merge removes such an event, its own page is asked.
 import { fetchText } from './http.mjs';
 import { extractJsonLd, flattenObjects } from './jsonld.mjs';
-import { stripHtml, sleep } from './utils.mjs';
+import { stripHtml, sleep, listingNumber } from './utils.mjs';
 import { istDay, eventDayRange } from '../../src/lib/dates.mjs';
 import { LIST as ALLEVENTS_LIST } from '../sources/allevents.mjs';
 import { LIST as DISTRICT_LIST } from '../sources/district.mjs';
@@ -27,9 +27,11 @@ const title = (value = '') => stripHtml(value).toLowerCase();
 export function pageShowsEvent(html, event, url) {
   const all = flattenObjects(extractJsonLd(html)).filter((o) => isEventType(o?.['@type']));
   if (!all.length) return null;
-  const named = all.filter((o) => pagePath(o.url || o['@id']) === pagePath(url) || title(o.name || '') === title(event.title));
-  // A renamed event's old address leads to a page under its new name, which has that one event.
-  const own = named.length ? named : all.length === 1 ? all : [];
+  // A renamed event's address leads to a page under its new name, with the same listing number. AllEvents also
+  // forwards some old addresses to a different listing, so another number, name and address is another event.
+  const number = listingNumber(url);
+  const own = all.filter((o) => pagePath(o.url || o['@id']) === pagePath(url) || title(o.name || '') === title(event.title)
+    || (number && listingNumber(o.url || o['@id']) === number));
   const { start, end, days } = eventDayRange(event);
   return own.some((o) => {
     if (/Cancelled|Postponed/i.test(o.eventStatus || '') || !o.startDate) return false;

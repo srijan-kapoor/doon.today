@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-import { slugify, eventPassesGeo, areaFromText, isPlaceholderVenue, isPlaceholderDescription, currentCategories, withAddedCategories, withCurrentLinks } from './lib/utils.mjs';
+import { slugify, eventPassesGeo, areaFromText, isPlaceholderVenue, isPlaceholderDescription, currentCategories, withAddedCategories, withCurrentLinks, listingNumber } from './lib/utils.mjs';
 import { readJson, CURATED_PATH, DECISIONS_PATH, QUEUE_PATH, pendingCandidates } from './lib/review.mjs';
 import { isThinListing } from './sources/allevents.mjs';
 import { PAST_PATH, pastEvents } from './lib/past.mjs';
@@ -75,6 +75,14 @@ const COMMON_WORDS = new Set(['dehradun','doon','dehra','mussoorie','landour','r
   'centre','center','studio','school','park','hotel','resort','venue','announced']);
 const longWords = (s='') => new Set([...tokens(s)].filter(w => w.length >= 4 && !/^\d+$/.test(w) && !COMMON_WORDS.has(w)));
 const shareWord = (a,b) => { const B=longWords(b); return [...longWords(a)].some(w => B.has(w)); };
+// One source listing both separately, with each title naming something the other doesn't ("Kedarkantha Winter
+// Trek" and "Gulabi Kantha Trek"): two events, however alike the rest of the titles are.
+function listedApart(a,b) {
+  const ids=(e,provider) => (e.sources||[]).filter(s => s.provider === provider).map(s => listingNumber(s.url) || s.externalId || s.url);
+  const shared=[...new Set((a.sources||[]).map(s => s.provider))].filter(p => p !== 'manual' && ids(b,p).length);
+  const names=(x,y) => { const Y=longWords(y.title); return [...longWords(x.title)].some(w => !Y.has(w)); };
+  return shared.length > 0 && shared.every(p => !ids(a,p).some(id => ids(b,p).includes(id))) && names(a,b) && names(b,a);
+}
 const sameTimes = (a,b) => sameMinute(a.startAt,b.startAt) && (a.endAt ? Boolean(b.endAt) && sameMinute(a.endAt,b.endAt) : !b.endAt);
 
 export function sameEvent(a,b) {
@@ -83,6 +91,7 @@ export function sameEvent(a,b) {
   if (sameMinute(a.startAt,b.startAt) && sameNewYearParty(a,b)) return true;
   // Two hand-written copies match on the exact start and end, one shared word in the title and one in the venue.
   if (isFreeform(a) && isFreeform(b) && sameTimes(a,b) && shareWord(a.title,b.title) && shareWord(a.venue?.name,b.venue?.name)) return true;
+  if (listedApart(a,b)) return false;
   const titleScore=similarity(a.title,b.title);
   const venueScore=venueSimilarity(a.venue?.name,b.venue?.name);
   const venueMatches=venueScore >= 0.5 || isPlaceholderVenue(a.venue?.name) || isPlaceholderVenue(b.venue?.name);

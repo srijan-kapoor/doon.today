@@ -353,3 +353,6 @@ export function geoFrom(place) {
   const point = { lat: round(number(geo.latitude ?? geo.lat)), lng: round(number(geo.longitude ?? geo.lng ?? geo.lon)) };
   return isInDehradun(point) && !(point.lat === CITY_CENTRE.lat && point.lng === CITY_CENTRE.lng) ? point : undefined;
 }
+
+/** The number AllEvents keeps at the end of an event's address when its title, and so the rest of it, changes. */
+export const listingNumber = (url = '') => /\/(\d{8,})\/?(?:[?#]|$)/.exec(url)?.[1];
