@@ -169,6 +169,13 @@ export function hasOutsideGeo(text='') {
   return OUTSIDE_RE.test(text);
 }
 
+const spaced = (text='') => ` ${text.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()} `;
+/** The hand-checked venue (a row of data/venues.json) whose phrase this venue's name has, as whole words. */
+export function knownVenueFor(venue, venues = []) {
+  const name = spaced(venue?.name);
+  return venues.find(v => v && !v.unchecked && (v.match || []).some(phrase => name.includes(spaced(phrase))));
+}
+
 // Addresses that can't be in Dehradun, whatever venue a listing site attached: a US state with a ZIP code
 // ("Frankenmuth, MI 48734"), or, in a venue address, a country other than India after a comma. "IN" is left
 // out of the states because Indian
@@ -196,7 +203,16 @@ export function hasOutsidePin(address='') {
   return Boolean(pin) && !/^248[01]\d{2}$/.test(pin);
 }
 
-export function isLikelyDehradunEvent({title='', description='', venueName='', address='', city=''}) {
+// A checked venue vouches for the place only while its name and address don't say otherwise: with the matched
+// phrase taken out, "Romeo Lane Gurugram" still names another city, and "Cafe Delhi Heights" doesn't.
+function isCheckedHere(venue, venues) {
+  const known = knownVenueFor(venue, venues);
+  if (!known) return false;
+  const rest = known.match.reduce((text, phrase) => text.replaceAll(spaced(phrase), ' '), spaced(venue.name) + spaced(venue.address));
+  return !hasOutsideGeo(rest) || isDehradunText(rest);
+}
+
+export function isLikelyDehradunEvent({title='', description='', venueName='', address='', city='', checkedVenue=false}) {
   const semantic = `${title} ${description}`;
   const venue = `${venueName} ${address} ${city}`;
 
@@ -208,12 +224,14 @@ export function isLikelyDehradunEvent({title='', description='', venueName='', a
 
   // A structured city that names somewhere else wins over loose text matches.
   if (city && !isDehradunText(city) && hasOutsideGeo(city)) return false;
-  if (hasOutsideGeo(semantic) && !isDehradunText(semantic)) return false;
+  // At a venue a person has checked, another city in the words is a theme ("Dubai to Doon"), not where it is.
+  if (!checkedVenue && hasOutsideGeo(semantic) && !isDehradunText(semantic)) return false;
   return isDehradunText(venue) || isAreaVenue(venue) || isDehradunText(semantic);
 }
 
-export function eventPassesGeo(e) {
+export function eventPassesGeo(e, { venues = [] } = {}) {
   return isLikelyDehradunEvent({
+    checkedVenue: isCheckedHere(e?.venue, venues),
     title: e?.title,
     description: e?.description,
     venueName: e?.venue?.name,

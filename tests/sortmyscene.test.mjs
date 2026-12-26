@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { promises as fs } from 'node:fs';
 import { API, fetchSortMyScene, istTime, toEvent } from '../ingest/sources/sortmyscene.mjs';
 import { mergeAndWrite } from '../ingest/merge.mjs';
+import { pastEvents } from '../ingest/lib/past.mjs';
 import { inTempDir } from './helpers.mjs';
 import { isCommunityEvent } from '../src/lib/community.mjs';
 import { stableId, withCurrentLinks, eventPassesGeo } from '../ingest/lib/utils.mjs';
@@ -172,6 +173,27 @@ test('an address that only names the city is not used, and no punctuation is lef
   assert.equal(await read('Dehradun, Uttarakhand 248001, India'), '');
   assert.equal(await read('Kheri Mansingh, Uttarakhand, 249145, India'), 'Kheri Mansingh, Uttarakhand, India');
   assert.equal(await read('Kheri Mansingh, Uttarakhand - 249145'), 'Kheri Mansingh, Uttarakhand');
+});
+
+test('a party named after another city is listed at a checked venue, stays listed, and keeps its page after it ends', async (t) => {
+  await inTempDir(t);
+  const venues = [{ name: 'Romeo Lane', match: ['romeo lane'], area: 'Rajpur Road' }];
+  await fs.writeFile('data/venues.json', JSON.stringify(venues));
+  const party = listed({ event_name: 'Dubai to Doon', rawStartTime: Date.parse('2030-12-31T19:30:00+05:30'), rawEndTime: Date.parse('2030-12-31T23:30:00+05:30') });
+  const url = 'https://sortmyscene.com/event/diwali-night-nov-06-2026';
+  const run = async (fetchEventPage) => {
+    const mine = await fetchSortMyScene({ fetchPage: async () => page([party]), fetchEventPage, delayMs: 0 });
+    await mergeAndWrite([mine]);
+    return { mine, events: JSON.parse(await fs.readFile('data/events.json', 'utf8')) };
+  };
+  const first = await run(async () => eventPage(url, { address: { streetAddress: 'Rajpur Road' } }));
+  assert.equal(first.events[0]?.venue.address, 'Rajpur Road');
+  assert.equal(first.mine.diagnostics.leftOutByArea, undefined);
+  assert.equal((await run(async () => { throw new Error('403'); })).events.length, 1);
+  assert.equal(pastEvents({ previous: first.events, venues, now: Date.parse('2031-01-02') }).length, 1);
+  await fs.writeFile('data/venues.json', '[]');
+  const unchecked = await run(async (link) => eventPage(link, {}));
+  assert.deepEqual(unchecked.mine.diagnostics.leftOutByArea, ['Dubai to Doon (Romeo Lane)']);
 });
 
 test('without settings it fetches nothing; an answer without a list is an error', async () => {

@@ -154,3 +154,19 @@ test('a flagged listing becomes a lead issue that reads back and can be approved
   assert.equal(redditLead.kind, 'reddit');
   assert.equal(redditLead.post, 'https://www.reddit.com/r/Dehradun/comments/r1/');
 });
+
+test('another city in the words does not hide an event at a hand-checked venue', () => {
+  const venues = [{ name: 'Kytes Kitchen, Airbar', match: ['kytes kitchen'] }, { name: 'Draft', match: ['draft hall'], unchecked: true }];
+  const at = (name, over = {}) => event({ title: 'DUBAI TO DOON : The grand NYE affair', venue: { name, address: '', city: 'Dehradun' }, ...over });
+  assert.equal(eventPassesGeo(at('Kytes Kitchen, Airbar'), { venues }), true);
+  assert.equal(eventPassesGeo(at('Kytes Kitchen, Airbar', { title: 'Goa Night' }), { venues }), true);
+  assert.equal(eventPassesGeo(at('Kytes Kitchen, Airbar')), false, 'without the table the words decide');
+  assert.equal(eventPassesGeo(at('Draft Hall'), { venues }), false, 'an unchecked row does not count');
+  assert.equal(eventPassesGeo(at('Stadium', { title: 'Doon Yoga Retreat', description: 'A week of yoga in Rishikesh.' }), { venues }), false);
+  assert.equal(eventPassesGeo(at('Kytes Kitchen, Airbar', { venue: { name: 'Kytes Kitchen', address: 'Sector 18, Noida 201301', city: 'Dehradun' } }), { venues }), false, 'an address elsewhere still wins');
+  const chains = [{ name: 'Romeo Lane', match: ['romeo lane'] }, { name: 'Cafe Delhi Heights', match: ['cafe delhi heights'] }];
+  const night = (name, address = '') => event({ title: 'Delhi Saturday Night', venue: { name, address, city: 'Dehradun' } });
+  assert.equal(eventPassesGeo(night('Romeo Lane Gurugram'), { venues: chains }), false, 'the venue says it is elsewhere');
+  assert.equal(eventPassesGeo(night('Romeo Lane', 'Hauz Khas, New Delhi'), { venues: chains }), false);
+  assert.equal(eventPassesGeo(night('Cafe Delhi Heights', 'Cafe Delhi Heights, Pacific Mall'), { venues: chains }), true, 'a city inside the venue phrase is its name');
+});

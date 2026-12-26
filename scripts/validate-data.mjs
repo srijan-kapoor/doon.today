@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-import { eventPassesGeo, isInDehradun } from '../ingest/lib/utils.mjs';
+import { eventPassesGeo, isInDehradun, knownVenueFor } from '../ingest/lib/utils.mjs';
 import { occurrencesOf } from '../src/lib/dates.mjs';
 
 const events=JSON.parse(await fs.readFile('data/events.json','utf8'));
@@ -8,6 +8,10 @@ const warnings=[];
 const ids=new Set();
 const outside=/\b(paris|france|dubai|london|singapore|delhi|gurugram|noida|mumbai|bengaluru|bangalore|pune|kolkata|chandigarh|haridwar|rishikesh|roorkee)\b/i;
 const doon=/\b(dehradun|dehra dun|rajpur|dalanwala|jakhan|malsi|prem nagar|sahastradhara|raipur road|ballupur|doon)\b/i;
+
+let venues=[];
+try { venues=JSON.parse(await fs.readFile('data/venues.json','utf8')); } catch(err) { if(err.code!=='ENOENT') errors.push(`data/venues.json: ${err.message}`); }
+if(!Array.isArray(venues)) { errors.push('data/venues.json must be a list of venues'); venues=[]; }
 
 for(const [i,e] of events.entries()){
   for(const k of ['id','slug','title','startAt','venue','sources']) if(e[k]==null) errors.push(`[${i}] missing ${k}`);
@@ -23,12 +27,12 @@ for(const [i,e] of events.entries()){
   if(e.venue?.geo!==undefined && !isInDehradun(e.venue.geo)) errors.push(`[${i}] venue coordinates missing or far from Dehradun: ${JSON.stringify(e.venue.geo)}`);
 
   const semantic=`${e.title||''} ${e.description||''}`;
-  if(outside.test(semantic) && !doon.test(semantic)) {
+  if(outside.test(semantic) && !doon.test(semantic) && !knownVenueFor(e.venue, venues)) {
     errors.push(`[${i}] likely outside Dehradun: ${e.title}`);
   }
   // The location check the merge uses (foreign addresses, PIN codes outside Dehradun). The merge already
   // drops these, so one here means the data predates a rule change; the next refresh removes it.
-  if(!eventPassesGeo(e)) warnings.push(`[${i}] fails the Dehradun location check and will be removed on the next refresh: ${e.title}`);
+  if(!eventPassesGeo(e, { venues })) warnings.push(`[${i}] fails the Dehradun location check and will be removed on the next refresh: ${e.title}`);
 
   if(!Array.isArray(e.sources) || e.sources.length===0) errors.push(`[${i}] has no source`);
   if(e.sources?.every(s=>s.provider==='allevents') && e.verificationStatus==='verified') {
@@ -44,9 +48,6 @@ if(withoutArea.length) warnings.push(`${withoutArea.length} of ${events.length} 
 // The hand-checked venue table: every entry needs a name, at least one phrase to match, coordinates near
 // Dehradun or an area, and the page they were checked against. A row marked "unchecked" is a draft the merge
 // ignores, so it only needs a name and a phrase.
-let venues=[];
-try { venues=JSON.parse(await fs.readFile('data/venues.json','utf8')); } catch(err) { if(err.code!=='ENOENT') errors.push(`data/venues.json: ${err.message}`); }
-if(!Array.isArray(venues)) { errors.push('data/venues.json must be a list of venues'); venues=[]; }
 for(const [i,v] of venues.entries()){
   if(!v || typeof v!=='object') { errors.push(`venues[${i}] is not a venue`); continue; }
   if(!v.name || !Array.isArray(v.match) || v.match.length===0) errors.push(`venues[${i}] needs a name and at least one match phrase`);

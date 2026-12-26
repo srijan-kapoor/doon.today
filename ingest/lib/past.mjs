@@ -21,11 +21,11 @@ export function endedAt(e) {
  * An event that is listed again, hasn't ended yet, was rejected, is outside the area, or ended more than
  * KEEP_DAYS ago drops out.
  */
-export function pastEvents({ kept = [], previous = [], listed = [], rejected = () => false, now = Date.now() }) {
+export function pastEvents({ kept = [], previous = [], listed = [], rejected = () => false, now = Date.now(), venues = [] }) {
   const live = new Set(listed.map((e) => e.slug));
   const out = new Map();
   for (const e of [...kept, ...previous]) {
-    if (e.curation?.status !== 'published' || live.has(e.slug) || isUnexpiredEvent(e, now) || rejected(e) || !eventPassesGeo(e)) continue;
+    if (e.curation?.status !== 'published' || live.has(e.slug) || isUnexpiredEvent(e, now) || rejected(e) || !eventPassesGeo(e, { venues })) continue;
     if (!(endedAt(e) > now - KEEP_DAYS * DAY_MS)) continue;
     out.set(e.slug, e);
   }

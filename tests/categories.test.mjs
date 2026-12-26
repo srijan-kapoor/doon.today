@@ -53,6 +53,9 @@ test('Raipur only counts as Dehradun when it is Raipur Road',()=>{
 
 test('a structured city that names somewhere else wins over loose text',()=>{
   assert.equal(isLikelyDehradunEvent({title:'Dehradun Run',venueName:'Stadium',city:'Delhi'}),false);
+  assert.equal(isLikelyDehradunEvent({title:'Dubai to Doon',venueName:'Stadium',city:'Delhi'}),false);
+  assert.equal(isLikelyDehradunEvent({title:'Dubai Nights',description:'A Doon crew abroad.',venueName:'Stadium',city:'Dehradun'}),false);
+  assert.equal(isLikelyDehradunEvent({title:'Doon Valley Riders: Goa trip',venueName:'Stadium',city:'Dehradun'}),false);
   assert.equal(isLikelyDehradunEvent({title:'Dehradun Run',venueName:'Stadium',city:'Dehradun'}),true);
 });
 
