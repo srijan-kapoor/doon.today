@@ -3,7 +3,7 @@
 import { fetchText } from './http.mjs';
 import { extractJsonLd, flattenObjects } from './jsonld.mjs';
 import { stripHtml, sleep } from './utils.mjs';
-import { istDay, occurrencesOf } from '../../src/lib/dates.mjs';
+import { istDay, eventDayRange } from '../../src/lib/dates.mjs';
 import { LIST as ALLEVENTS_LIST } from '../sources/allevents.mjs';
 import { LIST as DISTRICT_LIST } from '../sources/district.mjs';
 
@@ -20,20 +20,23 @@ const isEventType = (t) => [].concat(t || []).some((x) => /Event$/.test(String(x
 const title = (value = '') => stripHtml(value).toLowerCase();
 
 /**
- * Whether a page's structured data still shows this event as going ahead on the day it is stored for. A page
- * that gives no date doesn't: District leaves it off an event whose sale is closed or not yet open.
+ * Whether a page's structured data still shows this event as going ahead on its dates. A page whose event has
+ * no date doesn't: District leaves it off one that isn't on sale. Null when the page has no event data at all,
+ * as a bot challenge or changed markup answers, so it says nothing either way.
  */
 export function pageShowsEvent(html, event, url) {
-  const days = (occurrencesOf(event) || [event.startAt]).map(istDay);
-  return flattenObjects(extractJsonLd(html))
-    .filter((o) => isEventType(o?.['@type']))
-    .filter((o) => pagePath(o.url || o['@id']) === pagePath(url) || title(o.name || '') === title(event.title))
-    .some((o) => {
-      if (/Cancelled|Postponed/i.test(o.eventStatus || '') || !o.startDate) return false;
-      const first = istDay(o.startDate);
-      const last = o.endDate ? istDay(o.endDate) : first;
-      return days.some((day) => day >= first && day <= last);
-    });
+  const all = flattenObjects(extractJsonLd(html)).filter((o) => isEventType(o?.['@type']));
+  if (!all.length) return null;
+  const named = all.filter((o) => pagePath(o.url || o['@id']) === pagePath(url) || title(o.name || '') === title(event.title));
+  // A renamed event's old address leads to a page under its new name, which has that one event.
+  const own = named.length ? named : all.length === 1 ? all : [];
+  const { start, end, days } = eventDayRange(event);
+  return own.some((o) => {
+    if (/Cancelled|Postponed/i.test(o.eventStatus || '') || !o.startDate) return false;
+    const first = istDay(o.startDate);
+    const last = o.endDate ? istDay(o.endDate) : first;
+    return days ? days.some((day) => day >= first && day <= last) : start <= last && end >= first;
+  });
 }
 
 /**
@@ -52,7 +55,9 @@ export function createPageCheck({ fetchPage = fetchText, delayMs = PAGE_DELAY_MS
       try {
         const html = await fetchPage(url, { timeoutMs: PAGE_TIMEOUT_MS });
         failedInARow = 0;
-        if (pageShowsEvent(html, event, url)) return 'on';
+        const shown = pageShowsEvent(html, event, url);
+        if (shown) return 'on';
+        if (shown === null) answer = 'unknown';
       } catch (error) {
         // "Not found" and "Gone" are answers; anything else says nothing about the event.
         if ([404, 410].includes(error?.diagnostics?.status)) { failedInARow = 0; continue; }

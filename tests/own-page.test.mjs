@@ -26,8 +26,12 @@ test('a page shows an event while it is scheduled on the stored day', () => {
   assert.equal(pageShowsEvent(page({ eventStatus: 'https://schema.org/EventCancelled' }), event(), URL_A), false);
   assert.equal(pageShowsEvent(page({ eventStatus: 'EventPostponed' }), event(), URL_A), false);
   assert.equal(pageShowsEvent(page({ startDate: undefined, endDate: undefined }), event(), URL_A), false, 'no date, as District shows an event not on sale');
-  assert.equal(pageShowsEvent(page({ name: 'Another', url: `${URL_A}0` }), event(), URL_A), false, "a similar event's block proves nothing");
-  assert.equal(pageShowsEvent('<html>Sorry</html>', event(), URL_A), false);
+  const similar = page({ name: 'Another', url: `${URL_A}0` });
+  assert.equal(pageShowsEvent(similar + page({ name: 'Third', url: `${URL_A}1` }), event(), URL_A), false, "similar events' blocks prove nothing");
+  assert.equal(pageShowsEvent(similar, event(), URL_A), true, "a renamed event's page has its one event");
+  assert.equal(pageShowsEvent(page({ url: `${URL_A}0` }), event(), URL_A), true, 'the title is enough');
+  assert.equal(pageShowsEvent(page({ startDate: '2030-12-25T11:00:00+05:30' }), event(), URL_A), true, 'the dates still overlap');
+  assert.equal(pageShowsEvent('<html>Just a moment...</html>', event(), URL_A), null, 'no event data says nothing');
 });
 
 test('the check tells on, gone and unknown apart', async () => {
@@ -36,6 +40,7 @@ test('the check tells on, gone and unknown apart', async () => {
   assert.equal(await check(fails(404)), 'gone');
   assert.equal(await check(fails(410)), 'gone');
   assert.equal(await check(fails(403)), 'unknown');
+  assert.equal(await check(async () => '<html>Just a moment...</html>'), 'unknown');
   assert.equal(await check(async () => { throw new Error('timed out'); }), 'unknown');
   const two = event({ sources: [{ provider: 'allevents', url: URL_A }, { provider: 'district', url: URL_D }] });
   assert.equal(await check(async (url) => (url === URL_D ? page({}, URL_D) : fails(410)()), two), 'on', 'any page is enough');
@@ -74,6 +79,14 @@ test('a missing event is kept while its page shows it, and removed once it does 
   for (let i = 0; i < MISSED_RUNS_LIMIT; i++) await run({ checkPage });
   assert.equal(await stored(), undefined);
   assert.deepEqual(await read('data/redirects.json'), {}, 'a removed event moves nowhere');
+});
+
+test('a run that says nothing about a held event leaves it', async (t) => {
+  await inTempDir(t);
+  await fs.writeFile('data/events.json', JSON.stringify([event({ missedRuns: MISSED_RUNS_LIMIT })]));
+  await mergeAndWrite([]);
+  await mergeAndWrite([{ source: 'district', events: [], complete: true }], { checkPage: async () => assert.fail('not asked') });
+  assert.equal((await read('data/events.json'))[0].missedRuns, MISSED_RUNS_LIMIT);
 });
 
 test('without a page check, a missing event is removed after the usual runs', async (t) => {

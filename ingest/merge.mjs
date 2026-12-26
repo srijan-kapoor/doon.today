@@ -445,7 +445,9 @@ export async function mergeAndWrite(sourceResults, { checkPage } = {}) {
     // Stored events their sources no longer list (removed or moved) go after a few successful runs.
     let missed=missedRunsAfter(e,answered);
     let checkedAt;
-    if (missed >= MISSED_RUNS_LIMIT) {
+    // Only a run that counts a miss asks or removes: one that says nothing about this event (a lead being
+    // published, another source's run) leaves a held event as it is.
+    if (missed >= MISSED_RUNS_LIMIT && missed > (e.missedRuns||0)) {
       const page=checkPage ? await checkPage(e) : 'gone';
       if (page === 'gone') { dropped++; continue; }
       // Still on: the count starts again, so the page is next asked after as many missed runs. Unread: ask next run.
