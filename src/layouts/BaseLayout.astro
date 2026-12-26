@@ -97,8 +97,19 @@ const updated = updatedLabel();
               var each = function (fn) { document.querySelectorAll('details[data-menu][open]').forEach(fn); };
               var close = function (menu) { menu.open = false; };
               document.addEventListener('keydown', function (e) { if (e.key === 'Escape') each(function (menu) { close(menu); menu.querySelector('summary').focus(); }); });
-              // A tap on a calendar link closes its menu too: a download leaves the page where it is.
-              document.addEventListener('click', function (e) { each(function (menu) { if (!menu.contains(e.target) || e.target.closest('.calendar-panel a')) close(menu); }); });
+              // Picking a calendar link closes its menu too, as a download leaves the page where it is, and hands
+              // focus back to the menu's button.
+              document.addEventListener('click', function (e) {
+                each(function (menu) {
+                  var picked = e.target.closest('.calendar-panel a');
+                  if (!picked && menu.contains(e.target)) return;
+                  var hadFocus = menu.contains(document.activeElement);
+                  close(menu);
+                  if (picked && hadFocus) menu.querySelector('summary').focus();
+                });
+              });
+              // Tabbing past the calendar menu closes it, so it doesn't cover the button that gets focus.
+              document.addEventListener('focusin', function (e) { each(function (menu) { if (menu.classList.contains('calendar-menu') && !menu.contains(e.target)) close(menu); }); });
               window.addEventListener('pageshow', function () { each(close); });
             })();
           </script>
