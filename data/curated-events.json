@@ -3468,5 +3468,39 @@
     "firstSeenAt": "2026-12-26T05:05:03.890Z",
     "lastSeenAt": "2026-12-26T05:05:03.890Z",
     "lastCheckedAt": "2026-12-26T05:05:03.890Z"
+  },
+  {
+    "id": "0fbe9be76bcdcd1a",
+    "slug": "new-year-s-eve-2027-the-ultimate-celebration",
+    "title": "NEW YEAR'S EVE 2027 THE ULTIMATE CELEBRATION",
+    "description": "NEW YEAR'S EVE 2027 THE ULTIMATE CELEBRATION\nWelcome 2027 with an unforgettable night of music, dance and celebration! Get ready for an electrifying New Year's Eve experience filled with great vibes, energetic music and unforgettable memories.\n\nAbout the Event\n\nThis New Year's Eve, get ready to celebrate like never before!\n\nDigiparvat brings you an exciting celebration where music, entertainment and good vibes come together for one unforgettable night.\n\nExperience an energetic atmosphere with foot-tapping music, a lively DJ experience, dancing and a perfect setting to celebrate the arrival of 2027 with your friends and loved ones.\n\nWhether you love dancing, enjoying great music or simply celebrating special moments, this is the place to be!\n\nGather your friends, bring your energy and make this New Year's Eve memorable.",
+    "startAt": "2026-12-31T20:00:00+05:30",
+    "venue": {
+      "name": "Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/new-years-eve-2027-the-ultimate-celebration/3900031290027159",
+        "checkedAt": "2026-12-26T05:08:37.267Z",
+        "confidence": 1
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-26T05:08:37.267Z",
+    "lastSeenAt": "2026-12-26T05:08:37.267Z",
+    "lastCheckedAt": "2026-12-26T05:08:37.267Z"
   }
 ]

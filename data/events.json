@@ -1723,17 +1723,14 @@
     "id": "0f7ae43c220e00cf",
     "slug": "new-year-s-eve-2027-the-ultimate-celebration",
     "title": "NEW YEAR'S EVE 2027 THE ULTIMATE CELEBRATION",
-    "description": "Welcome 2027 with an unforgettable night of music, dance and celebration! Get ready for an electrifying New Year`s Eve experience filled with great vibes, energetic music and unforgettable memories. About the Event This New Year`s Eve, get ready to celebrate like never before! Digiparvat brings you an exciting celebration where music, entertainment and good vibes come together for one unforgettable night. Experience an energetic atmosphere with foot-tapping music, a lively DJ experience, dancing and a perfect setting to celebrate the arrival of 2027 with your friends and loved ones. Whether you love dancing, enjoying great music or simply celebrating special moments, this is the place to be! Gather your friends, bring your energy and make this New Year`s Eve memorable. Highlights Live DJ experience Bollywood, Punjabi and commercial music Outdoor celebration Dance and entertainment Special New Year countdown Food and beverage options Organised by: Digiparvat Event Category Music Nightlife New Year Celebration Suitable For Friends, couples and groups looking to celebrate New Year`s Eve. Important Information Entry is subject to a valid ticket. Please follow venue rules and event staff instructions. Final event schedule and other details will be communicated by the organiser.",
+    "description": "NEW YEAR'S EVE 2027 THE ULTIMATE CELEBRATION\nWelcome 2027 with an unforgettable night of music, dance and celebration! Get ready for an electrifying New Year's Eve experience filled with great vibes, energetic music and unforgettable memories.\n\nAbout the Event\n\nThis New Year's Eve, get ready to celebrate like never before!\n\nDigiparvat brings you an exciting celebration where music, entertainment and good vibes come together for one unforgettable night.\n\nExperience an energetic atmosphere with foot-tapping music, a lively DJ experience, dancing and a perfect setting to celebrate the arrival of 2027 with your friends and loved ones.\n\nWhether you love dancing, enjoying great music or simply celebrating special moments, this is the place to be!\n\nGather your friends, bring your energy and make this New Year's Eve memorable.",
     "startAt": "2026-12-31T20:00:00+05:30",
-    "endAt": "2027-01-01T01:00:00+05:30",
     "venue": {
-      "name": "Venue To Be Announced: Dehradun",
-      "address": "Dehradun, Uttarakhand India Dehradun",
+      "name": "Dehradun",
       "city": "Dehradun"
     },
     "categories": [
-      "Music",
-      "Food"
+      "Other"
     ],
     "pricing": {
       "type": "unknown",
@@ -1741,22 +1738,28 @@
     },
     "sources": [
       {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/new-years-eve-2027-the-ultimate-celebration/3900031290027159",
+        "checkedAt": "2026-12-26T05:08:37.267Z",
+        "confidence": 1
+      },
+      {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve-2027-the-ultimate-celebration/3900031290027159",
         "checkedAt": "2026-12-25T19:56:41.722Z",
         "confidence": 0.75
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
-      "score": 4
+      "score": 5
     },
     "firstSeenAt": "2026-12-15T21:50:13.381Z",
-    "lastSeenAt": "2026-12-25T19:56:41.722Z",
-    "lastCheckedAt": "2026-12-25T19:56:41.722Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-17T19:08:33.940Z"
+    "lastSeenAt": "2026-12-26T05:08:37.267Z",
+    "lastCheckedAt": "2026-12-26T05:08:37.267Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-26T05:08:37.310Z"
   },
   {
     "id": "1ef461285e46e853",
