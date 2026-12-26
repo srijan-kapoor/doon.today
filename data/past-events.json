@@ -1,5 +1,117 @@
 [
   {
+    "id": "11382c92a622ba38",
+    "slug": "masques-and-mistletoe-christmas-party",
+    "title": "Masques and Mistletoe Christmas Party",
+    "description": "",
+    "startAt": "2026-12-25T20:00:00+05:30",
+    "endAt": "2026-12-26T02:00:00+05:30",
+    "venue": {
+      "name": "Berlin Dehradun",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Culture"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/masques-and-mistletoe-christmas-party-dec-25-2026",
+        "externalId": "6b242df55e1b9b7282351378",
+        "checkedAt": "2026-12-25T19:57:43.644Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-18T08:31:56.659Z",
+    "lastSeenAt": "2026-12-25T19:57:43.644Z",
+    "lastCheckedAt": "2026-12-25T19:57:43.644Z"
+  },
+  {
+    "id": "f819738da83b32dd",
+    "slug": "christmas-at-chica",
+    "title": "Christmas at CHICA",
+    "description": "",
+    "startAt": "2026-12-25T20:00:00+05:30",
+    "endAt": "2026-12-26T01:30:00+05:30",
+    "venue": {
+      "name": "CHICA DEHRADUN",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/christmas-at-chica-dec-25-2026",
+        "externalId": "6b2bc68e7c82ca11c27b039f",
+        "checkedAt": "2026-12-25T19:57:43.644Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-23T20:01:51.960Z",
+    "lastSeenAt": "2026-12-25T19:57:43.644Z",
+    "lastCheckedAt": "2026-12-25T19:57:43.644Z"
+  },
+  {
+    "id": "81e4b18ae43e7d0d",
+    "slug": "christmas-in-the-city",
+    "title": "Christmas In The City",
+    "description": "",
+    "startAt": "2026-12-25T20:00:00+05:30",
+    "endAt": "2026-12-26T01:30:00+05:30",
+    "venue": {
+      "name": "Romeo Lane",
+      "address": "",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/events/christmas-in-the-city-romeo-lane-dehradun-dehradun-dec-25-2026",
+        "externalId": "6b2bb8227e4fc3049bbb764f",
+        "checkedAt": "2026-12-25T19:57:43.644Z",
+        "confidence": 0.85
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-23T20:01:51.960Z",
+    "lastSeenAt": "2026-12-25T19:57:43.644Z",
+    "lastCheckedAt": "2026-12-25T19:57:43.644Z"
+  },
+  {
     "id": "65e9a1e8c34bda0a",
     "slug": "vandana-ki-sufi-baithak-christmas-special-at-mos",
     "title": "Vandana Ki Sufi Baithak – Christmas Special at Ministry of Sound",
@@ -47,6 +159,48 @@
     "lastCheckedAt": "2026-12-25T09:10:44.393Z",
     "sequence": 1,
     "modifiedAt": "2026-12-02T00:08:57.838Z"
+  },
+  {
+    "id": "1616b94dd27ff311",
+    "slug": "christmas-evening-dj-zubi-pyramid-dehradun",
+    "title": "Christmas Evening - DJ Zubi Pyramid Dehradun",
+    "description": "Celebrate Christmas Evening at Pyramid Dehradun! 🎄✨ Get ready for a festive night of high-energy music, great vibes, and fresh brewery beer! Pyramid Dehradun invites you to celebrate Christmas Evening with a special live set featuring DJ Zubi, along with supporting artist DJ Guri. Gather your friends, dress in your festive best, and come ring in the holiday spirit at Dehradun’s favorite party destination. Fresh Brewery Beer & Christmas Specials See you on the dance floor! 🎅🥂",
+    "startAt": "2026-12-25T14:30:00.000Z",
+    "endAt": "2026-12-25T18:15:00.000Z",
+    "venue": {
+      "name": "Pyramid Cafe Lounge | Rajpur, Dehradun",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3707,
+        "lng": 78.0759
+      }
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 3000,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/christmas-evening-dj-zubi_pyramid-dehradun-dec25-2026-buy-tickets",
+        "checkedAt": "2026-12-24T00:10:49.230Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-24T00:10:49.230Z",
+    "lastSeenAt": "2026-12-24T00:10:49.230Z",
+    "lastCheckedAt": "2026-12-24T00:10:49.230Z",
+    "missedRuns": 1
   },
   {
     "id": "9c40156d221eff1e",
@@ -127,6 +281,97 @@
     "firstSeenAt": "2026-12-10T16:59:56.659Z",
     "lastSeenAt": "2026-12-25T09:11:46.946Z",
     "lastCheckedAt": "2026-12-25T09:11:46.946Z"
+  },
+  {
+    "id": "68a8e0581259c011",
+    "slug": "kanha-kamboj-live-in-dehradun-doon-ki-mehfil",
+    "title": "Kanha Kamboj Live in Dehradun | Doon Ki Mehfil",
+    "description": "“Tum dono yaar kab se baat nahi karte?” One question, and you already know whose chat you’d open. Kanha Kamboj is coming to Dehradun for an evening of live shayari. His poetry finds a sher in the smallest things. A glance you mistook for a sign. A friend who still knows the whole story. Someone whose name you almost said out loud. If you’ve ever saved one of his reels to send to someone and then thought twice, this mehfil is for you. Book your spot and bring the friend who knows exactly who you’re thinking of.",
+    "startAt": "2026-12-25T14:30:00.000Z",
+    "endAt": "2026-12-25T16:00:00.000Z",
+    "venue": {
+      "name": "LEGENDS SPORTS CAFE",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3598,
+        "lng": 78.0671
+      }
+    },
+    "categories": [
+      "Live shows"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 499,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/kanha-kamboj-live-in-dehradun-doon-ki-mehfil-dec25-2026-buy-tickets",
+        "checkedAt": "2026-12-25T00:10:52.913Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-18T08:42:14.147Z",
+    "lastSeenAt": "2026-12-25T00:10:52.913Z",
+    "lastCheckedAt": "2026-12-25T00:10:52.913Z"
+  },
+  {
+    "id": "de274f2df69578b8",
+    "slug": "kanha-kamboj-poetry-storytelling-show",
+    "title": "KANHA KAMBOJ POETRY & STORYTELLING SHOW",
+    "description": "Tum dono yaar kab se baat nahi karte? One question, and you already know whose chat you would open. Kanha Kamboj is coming to Dehradun for an evening of live shayari. His poetry finds a sher in the smallest things. A glance you mistook for a sign. A friend who still knows the whole story. Someone whose name you almost said out loud. If you have ever saved one of his reels to send to someone and then thought twice, this mehfil is for you. Book your spot and bring the friend who knows exactly who you are thinking of.",
+    "startAt": "2026-12-25T20:00:00+05:30",
+    "endAt": "2026-12-25T21:30:00+05:30",
+    "venue": {
+      "name": "Legends Sports Cafe",
+      "address": "3rd floor, bist arcade, Khasra No, 119/8, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3598,
+        "lng": 78.0671
+      }
+    },
+    "categories": [
+      "Comedy",
+      "Books"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 599,
+      "maxPrice": 9999,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/kanha-kamboj-poetry-storytelling-show/ET00474637",
+        "externalId": "ET00474637",
+        "checkedAt": "2026-12-24T20:03:51.595Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/kanha-kamboj-poetry-and-storytelling-show/3900031256462822",
+        "checkedAt": "2026-12-25T19:56:41.722Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-04T13:45:28.719Z",
+    "lastSeenAt": "2026-12-25T19:56:41.722Z",
+    "lastCheckedAt": "2026-12-25T19:56:41.722Z"
   },
   {
     "id": "44526c590b71cc91",
