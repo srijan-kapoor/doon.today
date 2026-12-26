@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { API, fetchSortMyScene, istTime, toEvent } from '../ingest/sources/sortmyscene.mjs';
 import { isCommunityEvent } from '../src/lib/community.mjs';
-import { stableId, withCurrentLinks } from '../ingest/lib/utils.mjs';
+import { stableId, withCurrentLinks, eventPassesGeo } from '../ingest/lib/utils.mjs';
 
 // The shape of one listed event, as the endpoint gives it.
 const listed = (over = {}) => ({
@@ -12,6 +12,10 @@ const listed = (over = {}) => ({
   l_price: 399, priceLabel: 'From ₹399', ...over
 });
 const page = (events, hasMore = false) => JSON.stringify({ events, pastEvents: [], hasMore });
+// No event page is read for real in tests.
+const noPage = { fetchEventPage: async () => '<html></html>', delayMs: 0 };
+// An event's own page, as far as the reader looks at it.
+const eventPage = (url, location) => `<script type="application/ld+json">${JSON.stringify({ '@type': 'Event', url, location })}</script>`;
 
 test('a listed event becomes an aggregator listing, not a community pick', () => {
   const e = toEvent(listed());
@@ -39,9 +43,50 @@ test('free, RSVP and hidden or out-of-town listings', () => {
 test('every page of the list is read', async () => {
   const asked = [];
   const fetchPage = async (url) => { asked.push(url); return url.includes('page=0') ? page([listed()], true) : page([listed({ event_url: 'b', _id: 'b' })]); };
-  const r = await fetchSortMyScene({ fetchPage });
+  const r = await fetchSortMyScene({ fetchPage, ...noPage });
   assert.equal(asked[0], `${API}?page=0&city=Dehradun`);
   assert.deepEqual([asked.length, r.events.length, r.complete, r.partial], [2, 2, true, false]);
+});
+
+test('the venue address and map position come from the event page', async () => {
+  const url = 'https://sortmyscene.com/event/diwali-night-nov-06-2026';
+  const location = { name: 'Romeo Lane', address: { streetAddress: '5th Floor, Rajpur Rd, Dehradun 248009' }, geo: { latitude: 30.3730102, longitude: 78.0790007 } };
+  const asked = [];
+  const read = (fetchEventPage, over = {}) => fetchSortMyScene({ fetchPage: async () => page([listed(over)]), fetchEventPage, delayMs: 0 });
+  const r = await read(async (u) => { asked.push(u); return eventPage(url, location); });
+  assert.deepEqual(asked, [url]);
+  assert.equal(r.events[0].venue.address, '5th Floor, Rajpur Rd, Dehradun 248009');
+  assert.deepEqual(r.events[0].venue.geo, { lat: 30.37301, lng: 78.079 });
+  assert.equal(r.diagnostics.addressesFound, 1);
+
+  const away = await read(async () => eventPage(url, { ...location, geo: { latitude: 28.6, longitude: 77.2 } }));
+  assert.equal(away.events[0].venue.geo, undefined, 'a pin outside Dehradun is dropped');
+  const other = await read(async () => eventPage(`${url}-2`, location));
+  assert.equal(other.events[0].venue.address, '', "another event's block is ignored");
+  const refused = await read(async () => { throw new Error('403'); });
+  assert.deepEqual([refused.events.length, refused.events[0].venue.address, refused.diagnostics.eventPagesFailed], [1, '', 1], 'the event stays as listed');
+  const hidden = await read(async () => assert.fail('a venue still to be revealed is not looked up'), { venueReveal: true });
+  assert.equal(hidden.events[0].venue.address, '');
+});
+
+test('a page address never takes an event out of the area', async () => {
+  const url = 'https://sortmyscene.com/event/diwali-night-nov-06-2026';
+  const read = async (streetAddress, geo) => (await fetchSortMyScene({
+    fetchPage: async () => page([listed()]), fetchEventPage: async () => eventPage(url, { address: { streetAddress }, ...(geo && { geo }) }), delayMs: 0
+  })).events[0];
+  const pin = { latitude: 30.358908, longitude: 78.1404448 };
+  const edge = await read('Maldevta Road, Kheri Mansingh, Uttarakhand 249145, India', pin);
+  assert.equal(edge.venue.address, 'Maldevta Road, Kheri Mansingh, Uttarakhand, India');
+  assert.equal(eventPassesGeo(edge), true);
+  const away = await read('Connaught Place, New Delhi 110001');
+  assert.deepEqual([away.venue.address, eventPassesGeo(away)], ['', true]);
+});
+
+test('event pages stop being asked for after several failures in a row', async () => {
+  let asked = 0;
+  const events = [1, 2, 3, 4, 5].map((n) => listed({ _id: `e${n}`, event_url: `e${n}` }));
+  const r = await fetchSortMyScene({ fetchPage: async () => page(events), fetchEventPage: async () => { asked++; throw new Error('403'); }, delayMs: 0 });
+  assert.deepEqual([asked, r.events.length], [3, 5]);
 });
 
 test('without settings it fetches nothing; an answer without a list is an error', async () => {
@@ -55,9 +100,9 @@ test('without settings it fetches nothing; an answer without a list is an error'
 });
 
 test('a list whose every event is unreadable is partial, so stored events stay', async () => {
-  const r = await fetchSortMyScene({ fetchPage: async () => page([listed({ rawStartTime: 'Fri Nov 06' })]) });
+  const r = await fetchSortMyScene({ fetchPage: async () => page([listed({ rawStartTime: 'Fri Nov 06' })]), ...noPage });
   assert.deepEqual([r.events.length, r.complete, r.partial], [0, false, true]);
-  const empty = await fetchSortMyScene({ fetchPage: async () => page([]) });
+  const empty = await fetchSortMyScene({ fetchPage: async () => page([]), ...noPage });
   assert.deepEqual([empty.complete, empty.partial], [true, false], 'an empty list is a complete answer');
 });
 
