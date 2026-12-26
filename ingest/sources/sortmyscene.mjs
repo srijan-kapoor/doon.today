@@ -2,7 +2,8 @@
 // loads them from a JSON endpoint, which refuses plain requests, so it is fetched through the same Web Unlocker
 // zone as BookMyShow (BRIGHTDATA_API_TOKEN and BRIGHTDATA_UNLOCKER_ZONE). Without the settings the source fetches
 // nothing. The list names only the venue, so each event's own page is read for its address and map position,
-// with a plain request: a page that refuses leaves the event as the list gave it.
+// with a plain request. A page that isn't read leaves the venue as it was stored last run.
+import fs from 'node:fs/promises';
 import { fetchText } from '../lib/http.mjs';
 import { extractJsonLd, flattenObjects } from '../lib/jsonld.mjs';
 import { stableId, slugify, categoryFromText, stripHtml, nowIso, sleep, geoFrom, eventPassesGeo } from '../lib/utils.mjs';
@@ -100,7 +101,7 @@ async function addVenueDetails(listed, fetchPage, delayMs) {
     .sort((a, b) => a.event.startAt.localeCompare(b.event.startAt))
     .slice(0, MAX_EVENT_PAGES);
   const details = new Map();
-  let fetched = 0, failed = 0, failedInARow = 0;
+  let fetched = 0, failed = 0, failedInARow = 0, firstError;
   for (const { event } of queue) {
     if (failedInARow >= MAX_FAILED_IN_A_ROW) break;
     if (fetched > 0 && delayMs) await sleep(delayMs);
@@ -109,11 +110,12 @@ async function addVenueDetails(listed, fetchPage, delayMs) {
     try {
       details.set(url, venueFromPage(await fetchPage(url, { timeoutMs: EVENT_PAGE_TIMEOUT_MS }), url));
       failedInARow = 0;
-    } catch {
+    } catch (error) {
       failed++; failedInARow++;
+      firstError ??= String(error?.message || error).slice(0, 120);
     }
   }
-  return { details, diagnostics: { eventPagesFetched: fetched, eventPagesFailed: failed, addressesFound: [...details.values()].filter((d) => d.address).length } };
+  return { details, diagnostics: { eventPagesFetched: fetched, eventPagesFailed: failed, addressesFound: [...details.values()].filter((d) => d.address).length, ...(firstError && { eventPageError: firstError }) } };
 }
 
 /**
@@ -123,12 +125,29 @@ async function addVenueDetails(listed, fetchPage, delayMs) {
  */
 export function withVenueDetails(e, { address, geo }) {
   const at = (text) => ({ ...e, venue: { ...e.venue, address: text, ...(geo && { geo }) } });
-  const usable = [address, ...(geo ? [address.replace(/\s*\b\d{6}\b/, '')] : [])].find((text) => eventPassesGeo(at(text)));
+  const usable = [address, ...(geo ? [address.replace(/\s*\b\d{6}\b(?!.*\b\d{6}\b)/, '')] : [])].find((text) => eventPassesGeo(at(text)));
   return at(usable ?? e.venue.address);
 }
 
+const readStored = async () => { try { return JSON.parse(await fs.readFile('data/events.json', 'utf8')); } catch { return []; } };
+const sameName = (a, b) => String(a || '').trim().toLowerCase() === String(b || '').trim().toLowerCase();
+
+/**
+ * The event with the venue address and map position stored for it last run, for one whose page gave nothing
+ * this time. Without them another source's copy would fill the gap, and the next good read would change it back.
+ * Only while the venue's name is the same, so an event that moved never keeps the old address.
+ */
+function withStoredVenue(e, stored) {
+  const { externalId } = e.sources[0];
+  const venue = stored.find((s) => externalId && s.sources?.some((x) => x.provider === 'sortmyscene' && x.externalId === externalId))?.venue;
+  if (!venue?.address || !sameName(venue.name, e.venue.name)) return e;
+  // A position the venue table filled in is left for the table to fill again.
+  const geo = venue.geoFrom === 'table' ? undefined : venue.geo;
+  return { ...e, venue: { ...e.venue, address: venue.address, ...(geo && { geo }) } };
+}
+
 // The options are for tests: stand-ins for the Web Unlocker fetcher and the plain one.
-export async function fetchSortMyScene({ fetchPage, fetchEventPage = fetchText, delayMs = EVENT_PAGE_DELAY_MS } = {}) {
+export async function fetchSortMyScene({ fetchPage, fetchEventPage = fetchText, delayMs = EVENT_PAGE_DELAY_MS, stored } = {}) {
   const { BRIGHTDATA_API_TOKEN: token, BRIGHTDATA_UNLOCKER_ZONE: zone } = process.env;
   if (!fetchPage && !(token && zone)) return { source: 'sortmyscene', events: [], diagnostics: { configured: false } };
   const get = fetchPage || unlocker(token, zone);
@@ -149,7 +168,11 @@ export async function fetchSortMyScene({ fetchPage, fetchEventPage = fetchText, 
   }
   let events = listed.map(toEvent).filter(Boolean);
   const { details, diagnostics } = await addVenueDetails(listed, fetchEventPage, delayMs);
-  events = events.map((e) => (details.has(e.sources[0].url) ? withVenueDetails(e, details.get(e.sources[0].url)) : e));
+  const before = stored || await readStored();
+  events = events.map((e) => {
+    const found = details.get(e.sources[0].url);
+    return found?.address ? withVenueDetails(e, found) : withStoredVenue(found?.geo ? withVenueDetails(e, found) : e, before);
+  });
   // The whole list was read, so an empty answer means nothing is on. A list cut off by the page cap isn't
   // complete, and neither is one whose every event was unreadable (a format change, say): stored events stay.
   const whole = !more && (listed.length === 0 || events.length > 0);

@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { promises as fs } from 'node:fs';
 import { API, fetchSortMyScene, istTime, toEvent } from '../ingest/sources/sortmyscene.mjs';
+import { mergeAndWrite } from '../ingest/merge.mjs';
+import { inTempDir } from './helpers.mjs';
 import { isCommunityEvent } from '../src/lib/community.mjs';
 import { stableId, withCurrentLinks, eventPassesGeo } from '../ingest/lib/utils.mjs';
 
@@ -13,7 +16,7 @@ const listed = (over = {}) => ({
 });
 const page = (events, hasMore = false) => JSON.stringify({ events, pastEvents: [], hasMore });
 // No event page is read for real in tests.
-const noPage = { fetchEventPage: async () => '<html></html>', delayMs: 0 };
+const noPage = { fetchEventPage: async () => '<html></html>', delayMs: 0, stored: [] };
 // An event's own page, as far as the reader looks at it.
 const eventPage = (url, location) => `<script type="application/ld+json">${JSON.stringify({ '@type': 'Event', url, location })}</script>`;
 
@@ -52,7 +55,7 @@ test('the venue address and map position come from the event page', async () => 
   const url = 'https://sortmyscene.com/event/diwali-night-nov-06-2026';
   const location = { name: 'Romeo Lane', address: { streetAddress: '5th Floor, Rajpur Rd, Dehradun 248009' }, geo: { latitude: 30.3730102, longitude: 78.0790007 } };
   const asked = [];
-  const read = (fetchEventPage, over = {}) => fetchSortMyScene({ fetchPage: async () => page([listed(over)]), fetchEventPage, delayMs: 0 });
+  const read = (fetchEventPage, over = {}) => fetchSortMyScene({ fetchPage: async () => page([listed(over)]), fetchEventPage, delayMs: 0, stored: [] });
   const r = await read(async (u) => { asked.push(u); return eventPage(url, location); });
   assert.deepEqual(asked, [url]);
   assert.equal(r.events[0].venue.address, '5th Floor, Rajpur Rd, Dehradun 248009');
@@ -65,19 +68,22 @@ test('the venue address and map position come from the event page', async () => 
   assert.equal(other.events[0].venue.address, '', "another event's block is ignored");
   const refused = await read(async () => { throw new Error('403'); });
   assert.deepEqual([refused.events.length, refused.events[0].venue.address, refused.diagnostics.eventPagesFailed], [1, '', 1], 'the event stays as listed');
-  const hidden = await read(async () => assert.fail('a venue still to be revealed is not looked up'), { venueReveal: true });
-  assert.equal(hidden.events[0].venue.address, '');
+  let lookedUp = 0;
+  await read(async () => { lookedUp++; return eventPage(url, location); }, { venueReveal: true });
+  assert.equal(lookedUp, 0, 'a venue still to be revealed is not looked up');
 });
 
 test('a page address never takes an event out of the area', async () => {
   const url = 'https://sortmyscene.com/event/diwali-night-nov-06-2026';
   const read = async (streetAddress, geo) => (await fetchSortMyScene({
-    fetchPage: async () => page([listed()]), fetchEventPage: async () => eventPage(url, { address: { streetAddress }, ...(geo && { geo }) }), delayMs: 0
+    fetchPage: async () => page([listed()]), fetchEventPage: async () => eventPage(url, { address: { streetAddress }, ...(geo && { geo }) }), delayMs: 0, stored: []
   })).events[0];
   const pin = { latitude: 30.358908, longitude: 78.1404448 };
   const edge = await read('Maldevta Road, Kheri Mansingh, Uttarakhand 249145, India', pin);
   assert.equal(edge.venue.address, 'Maldevta Road, Kheri Mansingh, Uttarakhand, India');
   assert.equal(eventPassesGeo(edge), true);
+  const plot = await read('Plot 123456, Maldevta Road, Kheri Mansingh, Uttarakhand 249145', pin);
+  assert.equal(plot.venue.address, 'Plot 123456, Maldevta Road, Kheri Mansingh, Uttarakhand', 'only the PIN comes off');
   const away = await read('Connaught Place, New Delhi 110001');
   assert.deepEqual([away.venue.address, eventPassesGeo(away)], ['', true]);
 });
@@ -85,8 +91,27 @@ test('a page address never takes an event out of the area', async () => {
 test('event pages stop being asked for after several failures in a row', async () => {
   let asked = 0;
   const events = [1, 2, 3, 4, 5].map((n) => listed({ _id: `e${n}`, event_url: `e${n}` }));
-  const r = await fetchSortMyScene({ fetchPage: async () => page(events), fetchEventPage: async () => { asked++; throw new Error('403'); }, delayMs: 0 });
-  assert.deepEqual([asked, r.events.length], [3, 5]);
+  const r = await fetchSortMyScene({ fetchPage: async () => page(events), fetchEventPage: async () => { asked++; throw new Error('403'); }, delayMs: 0, stored: [] });
+  assert.deepEqual([asked, r.events.length, r.diagnostics.eventPageError], [3, 5, '403']);
+});
+
+test('an unread page keeps what was stored, through the merge', async (t) => {
+  await inTempDir(t);
+  const url = 'https://sortmyscene.com/event/diwali-night-nov-06-2030';
+  const next = { event_url: 'diwali-night-nov-06-2030', rawStartTime: Date.parse('2030-11-06T18:00:00+05:30'), rawEndTime: Date.parse('2030-11-06T23:30:00+05:30') };
+  const location = { address: { streetAddress: 'Sai Tower, Sudhowala, Dehradun 248015' }, geo: { latitude: 30.3455, longitude: 77.9382 } };
+  // Another source lists the same party with its own, thinner address.
+  const other = { ...toEvent(listed(next)), id: 'ae', venue: { name: 'Romeo Lane', address: 'Sudhowala', city: 'Dehradun' }, sources: [{ provider: 'allevents', url: 'https://allevents.in/dehradun/diwali/1' }], curation: { status: 'published', score: 4 } };
+  const run = async (fetchEventPage, over = {}) => {
+    const mine = await fetchSortMyScene({ fetchPage: async () => page([listed({ ...next, ...over })]), fetchEventPage, delayMs: 0 });
+    await mergeAndWrite([{ source: 'allevents', events: [structuredClone(other)] }, mine]);
+    return JSON.parse(await fs.readFile('data/events.json', 'utf8'))[0];
+  };
+  const read = await run(async () => eventPage(url, location));
+  const unread = await run(async () => { throw new Error('403'); });
+  assert.deepEqual([unread.venue.address, unread.venue.geo, unread.sequence], [read.venue.address, read.venue.geo, read.sequence]);
+  const moved = await run(async () => { throw new Error('403'); }, { club: 'Another Hall' });
+  assert.notEqual(moved.venue.address, read.venue.address, 'a moved event does not keep the old address');
 });
 
 test('without settings it fetches nothing; an answer without a list is an error', async () => {
