@@ -597,6 +597,46 @@
     "lastCheckedAt": "2026-12-23T02:19:26.912Z"
   },
   {
+    "id": "fc2aa0eed89139c9",
+    "slug": "event-by-zen-runclub",
+    "title": "Event by @zen_runclub",
+    "description": "DM to register or drop a comment below! 🏃♂️🏃♀️💨 (coffee raves, dehradun, morning activities, rajpur road, running, fitness lifestyle, morning parties, run club in dehradun, best run clubs in India)\n\nOrganized by @zen_runclub. How to join: DM to register or drop a comment on the post",
+    "startAt": "2026-12-27",
+    "venue": {
+      "name": "dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhVb0d4S0YH",
+        "checkedAt": "2026-12-26T02:03:49.157Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhVb0d4S0YH",
+        "checkedAt": "2026-12-25T19:57:43.645Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-26T02:03:49.157Z",
+    "lastSeenAt": "2026-12-26T02:03:49.157Z",
+    "lastCheckedAt": "2026-12-26T02:03:49.157Z"
+  },
+  {
     "id": "ccaf73c17524c78f",
     "slug": "manhunt-27th-december",
     "title": "Manhunt (27th December)",

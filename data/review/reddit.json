@@ -44,49 +44,6 @@
     "lastCheckedAt": "2026-12-22T20:30:55.962Z"
   },
   {
-    "id": "9af13f43982c01bb",
-    "slug": "event-by-zen-runclub",
-    "title": "Event by @zen_runclub",
-    "description": "DM to register or drop a comment below!\n🏃‍♂️🏃‍♀️💨\n\n(coffee raves, dehradun, morning activities, rajpur road, running, fitness lifestyle, morning parties, run club in dehradun, best run clubs in India)",
-    "startAt": "2026-12-27",
-    "venue": {
-      "name": "See Instagram post",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Fitness"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "howToJoin": "DM to register or drop a comment on the post",
-    "organizer": "zen_runclub",
-    "posts": [
-      "https://www.instagram.com/p/DhVb0d4S0YH"
-    ],
-    "reading": {
-      "detailsFrom": "both",
-      "confidence": "medium"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/DhVb0d4S0YH",
-        "checkedAt": "2026-12-25T19:57:43.645Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-25T19:57:43.645Z",
-    "lastSeenAt": "2026-12-25T19:57:43.645Z",
-    "lastCheckedAt": "2026-12-25T19:57:43.645Z"
-  },
-  {
     "id": "2dc1e598de1384cb",
     "slug": "new-year-camping-under-a-million-stars",
     "title": "New Year Camping Under a Million Stars",
