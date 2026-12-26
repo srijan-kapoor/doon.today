@@ -3502,5 +3502,39 @@
     "firstSeenAt": "2026-12-26T05:08:37.267Z",
     "lastSeenAt": "2026-12-26T05:08:37.267Z",
     "lastCheckedAt": "2026-12-26T05:08:37.267Z"
+  },
+  {
+    "id": "f9f349f30d52e49a",
+    "slug": "husband-material-by-badal-sharma",
+    "title": "Husband Material By Badal Sharma",
+    "description": "Get ready for an evening of laughter, relatable stories and witty observations with Badal Sharma in Husband Material. Blending humour, personal anecdotes and poetry, Badal takes you through the amusing realities love, relationships, friendships and the chaos of figuring life out.\n\nWith his conversational style and relatable storytelling, he brings to the stage experiences of falling in love, navigating situationships, dealing with expectations and everything that makes relationships equal parts confusing and entertaining. Except a mix of stand-up comedy, heartfelt stories and poetry that will leave you laughing, relating and occasionally reflecting.\n\nHusband Material is a fun, engaging and entertaining comedy experience for anyone who has ever been in love, been confused by love, or simply enjoyed laughing at life's unpredictable moments.",
+    "startAt": "2027-01-02T18:00:00+05:30",
+    "venue": {
+      "name": "Venue To Be Announced: Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/husband-material-by-badal-sharma/3900031254395150",
+        "checkedAt": "2026-12-26T05:10:53.771Z",
+        "confidence": 1
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-26T05:10:53.771Z",
+    "lastSeenAt": "2026-12-26T05:10:53.771Z",
+    "lastCheckedAt": "2026-12-26T05:10:53.771Z"
   }
 ]

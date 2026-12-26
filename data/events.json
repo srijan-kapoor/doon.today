@@ -2438,17 +2438,14 @@
     "id": "0dd332874c70dff0",
     "slug": "husband-material-by-badal-sharma",
     "title": "Husband Material By Badal Sharma",
-    "description": "Get ready for an evening of laughter, relatable stories and witty observations with Badal Sharma in Husband Material. Blending humour, personal anecdotes and poetry, Badal takes you through the amusing realities love, relationships, friendships and the chaos of figuring life out. With his conversational style and relatable storytelling, he brings to the stage experiences of falling in love, navigating situationships, dealing with expectations and everything that makes relationships equal parts confusing and entertaining. Except a mix of stand-up comedy, heartfelt stories and poetry that will leave you laughing, relating and occasionally reflecting. Husband Material is a fun, engaging and entertaining comedy experience for anyone who has ever been in love, been confused by love, or simply enjoyed laughing at life`s unpredictable moments.",
+    "description": "Get ready for an evening of laughter, relatable stories and witty observations with Badal Sharma in Husband Material. Blending humour, personal anecdotes and poetry, Badal takes you through the amusing realities love, relationships, friendships and the chaos of figuring life out.\n\nWith his conversational style and relatable storytelling, he brings to the stage experiences of falling in love, navigating situationships, dealing with expectations and everything that makes relationships equal parts confusing and entertaining. Except a mix of stand-up comedy, heartfelt stories and poetry that will leave you laughing, relating and occasionally reflecting.\n\nHusband Material is a fun, engaging and entertaining comedy experience for anyone who has ever been in love, been confused by love, or simply enjoyed laughing at life's unpredictable moments.",
     "startAt": "2027-01-02T18:00:00+05:30",
-    "endAt": "2027-01-02T20:00:00+05:30",
     "venue": {
       "name": "Venue To Be Announced: Dehradun",
-      "address": "Dehradun, Uttarakhand India Dehradun",
       "city": "Dehradun"
     },
     "categories": [
-      "Comedy",
-      "Books"
+      "Other"
     ],
     "pricing": {
       "type": "unknown",
@@ -2456,22 +2453,28 @@
     },
     "sources": [
       {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/husband-material-by-badal-sharma/3900031254395150",
+        "checkedAt": "2026-12-26T05:10:53.771Z",
+        "confidence": 1
+      },
+      {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/husband-material-by-badal-sharma/3900031254395150",
         "checkedAt": "2026-12-25T19:56:41.723Z",
         "confidence": 0.75
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
-      "score": 4
+      "score": 5
     },
     "firstSeenAt": "2026-12-10T16:58:18.168Z",
-    "lastSeenAt": "2026-12-25T19:56:41.723Z",
-    "lastCheckedAt": "2026-12-25T19:56:41.723Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-13T16:13:17.624Z"
+    "lastSeenAt": "2026-12-26T05:10:53.771Z",
+    "lastCheckedAt": "2026-12-26T05:10:53.771Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-26T05:10:53.823Z"
   },
   {
     "id": "f20bccfb2aab3136",
