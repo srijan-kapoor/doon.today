@@ -1,7 +1,15 @@
 {
-  "ranAt": "2026-12-26T00:10:45.392Z",
+  "ranAt": "2026-12-26T05:33:47.477Z",
   "ran": [
-    "district"
+    "allevents",
+    "virasat",
+    "thrillzone",
+    "literaturefestival",
+    "meetup",
+    "gdg",
+    "bookmyshow",
+    "sortmyscene",
+    "instagram"
   ],
   "sources": {
     "district": {
@@ -26,17 +34,17 @@
     "allevents": {
       "status": "ok",
       "events": 45,
-      "review": 6,
+      "review": 4,
       "diagnostics": {
         "candidates": 45,
-        "flaggedForReview": 6,
+        "flaggedForReview": 4,
         "eventPagesFetched": 30,
         "pricesFound": 1,
-        "timesFound": 25,
+        "timesFound": 27,
         "eventPagesFailed": 0
       },
-      "lastAttemptAt": "2026-12-25T19:56:41.296Z",
-      "lastSuccessAt": "2026-12-25T19:56:41.296Z",
+      "lastAttemptAt": "2026-12-26T05:33:47.477Z",
+      "lastSuccessAt": "2026-12-26T05:33:47.477Z",
       "consecutiveFailures": 0
     },
     "virasat": {
@@ -46,9 +54,9 @@
         "dayBlocks": 0,
         "headlineCandidates": 0
       },
-      "lastAttemptAt": "2026-12-25T19:56:41.296Z",
+      "lastAttemptAt": "2026-12-26T05:33:47.477Z",
       "lastSuccessAt": "2026-12-21T22:07:48.437Z",
-      "consecutiveFailures": 8
+      "consecutiveFailures": 9
     },
     "thrillzone": {
       "status": "ok",
@@ -58,8 +66,8 @@
         "cards": 12,
         "eventsParsed": 2
       },
-      "lastAttemptAt": "2026-12-25T19:56:41.296Z",
-      "lastSuccessAt": "2026-12-25T19:56:41.296Z",
+      "lastAttemptAt": "2026-12-26T05:33:47.477Z",
+      "lastSuccessAt": "2026-12-26T05:33:47.477Z",
       "consecutiveFailures": 0
     },
     "literaturefestival": {
@@ -70,8 +78,8 @@
         "festivalDates": "2026-11-27/2026-11-29",
         "sessionsParsed": 0
       },
-      "lastAttemptAt": "2026-12-25T19:56:41.296Z",
-      "lastSuccessAt": "2026-12-25T19:56:41.296Z",
+      "lastAttemptAt": "2026-12-26T05:33:47.477Z",
+      "lastSuccessAt": "2026-12-26T05:33:47.477Z",
       "consecutiveFailures": 0
     },
     "meetup": {
@@ -82,8 +90,8 @@
         "candidates": 3,
         "eventsParsed": 1
       },
-      "lastAttemptAt": "2026-12-25T19:56:41.296Z",
-      "lastSuccessAt": "2026-12-25T19:56:41.296Z",
+      "lastAttemptAt": "2026-12-26T05:33:47.477Z",
+      "lastSuccessAt": "2026-12-26T05:33:47.477Z",
       "consecutiveFailures": 0
     },
     "gdg": {
@@ -95,8 +103,8 @@
         "listed": 0,
         "eventsParsed": 0
       },
-      "lastAttemptAt": "2026-12-25T19:56:41.296Z",
-      "lastSuccessAt": "2026-12-25T19:56:41.296Z",
+      "lastAttemptAt": "2026-12-26T05:33:47.477Z",
+      "lastSuccessAt": "2026-12-26T05:33:47.477Z",
       "consecutiveFailures": 0
     },
     "instagram": {
@@ -105,56 +113,58 @@
       "review": 13,
       "diagnostics": {
         "handles": 19,
-        "collected": 19,
+        "collected": 0,
         "started": 0,
         "abandoned": 0,
-        "read": 15,
-        "announcements": 3,
+        "read": 0,
+        "announcements": 0,
         "alreadyListed": 0,
         "readErrors": 0,
         "recoverErrors": 0,
         "skippedForBudget": 0,
         "failedAccounts": [],
         "tokens": {
-          "input": 31144,
-          "output": 3091,
+          "input": 0,
+          "output": 0,
           "model": "claude-haiku-5-5"
         }
       },
-      "lastAttemptAt": "2026-12-25T19:56:41.296Z",
-      "lastSuccessAt": "2026-12-25T19:56:41.296Z",
+      "lastAttemptAt": "2026-12-26T05:33:47.477Z",
+      "lastSuccessAt": "2026-12-26T05:33:47.477Z",
       "consecutiveFailures": 0
     },
     "bookmyshow": {
-      "status": "failed",
-      "error": "Error: Web Unlocker 200 for https://in.bookmyshow.com/explore/events-dehradun?cat=CT: response body doesn't include required text: onwards\n    at file:///home/runner/work/doon.today/doon.today/ingest/sources/bookmyshow.mjs:109:44\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchBookMyShow (file:///home/runner/work/doon.today/doon.today/ingest/sources/bookmyshow.mjs:121:30)\n    at async file:///home/runner/work/doon.today/doon.today/ingest/run.mjs:37:13",
+      "status": "ok",
+      "events": 7,
+      "review": 0,
       "diagnostics": {
-        "listingTries": [
-          "Web Unlocker 200 for https://in.bookmyshow.com/explore/events-dehradun?cat=CT: response body doesn't include required text: onwards",
-          "Web Unlocker 200 for https://in.bookmyshow.com/explore/events-dehradun?cat=CT: response body doesn't include required text: onwards"
-        ]
+        "cards": 31,
+        "dehradunLinks": 14,
+        "eventPagesFailed": 0,
+        "eventPagesSkipped": 0,
+        "eventsParsed": 7
       },
-      "lastAttemptAt": "2026-12-25T19:56:41.296Z",
-      "lastSuccessAt": "2026-12-24T20:01:35.153Z",
-      "consecutiveFailures": 2
+      "lastAttemptAt": "2026-12-26T05:33:47.477Z",
+      "lastSuccessAt": "2026-12-26T05:33:47.477Z",
+      "consecutiveFailures": 0
     },
     "sortmyscene": {
       "status": "ok",
-      "events": 13,
+      "events": 10,
       "review": 0,
       "diagnostics": {
         "pages": 1,
-        "listed": 13,
-        "eventsParsed": 13
+        "listed": 10,
+        "eventsParsed": 10
       },
-      "lastAttemptAt": "2026-12-25T19:56:41.296Z",
-      "lastSuccessAt": "2026-12-25T19:56:41.296Z",
+      "lastAttemptAt": "2026-12-26T05:33:47.477Z",
+      "lastSuccessAt": "2026-12-26T05:33:47.477Z",
       "consecutiveFailures": 0
     }
   },
   "output": {
     "published": 77,
-    "review": 4,
+    "review": 0,
     "dropped": 1
   },
   "health": "healthy",
@@ -167,7 +177,7 @@
   "primarySources": {
     "district": {
       "lastSuccessAt": "2026-12-26T00:10:45.392Z",
-      "ageHours": 0,
+      "ageHours": 5.4,
       "fresh": true
     }
   }
