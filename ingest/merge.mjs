@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-import { slugify, eventPassesGeo, areaFromText, isPlaceholderVenue, isPlaceholderDescription, currentCategories, withAddedCategories, withCurrentLinks, listingNumber } from './lib/utils.mjs';
+import { slugify, eventPassesGeo, areaFromText, isPlaceholderVenue, isPlaceholderDescription, currentCategories, withAddedCategories, withCurrentLinks, listingNumber, knownVenueFor } from './lib/utils.mjs';
 import { readJson, CURATED_PATH, DECISIONS_PATH, QUEUE_PATH, pendingCandidates } from './lib/review.mjs';
 import { isThinListing } from './sources/allevents.mjs';
 import { PAST_PATH, pastEvents } from './lib/past.mjs';
@@ -150,10 +150,7 @@ function fingerprint(e) {
 const VENUES_PATH = 'data/venues.json';
 // Old event addresses and where each one is now (see src/lib/moves.mjs).
 const REDIRECTS_PATH = 'data/redirects.json';
-export function knownVenueFor(venue, venues = []) {
-  const name = ` ${norm(venue?.name)} `;
-  return venues.find(v => v && !v.unchecked && (v.match || []).some(phrase => name.includes(` ${norm(phrase)} `)));
-}
+export { knownVenueFor };
 function withKnownVenue(e, venues) {
   const fromTable = e.venue?.geoFrom === 'table';
   if (e.venue?.geo && !fromTable && e.venue?.area) return e;
@@ -355,7 +352,7 @@ export async function mergeAndWrite(sourceResults, { checkPage } = {}) {
   let previous=[];
   try { previous=JSON.parse(await fs.readFile('data/events.json','utf8')); } catch {}
 
-  previous = previous.filter(eventPassesGeo).map(withCurrentLinks);
+  previous = previous.filter(e => eventPassesGeo(e, { venues })).map(withCurrentLinks);
 
   // A stored event keeps the `manual` source it got when it was approved. Once its entry is gone from the curated
   // list (dropped on purpose), that source no longer says a person checked it: left in, it would keep the event
@@ -384,7 +381,7 @@ export async function mergeAndWrite(sourceResults, { checkPage } = {}) {
   const current=[];
   for (const r of results) {
     for (const incoming of r.events || []) {
-      if (!eventPassesGeo(incoming)) continue;
+      if (!eventPassesGeo(incoming, { venues })) continue;
       const idx=current.findIndex(existing => sameEvent(existing,incoming));
       if (idx >= 0) current[idx]=mergePair(current[idx],incoming,{combinePrices:true});
       else current.push({...incoming, verificationStatus: verificationStatus(incoming.sources)});
@@ -493,7 +490,7 @@ export async function mergeAndWrite(sourceResults, { checkPage } = {}) {
   const rejected=e=>!isHandChecked(e) && (e.sources||[]).some(s=>rejectedLinks.has(normalizeUrl(s.url)));
   const out=merged
     .filter(e => !rejected(e))
-    .filter(eventPassesGeo)
+    .filter(e => eventPassesGeo(e, { venues }))
     .filter(e => e.curation?.status === 'published')
     .filter(e => isUnexpiredEvent(e,now))
     .map(e => withKnownVenue(e, venues))
@@ -511,7 +508,7 @@ export async function mergeAndWrite(sourceResults, { checkPage } = {}) {
   const pastLinks=new Map(linkCount);
   for (const e of keptPast) for (const u of new Set((e.sources||[]).map(s=>normalizeUrl(s.url)))) pastLinks.set(u,(pastLinks.get(u)||0)+1);
   const rejectedPast=e=>!isHandChecked(e) && (e.sources||[]).some(s=>rejectedLinks.has(normalizeUrl(s.url)) && (pastLinks.get(normalizeUrl(s.url))||0)<=1);
-  const past=pastEvents({ kept: keptPast, previous, listed: out, rejected: rejectedPast, now });
+  const past=pastEvents({ kept: keptPast, previous, listed: out, rejected: rejectedPast, now, venues });
   await fs.writeFile(PAST_PATH,JSON.stringify(past,null,2)+'\n');
 
   // A stored event now listed under another address, because it was joined into another listing of itself.

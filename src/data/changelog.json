@@ -1,5 +1,5 @@
 [
-  { "date": "2026-12-26", "tag": "Fixed", "text": "Parties billed as coming “to Doon” from another city are listed, and treks and teacher trainings that had dropped off are back." },
+  { "date": "2026-12-26", "tag": "Fixed", "text": "Parties named after another city are listed when they’re at a venue we’ve checked, and treks and teacher trainings that had dropped off are back." },
   { "date": "2026-12-26", "tag": "Fixed", "text": "Events that are still on no longer disappear when a source leaves them off its list, and links to events that changed address now redirect." },
   { "date": "2026-12-26", "tag": "Improved", "text": "More events show their neighbourhood, including several venues whose listings give only a name." },
   { "date": "2026-12-26", "tag": "Improved", "text": "Event pages put tickets, calendar and sharing together, right under the event's details." },

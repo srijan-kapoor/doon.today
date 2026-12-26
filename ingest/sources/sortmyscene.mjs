@@ -135,20 +135,20 @@ async function addVenueDetails(listed, fetchPage, delayMs) {
  * address the area filter would turn away never takes it off the site. A venue at the district's edge can have
  * a neighbouring PIN code (Maldevta's 249145): with a map position inside Dehradun, the address is kept without it.
  */
-export function withVenueDetails(e, { address, geo }) {
+export function withVenueDetails(e, { address, geo }, venues = []) {
   const at = (text) => ({ ...e, venue: { ...e.venue, address: text, ...(geo && { geo }) } });
-  const usable = [address, ...(geo ? [withoutPin(address)] : [])].find((text) => eventPassesGeo(at(text)));
+  const usable = [address, ...(geo ? [withoutPin(address)] : [])].find((text) => eventPassesGeo(at(text), { venues }));
   return at(usable ?? e.venue.address);
 }
 
-const readStored = async () => { try { return JSON.parse(await fs.readFile('data/events.json', 'utf8')); } catch { return []; } };
+const readList = async (path) => { try { return JSON.parse(await fs.readFile(path, 'utf8')); } catch { return []; } };
 
 /**
  * The event with what its page says about the venue: what was read now, and for anything missing what the page
  * gave before, while the list still names the same venue. Only the page's own answers are remembered, never the
  * stored venue, which may be another source's.
  */
-function withPageVenue(e, found, stored) {
+function withPageVenue(e, found, stored, venues) {
   const [source] = e.sources;
   // A rescheduled event gets a new link and the stored copy keeps both, so this link's answer wins, then the newest.
   const before = stored.flatMap((s) => s.sources || [])
@@ -159,11 +159,11 @@ function withPageVenue(e, found, stored) {
   const geo = found?.geo || prior?.geo;
   if (!address && !geo) return e;
   const venuePage = { name: e.venue.name, address, ...(geo && { geo }) };
-  return withVenueDetails({ ...e, sources: [{ ...source, venuePage }] }, { address, geo });
+  return withVenueDetails({ ...e, sources: [{ ...source, venuePage }] }, { address, geo }, venues);
 }
 
 // The options are for tests: stand-ins for the Web Unlocker fetcher and the plain one.
-export async function fetchSortMyScene({ fetchPage, fetchEventPage = fetchText, delayMs = EVENT_PAGE_DELAY_MS, stored } = {}) {
+export async function fetchSortMyScene({ fetchPage, fetchEventPage = fetchText, delayMs = EVENT_PAGE_DELAY_MS, stored, venues } = {}) {
   const { BRIGHTDATA_API_TOKEN: token, BRIGHTDATA_UNLOCKER_ZONE: zone } = process.env;
   if (!fetchPage && !(token && zone)) return { source: 'sortmyscene', events: [], diagnostics: { configured: false } };
   const get = fetchPage || unlocker(token, zone);
@@ -184,8 +184,11 @@ export async function fetchSortMyScene({ fetchPage, fetchEventPage = fetchText, 
   }
   let events = listed.map(toEvent).filter(Boolean);
   const { details, diagnostics } = await addVenueDetails(listed, fetchEventPage, delayMs);
-  const before = stored || await readStored();
-  events = events.map((e) => withPageVenue(e, details.get(e.sources[0].url), before));
+  const before = stored || await readList('data/events.json');
+  const checked = venues || await readList('data/venues.json');
+  events = events.map((e) => withPageVenue(e, details.get(e.sources[0].url), before, checked));
+  // Named in the run's status, so a party hidden by a place in its title is noticed and its venue can be checked.
+  const leftOutByArea = events.filter((e) => !eventPassesGeo(e, { venues: checked })).map((e) => `${e.title} (${e.venue.name})`);
   // The whole list was read, so an empty answer means nothing is on. A list cut off by the page cap isn't
   // complete, and neither is one whose every event was unreadable (a format change, say): stored events stay.
   const whole = !more && (listed.length === 0 || events.length > 0);
@@ -194,6 +197,6 @@ export async function fetchSortMyScene({ fetchPage, fetchEventPage = fetchText, 
     events,
     complete: whole,
     partial: !whole,
-    diagnostics: { pages, listed: listed.length, eventsParsed: events.length, ...diagnostics }
+    diagnostics: { pages, listed: listed.length, eventsParsed: events.length, ...diagnostics, ...(leftOutByArea.length && { leftOutByArea }) }
   };
 }
