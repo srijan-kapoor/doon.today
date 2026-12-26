@@ -12,6 +12,35 @@ const TO_BE_ANNOUNCED=/^(to be announced|tba)\b/i;
 const DANCE=/\b(kathak|bharatnatyam|bharatanatyam|odissi|kuchipudi|dance|tridhara)\b/i;
 const MONTHS={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
 
+// The festival runs for a few weeks a year. Outside it the programme page lists no days: after the last day, or
+// before the line-up is published, when it says it is being finalised. Neither is a failure. The page seems to show
+// that line whenever it has no days, so during the festival's own dates it doesn't count: a page with no days then,
+// or one that changed, still fails and gets noticed.
+const NOT_PUBLISHED=/programme is being finalised/i;
+// "23 Oct – 6 Nov 2026", or "3 – 17 Oct 2027" within one month.
+const DATE_RANGE=/\b(\d{1,2})(?:\s+([A-Za-z]{3,}))?\s*(?:-|–|—|to)\s*(\d{1,2})\s+([A-Za-z]{3,}),?\s+(20\d{2})\b/;
+
+const monthNumber=(name)=>Object.entries(MONTHS).find(([full])=>full.startsWith(name.toLowerCase()))?.[1];
+
+// The festival's first and last moments in India, from the dates the page shows; null when it shows none.
+function festivalDates(text) {
+  const [,firstDay,firstMonth,lastDay,lastMonth,year]=text.match(DATE_RANGE) ?? [];
+  if(!year) return null;
+  const at=(day,monthName,time)=>Date.parse(`${year}-${String(monthNumber(monthName)).padStart(2,'0')}-${day.padStart(2,'0')}T${time}+05:30`);
+  const from=at(firstDay,firstMonth ?? lastMonth,'00:00:00');
+  const until=at(lastDay,lastMonth,'23:59:59');
+  return Number.isNaN(from) || Number.isNaN(until) ? null : {from,until};
+}
+
+function offSeason(programme,checkedAt) {
+  const text=stripHtml(programme);
+  const dates=festivalDates(text);
+  const now=Date.parse(checkedAt);
+  if(dates && now>dates.until) return 'festival over';
+  if(NOT_PUBLISHED.test(text) && !(dates && now>=dates.from)) return 'programme not published';
+  return null;
+}
+
 function localDateTime(year,month,day,time) {
   const match=time.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
   if(!match) return null;
@@ -22,6 +51,8 @@ function localDateTime(year,month,day,time) {
 export function parseVirasatProgramme(programme,checkedAt=nowIso()) {
   const year=Number(programme.match(/Virasat\s+(20\d{2})/i)?.[1]);
   const venue=programme.includes('Himalayan Cultural Centre') ? 'Himalayan Cultural Centre' : null;
+  const closed=year && !/class=["'][^"']*day-block/i.test(programme) && offSeason(programme,checkedAt);
+  if(closed) return {source:'virasat',events:[],diagnostics:{dayBlocks:0,headlineCandidates:0,offSeason:closed}};
   if(!year || !venue) throw new Error('Virasat year or official venue could not be verified');
 
   const events=[];
