@@ -92,7 +92,13 @@ h1 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2.6rem, 11
 .curated { padding: 30px 0 70px; }
 .weekend-span { color: var(--muted); margin: 4px 0 24px; }
 .weekend-more { margin-top: 32px; }
-.season-link { margin: 0 0 22px; }
+/* A seasonal page's banner at the top of the event list (New Year's Eve). */
+.season-banner { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 0 24px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--green-soft); text-decoration: none; }
+.season-banner:hover { border-color: var(--green); }
+.season-banner:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.season-banner .eyebrow { display: block; margin-bottom: 4px; }
+.season-banner strong { font-family: Georgia, 'Times New Roman', serif; font-size: 1.25rem; font-weight: 600; line-height: 1.2; }
+.season-banner-more { flex: none; color: var(--green); font-weight: 700; font-size: .88rem; }
 .section-heading { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .section-heading h2 { font-family: Georgia, serif; font-size: 2rem; margin-bottom: 0; line-height: 1; }
 .section-heading small { color: var(--muted); margin-left: auto; font-size: .72rem; }
@@ -156,6 +162,8 @@ dd { margin: 0; }
   .filters + .filters { margin-top: 8px; }
   .filters > * { flex: 0 0 auto; }
   .curated { padding-top: 16px; }
+  .season-banner { gap: 12px; margin-bottom: 16px; padding: 11px 12px; }
+  .season-banner strong { font-size: 1.05rem; }
   .section-heading h2 { font-size: 1.6rem; }
   /* Tighter rows: the venue on one line, at most two tags, and the price at the end of the tag row.
      .event-main's children join the row's grid so the price can share the tags' line. */

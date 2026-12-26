@@ -45,7 +45,15 @@ const healthMessage = stale.length > 0
   </section>
 
   <section class="curated">
-    {newYearCount > 0 && <p class="season-link"><a class="primary-link" href="/new-years-eve/">New Year’s Eve in Dehradun: {newYearCount} parties and plans →</a></p>}
+    {newYearCount > 0 && (
+      <a class="season-banner" href="/new-years-eve/">
+        <span>
+          <span class="eyebrow">31 DECEMBER</span>
+          <strong>New Year’s Eve in Dehradun</strong>
+        </span>
+        <span class="season-banner-more">{newYearCount === 1 ? '1 plan' : `${newYearCount} plans`} →</span>
+      </a>
+    )}
     <div class="section-heading">
       <h2>Events</h2><span id="event-count">{published.length}</span>
       <div class="view-switch" role="group" aria-label="Event view">
