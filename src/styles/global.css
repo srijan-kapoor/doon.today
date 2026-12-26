@@ -92,6 +92,7 @@ h1 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2.6rem, 11
 .curated { padding: 30px 0 70px; }
 .weekend-span { color: var(--muted); margin: 4px 0 24px; }
 .weekend-more { margin-top: 32px; }
+.season-link { margin: 0 0 22px; }
 .section-heading { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .section-heading h2 { font-family: Georgia, serif; font-size: 2rem; margin-bottom: 0; line-height: 1; }
 .section-heading small { color: var(--muted); margin-left: auto; font-size: .72rem; }

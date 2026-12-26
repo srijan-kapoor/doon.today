@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EventRow from '../components/EventRow.astro';
+import { events } from '../data/events';
+import { istDay, compareEventStarts } from '../lib/dates.mjs';
+import { communityFirst } from '../lib/community.mjs';
+import { newYearsEveEvents } from '../lib/newyear.mjs';
+
+// A page for "New Year parties in Dehradun". The address has no year, so it keeps what it earns from one December to
+// the next: it lists the coming 31 December, and outside the season it says so and stays out of search results.
+const today = istDay(new Date().toISOString());
+const year = today.slice(0, 4);
+const night = `${year}-12-31`;
+const list = communityFirst(newYearsEveEvents(events, year).sort(compareEventStarts));
+const count = list.length;
+const nightDate = new Intl.DateTimeFormat('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' })
+  .format(new Date(`${night}T12:00:00+05:30`));
+const pageUrl = new URL('/new-years-eve/', Astro.site).href;
+const description = count
+  ? `${count === 1 ? '1 New Year’s Eve plan' : `${count} New Year’s Eve parties and plans`} in Dehradun on 31 December ${year}, with times, venues and prices.`
+  : 'New Year’s Eve parties and plans in Dehradun, listed each December with times, venues and prices.';
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: `New Year’s Eve ${year} in Dehradun`,
+  url: pageUrl,
+  itemListElement: list.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(`/events/${e.slug}/`, Astro.site).href, name: e.title }))
+};
+---
+<BaseLayout title={`New Year parties in Dehradun, 31 December ${year} — doon.today`} description={description} jsonLd={itemList} noindex={count === 0}>
+  <section class="curated weekend-page">
+    <h1>New Year’s Eve in Dehradun</h1>
+    {count > 0 ? (
+      <>
+        <p class="weekend-span">{nightDate} · {count === 1 ? '1 listing' : `${count} listings`}. Check with the venue before you go: times and prices can change.</p>
+        <section class="day-group" data-date={night}>
+          {list.map((event) => <EventRow event={event} today={today} />)}
+        </section>
+      </>
+    ) : (
+      <p>Nothing is listed for New Year’s Eve yet. Know of something? <a class="primary-link" href="/submit/">Submit an event</a>.</p>
+    )}
+    <p id="night-over" hidden>New Year’s Eve {year} has passed.</p>
+    <p class="weekend-more"><a class="primary-link" href="/">See all upcoming events</a> · <a class="primary-link" href="/submit/">Submit an event</a></p>
+  </section>
+  <script is:inline>
+    // The page is rebuilt twice a day, so just after the night it can still hold the list: hide it once over.
+    (function () {
+      var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
+      var list = document.querySelector('.weekend-page .day-group[data-date]');
+      if (list && list.dataset.date < today) { list.hidden = true; document.getElementById('night-over').hidden = false; }
+    })();
+  </script>
+</BaseLayout>

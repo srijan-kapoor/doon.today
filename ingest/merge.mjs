@@ -3,7 +3,8 @@ import { slugify, eventPassesGeo, areaFromText, isPlaceholderVenue, isPlaceholde
 import { readJson, CURATED_PATH, DECISIONS_PATH, QUEUE_PATH, pendingCandidates } from './lib/review.mjs';
 import { isThinListing } from './sources/allevents.mjs';
 import { PAST_PATH, pastEvents } from './lib/past.mjs';
-import { DATE_ONLY, istDay, compareEventStarts, isUnexpiredEvent, occurrencesOf, toInstant } from '../src/lib/dates.mjs';
+import { DATE_ONLY, istDay, compareEventStarts, isUnexpiredEvent, occurrencesOf, overnightEnd, toInstant } from '../src/lib/dates.mjs';
+import { sameNewYearParty } from '../src/lib/newyear.mjs';
 export { istDay } from '../src/lib/dates.mjs';
 
 const SOURCE_RANK = {
@@ -38,6 +39,10 @@ function venueSimilarity(a='', b='') {
   let common=0; for (const t of A) if (B.has(t)) common++;
   return Math.max(base, common / smaller);
 }
+// Venue names without the city, for steps that must not treat "Phoenix Dehradun" and "Rumours, Dehradun" as one place
+// because both say Dehradun.
+const withoutCity = (name='') => name.replace(/\b(dehradun|dehra dun|doon)\b/gi,' ');
+const sharesVenue = (a,b) => venueSimilarity(withoutCity(a),withoutCity(b)) >= 0.5;
 function sourceRank(e) {
   return Math.max(0, ...(e.sources || []).map(s => SOURCE_RANK[s.provider] || 0));
 }
@@ -74,6 +79,7 @@ const sameTimes = (a,b) => sameMinute(a.startAt,b.startAt) && (a.endAt ? Boolean
 export function sameEvent(a,b) {
   if (!a?.startAt || !b?.startAt) return false;
   if (istDay(a.startAt) !== istDay(b.startAt)) return false;
+  if (sameMinute(a.startAt,b.startAt) && sameNewYearParty(a,b)) return true;
   // Two hand-written copies match on the exact start and end, one shared word in the title and one in the venue.
   if (isFreeform(a) && isFreeform(b) && sameTimes(a,b) && shareWord(a.title,b.title) && shareWord(a.venue?.name,b.venue?.name)) return true;
   const titleScore=similarity(a.title,b.title);
@@ -117,6 +123,10 @@ function conflictingNumbers(a='',b='') {
   return A.size > 0 && B.size > 0 && ([...A].some(n=>!B.has(n)) || [...B].some(n=>!A.has(n)));
 }
 function sourceKey(s){ return `${s.provider}|${s.url}`; }
+
+// A time a person typed as ending before it starts means it runs past midnight (see overnightEnd). Applied to
+// what is already stored, so an entry saved before the form handled this is put right on the next run.
+const withOvernightEnd = (e) => (e.endAt ? { ...e, endAt: overnightEnd(e.startAt, e.endAt) } : e);
 
 // The fields a calendar subscriber would notice changing.
 function fingerprint(e) {
@@ -325,7 +335,7 @@ function mergePair(a,b,{combinePrices=false}={}) {
 
 export async function mergeAndWrite(sourceResults) {
   // Events a person checked by hand always take part, like another source that returned them.
-  const curated=await readJson(CURATED_PATH,[]);
+  const curated=(await readJson(CURATED_PATH,[])).map(withOvernightEnd);
   const table=await readJson(VENUES_PATH,[]);
   const venues=Array.isArray(table) ? table : [];
   const results=curated.length ? [...sourceResults,{source:'manual',events:curated}] : sourceResults;
@@ -385,7 +395,7 @@ export async function mergeAndWrite(sourceResults) {
   for (let i=0; i<current.length; i++) {
     for (let j=i+1; j<current.length; j++) {
       const a=current[i], b=current[j];
-      if (!sameMinute(a.startAt,b.startAt) || venueSimilarity(a.venue?.name,b.venue?.name) < 0.5) continue;
+      if (!sameMinute(a.startAt,b.startAt) || !sharesVenue(a.venue?.name,b.venue?.name)) continue;
       if (!previous.some(e => same(e,a) && same(e,b))) continue;
       current[i]=mergePair(a,b,{combinePrices:true});
       current.splice(j,1);
@@ -407,7 +417,8 @@ export async function mergeAndWrite(sourceResults) {
   for (const incoming of current) {
     // A stored event keeps its id and slug when its source moves it to another day, so calendar UIDs stay put.
     const old=storedFor.get(incoming);
-    const event=old ? mergePair(old,incoming) : incoming;
+    // Against `old` as stored, so a corrected end counts as a change and reaches subscribed calendars.
+    const event=withOvernightEnd(old ? mergePair(old,incoming) : incoming);
     delete event.missedRuns;
     // Subscribed calendars only re-read an event when SEQUENCE goes up, so bump it on a real change.
     if (old && fingerprint(old) !== fingerprint(event)) {
@@ -434,6 +445,21 @@ export async function mergeAndWrite(sourceResults) {
     retained.push(kept);
   }
   merged.push(...retained);
+
+  // Sources are only ever added to a stored event, so a link two listings were once wrongly joined under would
+  // stay for good. When this run gives a link to exactly one event, it comes off an event at another venue.
+  const linkOwners=new Map();
+  for (const e of current) for (const u of new Set((e.sources||[]).map(s=>normalizeUrl(s.url)))) linkOwners.set(u,[...(linkOwners.get(u)||[]),e]);
+  const elsewhere=(event,owner)=>!isPlaceholderVenue(event.venue?.name) && !isPlaceholderVenue(owner.venue?.name)
+    && !sharesVenue(event.venue?.name,owner.venue?.name) && !sameEvent(event,owner);
+  for (let i=0; i<merged.length; i++) {
+    const own=current[i]; // the first entries of `merged` are this run's events, in order
+    const sources=(merged[i].sources||[]).filter(s => {
+      const owners=linkOwners.get(normalizeUrl(s.url));
+      return s.provider === 'manual' || owners?.length !== 1 || owners[0] === own || !elsewhere(merged[i],owners[0]);
+    });
+    if (sources.length && sources.length < merged[i].sources.length) merged[i]={...merged[i], sources, verificationStatus: verificationStatus(sources)};
+  }
 
   // A listing someone rejected in review (by closing its lead issue) comes off the site, matched by its link.
   // A hand-checked event is never removed this way, and a link several events share (a listing site's city

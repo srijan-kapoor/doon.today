@@ -3,6 +3,7 @@
 // the queue for good. Both choices are recorded in data/review/decisions.json.
 import fs from 'node:fs/promises';
 import { stableId, slugify, categoryFromText } from './utils.mjs';
+import { overnightEnd, toInstant, istDay } from '../../src/lib/dates.mjs';
 
 export const QUEUE_PATH = 'data/review/reddit.json';
 export const DECISIONS_PATH = 'data/review/decisions.json';
@@ -51,8 +52,13 @@ export function buildCuratedEvent(candidate, details, now = new Date().toISOStri
   const post = candidate.sources?.[0]?.url || '';
   const startAt = parseWhen(details.when);
   if (!startAt) throw new Error(`Not a date: ${details.when}`);
-  const endAt = details.endWhen ? parseWhen(details.endWhen) : null;
-  if (details.endWhen && !endAt) throw new Error(`Not a date: ${details.endWhen}`);
+  const written = details.endWhen ? parseWhen(details.endWhen) : null;
+  if (details.endWhen && !written) throw new Error(`Not a date: ${details.endWhen}`);
+  const endAt = written && overnightEnd(startAt, written);
+  // A bare end date on the start day is fine; a timed end before a timed start is not.
+  if (endAt && (istDay(endAt) < istDay(startAt) || (startAt.includes('T') && endAt.includes('T') && toInstant(endAt) < toInstant(startAt)))) {
+    throw new Error(`The event ends (${details.endWhen}) before it starts (${details.when})`);
+  }
   const pricing = parsePrice(details.price ?? 'unknown');
   if (!pricing) throw new Error(`Not a price: ${details.price}`);
   const title = String(details.title || candidate.title).trim();

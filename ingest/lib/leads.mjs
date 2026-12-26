@@ -7,6 +7,7 @@
 import { buildCuratedEvent, parsePrice, parseWhen } from './review.mjs';
 import { CATEGORY_NAMES, areaFromText, categoryFromText, decodeEntities, stripHtml, RENAMED_CATEGORIES } from './utils.mjs';
 import { sourceLabel } from '../../src/lib/sources.mjs';
+import { overnightEnd } from '../../src/lib/dates.mjs';
 
 export const LEAD_LABEL = 'lead';
 export const APPROVE_LABEL = 'approve';
@@ -69,7 +70,8 @@ export function formLead(data = {}) {
     kind: 'form',
     title,
     starts: timeFixed ? `${date} ${time}` : date,
-    ends: timeFixed && /^\d{1,2}:\d{2}$/.test(endTime) ? `${date} ${endTime}` : '',
+    // The form asks for one date, so an end after midnight belongs to the next day.
+    ends: timeFixed && /^\d{1,2}:\d{2}$/.test(endTime) ? overnightEnd(`${date} ${time.padStart(5, '0')}`, `${date} ${endTime.padStart(5, '0')}`) : '',
     venue: cleanLine(data.venue),
     area: cleanLine(data.area),
     price: priceType === 'free' ? 'free' : priceType === 'paid' && amount ? amount : 'unknown',
