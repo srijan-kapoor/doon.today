@@ -10,6 +10,8 @@
       "name": "Aggarwal Dharamshala, Gandhi Road, near Prince Chowk, Govind Nagar, Khurbura Mohalla, Dehradun, Uttarakhand, India",
       "address": "Dehradun",
       "city": "Dehradun",
+      "area": "Prince Chowk",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.31532,
         "lng": 78.03523
@@ -37,7 +39,8 @@
     },
     "firstSeenAt": "2026-12-15T21:50:13.377Z",
     "lastSeenAt": "2026-12-24T20:01:35.417Z",
-    "lastCheckedAt": "2026-12-24T20:01:35.417Z"
+    "lastCheckedAt": "2026-12-24T20:01:35.417Z",
+    "missedRuns": 1
   },
   {
     "id": "7a1c93e13fa525df",
@@ -49,7 +52,9 @@
     "venue": {
       "name": "Sidus Galaxy Resort & Spa",
       "address": "",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Chakrata",
+      "areaFrom": "table"
     },
     "categories": [
       "Music"
@@ -62,9 +67,9 @@
     "sources": [
       {
         "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/christmas-new-year-celebration-2026-27-dec-24-2026",
+        "url": "https://sortmyscene.com/event/christmas-new-year-celebration-2026-27-dec-24-2026",
         "externalId": "6b17aca8a6300175abc33ac5",
-        "checkedAt": "2026-12-26T05:37:41.927Z",
+        "checkedAt": "2026-12-26T08:50:14.153Z",
         "confidence": 0.85
       }
     ],
@@ -74,8 +79,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-09T00:52:28.776Z",
-    "lastSeenAt": "2026-12-26T05:37:41.927Z",
-    "lastCheckedAt": "2026-12-26T05:37:41.927Z"
+    "lastSeenAt": "2026-12-26T08:50:14.153Z",
+    "lastCheckedAt": "2026-12-26T08:50:14.153Z"
   },
   {
     "id": "d48d30eeb1213e12",
@@ -169,6 +174,8 @@
       "name": "Cafe Delhi Heights",
       "address": "Dehradun",
       "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3662,
         "lng": 78.0708
@@ -254,7 +261,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/pottery-workshop/3900031357498921",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -264,55 +271,10 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-23T08:53:27.019Z",
-    "lastSeenAt": "2026-12-26T05:35:43.363Z",
-    "lastCheckedAt": "2026-12-26T05:35:43.363Z",
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z",
     "sequence": 1,
     "modifiedAt": "2026-12-26T05:37:42.262Z"
-  },
-  {
-    "id": "be9733258fb91ff3",
-    "slug": "perfumery-workshop",
-    "title": "Perfumery Workshop",
-    "description": "",
-    "startAt": "2026-12-26T13:15:00+05:30",
-    "endAt": "2026-12-26T14:15:00+05:30",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Art",
-      "Workshop"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 549,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "bookmyshow",
-        "url": "https://in.bookmyshow.com/events/perfumery-workshop/ET00507253",
-        "externalId": "ET00507253",
-        "checkedAt": "2026-12-26T05:36:00.014Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-12-22T20:29:59.123Z",
-    "lastSeenAt": "2026-12-26T05:36:00.014Z",
-    "lastCheckedAt": "2026-12-26T05:36:00.014Z"
   },
   {
     "id": "d0cdd09e43af6cb2",
@@ -353,7 +315,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/perfume-making-workshop/3900031357488237",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -363,8 +325,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T08:23:16.941Z",
-    "lastSeenAt": "2026-12-26T05:33:47.893Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.893Z",
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z",
     "sequence": 1,
     "modifiedAt": "2026-12-20T18:38:19.937Z"
   },
@@ -469,6 +431,97 @@
     "modifiedAt": "2026-12-24T20:05:23.303Z"
   },
   {
+    "id": "6ff6851d6fcd6833",
+    "slug": "potteryy-2026-12-26",
+    "title": "POTTERYY",
+    "description": "",
+    "startAt": "2026-12-26T15:00:00+05:30",
+    "endAt": "2026-12-26T16:30:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "text",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 500,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-date-delhi-ncr-workshop/ET00514874",
+        "externalId": "ET00514874",
+        "checkedAt": "2026-12-26T08:48:24.756Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-26T08:48:24.756Z",
+    "lastSeenAt": "2026-12-26T08:48:24.756Z",
+    "lastCheckedAt": "2026-12-26T08:48:24.756Z"
+  },
+  {
+    "id": "be9733258fb91ff3",
+    "slug": "perfumery-workshop",
+    "title": "Perfumery Workshop",
+    "description": "",
+    "startAt": "2026-12-26T15:15:00+05:30",
+    "endAt": "2026-12-26T16:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "text",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/perfumery-workshop/ET00507253",
+        "externalId": "ET00507253",
+        "checkedAt": "2026-12-26T08:49:22.508Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-22T20:29:59.123Z",
+    "lastSeenAt": "2026-12-26T08:49:22.508Z",
+    "lastCheckedAt": "2026-12-26T08:49:22.508Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
+  },
+  {
     "id": "ef5ad51d53f2e323",
     "slug": "alien-pottery-2026-12-26",
     "title": "Alien Pottery",
@@ -564,8 +617,14 @@
     "endAt": "2026-12-27T01:00:00+05:30",
     "venue": {
       "name": "Phoenix Dehradun",
-      "address": "",
-      "city": "Dehradun"
+      "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
+      "city": "Dehradun",
+      "area": "Sudhowala",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.34557,
+        "lng": 77.93821
+      }
     },
     "categories": [
       "Food"
@@ -578,10 +637,18 @@
     "sources": [
       {
         "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/north-east-students-party-dec-26-2026",
+        "url": "https://sortmyscene.com/event/north-east-students-party-dec-26-2026",
         "externalId": "6b21611f3955e427ccd00ffa",
-        "checkedAt": "2026-12-26T05:37:41.927Z",
-        "confidence": 0.85
+        "checkedAt": "2026-12-26T08:50:14.153Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Phoenix Dehradun",
+          "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
+          "geo": {
+            "lat": 30.34557,
+            "lng": 77.93821
+          }
+        }
       }
     ],
     "verificationStatus": "review",
@@ -590,8 +657,10 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-15T21:52:13.303Z",
-    "lastSeenAt": "2026-12-26T05:37:41.927Z",
-    "lastCheckedAt": "2026-12-26T05:37:41.927Z"
+    "lastSeenAt": "2026-12-26T08:50:14.153Z",
+    "lastCheckedAt": "2026-12-26T08:50:14.153Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
   },
   {
     "id": "12ea8f52981fca91",
@@ -724,8 +793,14 @@
     "endAt": "2026-12-27T17:00:00+05:30",
     "venue": {
       "name": "Daia's Cafe & Bakery",
-      "address": "",
-      "city": "Dehradun"
+      "address": "Ground Floor, 4/1, Kumar Tower, Municipal Rd, Dalanwala, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Dalanwala",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.32015,
+        "lng": 78.05163
+      }
     },
     "categories": [
       "Music"
@@ -738,10 +813,18 @@
     "sources": [
       {
         "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/manhunt-27th-december-dec-27-2026",
+        "url": "https://sortmyscene.com/event/manhunt-27th-december-dec-27-2026",
         "externalId": "6b2a6e5f68a02d3a9cc7ac81",
-        "checkedAt": "2026-12-26T05:37:41.927Z",
-        "confidence": 0.85
+        "checkedAt": "2026-12-26T08:50:14.153Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Daia's Cafe & Bakery",
+          "address": "Ground Floor, 4/1, Kumar Tower, Municipal Rd, Dalanwala, Dehradun, Uttarakhand 248001, India",
+          "geo": {
+            "lat": 30.32015,
+            "lng": 78.05163
+          }
+        }
       }
     ],
     "verificationStatus": "review",
@@ -750,8 +833,10 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-22T20:30:55.961Z",
-    "lastSeenAt": "2026-12-26T05:37:41.927Z",
-    "lastCheckedAt": "2026-12-26T05:37:41.927Z"
+    "lastSeenAt": "2026-12-26T08:50:14.153Z",
+    "lastCheckedAt": "2026-12-26T08:50:14.153Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
   },
   {
     "id": "81facac1a5c39210",
@@ -761,7 +846,9 @@
     "startAt": "2026-12-27T07:30:00+05:30",
     "venue": {
       "name": "Kedar Yogshala, Dehradun",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Nehrugram",
+      "areaFrom": "table"
     },
     "categories": [
       "Fitness",
@@ -804,7 +891,9 @@
     "endAt": "2026-12-27T17:00:00+05:30",
     "venue": {
       "name": "Splashit, Dehradun",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Karanpur",
+      "areaFrom": "table"
     },
     "categories": [
       "Workshop",
@@ -886,7 +975,7 @@
     "id": "24ba3eb828d29294",
     "slug": "baithak-e-khaas-2-0-live-ghazal-evening",
     "title": "Baithak-e-khaas 2.0 - Live Ghazal Evening",
-    "description": "Baithak-e-Khaas Vol. 2 - A Soulful Evening of Ghazals Step into an evening of timeless melodies, beautiful poetry and soulful music at Baithak-e-Khaas Vol. 2, featuring Deepali Dhobal, Mani Bhardwaj and an ensemble of talented musicians from Dehradun. If you love Hindi and Urdu ghazals, live music and the timeless charm of a traditional mehfil, this evening promises to be a musical treat. Experience the magic of ghazals as Deepali Dhobal, Ghazal Gayika, takes the stage alongside an accomplished ensemble, bringing together beautiful melodies, expressive vocals and live instrumental performances. From soulful renditions to captivating musical arrangements, Baithak-e-Khaas celebrates the beauty of ghazal music and the emotions woven into every verse. FEATURING Deepali Dhobal - Ghazal Gayika Mani Bhardwaj - Tabla Nawaz WITH THE ENSEMBLE Amit Verma - Guitarist Abhishek Nautiyal - Singer Sandeep - Keyboards Shyam - Harmonium EVENT DETAILS Event: Baithak-e-Khaas Vol. 2 Genre: Live Ghazal Music, Hindi and Urdu Ghazals Date: 27 December 2026 Time: 5:30 PM to 7:30 PM Duration: 2 Hours Venue: Town Hall Auditorium, Near Doon Hospital, Nagar Nigam Campus, Dehradun Ticket Price: INR 399 Last day to book tickets: 26 December 2026 Limited seating available. Gather your friends and family for an evening of live ghazals, poetry and timeless melodies. Book your tickets and be part of this soulful musical baithak!",
+    "description": "Baithak-e-Khaas Vol. 2 - A Soulful Evening of Ghazals\n\nStep into an evening of timeless melodies, beautiful poetry and soulful music at Baithak-e-Khaas Vol. 2, featuring Deepali Dhobal, Mani Bhardwaj and an ensemble of talented musicians from Dehradun.\n\nIf you love Hindi and Urdu ghazals, live music and the timeless charm of a traditional mehfil, this evening promises to be a musical treat.\n\nExperience the magic of ghazals as Deepali Dhobal, Ghazal Gayika, takes the stage alongside an accomplished ensemble, bringing together beautiful melodies, expressive vocals and live instrumental performances.\n\nFrom soulful renditions to captivating musical arrangements, Baithak-e-Khaas celebrates the beauty of ghazal music and the emotions woven into every verse.\n\nFEATURING\n\nDeepali Dhobal - Ghazal Gayika\nMani Bhardwaj - Tabla Nawaz\n\nWITH THE ENSEMBLE\n\nAmit Verma - Guitarist\nAbhishek Nautiyal - Singer\nSandeep - Keyboards\nShyam - Harmonium\n\nEVENT DETAILS\n\nEvent: Baithak-e-Khaas Vol. 2\nGenre: Live Ghazal Music, Hindi and Urdu Ghazals\nDate: 27 December 2026\nTime: 5:30 PM to 7:30 PM\nDuration: 2 Hours\nVenue: Town Hall Auditorium, Near Doon Hospital, Nagar Nigam Campus, Dehradun\nTicket Price: INR 399\n\nLast day to book tickets: 26 December 2026\nLimited seating available.\n\nGather your friends and family for an evening of live ghazals, poetry and timeless melodies.\n\nBook your tickets and be part of this soulful musical baithak!",
     "startAt": "2026-12-27T17:30:00+05:30",
     "endAt": "2026-12-27T19:30:00+05:30",
     "venue": {
@@ -913,7 +1002,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/baithak-e-khaas-20-live-ghazal-evening/3900031254065054",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -923,14 +1012,14 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-10T16:58:18.172Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z"
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z"
   },
   {
     "id": "13607c0b679d89e4",
     "slug": "closer-a-stand-up-comedy-show-by-vivek-kapruwan",
     "title": "Closer: A Stand-up Comedy Show by Vivek Kapruwan",
-    "description": "Self Respect + Ego = Single Sorry to say, but this show is all about breakups, heartbreaks, toxic relationships, exes and the beautiful disaster called love! Come, let`s celebrate being single and laugh at our heartbreaks together!",
+    "description": "Self Respect + Ego = Single\n\nSorry to say, but this show is all about breakups, heartbreaks, toxic relationships, exes and the beautiful disaster called love!\n\nCome, let`s celebrate being single and laugh at our heartbreaks together!",
     "startAt": "2026-12-27T18:00:00+05:30",
     "endAt": "2026-12-27T19:30:00+05:30",
     "venue": {
@@ -955,7 +1044,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/closer-a-stand-up-comedy-show-by-vivek-kapruwan/3900031154195650",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -965,8 +1054,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-19T18:33:13.736Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z"
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z"
   },
   {
     "id": "277f9809693bc575",
@@ -976,7 +1065,9 @@
     "startAt": "2026-12-27T18:00:00+05:30",
     "venue": {
       "name": "Majlis",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Dalanwala",
+      "areaFrom": "table"
     },
     "categories": [
       "Live shows",
@@ -1013,7 +1104,7 @@
     "id": "5a0be2a175cd6a49",
     "slug": "halki-halki-fati-by-vikas-kush-sharma",
     "title": "Halki Halki Fati? By Vikas Kush Sharma",
-    "description": "The comedic maestro, the crowd whisperer, the one and only Vikas Kush Sharma! This guy`s crowd work and the most viral modern shayar of Instagram is so brilliant, it`s like he`s got a PhD in decoding laughter! He`s the master of turning awkward situations into uproarious punchlines, especially when it comes to relationships. If you`re ever in need of a good laugh about love gone wrong or dating disasters, Vikas has got your back! Get ready to chuckle, snort, and maybe even spit out your drink with this comedic genius in action!",
+    "description": "The comedic maestro, the crowd whisperer, the one and only Vikas Kush Sharma. This guys crowd work and the most viral modern shayar of Instagram is so brilliant, its like hes got a PhD in decoding laughter. Hes the master of turning awkward situations into uproarious punchlines, especially when it comes to relationships. If youre ever in need of a good laugh about love gone wrong or dating disasters, Vikas has got your back. Get ready to chuckle, snort, and maybe even spit out your drink with this comedic genius in action.",
     "startAt": "2026-12-27T18:00:00+05:30",
     "endAt": "2026-12-27T19:30:00+05:30",
     "venue": {
@@ -1041,19 +1132,19 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/halki-halki-fati-by-vikas-kush-sharma/ET00407605",
         "externalId": "ET00407605",
-        "checkedAt": "2026-12-26T05:34:49.237Z",
+        "checkedAt": "2026-12-26T08:48:03.329Z",
         "confidence": 0.95
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/halki-halki-fati-by-vikas-kush-sharma/3900030845664301",
-        "checkedAt": "2026-12-26T05:33:47.894Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/halki-halki-fati-by-vikas-kush-sharma-dehradun/200031298163027",
-        "checkedAt": "2026-12-26T05:33:47.894Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -1063,8 +1154,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-12-26T05:34:49.237Z",
-    "lastCheckedAt": "2026-12-26T05:34:49.237Z",
+    "lastSeenAt": "2026-12-26T08:48:03.329Z",
+    "lastCheckedAt": "2026-12-26T08:48:03.329Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.865Z"
   },
@@ -1077,8 +1168,14 @@
     "endAt": "2026-12-28T01:00:00+05:30",
     "venue": {
       "name": "Berlin Dehradun",
-      "address": "",
-      "city": "Dehradun"
+      "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.37301,
+        "lng": 78.079
+      }
     },
     "categories": [
       "Music",
@@ -1092,10 +1189,18 @@
     "sources": [
       {
         "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/sound-sunsets-dec-27-2026",
+        "url": "https://sortmyscene.com/event/sound-sunsets-dec-27-2026",
         "externalId": "6b2ce28148fbef4ee2a977b3",
-        "checkedAt": "2026-12-26T05:37:41.927Z",
-        "confidence": 0.85
+        "checkedAt": "2026-12-26T08:50:14.153Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Berlin Dehradun",
+          "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+          "geo": {
+            "lat": 30.37301,
+            "lng": 78.079
+          }
+        }
       }
     ],
     "verificationStatus": "review",
@@ -1104,14 +1209,16 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-24T20:05:23.009Z",
-    "lastSeenAt": "2026-12-26T05:37:41.927Z",
-    "lastCheckedAt": "2026-12-26T05:37:41.927Z"
+    "lastSeenAt": "2026-12-26T08:50:14.153Z",
+    "lastCheckedAt": "2026-12-26T08:50:14.153Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
   },
   {
     "id": "ba97e62f1de060d2",
     "slug": "new-year-party",
     "title": "New Year Party",
-    "description": "� NEW YEAR CELEBRATION 2027 | THE SHAHANSHAHI RESORT � � Dehradun, Uttarakhand 30th & 31st December – Event Inclusions � Beautiful Pahadi Mountain Views � Luxurious Stay & Hospitality � Swimming Pool Access � Snooker & Billiards � Mini Golf & Open Lawns Traditional Pahadi Welcome * Traditional Pahadi Tikka * Refreshing Buransh Juice & Aam Panna * Special Pahadon Ki Chai Food & Beverages * Delicious Hi-Tea & Snacks * Veg & Non-Veg Starters * Unlimited Buffet Spread * Drinks at the Bar Entertainment & Activities * Soulful Sufi Night 30th Dec * � Live Singing Performance (31st December) * DJ Night & Dance * Bonfire * Grand New Year Cake Cutting * Midnight Countdown to 2027 * ⁠Unlimited � Drinks � Reservations & Enquiries: +91 7088500053/54/55 Limited Bookings Available. Reserve your celebration in advance!",
+    "description": "� NEW YEAR CELEBRATION 2027 | THE SHAHANSHAHI RESORT �\n� Dehradun, Uttarakhand\n\n30th & 31st December – Event Inclusions\n\n� Beautiful Pahadi Mountain Views\n� Luxurious Stay & Hospitality\n� Swimming Pool Access\n� Snooker & Billiards\n� Mini Golf & Open Lawns\n\nTraditional Pahadi Welcome\n\n* Traditional Pahadi Tikka\n* Refreshing Buransh Juice & Aam Panna\n* Special Pahadon Ki Chai\n\nFood & Beverages\n\n* Delicious Hi-Tea & Snacks\n* Veg & Non-Veg Starters\n* Unlimited Buffet Spread\n* Drinks at the Bar\n\nEntertainment & Activities\n\n* Soulful Sufi Night 30th Dec\n* � Live Singing Performance (31st December)\n* DJ Night & Dance\n* Bonfire\n* Grand New Year Cake Cutting\n* Midnight Countdown to 2027\n* ⁠Unlimited � Drinks\n\n� Reservations & Enquiries: +91 7088500053/54/55\n\nLimited Bookings Available. Reserve your celebration in advance!",
     "startAt": "2026-12-30T13:00:00+05:30",
     "endAt": "2027-01-01T11:00:00+05:30",
     "venue": {
@@ -1137,7 +1244,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-party/200031324733444",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.618Z",
         "confidence": 0.75
       }
     ],
@@ -1147,8 +1254,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-19T18:33:13.736Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z"
+    "lastSeenAt": "2026-12-26T08:46:50.618Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.618Z"
   },
   {
     "id": "c53a0727f282ab7c",
@@ -1158,7 +1265,9 @@
     "startAt": "2026-12-31",
     "venue": {
       "name": "George Everest",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Mussoorie",
+      "areaFrom": "table"
     },
     "categories": [
       "Outdoors"
@@ -1216,7 +1325,7 @@
         "provider": "meetup",
         "url": "https://www.meetup.com/aws-sbg-at-uttaranchal-university/events/317851232/",
         "externalId": "317851232",
-        "checkedAt": "2026-12-26T05:34:14.483Z",
+        "checkedAt": "2026-12-26T08:47:15.479Z",
         "confidence": 0.9
       }
     ],
@@ -1226,14 +1335,14 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-21T22:08:16.179Z",
-    "lastSeenAt": "2026-12-26T05:34:14.483Z",
-    "lastCheckedAt": "2026-12-26T05:34:14.483Z"
+    "lastSeenAt": "2026-12-26T08:47:15.479Z",
+    "lastCheckedAt": "2026-12-26T08:47:15.479Z"
   },
   {
     "id": "0f12144fca282620",
     "slug": "new-year-2027",
     "title": "New Year 2027",
-    "description": "Get ready to ring in 2027 with the ultimate party experience in Dehradun! PADM&BILL brings you an extraordinary New Year's Eve celebration designed for partygoers, music lovers, and groups looking for the perfect way to step into the new year. Your entry pass grants full access to a high-energy dance floor, dynamic stage lighting, immersive event decor, and a live DJ spinning the hottest tracks to keep the energy soaring all night long. What Your Ticket Includes: Event Access: Guaranteed entry to the exclusive New Year 2027 celebration. Live DJ & Music: Non-stop party beats, countdown mixes, and live entertainment. Thematic Decor & Ambiance: Immersive festive lighting, stage setups, and party accessories. Midnight Countdown: A synchronized crowd celebration to welcome 2027 with confetti and high energy. Food & Beverages (A La Carte): Pay-As-You-Go F&B: Food and drinks are not tied to expensive mandatory ticket packages. Full Bar & Kitchen Access: Attendees can order their choice of appetizers, main courses, cocktails, and beverages directly from the venue's kitchen and bar menu throughout the night.",
+    "description": "Get ready to ring in 2027 with the ultimate party experience in Dehradun!\n\nPADM&BILL brings you an extraordinary New Year's Eve celebration designed for partygoers, music lovers, and groups looking for the perfect way to step into the new year.\n\nYour entry pass grants full access to a high-energy dance floor, dynamic stage lighting, immersive event decor, and a live DJ spinning the hottest tracks to keep the energy soaring all night long.\n\nWhat Your Ticket Includes:\n\nEvent Access: Guaranteed entry to the exclusive New Year 2027 celebration.\nLive DJ & Music: Non-stop party beats, countdown mixes, and live entertainment.\nThematic Decor & Ambiance: Immersive festive lighting, stage setups, and party accessories.\nMidnight Countdown: A synchronized crowd celebration to welcome 2027 with confetti and high energy.\n\nFood & Beverages (A La Carte):\n\nPay-As-You-Go F&B: Food and drinks are not tied to expensive mandatory ticket packages.\nFull Bar & Kitchen Access: Attendees can order their choice of appetizers, main courses, cocktails, and beverages directly from the venue's kitchen and bar menu throughout the night.",
     "startAt": "2026-12-31T15:44:00+05:30",
     "endAt": "2026-12-31T19:44:00+05:30",
     "venue": {
@@ -1262,13 +1371,13 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/new-year-2027/ET00524738",
         "externalId": "ET00524738",
-        "checkedAt": "2026-12-22T09:09:39.027Z",
+        "checkedAt": "2026-12-26T08:49:04.827Z",
         "confidence": 0.95
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-2027/3900030973684426",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -1278,8 +1387,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-02T09:30:21.827Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z"
+    "lastSeenAt": "2026-12-26T08:49:04.827Z",
+    "lastCheckedAt": "2026-12-26T08:49:04.827Z"
   },
   {
     "id": "33c98bf727f12334",
@@ -1290,7 +1399,9 @@
     "endAt": "2027-01-01T01:00:00+05:30",
     "venue": {
       "name": "ananda resort",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Herbertpur",
+      "areaFrom": "table"
     },
     "categories": [
       "Food"
@@ -1309,15 +1420,23 @@
       },
       {
         "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/under-the-sky-nye2027-dec-31-2026",
+        "url": "https://sortmyscene.com/event/under-the-sky-nye2027-dec-31-2026",
         "externalId": "6b2e42beebcd760954ba8bd9",
-        "checkedAt": "2026-12-26T05:37:41.927Z",
-        "confidence": 0.85
+        "checkedAt": "2026-12-26T08:50:14.153Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Tapri",
+          "address": "NH72, Matak Majri near, Herbertpur, Paonta Sahib, Uttarakhand 248142, India",
+          "geo": {
+            "lat": 30.42538,
+            "lng": 77.65103
+          }
+        }
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/under-the-sky-newyear-party-2027-tickets/80001005459392",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -1327,8 +1446,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-12-25T13:20:49.366Z",
-    "lastSeenAt": "2026-12-26T05:37:41.927Z",
-    "lastCheckedAt": "2026-12-26T05:37:41.927Z",
+    "lastSeenAt": "2026-12-26T08:50:14.153Z",
+    "lastCheckedAt": "2026-12-26T08:50:14.153Z",
     "sequence": 1,
     "modifiedAt": "2026-12-26T05:37:42.262Z"
   },
@@ -1368,7 +1487,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/never-have-i-ever-new-years-eve-party/4100031341382243",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -1378,8 +1497,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z",
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z",
     "sequence": 2,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -1421,13 +1540,13 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-party-in-dehradun/3900031076503438",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.618Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve/4100031054343037",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -1437,20 +1556,22 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-15T21:50:13.380Z",
-    "lastSeenAt": "2026-12-26T05:36:16.525Z",
-    "lastCheckedAt": "2026-12-26T05:36:16.525Z"
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z"
   },
   {
     "id": "5e2e8843418db53b",
     "slug": "new-year-celebration",
     "title": "New Year Celebration",
-    "description": "🔥 DEHRADUN, GET READY FOR AN EPIC NIGHT! 🥂 Welcome 2027 with the BIGGEST 31ST CELEBRATION at Phoenix Club, Suddhowala! 🎉 🎧 Electrifying Music | Amazing Vibes | Unforgettable Memories! 📍 Phoenix Club, Suddhowala, Dehradun 📞 Bookings & Enquiries: 7818017495 ✨ Let's make this New Year's Eve LEGENDARY! 🔥",
+    "description": "🔥 DEHRADUN, GET READY FOR AN EPIC NIGHT! 🥂\n\nWelcome 2027 with the BIGGEST 31ST CELEBRATION at Phoenix Club, Suddhowala! 🎉\n\n🎧 Electrifying Music | Amazing Vibes | Unforgettable Memories!\n\n📍 Phoenix Club, Suddhowala, Dehradun 📞 Bookings & Enquiries: 7818017495\n\n✨ Let's make this New Year's Eve LEGENDARY! 🔥",
     "startAt": "2026-12-31T19:00:00+05:30",
     "endAt": "2027-01-01T02:30:00+05:30",
     "venue": {
       "name": "Phoenix Dehradun",
-      "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India Dehradun",
+      "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
       "city": "Dehradun",
+      "area": "Sudhowala",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.34557,
         "lng": 77.93821
@@ -1466,15 +1587,23 @@
     "sources": [
       {
         "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/new-year-celebration-dec-31-2026",
+        "url": "https://sortmyscene.com/event/new-year-celebration-dec-31-2026",
         "externalId": "6b1918c730456843fad69a45",
-        "checkedAt": "2026-12-26T05:37:41.927Z",
-        "confidence": 0.85
+        "checkedAt": "2026-12-26T08:50:14.153Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Phoenix Dehradun",
+          "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
+          "geo": {
+            "lat": 30.34557,
+            "lng": 77.93821
+          }
+        }
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-celebration-dehradun-tickets/80001271077884",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -1484,22 +1613,24 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-09T15:04:09.490Z",
-    "lastSeenAt": "2026-12-26T05:37:41.927Z",
-    "lastCheckedAt": "2026-12-26T05:37:41.927Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-17T19:08:33.940Z"
+    "lastSeenAt": "2026-12-26T08:50:14.153Z",
+    "lastCheckedAt": "2026-12-26T08:50:14.153Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
   },
   {
     "id": "bafb53cccfdafa60",
     "slug": "celebration-by-the-hills",
     "title": "Celebration by the Hills",
-    "description": "The New Year`s Eve celebration Dehradun has been waiting for As the year draws to a close, celebrate beneath the stars amidst the hills of Dehradun with live music, festive indulgence, premium beverages and a magical countdown to the new beginnings. Live Band Performance by Street Jammers DJ Katch & Jerry Taking Over Midnight Unlimited Premium Pours Grand Dining Experience with Live Counters Dedicated Kids Play Zone Spectacular New Year Countdown Gather your loved ones and celebrate beneath the stars with unforgettable music, festive indulgence and a grand countdown against the stunning backdrop of the Dehradun hills.",
+    "description": "The New Year`s Eve celebration Dehradun has been waiting for\n\nAs the year draws to a close, celebrate beneath the stars amidst the hills of Dehradun with live music, festive indulgence, premium beverages and a magical countdown to the new beginnings.\n\nLive Band Performance by Street Jammers\nDJ Katch & Jerry Taking Over Midnight\nUnlimited Premium Pours\nGrand Dining Experience with Live Counters\nDedicated Kids Play Zone\nSpectacular New Year Countdown\n\nGather your loved ones and celebrate beneath the stars with unforgettable music, festive indulgence and a grand countdown against the stunning backdrop of the Dehradun hills.",
     "startAt": "2026-12-31T19:00:00+05:30",
     "endAt": "2027-01-01T01:00:00+05:30",
     "venue": {
       "name": "Le Meridien Resort and Spa: Dehradun",
       "address": "Santladevi Resorts, Mauja Galjwadi, Khabarwala, Santla Devi Mandir Marg, Dehradun, Uttarakhand 248003, India Dehradun",
       "city": "Dehradun",
+      "area": "Santla Devi",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3884,
         "lng": 78.0242
@@ -1524,7 +1655,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/celebration-by-the-hills/3900031310839600",
-        "checkedAt": "2026-12-26T05:33:47.889Z",
+        "checkedAt": "2026-12-26T08:46:50.614Z",
         "confidence": 0.75
       }
     ],
@@ -1534,8 +1665,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-10T16:58:18.164Z",
-    "lastSeenAt": "2026-12-26T05:33:47.889Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.889Z",
+    "lastSeenAt": "2026-12-26T08:46:50.614Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.614Z",
     "sequence": 1,
     "modifiedAt": "2026-12-17T19:08:33.940Z"
   },
@@ -1583,7 +1714,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-party-2027-dehradun-nye-eve-maya-farm/3900031000482049",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.618Z",
         "confidence": 0.75
       }
     ],
@@ -1593,8 +1724,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T00:08:41.223Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z",
+    "lastSeenAt": "2026-12-26T08:46:50.618Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.618Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
@@ -1602,7 +1733,7 @@
     "id": "b5a954e95e2899d7",
     "slug": "gitz-glam-new-year-gala",
     "title": "Gitz & Glam New Year Gala",
-    "description": "NEW YEAR'S EVE INCLUSIONS Welcome Drink Techno DJ Night Percussion & Live Dhol Dance & Entertainment Midnight Fire Show Bonfire Exquisite Buffet Menu Complimentary Alcoholic Beverage",
+    "description": "NEW YEAR'S EVE\n\nINCLUSIONS\n\nWelcome Drink\n\nTechno DJ Night\n\nPercussion & Live Dhol\n\nDance & Entertainment\n\nMidnight Fire Show\n\nBonfire\n\nExquisite Buffet Menu\n\nComplimentary Alcoholic Beverage",
     "startAt": "2026-12-31T19:30:00+05:30",
     "endAt": "2027-01-01T00:00:00+05:30",
     "venue": {
@@ -1627,7 +1758,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/gitz-and-glam-new-year-gala/3900031310836339",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -1637,8 +1768,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-17T19:06:35.616Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z"
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z"
   },
   {
     "id": "0f7ae43c220e00cf",
@@ -1667,7 +1798,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve-2027-the-ultimate-celebration/3900031290027159",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.620Z",
         "confidence": 0.75
       }
     ],
@@ -1677,8 +1808,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-12-15T21:50:13.381Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z",
+    "lastSeenAt": "2026-12-26T08:46:50.620Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.620Z",
     "sequence": 2,
     "modifiedAt": "2026-12-26T05:08:37.310Z"
   },
@@ -1686,16 +1817,18 @@
     "id": "1ef461285e46e853",
     "slug": "naya-daur-3-0-nye-2027",
     "title": "Naya Daur 3.0 | NYE 2027",
-    "description": "NAYA DAUR 3.0 - This New Year, Don't Just Count Down. Be Where It Happens. Some nights become memories. Some nights become stories you keep telling. NAYA DAUR 3.0 is coming to Vishram Resort, Kandoli, Dehradun this 31st December, bringing together music, winter vibes, great food and the energy of New Year's Eve - all in one unforgettable night. As the final hours of 2026 begin, step into an evening built for celebrating. Feel the music take over at the DJ Night, gather around the warmth of the bonfire, enjoy delicious snacks, beverages & dinner, and celebrate with a crowd that came for exactly one reason - to end the year memorably. What Awaits You This New Year's Eve: DJ Night Dance your way into 2027 as our DJ spins the perfect party beats all night long. Lavish Dinner Experience Indulge in a thoughtfully curated buffet featuring delicious flavors and crowd favorites. Unlimited food for 2 hours Bonfire & Fireworks Feel the warmth of a cozy bonfire and witness the sky light up with stunning fireworks. Fun Games & Engaging Activities Enjoy cheerful moments with interactive games designed for all age groups. Welcome Drinks Start the evening on a refreshing note with complimentary welcome beverages. 31 December 2026 - 8:00 PM onwards Vishram Resort, Kandoli, Dehradun Last year is almost over. The next one deserves a better beginning. Bring your people. Dress for the night. Come hungry, come ready to dance, and leave the ordinary plans behind. Don't be the one listening to the stories the next morning. Be the one telling yours. Be part of the night that has people asking: \"Wait... you were at NAYA DAUR?\" NAYA DAUR 3.0 - NYE 2027 Don't hear about it on January 1st. Be there on December 31st.",
+    "description": "NAYA DAUR 3.0 - This New Year, Don't Just Count Down. Be Where It Happens.\nSome nights become memories.\nSome nights become stories you keep telling.\n\nNAYA DAUR 3.0 is coming to Vishram Resort, Kandoli, Dehradun this 31st December, bringing together music, winter vibes, great food and the energy of New Year's Eve - all in one unforgettable night.\nAs the final hours of 2026 begin, step into an evening built for celebrating. Feel the music take over at the DJ Night, gather around the warmth of the bonfire, enjoy delicious snacks, beverages & dinner, and celebrate with a crowd that came for exactly one reason - to end the year memorably.\n\nWhat Awaits You This New Year's Eve:\nDJ Night\nDance your way into 2027 as our DJ spins the perfect party beats all night long.\nLavish Dinner Experience\nIndulge in a thoughtfully curated buffet featuring delicious flavors and crowd favorites.\nUnlimited food for 2 hours\nBonfire & Fireworks\nFeel the warmth of a cozy bonfire and witness the sky light up with stunning fireworks.\nFun Games & Engaging Activities\nEnjoy cheerful moments with interactive games designed for all age groups.\nWelcome Drinks\nStart the evening on a refreshing note with complimentary welcome beverages.\n\n31 December 2026 - 8:00 PM onwards\nVishram Resort, Kandoli, Dehradun\n\nLast year is almost over. The next one deserves a better beginning.\nBring your people. Dress for the night. Come hungry, come ready to dance, and leave the ordinary plans behind.\nDon't be the one listening to the stories the next morning. Be the one telling yours.\n\nBe part of the night that has people asking:\n\"Wait... you were at NAYA DAUR?\"\nNAYA DAUR 3.0 - NYE 2027\nDon't hear about it on January 1st. Be there on December 31st.",
     "startAt": "2026-12-31T20:00:00+05:30",
     "endAt": "2027-01-01T01:00:00+05:30",
     "venue": {
       "name": "Vishram resort",
-      "address": "Kandoli, Pondha, Near UPES University, Dehradun, Uttarakhand 248007, India Dehradun",
+      "address": "Pondha, Uttarakhand 248007, India",
       "city": "Dehradun",
+      "area": "Pondha",
+      "areaFrom": "text",
       "geo": {
-        "lat": 30.3808,
-        "lng": 77.9655
+        "lat": 30.38084,
+        "lng": 77.96546
       }
     },
     "categories": [
@@ -1709,15 +1842,23 @@
     "sources": [
       {
         "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/naya-daur-3-0-nye-2027-dec-31-2026",
+        "url": "https://sortmyscene.com/event/naya-daur-3-0-nye-2027-dec-31-2026",
         "externalId": "6b0efd677088fe12cd389263",
-        "checkedAt": "2026-12-26T05:37:41.927Z",
-        "confidence": 0.85
+        "checkedAt": "2026-12-26T08:50:14.154Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Vishram resort",
+          "address": "Pondha, Uttarakhand 248007, India",
+          "geo": {
+            "lat": 30.38084,
+            "lng": 77.96546
+          }
+        }
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/naya-daur-30-nye-2027/3900031199139447",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -1727,10 +1868,10 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-02T12:34:38.022Z",
-    "lastSeenAt": "2026-12-26T05:37:41.927Z",
-    "lastCheckedAt": "2026-12-26T05:37:41.927Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-03T16:43:18.895Z"
+    "lastSeenAt": "2026-12-26T08:50:14.154Z",
+    "lastCheckedAt": "2026-12-26T08:50:14.154Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-26T08:50:22.940Z"
   },
   {
     "id": "3f97e4b93efd580f",
@@ -1769,7 +1910,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/a-new-years-eve-mehfil-at-ministry-of-sound/3900031326663201",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.618Z",
         "confidence": 0.75
       }
     ],
@@ -1779,8 +1920,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T08:21:47.932Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z",
+    "lastSeenAt": "2026-12-26T08:46:50.618Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.618Z",
     "sequence": 1,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -1793,8 +1934,14 @@
     "endAt": "2027-01-01T00:30:00+05:30",
     "venue": {
       "name": "Granny's Den Resort",
-      "address": "",
-      "city": "Dehradun"
+      "address": "Maldevta Road, near Dehradun Defence College, Lwarkha, Kheri Mansingh, Uttarakhand, India",
+      "city": "Dehradun",
+      "area": "Maldevta",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.35891,
+        "lng": 78.14044
+      }
     },
     "categories": [
       "Music"
@@ -1807,10 +1954,18 @@
     "sources": [
       {
         "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/new-year-package-dec-31-2026",
+        "url": "https://sortmyscene.com/event/new-year-package-dec-31-2026",
         "externalId": "6b224681da875638dbadda35",
-        "checkedAt": "2026-12-26T05:37:41.927Z",
-        "confidence": 0.85
+        "checkedAt": "2026-12-26T08:50:14.154Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Granny's Den Resort",
+          "address": "Maldevta Road, near Dehradun Defence College, Lwarkha, Kheri Mansingh, Uttarakhand 249145, India",
+          "geo": {
+            "lat": 30.35891,
+            "lng": 78.14044
+          }
+        }
       }
     ],
     "verificationStatus": "review",
@@ -1819,8 +1974,10 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-16T13:35:56.216Z",
-    "lastSeenAt": "2026-12-26T05:37:41.927Z",
-    "lastCheckedAt": "2026-12-26T05:37:41.927Z"
+    "lastSeenAt": "2026-12-26T08:50:14.154Z",
+    "lastCheckedAt": "2026-12-26T08:50:14.154Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
   },
   {
     "id": "6380a41371178c90",
@@ -1833,6 +1990,8 @@
       "name": "Bollywood Bar & lounge",
       "address": "Dehradun",
       "city": "Dehradun",
+      "area": "Kaulagarh",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3389,
         "lng": 78.0193
@@ -1867,7 +2026,7 @@
     "id": "699546689fdbd8d0",
     "slug": "grand-new-year-celebration-ft-ikka",
     "title": "Grand New Year Celebration Ft. Ikka",
-    "description": "Get ready Dehradun Bid farewell to 2026 and welcome 2027 at the biggest New Year Eve celebration in the city GRAND NEW YEAR CELEBRATION WITH IKKA LIVE at Regal Manor, Dehradun Celebrate under the stars with an unforgettable night of music, entertainment and luxury hospitality.",
+    "description": "Get ready Dehradun Bid farewell to 2026 and welcome 2027 at the biggest New Year Eve celebration in the city\n\nGRAND NEW YEAR CELEBRATION WITH IKKA LIVE at Regal Manor, Dehradun Celebrate under the stars with an unforgettable night of music, entertainment and luxury hospitality.",
     "startAt": "2026-12-31T20:00:00+05:30",
     "endAt": "2027-01-01T00:00:00+05:30",
     "venue": {
@@ -1892,7 +2051,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/grand-new-year-celebration-ft-ikka/3900031345119609",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.618Z",
         "confidence": 0.75
       }
     ],
@@ -1902,8 +2061,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-22T09:08:04.440Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z"
+    "lastSeenAt": "2026-12-26T08:46:50.618Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.618Z"
   },
   {
     "id": "968e4510fb6fa763",
@@ -1957,13 +2116,13 @@
     "endAt": "2026-12-31T23:45:00+05:30",
     "venue": {
       "name": "Shugan Farms",
-      "address": "Mussoorie Road,adjoining Aryan School, Malsi,Dehradun, Uttarakhand 248014, India Dehradun",
+      "address": "Mussoorie Rd, adjoining Aryan School, Malsi, Dehradun, Uttarakhand 248009, India",
       "city": "Dehradun",
       "area": "Malsi",
       "areaFrom": "text",
       "geo": {
-        "lat": 30.379,
-        "lng": 78.0762
+        "lat": 30.37911,
+        "lng": 78.07618
       }
     },
     "categories": [
@@ -1978,15 +2137,23 @@
     "sources": [
       {
         "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/events/new-year-eve-2027-party-sizzle-in-the-drizzle-dec-31-2026",
+        "url": "https://sortmyscene.com/event/new-year-eve-2027-party-sizzle-in-the-drizzle-dec-31-2026",
         "externalId": "6b2a5c9bef27733033bcb194",
-        "checkedAt": "2026-12-26T05:37:41.927Z",
-        "confidence": 0.85
+        "checkedAt": "2026-12-26T08:50:14.154Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Shugan Farms",
+          "address": "Mussoorie Rd, adjoining Aryan School, Malsi, Dehradun, Uttarakhand 248009, India",
+          "geo": {
+            "lat": 30.37911,
+            "lng": 78.07618
+          }
+        }
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-eve-2027-sizzle-in-the-drizzle/3900031346775917",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.618Z",
         "confidence": 0.75
       }
     ],
@@ -1996,16 +2163,16 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-22T09:08:04.440Z",
-    "lastSeenAt": "2026-12-26T05:37:41.927Z",
-    "lastCheckedAt": "2026-12-26T05:37:41.927Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-22T20:31:22.262Z"
+    "lastSeenAt": "2026-12-26T08:50:14.154Z",
+    "lastCheckedAt": "2026-12-26T08:50:14.154Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-26T08:50:22.940Z"
   },
   {
     "id": "e80126144ddd0680",
     "slug": "meet-me-at-midnight-new-years-eve-party-2027",
     "title": "Meet Me at Midnight - New Years Eve Party 2027",
-    "description": "Ring in 2027 at Neelansh Restro Pub & Bar , Dehradun! Join us on 31 December 2026 for Meet Me at Midnight, a New Year's Eve party with great music, delicious food, refreshing drinks and a grand countdown to midnight. Dance to Bollywood hits and EDM beats, celebrate with friends and family, and welcome the new year in style at one of Dehradun's favourite spots. Venue : Neelansh Restro Pub & Bar, Rajpur Road, Jakhan, Dehradun Please drink responsibly. Say goodbye to 2026 and welcome 2027 with an unforgettable night!",
+    "description": "Ring in 2027 at Neelansh Restro Pub & Bar , Dehradun!\n\nJoin us on 31 December 2026 for Meet Me at Midnight, a New Year's Eve party with great music, delicious food, refreshing drinks and a grand countdown to midnight.\n\nDance to Bollywood hits and EDM beats, celebrate with friends and family, and welcome the new year in style at one of Dehradun's favourite spots.\n\nVenue : Neelansh Restro Pub & Bar, Rajpur Road, Jakhan, Dehradun\n\nPlease drink responsibly.\n\nSay goodbye to 2026 and welcome 2027 with an unforgettable night!",
     "startAt": "2026-12-31T20:00:00+05:30",
     "endAt": "2027-01-01T03:00:00+05:30",
     "venue": {
@@ -2031,7 +2198,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/meet-me-at-midnight-new-years-eve-party-2027/3900031346774256",
-        "checkedAt": "2026-12-26T05:33:47.891Z",
+        "checkedAt": "2026-12-26T08:46:50.617Z",
         "confidence": 0.75
       }
     ],
@@ -2041,14 +2208,14 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-22T09:08:04.439Z",
-    "lastSeenAt": "2026-12-26T05:33:47.891Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.891Z"
+    "lastSeenAt": "2026-12-26T08:46:50.617Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.617Z"
   },
   {
     "id": "028621dde680720a",
     "slug": "new-year-s-eve-2027-ft-dj-tara",
     "title": "New Year's Eve 2027 ft. DJ Tara",
-    "description": "Get ready to welcome 2027 with an electrifying New Years Eve celebration as Studio XO Dehradun presents NYE 2027 featuring DJ Tara. Step into a night filled with high energy beats, infectious music and an unforgettable party atmosphere. Featuring DJ Tara, get ready to dance, celebrate and count down to the new year with music that keeps the energy alive all night. With a vibrant setting and the excitement of New Years Eve, this is your chance to leave the old year behind and welcome new beginnings with your favourite people. Join us on Thursday, 31 December 2026, from 8:00 PM onwards at Studio XO Dehradun for a spectacular New Years Eve celebration. Gather your friends, hit the dance floor and make your final night of 2026 one to remember!",
+    "description": "Get ready to welcome 2027 with an electrifying New Years Eve celebration as Studio XO Dehradun presents NYE 2027 featuring DJ Tara.\n\nStep into a night filled with high energy beats, infectious music and an unforgettable party atmosphere. Featuring DJ Tara, get ready to dance, celebrate and count down to the new year with music that keeps the energy alive all night.\n\nWith a vibrant setting and the excitement of New Years Eve, this is your chance to leave the old year behind and welcome new beginnings with your favourite people.\n\nJoin us on Thursday, 31 December 2026, from 8:00 PM onwards at Studio XO Dehradun for a spectacular New Years Eve celebration.\n\nGather your friends, hit the dance floor and make your final night of 2026 one to remember!",
     "startAt": "2026-12-31T20:30:00+05:30",
     "endAt": "2027-01-01T00:00:00+05:30",
     "venue": {
@@ -2073,7 +2240,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve-2027-ft-dj-tara/3900031314251448",
-        "checkedAt": "2026-12-26T05:33:47.891Z",
+        "checkedAt": "2026-12-26T08:46:50.616Z",
         "confidence": 0.75
       }
     ],
@@ -2083,14 +2250,14 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-17T19:06:35.615Z",
-    "lastSeenAt": "2026-12-26T05:33:47.891Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.891Z"
+    "lastSeenAt": "2026-12-26T08:46:50.616Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.616Z"
   },
   {
     "id": "66a37e6093725d11",
     "slug": "new-year-fiesta-at-the-needam",
     "title": "New Year Fiesta at The Needam",
-    "description": "NEW YEAR FIESTA 2027 The Needam Resort, Maldevta, Dehradun Celebrate the arrival of 2027 amidst the beautiful surroundings of Maldevta at The Needam Resort`s most awaited New Year`s Eve celebration. WHAT AWAITS YOU Lavish Snacks and Soft Drinks Grand Gala Dinner DJ Party and Dance Bonfire Evening Exciting Games and Prizes Cake Cutting and Fireworks WHY THE NEEDAM The Most Family Centric New Year Party in Town A Perfect Celebration for Families and Couples Music, Dance, Food and Togetherness Celebrate, Relax and Create Wonderful Memories ENTRY AND TICKET DETAILS Exclusive Couple Entry One Ticket for Two Ticket Price INR 3500 Per Couple ADDITIONAL FACILITIES Free Parking Free Wi-Fi VENUE The Needam Resort Village Bharwakatal, Maldevta, Dehradun Book your couple entry now. Limited entries available.",
+    "description": "NEW YEAR FIESTA 2027\n\nThe Needam Resort, Maldevta, Dehradun\n\nCelebrate the arrival of 2027 amidst the beautiful surroundings of Maldevta at The Needam Resort`s most awaited New Year`s Eve celebration.\n\nWHAT AWAITS YOU\n\nLavish Snacks and Soft Drinks\n\nGrand Gala Dinner\n\nDJ Party and Dance\n\nBonfire Evening\n\nExciting Games and Prizes\n\nCake Cutting and Fireworks\n\nWHY THE NEEDAM\n\nThe Most Family Centric New Year Party in Town\n\nA Perfect Celebration for Families and Couples\n\nMusic, Dance, Food and Togetherness\n\nCelebrate, Relax and Create Wonderful Memories\n\nENTRY AND TICKET DETAILS\n\nExclusive Couple Entry\n\nOne Ticket for Two\n\nTicket Price INR 3500 Per Couple\n\nADDITIONAL FACILITIES\n\nFree Parking\n\nFree Wi-Fi\n\nVENUE\n\nThe Needam Resort\n\nVillage Bharwakatal, Maldevta, Dehradun\n\nBook your couple entry now. Limited entries available.",
     "startAt": "2026-12-31T21:00:00+05:30",
     "endAt": "2027-01-01T01:15:00+05:30",
     "venue": {
@@ -2118,7 +2285,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-fiesta-at-the-needam/3900031354296112",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -2128,8 +2295,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-22T20:27:33.977Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z"
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z"
   },
   {
     "id": "9ec97d4349348362",
@@ -2167,7 +2334,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/the-delis-year-end-affair/4100031343479214",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.620Z",
         "confidence": 0.75
       }
     ],
@@ -2177,8 +2344,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T00:10:55.213Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z",
+    "lastSeenAt": "2026-12-26T08:46:50.620Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.620Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T22:10:03.033Z"
   },
@@ -2186,7 +2353,7 @@
     "id": "ea8c502be46fb1f2",
     "slug": "doon-s-biggest-new-year-takeover-ft-gabru-boys",
     "title": "Doon's Biggest New Year Takeover ft. Gabru Boys",
-    "description": "One last night of 2026. One massive celebration. One unforgettable countdown. Step into 2027 with Doon's Biggest New Year Takeover at CHICA, featuring the city's favourite Punjabi duo, Gabru Boys. Experience electrifying Punjabi beats, high-energy performances, a buzzing dance floor and an extraordinary festive atmosphere. Gather your favourite people and get ready to end the year on the highest note possible. From the first beat to the midnight countdown, this is where Dehradun celebrates. Date: Thursday, 31 December 2026 Time: 9 PM onwards Venue: CHICA, 210 Pranav Tower, Opp. GRD, Rajpur Road, Dehradun Artist: Gabru Boys Secure your tickets and make your first memory of 2027 an unforgettable one!",
+    "description": "One last night of 2026. One massive celebration. One unforgettable countdown.\nStep into 2027 with Doon's Biggest New Year Takeover at CHICA, featuring the city's favourite Punjabi duo, Gabru Boys.\nExperience electrifying Punjabi beats, high-energy performances, a buzzing dance floor and an extraordinary festive atmosphere. Gather your favourite people and get ready to end the year on the highest note possible.\nFrom the first beat to the midnight countdown, this is where Dehradun celebrates.\n\nDate: Thursday, 31 December 2026\nTime: 9 PM onwards\nVenue: CHICA, 210 Pranav Tower, Opp. GRD, Rajpur Road, Dehradun\nArtist: Gabru Boys\nSecure your tickets and make your first memory of 2027 an unforgettable one!",
     "startAt": "2026-12-31T21:00:00+05:30",
     "endAt": "2027-01-01T00:00:00+05:30",
     "venue": {
@@ -2211,7 +2378,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/doons-biggest-new-year-takeover-ft-gabru-boys/3900031246618002",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.618Z",
         "confidence": 0.75
       }
     ],
@@ -2221,14 +2388,14 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-09T00:49:44.940Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z"
+    "lastSeenAt": "2026-12-26T08:46:50.618Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.618Z"
   },
   {
     "id": "77160a42cf7f1165",
     "slug": "11-59-run",
     "title": "11:59 Run",
-    "description": "11:59 RUN Run into a new year. Literally. What if your New Year's Eve celebration began with a run and ended with an unforgettable midnight countdown? 11:59 Run is a one-of-a-kind night running experience where you begin your journey in the old year and cross the finish line in the new one. Get ready for an evening filled with music, energy, neon lights and the excitement of celebrating New Year's Eve in a completely different way. Wear your neon wristbands, gather with fellow runners and get moving as the night comes alive. Along the route, music checkpoints and countdown installations will keep the energy going. As midnight approaches, make your way towards a giant illuminated finish line, where everyone comes together for the final countdown. Cross into the new year surrounded by music, lights and a crowd celebrating the same moment. WHAT TO EXPECT A special night-time running experience. Neon wristbands for participants. Music checkpoints along the route. Countdown installations and illuminated experiences. A giant illuminated finish line. A collective midnight countdown. A New Year's celebration with fellow participants. THE EXPERIENCE This is not a race about speed or competition. It is about being part of a shared moment, moving together and welcoming the new year in a way you will remember. WHO CAN JOIN Anyone who enjoys running, walking or being part of a high-energy community experience. Participants should be comfortable covering the selected event route. IMPORTANT INFORMATION The event will follow a designated route with controlled timings and organised safety arrangements. Final route details, start instructions and participant guidelines will be shared before the event. Start in the old year. Finish in the new one. Make midnight count.",
+    "description": "11:59 RUN\n\nRun into a new year. Literally.\n\nWhat if your New Year's Eve celebration began with a run and ended with an unforgettable midnight countdown?\n\n11:59 Run is a one-of-a-kind night running experience where you begin your journey in the old year and cross the finish line in the new one.\n\nGet ready for an evening filled with music, energy, neon lights and the excitement of celebrating New Year's Eve in a completely different way.\n\nWear your neon wristbands, gather with fellow runners and get moving as the night comes alive. Along the route, music checkpoints and countdown installations will keep the energy going. As midnight approaches, make your way towards a giant illuminated finish line, where everyone comes together for the final countdown.\n\nCross into the new year surrounded by music, lights and a crowd celebrating the same moment.\n\nWHAT TO EXPECT\n\nA special night-time running experience.\nNeon wristbands for participants.\nMusic checkpoints along the route.\nCountdown installations and illuminated experiences.\nA giant illuminated finish line.\nA collective midnight countdown.\nA New Year's celebration with fellow participants.\n\nTHE EXPERIENCE\n\nThis is not a race about speed or competition. It is about being part of a shared moment, moving together and welcoming the new year in a way you will remember.\n\nWHO CAN JOIN\n\nAnyone who enjoys running, walking or being part of a high-energy community experience. Participants should be comfortable covering the selected event route.\n\nIMPORTANT INFORMATION\n\nThe event will follow a designated route with controlled timings and organised safety arrangements. Final route details, start instructions and participant guidelines will be shared before the event.\n\nStart in the old year. Finish in the new one. Make midnight count.",
     "startAt": "2026-12-31T23:59:00+05:30",
     "endAt": "2027-01-01T00:59:00+05:30",
     "venue": {
@@ -2256,7 +2423,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/11-59-run/3900031259790005",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -2266,8 +2433,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-10T16:58:18.168Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z",
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z",
     "sequence": 1,
     "modifiedAt": "2026-12-13T16:13:17.624Z"
   },
@@ -2275,13 +2442,15 @@
     "id": "61fc68e0e2c1f49b",
     "slug": "gulabi-kantha-trek-2027-5-day-snow-trek-from-dehradun",
     "title": "Gulabi Kantha Trek 2027: 5-Day Snow Trek from Dehradun",
-    "description": "Have five days in January? Gulabi Kantha is a winter trek in the Yamuna Valley, on the Yamunotri side of Uttarakhand. You start from Nishni village, walk up through pine, oak and maple forest, sleep three nights in tents, and climb to a 13,200 ft top. It gets fewer trekkers than Kedarkantha, so the trail stays quieter. Quick Facts Duration: 5 days, Dehradun to Dehradun Highest point: Gulabi Kantha summit, 13,200 ft Trek distance: About 24 km Difficulty: Moderate Base village: Rana Chatti, 160 km from Dehradun Night stay: 1 night in a guest house or homestay, 3 nights in tents Group size: 12 people at most Pickup: 7:30 AM, Prince Chowk, near Dehradun Railway Station Trek fee: Rs 10,500 per person + 5% GST 2027 Start Dates January: 1, 2, 3, 9, 10, 16, 17, 23, 24 Day by Day Day 1: Drive from Dehradun to Rana Chatti (160 km, about 6 hours, 6,660 ft). Dinner. Night in a guest house or homestay. Day 2: Drive 12 km to Nishni, then walk 3 km to Kandola Chhani (8,900 ft) through pine and maple forest. All meals. Night in tents. Day 3: Walk 6 km up to Seema Thatch (11,400 ft), about 6 to 7 hours. All meals. Night in tents. Day 4: Summit day. Climb to Gulabi Kantha (13,200 ft) in about 4 hours, then walk down to Kandola Chhani (8,900 ft). 12 km and about 10 hours in all. All meals. Night in tents. Day 5: Walk 3 km down to Nishni, about 2 hours, and drive back to Dehradun. Breakfast. What You Can See on a Clear Day Bandarpunch, Chaukhamba and the ridges around Bali Pass and Fachu Kandi Pass. Will There Be Snow? Snow usually reaches the upper trail from late December, and January and February have the most of it. Every winter is different, so snow on a fixed date cannot be promised. Fresh snow also makes the last climb harder and slower. What Is Included Guest house or homestay at Rana Chatti, tents on the trek (two people share one tent) Sleeping bags and foam mattresses Vegetarian meals with egg, from Day 1 dinner to Day 5 breakfast Trek leader, local guide, cook and support staff Microspikes, gaiters and other safety gear Medical kit and oxygen cylinders Forest entry charges for Indian nationals Free cloakroom for extra luggage Not Included 5% GST Transport from Dehradun and back: Rs 1,500 per person Trek insurance: Rs 250 Backpack offloading, if you need it Extra cost if bad weather makes us use the buffer day Jackets, shoes and other personal gear Tips and personal expenses What to Carry Waterproof shoes with a good grip Thermals, a fleece, a padded jacket and a windproof jacket Waterproof gloves, a warm cap and 3 pairs of socks Trekking poles, sunglasses and sunscreen Headlamp, water bottle, lunch box and power bank Backpack with a rain cover ID proof, medical fitness certificate and your own medicines Who It Suits Beginners who are already fit and want a proper summit day Trekkers who like a quieter trail People who enjoy photographing snow and ridges Who Should Skip It Anyone with a serious heart, breathing or other medical condition Anyone not ready for one long day of about 10 hours on foot Anyone who will not be comfortable in a basic winter camp Book Your Seat Choose a date on our Gulabi Kantha page. Book it with our team. Get your confirmation from us. https://cdn2.allevents.in/thumbs/live6b2e0e5d27c61.jpg https://www.himalayashelter.com/trek/gulabi-kantha-trek Not ready to book yet? Tap the star at the top of this page to get updates on this trek. Registering on AllEvents alone does not confirm your seat. Call or WhatsApp: +91 94583 86006",
+    "description": "Have five days in January? Gulabi Kantha is a winter trek in the Yamuna Valley, on the Yamunotri side of Uttarakhand. You start from Nishni village, walk up through pine, oak and maple forest, sleep three nights in tents, and climb to a 13,200 ft top. It gets fewer trekkers than Kedarkantha, so the trail stays quieter.\n\nQuick Facts\n\n• Duration: 5 days, Dehradun to Dehradun\n• Highest point: Gulabi Kantha summit, 13,200 ft\n• Trek distance: About 24 km\n• Difficulty: Moderate\n• Base village: Rana Chatti, 160 km from Dehradun\n• Night stay: 1 night in a guest house or homestay, 3 nights in tents\n• Group size: 12 people at most\n• Pickup: 7:30 AM, Prince Chowk, near Dehradun Railway Station\n• Trek fee: Rs 10,500 per person + 5% GST\n\n2027 Start Dates\n\n• January: 1, 2, 3, 9, 10, 16, 17, 23, 24\n\nDay by Day\n\n• Day 1: Drive from Dehradun to Rana Chatti (160 km, about 6 hours, 6,660 ft). Dinner. Night in a guest house or homestay.\n• Day 2: Drive 12 km to Nishni, then walk 3 km to Kandola Chhani (8,900 ft) through pine and maple forest. All meals. Night in tents.\n• Day 3: Walk 6 km up to Seema Thatch (11,400 ft), about 6 to 7 hours. All meals. Night in tents.\n• Day 4: Summit day. Climb to Gulabi Kantha (13,200 ft) in about 4 hours, then walk down to Kandola Chhani (8,900 ft). 12 km and about 10 hours in all. All meals. Night in tents.\n• Day 5: Walk 3 km down to Nishni, about 2 hours, and drive back to Dehradun. Breakfast.\n\nWhat You Can See on a Clear Day\nBandarpunch, Chaukhamba and the ridges around Bali Pass and Fachu Kandi Pass.\n\nWill There Be Snow?\nSnow usually reaches the upper trail from late December, and January and February have the most of it. Every winter is different, so snow on a fixed date cannot be promised. Fresh snow also makes the last climb harder and slower.\n\nWhat Is Included\n\n• Guest house or homestay at Rana Chatti, tents on the trek (two people share one tent)\n• Sleeping bags and foam mattresses\n• Vegetarian meals with egg, from Day 1 dinner to Day 5 breakfast\n• Trek leader, local guide, cook and support staff\n• Microspikes, gaiters and other safety gear\n• Medical kit and oxygen cylinders\n• Forest entry charges for Indian nationals\n• Free cloakroom for extra luggage\n\nNot Included\n\n• 5% GST\n• Transport from Dehradun and back: Rs 1,500 per person\n• Trek insurance: Rs 250\n• Backpack offloading, if you need it\n• Extra cost if bad weather makes us use the buffer day\n• Jackets, shoes and other personal gear\n• Tips and personal expenses\n\nWhat to Carry\n\n• Waterproof shoes with a good grip\n• Thermals, a fleece, a padded jacket and a windproof jacket\n• Waterproof gloves, a warm cap and 3 pairs of socks\n• Trekking poles, sunglasses and sunscreen\n• Headlamp, water bottle, lunch box and power bank\n• Backpack with a rain cover\n• ID proof, medical fitness certificate and your own medicines\n\nWho It Suits\n\n• Beginners who are already fit and want a proper summit day\n• Trekkers who like a quieter trail\n• People who enjoy photographing snow and ridges\n\nWho Should Skip It\n\n• Anyone with a serious heart, breathing or other medical condition\n• Anyone not ready for one long day of about 10 hours on foot\n• Anyone who will not be comfortable in a basic winter camp\n\nBook Your Seat\n\n• Choose a date on our Gulabi Kantha page.\n• Book it with our team.\n• Get your confirmation from us.\n\nhttps://cdn2.allevents.in/thumbs/live6b2e0e5d27c61.jpg\n\nhttps://www.himalayashelter.com/trek/gulabi-kantha-trek\n\nNot ready to book yet? Tap the star at the top of this page to get updates on this trek.\n\nRegistering on AllEvents alone does not confirm your seat.\nCall or WhatsApp: +91 94583 86006",
     "startAt": "2027-01-01",
     "endAt": "2027-01-01",
     "venue": {
       "name": "Prince Chowk, near Dehradun Railway Station",
       "address": "Prince Chowk, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
+      "area": "Prince Chowk",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.31532,
         "lng": 78.03738
@@ -2300,7 +2469,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/gulabi-kantha-trek-2027-5-day-snow-trek-from-dehradun-tickets/80001266109330",
-        "checkedAt": "2026-12-26T05:33:47.894Z",
+        "checkedAt": "2026-12-26T08:46:50.621Z",
         "confidence": 0.75
       }
     ],
@@ -2310,8 +2479,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-25T09:10:44.394Z",
-    "lastSeenAt": "2026-12-26T05:33:47.894Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.894Z",
+    "lastSeenAt": "2026-12-26T08:46:50.621Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.621Z",
     "sequence": 1,
     "modifiedAt": "2026-12-25T19:58:06.536Z"
   },
@@ -2319,13 +2488,15 @@
     "id": "9d7bafc12b112d63",
     "slug": "nag-tibba-trek-2027-2-day-weekend-trek-from-dehradun",
     "title": "Nag Tibba Trek 2027: 2-Day Weekend Trek from Dehradun",
-    "description": "Only free for a weekend? Nag Tibba is a two-day trek close to Dehradun. You walk up through oak and rhododendron forest, sleep one night in a tent, and reach a 9,915 ft top with a wide view of the snow peaks the next morning. It is graded easy, so it works well as a first Himalayan trek. Quick Facts Duration: 2 days, Dehradun to Dehradun Highest point: Nag Tibba Top, 9,915 ft Difficulty: Easy, good for beginners Base village: Pantwari, 85 km from Dehradun Night stay: Tent at Kathian Campsite Group size: 12 people at most Pickup point: Prince Chowk, near Dehradun Railway Station Trek fee: Rs 4,200 per person + 5% GST 2027 Start Dates January: 1, 2, 3, 9, 10, 16 February: 6, 13, 20, 27 March: 6, 13, 20, 27 Day by Day Day 1: Drive from Dehradun to Pantwari (85 km, 3 to 4 hours). Walk up through forest and village trails to Kathian Campsite. Lunch, evening snacks and dinner. Night in tents. Day 2: Start early for Nag Tibba Top (9,915 ft). The last part is a bit steep. After time at the top, walk down to Pantwari and drive back to Dehradun. Breakfast and lunch. What You Can See on a Clear Day Bandarpunch, Swargarohini, Kala Nag (Black Peak), Srikantha and the Gangotri peaks. Will There Be Snow? January usually has the most snow of the year here, and February often brings fresh spells. In March, snow is mostly left in patches near the top. Every winter is different, so snow on a fixed date cannot be promised. How Cold Is It? January: 6 to 10°C by day, -4 to 1°C at night February: 7 to 11°C by day, -3 to 2°C at night March: 11 to 15°C by day, 1 to 5°C at night What Is Included Tent stay and camping equipment Meals from Day 1 lunch to Day 2 lunch Guide, cook and support staff Forest permits Free cloakroom for extra luggage Not Included 5% GST Transport from Dehradun and back: Rs 1,000 per person Trek insurance: Rs 100 Backpack offloading, if you need it Hotel stay in Dehradun, tips and personal expenses What to Carry Waterproof shoes with a good grip Thermals, a fleece, a padded jacket and a windproof layer Waterproof gloves, a warm cap and sunglasses Headlamp, water bottle, sunscreen and power bank Backpack with a rain cover ID proof, medical fitness certificate and your own medicines Who It Suits First-time trekkers with basic fitness Families with children who walk well Solo travellers and friends with only a weekend Who Should Skip It Anyone with a knee problem Anyone with a heart condition or asthma Book Your Seat Choose a date on our Nag Tibba page. Book it with our team. Get your confirmation from us. https://cdn2.allevents.in/thumbs/live6b2e0adf70abb.jpg https://www.himalayashelter.com/trek/nag-tibba-trek Not ready to book yet? Tap the star at the top of this page to get updates on this trek. Registering on AllEvents alone does not confirm your seat. Call or WhatsApp: +91 94583 86006",
+    "description": "Only free for a weekend? Nag Tibba is a two-day trek close to Dehradun. You walk up through oak and rhododendron forest, sleep one night in a tent, and reach a 9,915 ft top with a wide view of the snow peaks the next morning. It is graded easy, so it works well as a first Himalayan trek.\n\nQuick Facts\n\n• Duration: 2 days, Dehradun to Dehradun\n• Highest point: Nag Tibba Top, 9,915 ft\n• Difficulty: Easy, good for beginners\n• Base village: Pantwari, 85 km from Dehradun\n• Night stay: Tent at Kathian Campsite\n• Group size: 12 people at most\n• Pickup point: Prince Chowk, near Dehradun Railway Station\n• Trek fee: Rs 4,200 per person + 5% GST\n\n2027 Start Dates\n\n• January: 1, 2, 3, 9, 10, 16\n• February: 6, 13, 20, 27\n• March: 6, 13, 20, 27\n\nDay by Day\n\n• Day 1: Drive from Dehradun to Pantwari (85 km, 3 to 4 hours). Walk up through forest and village trails to Kathian Campsite. Lunch, evening snacks and dinner. Night in tents.\n• Day 2: Start early for Nag Tibba Top (9,915 ft). The last part is a bit steep. After time at the top, walk down to Pantwari and drive back to Dehradun. Breakfast and lunch.\n\nWhat You Can See on a Clear Day\nBandarpunch, Swargarohini, Kala Nag (Black Peak), Srikantha and the Gangotri peaks.\n\nWill There Be Snow?\nJanuary usually has the most snow of the year here, and February often brings fresh spells. In March, snow is mostly left in patches near the top. Every winter is different, so snow on a fixed date cannot be promised.\n\nHow Cold Is It?\n\n• January: 6 to 10°C by day, -4 to 1°C at night\n• February: 7 to 11°C by day, -3 to 2°C at night\n• March: 11 to 15°C by day, 1 to 5°C at night\n\nWhat Is Included\n\n• Tent stay and camping equipment\n• Meals from Day 1 lunch to Day 2 lunch\n• Guide, cook and support staff\n• Forest permits\n• Free cloakroom for extra luggage\n\nNot Included\n\n• 5% GST\n• Transport from Dehradun and back: Rs 1,000 per person\n• Trek insurance: Rs 100\n• Backpack offloading, if you need it\n• Hotel stay in Dehradun, tips and personal expenses\n\nWhat to Carry\n\n• Waterproof shoes with a good grip\n• Thermals, a fleece, a padded jacket and a windproof layer\n• Waterproof gloves, a warm cap and sunglasses\n• Headlamp, water bottle, sunscreen and power bank\n• Backpack with a rain cover\n• ID proof, medical fitness certificate and your own medicines\n\nWho It Suits\n\n• First-time trekkers with basic fitness\n• Families with children who walk well\n• Solo travellers and friends with only a weekend\n\nWho Should Skip It\n\n• Anyone with a knee problem\n• Anyone with a heart condition or asthma\n\nBook Your Seat\n\n• Choose a date on our Nag Tibba page.\n• Book it with our team.\n• Get your confirmation from us.\n\nhttps://cdn2.allevents.in/thumbs/live6b2e0adf70abb.jpg\n\nhttps://www.himalayashelter.com/trek/nag-tibba-trek\n\nNot ready to book yet? Tap the star at the top of this page to get updates on this trek.\nRegistering on AllEvents alone does not confirm your seat.\nCall or WhatsApp: +91 94583 86006",
     "startAt": "2027-01-01T00:00:00+05:30",
     "endAt": "2027-03-27T07:30:00+05:30",
     "venue": {
       "name": "Prince Chowk, near Dehradun Railway Station",
       "address": "Prince Chowk, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
+      "area": "Prince Chowk",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.31532,
         "lng": 78.03738
@@ -2344,7 +2515,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/nag-tibba-trek-2027-2-day-weekend-trek-from-dehradun-tickets/80003488610260",
-        "checkedAt": "2026-12-26T05:33:47.894Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -2354,8 +2525,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-25T09:10:44.392Z",
-    "lastSeenAt": "2026-12-26T05:33:47.894Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.894Z"
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z"
   },
   {
     "id": "f10196226db0eefd",
@@ -2503,7 +2674,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/husband-material-by-badal-sharma/3900031254395150",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -2513,8 +2684,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-12-10T16:58:18.168Z",
-    "lastSeenAt": "2026-12-26T05:33:47.893Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.893Z",
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z",
     "sequence": 2,
     "modifiedAt": "2026-12-26T05:10:53.823Z"
   },
@@ -2588,7 +2759,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/yoga-teacher-training-in-dehradun-india-tickets/80006820379596",
-        "checkedAt": "2026-12-26T05:33:47.894Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -2598,8 +2769,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-26T05:33:47.894Z",
-    "lastSeenAt": "2026-12-26T05:33:47.894Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.894Z"
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z"
   },
   {
     "id": "f20bccfb2aab3136",
@@ -2638,8 +2809,7 @@
     },
     "firstSeenAt": "2026-12-25T09:10:44.394Z",
     "lastSeenAt": "2026-12-25T09:10:44.394Z",
-    "lastCheckedAt": "2026-12-25T09:10:44.394Z",
-    "missedRuns": 2
+    "lastCheckedAt": "2026-12-26T08:50:22.941Z"
   },
   {
     "id": "2fab1e61d2c41de7",
@@ -2652,6 +2822,8 @@
       "name": "Kunwar Yoga Classes | Yoga Classes in Dehradun | Yoga Course in Dehradun | Yoga Teacher Training in Dehradun",
       "address": "Mahadev Residency Dehradun",
       "city": "Dehradun",
+      "area": "Dharampur",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.30182,
         "lng": 78.04977
@@ -2669,7 +2841,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-begin-your-journey-to-mindful/100002007059246234",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -2679,27 +2851,70 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-17T19:06:35.618Z",
-    "lastSeenAt": "2026-12-26T05:33:47.893Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.893Z",
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T09:10:36.702Z"
   },
   {
-    "id": "34aca6cf77b91209",
-    "slug": "100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga",
+    "id": "baf8a5ad18abef4c",
+    "slug": "200-hour-yoga-teacher-training-in-dehradun-india-january-2027",
     "title": "200 Hour Yoga Teacher Training in Dehradun, India | January 2027",
-    "description": "Join Kunwar Yoga’s 200 Hour Yoga Teacher Training in Dehradun from 5–20 January 2027. Learn Hatha, Ashtanga, meditation and pranayama. About this Event Begin your journey towards becoming a yoga teacher with the , India , organised by Kunwar Yoga, a Yoga Alliance registered school (RYS 200). This comprehensive programme is designed for beginners, intermediate practitioners and aspiring yoga instructors. Develop your personal practice, explore traditional yogic wisdom and gain practical teaching skills under experienced instructors in the peaceful Himalayan surroundings of Dehradun. Event Highlights: Traditional Hatha and Ashtanga Yoga Yoga postures, alignment and adjustments Meditation and pranayama Yoga philosophy, anatomy and physiology Teaching methodology and practical training Ayurveda and yogic lifestyle Aerial yoga session Residential and non-residential packages Sattvic meals with residential packages 200 Hour Yoga Teacher Training completion certificate Event Details: Organiser: Kunwar Yoga Start Date: 5 January 2027 End Date: 29 January 2027 Location: Dehradun, Uttarakhand, India Course Fee: Starting from ₹17,500 WhatsApp: +91 79062 13478 Email: a3Vud2FyICEgYWppdGVzaCB8IGdtYWlsICEgY29t Deepen your yoga knowledge, develop your teaching confidence and embrace a balanced yogic lifestyle. For registration and complete course information, visit 200 Hour Yoga Teacher Training in Dehradun.",
-    "startAt": "2027-01-05T10:00:00+05:30",
-    "endAt": "2027-01-29T12:00:00+05:30",
+    "description": "",
+    "startAt": "2027-01-05",
+    "endAt": "2027-01-29",
     "venue": {
       "name": "Kunwar Yoga Classes | Yoga Classes in Dehradun | Yoga Course in Dehradun | Yoga Teacher Training in Dehradun",
       "address": "Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand, India. 248001 Dehradun",
       "city": "Dehradun",
       "area": "Dharampur",
-      "areaFrom": "text",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.30215,
         "lng": 78.0499
+      }
+    },
+    "categories": [
+      "Workshop",
+      "Wellness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z"
+  },
+  {
+    "id": "34aca6cf77b91209",
+    "slug": "100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga",
+    "title": "200 Hour Yoga Teacher Training Course in Dehradun, India – Kunwar Yoga 2027",
+    "description": "Join Kunwar Yoga’s 200 Hour Yoga Teacher Training in Dehradun from 5–20 January 2027. Learn Hatha, Ashtanga, meditation and pranayama. About this Event Begin your journey towards becoming a yoga teacher with the , India , organised by Kunwar Yoga, a Yoga Alliance registered school (RYS 200). This comprehensive programme is designed for beginners, intermediate practitioners and aspiring yoga instructors. Develop your personal practice, explore traditional yogic wisdom and gain practical teaching skills under experienced instructors in the peaceful Himalayan surroundings of Dehradun. Event Highlights: Traditional Hatha and Ashtanga Yoga Yoga postures, alignment and adjustments Meditation and pranayama Yoga philosophy, anatomy and physiology Teaching methodology and practical training Ayurveda and yogic lifestyle Aerial yoga session Residential and non-residential packages Sattvic meals with residential packages 200 Hour Yoga Teacher Training completion certificate Event Details: Organiser: Kunwar Yoga Start Date: 5 January 2027 End Date: 29 January 2027 Location: Dehradun, Uttarakhand, India Course Fee: Starting from ₹17,500 WhatsApp: +91 79062 13478 Email: a3Vud2FyICEgYWppdGVzaCB8IGdtYWlsICEgY29t Deepen your yoga knowledge, develop your teaching confidence and embrace a balanced yogic lifestyle. For registration and complete course information, visit 200 Hour Yoga Teacher Training in Dehradun.",
+    "startAt": "2027-01-05T10:00:00+05:30",
+    "endAt": "2027-01-29T12:00:00+05:30",
+    "venue": {
+      "name": "Kunwar Yoga Classes | Yoga Classes in Dehradun | Yoga Course in Dehradun | Yoga Teacher Training in Dehradun",
+      "address": "Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "area": "Dharampur",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.30182,
+        "lng": 78.04977
       }
     },
     "categories": [
@@ -2716,13 +2931,13 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga-tickets/80002325146994",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.620Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-course-in-dehradun-india-kunwar-yoga-2027-tickets/80003782657300",
-        "checkedAt": "2026-12-26T05:33:47.894Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       },
       {
@@ -2738,10 +2953,10 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-06T10:32:12.801Z",
-    "lastSeenAt": "2026-12-26T05:33:47.894Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.894Z",
-    "sequence": 10,
-    "modifiedAt": "2026-12-26T05:37:42.262Z"
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z",
+    "sequence": 11,
+    "modifiedAt": "2026-12-26T08:50:22.940Z"
   },
   {
     "id": "7c19e6950837d412",
@@ -2776,7 +2991,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/level-up-play-fest-centrio-mall-dehradun/ET00523878",
         "externalId": "ET00523878",
-        "checkedAt": "2026-12-26T05:37:04.344Z",
+        "checkedAt": "2026-12-26T08:48:26.314Z",
         "confidence": 0.95
       }
     ],
@@ -2786,8 +3001,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-23T08:56:40.976Z",
-    "lastSeenAt": "2026-12-26T05:37:04.344Z",
-    "lastCheckedAt": "2026-12-26T05:37:04.344Z"
+    "lastSeenAt": "2026-12-26T08:48:26.314Z",
+    "lastCheckedAt": "2026-12-26T08:48:26.314Z"
   },
   {
     "id": "4951f0fb07c7567b",
@@ -2826,7 +3041,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/chikka-on-roll/3900030703853405",
-        "checkedAt": "2026-12-26T05:33:47.894Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -2836,8 +3051,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-12-26T05:33:47.894Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.894Z",
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.866Z"
   },
@@ -2852,6 +3067,8 @@
       "name": "SCERT Auditorium",
       "address": "Dehradun",
       "city": "Dehradun",
+      "area": "Nanoor Khera",
+      "areaFrom": "table",
       "geo": {
         "lat": 30.3275,
         "lng": 78.0772
@@ -2891,7 +3108,9 @@
     "venue": {
       "name": "LORDS ECO INN DEHRADUN",
       "address": "LORDS ECO INN DEHRADUN Dehradun",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Patel Nagar",
+      "areaFrom": "table"
     },
     "categories": [
       "Other"
@@ -2974,7 +3193,9 @@
     "startAt": "2027-01-13",
     "venue": {
       "name": "REV HQ",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Ballupur",
+      "areaFrom": "table"
     },
     "categories": [
       "Meetups"
@@ -3042,7 +3263,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lohri-vibes-bhangra-night/4100031140981507",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -3052,8 +3273,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z",
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -3112,7 +3333,9 @@
     "venue": {
       "name": "Prince Chowk, near Dehradun Railway Station, Dehradun",
       "address": "Prince Chowk, near Dehradun Railway Station Dehradun",
-      "city": "Dehradun"
+      "city": "Dehradun",
+      "area": "Prince Chowk",
+      "areaFrom": "text"
     },
     "categories": [
       "Outdoors"
@@ -3126,7 +3349,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dayara-bugyal-trek-2027-6-day-snow-trek-from-dehradun-tickets/80001885382051",
-        "checkedAt": "2026-12-26T05:33:47.894Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -3136,8 +3359,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-17T19:06:35.618Z",
-    "lastSeenAt": "2026-12-26T05:33:47.894Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.894Z"
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z"
   },
   {
     "id": "4e90e288934b77c1",
@@ -3177,7 +3400,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lakhwinder-wadali-india-tour-dehradun/3900030624689839",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.619Z",
         "confidence": 0.75
       }
     ],
@@ -3187,8 +3410,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z",
+    "lastSeenAt": "2026-12-26T08:46:50.619Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.619Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.863Z"
   },
@@ -3228,7 +3451,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/healthon-half-marathon-dehradun/3900031055362652",
-        "checkedAt": "2026-12-26T05:33:47.892Z",
+        "checkedAt": "2026-12-26T08:46:50.620Z",
         "confidence": 0.75
       }
     ],
@@ -3238,8 +3461,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-26T05:33:47.892Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.892Z",
+    "lastSeenAt": "2026-12-26T08:46:50.620Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.620Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -3276,7 +3499,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dam-4-dehradun-artist-meet/3900031183987140",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.621Z",
         "confidence": 0.75
       }
     ],
@@ -3286,8 +3509,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-02T12:32:05.523Z",
-    "lastSeenAt": "2026-12-26T05:33:47.893Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.893Z"
+    "lastSeenAt": "2026-12-26T08:46:50.621Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.621Z"
   },
   {
     "id": "af17933bd81b8204",
@@ -3334,8 +3557,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-12-19T08:04:35.464Z",
-    "lastSeenAt": "2026-12-26T05:33:47.893Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.893Z",
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z",
     "sequence": 1,
     "modifiedAt": "2026-12-19T09:25:52.316Z"
   },
@@ -3452,7 +3675,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/sarmang-republic-day-run-dehradun-2027/200031210223424",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       }
     ],
@@ -3462,8 +3685,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-20T08:21:47.936Z",
-    "lastSeenAt": "2026-12-26T05:33:47.893Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.893Z"
+    "lastSeenAt": "2026-12-26T08:46:50.622Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.622Z"
   },
   {
     "id": "16729a1d52d4f8dc",
@@ -3488,7 +3711,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/khan-saab-roohdari-india-tour/3900031263287737",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.621Z",
         "confidence": 0.75
       }
     ],
@@ -3498,15 +3721,15 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-11T18:21:59.659Z",
-    "lastSeenAt": "2026-12-26T05:33:47.893Z",
-    "lastCheckedAt": "2026-12-26T05:33:47.893Z",
+    "lastSeenAt": "2026-12-26T08:46:50.621Z",
+    "lastCheckedAt": "2026-12-26T08:46:50.621Z",
     "sequence": 1,
     "modifiedAt": "2026-12-17T19:08:33.941Z"
   },
   {
     "id": "d4476297cd8bda1f",
     "slug": "straight-outta-himachal-tour-2026-2027",
-    "title": "Straight Outta ! Himachal Tour 2026-2027",
+    "title": "Straight Outta ! Himachal",
     "description": "Vishal Sharma, a talented Himachali stand-up comedian, brings his unique brand of humor to the stage with a solo performance, delivering his set entirely in Kangri, the traditional dialect of the Kangra region. Known for his sharp wit and relatable observations, Vishal dives into the hilarious ups and downs of daily life, drawing from his own experiences. His comedic take on everything from his funny family to the everyday quirks of living with parents resonates deeply with audiences, especially those familiar with the middle class. His charming storytelling and mastery of Kangri add an authentic, local flavor to his humor, making his performance both entertaining and deeply rooted in his heritage.",
     "startAt": "2027-02-14T18:00:00+05:30",
     "endAt": "2027-02-14T19:15:00+05:30",
@@ -3514,14 +3737,15 @@
       "name": "Cafe Greek Orchid",
       "address": "13, EC Road, Survey Chowk, opposite Hotel Lemarq/ Indian Oil Petrol Pump, Irrigation Colony, Karanpur, Dehradun, Uttarakhand 248001, India",
       "city": "Dehradun",
+      "area": "Karanpur",
+      "areaFrom": "text",
       "geo": {
         "lat": 30.3279,
         "lng": 78.0531
       }
     },
     "categories": [
-      "Comedy",
-      "Culture"
+      "Comedy"
     ],
     "pricing": {
       "type": "paid",
@@ -3534,7 +3758,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/vishal-sharma-live-trial-show/ET00494985",
         "externalId": "ET00494985",
-        "checkedAt": "2026-12-24T09:01:01.187Z",
+        "checkedAt": "2026-12-26T08:49:51.250Z",
         "confidence": 0.95
       }
     ],
@@ -3544,8 +3768,10 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-23T08:56:05.730Z",
-    "lastSeenAt": "2026-12-24T09:01:01.187Z",
-    "lastCheckedAt": "2026-12-24T09:01:01.187Z"
+    "lastSeenAt": "2026-12-26T08:49:51.250Z",
+    "lastCheckedAt": "2026-12-26T08:49:51.250Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
   },
   {
     "id": "64e33c993e4def3d",
@@ -3670,13 +3896,13 @@
       {
         "provider": "thrillzone",
         "url": "https://www.sportifiindia.com/events/ddn-ultra-run",
-        "checkedAt": "2026-12-26T05:34:12.360Z",
+        "checkedAt": "2026-12-26T08:47:13.840Z",
         "confidence": 0.9
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dehradun-ultra-run-2027-4th-edition-tickets/80001080698758",
-        "checkedAt": "2026-12-26T05:33:47.893Z",
+        "checkedAt": "2026-12-26T08:46:50.622Z",
         "confidence": 0.75
       },
       {
@@ -3692,8 +3918,8 @@
       "score": 7
     },
     "firstSeenAt": "2026-10-18T03:32:24.114Z",
-    "lastSeenAt": "2026-12-26T05:34:12.360Z",
-    "lastCheckedAt": "2026-12-26T05:34:12.360Z",
+    "lastSeenAt": "2026-12-26T08:47:13.840Z",
+    "lastCheckedAt": "2026-12-26T08:47:13.840Z",
     "sequence": 6,
     "modifiedAt": "2026-12-15T21:52:39.549Z"
   },
@@ -3719,7 +3945,7 @@
       {
         "provider": "thrillzone",
         "url": "https://sportifiindia.com/events/dhm-2027",
-        "checkedAt": "2026-12-26T05:34:12.360Z",
+        "checkedAt": "2026-12-26T08:47:13.840Z",
         "confidence": 0.9
       }
     ],
@@ -3729,7 +3955,7 @@
       "score": 7
     },
     "firstSeenAt": "2026-11-08T09:08:48.927Z",
-    "lastSeenAt": "2026-12-26T05:34:12.360Z",
-    "lastCheckedAt": "2026-12-26T05:34:12.360Z"
+    "lastSeenAt": "2026-12-26T08:47:13.840Z",
+    "lastCheckedAt": "2026-12-26T08:47:13.840Z"
   }
 ]
