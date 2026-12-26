@@ -195,7 +195,8 @@ dd { margin: 0; }
   .calendar-grid { grid-template-columns: 1fr; }
   /* The main link takes a row; the other two share the next. */
   .action-main { width: 100%; }
-  .event-actions > :not(.action-main) { flex: 1 1 0; padding-inline: 12px; }
+  .event-actions > :not(.action-main) { flex: 1 1 0; }
+  .action:not(.action-main) { padding-inline: 12px; }
 }
 
 .empty-state { padding: 28px 0; color: var(--muted); border-bottom: 1px solid var(--line); }
