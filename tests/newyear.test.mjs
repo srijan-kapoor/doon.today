@@ -122,11 +122,16 @@ test('a stay or run that began earlier is listed when it covers the night and it
 test('a checked entry stays one event with its listing when it corrects the venue', async (t) => {
   const listing = ev('New Year Stay', '3 km from town, Old Road', { curation: { status: 'published', score: 4 } });
   const checked = { ...listing, venue: { name: 'The Hill Resort', city: 'Dehradun' }, sources: [{ provider: 'manual', url: listing.sources[0].url }, ...listing.sources] };
-  await inTempDir(t, async () => {
-    await fs.mkdir('data/review', { recursive: true });
-    await fs.writeFile('data/curated-events.json', JSON.stringify([checked]));
-    await mergeAndWrite([{ source: 'allevents', events: [listing] }]);
-    const out = JSON.parse(await fs.readFile('data/events.json', 'utf8'));
-    assert.deepEqual(out.map((e) => e.venue.name), ['The Hill Resort']);
-  });
+  await inTempDir(t);
+  await fs.mkdir('data/review', { recursive: true });
+  await fs.writeFile('data/curated-events.json', JSON.stringify([checked]));
+  const venuesAfter = async (events) => {
+    await mergeAndWrite([{ source: 'allevents', events }]);
+    return JSON.parse(await fs.readFile('data/events.json', 'utf8')).map((e) => e.venue.name).sort();
+  };
+  assert.deepEqual(await venuesAfter([listing]), ['The Hill Resort']);
+  // A page that two listings share says nothing about which one was checked.
+  const other = { ...listing, id: 'other', title: 'Winter Gala', venue: { name: 'Town Hall', city: 'Dehradun' } };
+  await fs.writeFile('data/events.json', '[]');
+  assert.equal((await venuesAfter([listing, other])).length, 3);
 });

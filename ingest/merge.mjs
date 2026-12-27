@@ -378,7 +378,7 @@ export async function mergeAndWrite(sourceResults, { checkPage } = {}) {
     return sources.length === (e.sources||[]).length ? e : { ...e, sources };
   });
 
-  // A hand-checked entry that carries a listing's own link, at the same start, is that listing, however differently
+  // A hand-checked entry that shares a listing's link, at the same start, is that listing, however differently
   // it names the venue (that may be what was corrected). A link several listings share says nothing.
   const sharedLinks=ambiguousIdentities(sourceResults.flatMap(r => r.events || []));
   const checkedCopy=(a,b) => (isHandChecked(a) || isHandChecked(b)) && sameMinute(a.startAt,b.startAt) && sharesSource(a,b,sharedLinks);
