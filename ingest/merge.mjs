@@ -378,11 +378,16 @@ export async function mergeAndWrite(sourceResults, { checkPage } = {}) {
     return sources.length === (e.sources||[]).length ? e : { ...e, sources };
   });
 
+  // A hand-checked entry that carries a listing's own link, at the same start, is that listing, however differently
+  // it names the venue (that may be what was corrected). A link several listings share says nothing.
+  const sharedLinks=ambiguousIdentities(sourceResults.flatMap(r => r.events || []));
+  const checkedCopy=(a,b) => (isHandChecked(a) || isHandChecked(b)) && sameMinute(a.startAt,b.startAt) && sharesSource(a,b,sharedLinks);
+
   const current=[];
   for (const r of results) {
     for (const incoming of r.events || []) {
       if (!eventPassesGeo(incoming, { venues })) continue;
-      const idx=current.findIndex(existing => sameEvent(existing,incoming));
+      const idx=current.findIndex(existing => sameEvent(existing,incoming) || checkedCopy(existing,incoming));
       if (idx >= 0) current[idx]=mergePair(current[idx],incoming,{combinePrices:true});
       else current.push({...incoming, verificationStatus: verificationStatus(incoming.sources)});
     }

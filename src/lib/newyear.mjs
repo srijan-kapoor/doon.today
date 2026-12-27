@@ -1,6 +1,6 @@
 // New Year's Eve is the one night when many listings look alike: the same party is sold on several sites under
 // different names and venue spellings, and /new-years-eve/ gathers the night in one place.
-import { istDay } from './dates.mjs';
+import { istDay, eventDayRange, toInstant, DATE_ONLY } from './dates.mjs';
 import { areaFromText, isPlaceholderVenue } from '../../ingest/lib/utils.mjs';
 
 const NEW_YEAR = /new\s*year|\bnye(?:\d{4})?\b|\b31st\s+(?:night|dec|celebration|party)/i;
@@ -45,8 +45,25 @@ export function sameNewYearParty(a, b) {
   return Boolean(name) && name === partyName(b.title);
 }
 
-/** The published events starting on 31 December of `year` that are New Year's Eve plans, not ordinary listings. */
+// Whether an event that began before 31 December is still on that evening: one of its dates, or a span that runs
+// into it. A stay that checks out on the morning of the 31st is over before the night.
+const stillOn = (event, night) => {
+  const { days, end } = eventDayRange(event);
+  if (days) return days.includes(night);
+  if (end < night) return false;
+  return DATE_ONLY.test(event.endAt) || toInstant(event.endAt).getTime() > toInstant(`${night}T18:00:00+05:30`).getTime();
+};
+
+/**
+ * The published events on the night of 31 December of `year` that are New Year's Eve plans, not ordinary listings:
+ * those starting that day, then those already running. One that began earlier has to say New Year in its title, as
+ * a long listing can mention it in passing.
+ */
 export function newYearsEveEvents(events, year) {
-  return events.filter((event) => event.curation?.status === 'published' && istDay(event.startAt) === `${year}-12-31`
-    && NEW_YEAR.test(`${event.title} ${event.description || ''}`));
+  const night = `${year}-12-31`;
+  const startsThatDay = (event) => istDay(event.startAt) === night;
+  return events.filter((event) => event.curation?.status === 'published' && (startsThatDay(event)
+    ? NEW_YEAR.test(`${event.title} ${event.description || ''}`)
+    : istDay(event.startAt) < night && NEW_YEAR.test(event.title) && stillOn(event, night)))
+    .sort((a, b) => Number(startsThatDay(b)) - Number(startsThatDay(a)));
 }

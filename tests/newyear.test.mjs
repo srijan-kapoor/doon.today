@@ -106,3 +106,27 @@ test('the New Year’s Eve page lists plans for the night, not every listing tha
   ];
   assert.deepEqual(newYearsEveEvents(list, '2030').map((e) => e.title), ['NYE Bash', 'Year-End Affair']);
 });
+
+test('a stay or run that began earlier is listed when it covers the night and its title says New Year', () => {
+  const running = (title, startAt, endAt, over = {}) => ev(title, title, { startAt, endAt, ...over });
+  const list = [
+    running('New Year Stay', '2030-12-30T13:00:00+05:30', '2031-01-01T11:00:00+05:30'),
+    running('New Year Checkout', '2030-12-30T13:00:00+05:30', '2030-12-31T11:00:00+05:30'),
+    running('New Year Camp', '2030-12-29', '2030-12-31'),
+    running('Winter Menu', '2030-12-20', '2031-01-10', { description: 'Open through New Year.' }),
+    ev('NYE Bash', 'Hall')
+  ];
+  assert.deepEqual(newYearsEveEvents(list, '2030').map((e) => e.title), ['NYE Bash', 'New Year Stay', 'New Year Camp']);
+});
+
+test('a checked entry stays one event with its listing when it corrects the venue', async (t) => {
+  const listing = ev('New Year Stay', '3 km from town, Old Road', { curation: { status: 'published', score: 4 } });
+  const checked = { ...listing, venue: { name: 'The Hill Resort', city: 'Dehradun' }, sources: [{ provider: 'manual', url: listing.sources[0].url }, ...listing.sources] };
+  await inTempDir(t, async () => {
+    await fs.mkdir('data/review', { recursive: true });
+    await fs.writeFile('data/curated-events.json', JSON.stringify([checked]));
+    await mergeAndWrite([{ source: 'allevents', events: [listing] }]);
+    const out = JSON.parse(await fs.readFile('data/events.json', 'utf8'));
+    assert.deepEqual(out.map((e) => e.venue.name), ['The Hill Resort']);
+  });
+});
