@@ -260,3 +260,9 @@ test('this weekend is the coming Saturday and Sunday, or just Sunday on a Sunday
   assert.deepEqual(weekendDays('2026-11-14'), ['2026-11-14', '2026-11-15'], 'Saturday');
   assert.deepEqual(weekendDays('2026-11-15'), ['2026-11-15'], 'Sunday');
 });
+
+test('Other is listed last however many events have it', () => {
+  const list = [{ name: 'Art', value: 'art' }, { name: 'Other', value: 'other' }, { name: 'Books', value: 'books' }];
+  const counts = categoryCounts([item(['other']), item(['other']), item(['books'])], list, emptyFilters(), context);
+  assert.deepEqual(counts.map((c) => c.name), ['Books', 'Art', 'Other']);
+});

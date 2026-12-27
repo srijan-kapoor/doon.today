@@ -246,7 +246,7 @@ export function leadToEvent(parsed, { issueUrl, candidate, now } = {}) {
     price: f.price,
     url,
     description,
-    categories: categories.length ? categories : categoryFromText(`${f.title} ${description}`)
+    categories: categories.length ? categories : categoryFromText(`${f.title} ${description}`, f.title)
   }, now);
   // A form entry from someone who isn't the organizer is still checked by hand, but shows as "Community
   // reported". The mark goes on the hand-check source, so the merge keeps it (see verificationStatus).

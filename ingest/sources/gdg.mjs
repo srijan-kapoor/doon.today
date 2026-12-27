@@ -35,7 +35,7 @@ export function toEvent(e, chapterName = 'GDG Dehradun') {
   const city = e.venue_city || e.chapter?.city || '';
   if (!isLikelyDehradunEvent({ title, description, venueName, address, city })) return null;
   const url = e.url || `${BASE}${e.relative_url || ''}`;
-  const categories = categoryFromText(`${title} ${description}`);
+  const categories = categoryFromText(`${title} ${description}`, title);
   const geo = geoFrom({ geo: { latitude: e.venue_latitude, longitude: e.venue_longitude } });
   const checkedAt = nowIso();
   return {

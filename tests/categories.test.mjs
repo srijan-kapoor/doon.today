@@ -85,3 +85,16 @@ test('Mussoorie and Landour count as in the area for a venue, not in a trip ad',
   assert.equal(isLikelyDehradunEvent({ title: 'Book reading', venueName: 'Char Dukan', address: 'Landour' }), true);
   assert.equal(isLikelyDehradunEvent({ title: 'Delhi to Mussoorie weekend trip', venueName: 'Venue TBA' }), false);
 });
+
+test('a word in passing does not tag an event, and a party is known by its title', () => {
+  const of = (title, description = '') => categoryFromText(`${title} ${description}`, title);
+  assert.deepEqual(of('Kedarkantha Winter Trek', 'Book your seat. Mountain food. How to book.'), ['Outdoors']);
+  assert.deepEqual(of('New Year Eve', 'Food & Beverages and a party till late.'), ['Parties']);
+  assert.deepEqual(of('Pottery', 'Redeemable as a food coupon.'), ['Art']);
+  assert.deepEqual(of('Master the Art of Yogic Teaching'), ['Other']);
+  assert.deepEqual(of('New Year Camping Trek'), ['Outdoors'], 'a new year outing is the outing');
+  assert.deepEqual(of('The Magic Table Menu'), ['Food']);
+  assert.deepEqual(of('Street food walk'), ['Outdoors', 'Food']);
+  assert.deepEqual(of('Book fair'), ['Books']);
+  assert.deepEqual(of('Katha Ek Kans Ki', 'The play explores Kansa.'), ['Culture']);
+});

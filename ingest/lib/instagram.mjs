@@ -105,7 +105,7 @@ export function candidateFromReading(reading, post, handle, { today, checkedAt }
     startAt,
     ...(endAt && endAt > startAt ? { endAt } : {}),
     venue: { name: String(reading.venue || '').trim() || 'See Instagram post', city: 'Dehradun' },
-    categories: picked.length ? [...new Set(picked)].slice(0, 2) : categoryFromText(`${title} ${post.caption}`),
+    categories: picked.length ? [...new Set(picked)].slice(0, 2) : categoryFromText(`${title} ${post.caption}`, title),
     pricing,
     howToJoin: String(reading.how_to_join || '').trim(),
     organizer: handle,

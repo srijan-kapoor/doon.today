@@ -85,7 +85,7 @@ function showEvent(o, url, about, genre) {
     startAt: o.startDate,
     ...(o.endDate ? { endAt: o.endDate } : {}),
     venue: { name: venueName, address, city: 'Dehradun', ...(geo && { geo }) },
-    categories: categoryFromText([title, genre, description, o.educationalLevel, venueName].filter(Boolean).join(' ')),
+    categories: categoryFromText([title, genre, description, o.educationalLevel, venueName].filter(Boolean).join(' '), title),
     pricing: priceFromOffers(o.offers) || { type: 'unknown', currency: 'INR' },
     sources: [{ provider: 'bookmyshow', url, externalId: (url.match(/ET\d+/) || [])[0], checkedAt, confidence: 0.95 }],
     verificationStatus: 'review',

@@ -62,7 +62,7 @@ export const matchesEvent = (item, state, context, ignore) =>
 export function categoryCounts(items, categories, state, context) {
   const matching = items.filter((item) => matchesEvent(item, state, context, 'category'));
   return categories.map((category) => ({ ...category, count: matching.filter((item) => item.categories.includes(category.value)).length }))
-    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'en'));
+    .sort((a, b) => Number(a.name === 'Other') - Number(b.name === 'Other') || b.count - a.count || a.name.localeCompare(b.name, 'en'));
 }
 
 export const activeFilterCount = (state) => state.categories.length + Number(Boolean(state.price)) + Number(Boolean(state.area)) + Number(state.community);

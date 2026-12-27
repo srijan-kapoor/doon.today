@@ -74,7 +74,7 @@ try {
     const venue = await askValid('Venue name', '', (v) => v !== '', 'A venue is needed.');
     const address = await ask('Address (optional)');
     const price = await askValid('Price: free, an amount in rupees, or unknown', 'unknown', (v) => parsePrice(v), 'Use free, 500 or unknown.');
-    const guess = categoryFromText(`${title} ${c.description || ''}`);
+    const guess = categoryFromText(`${title} ${c.description || ''}`, title);
     const cats = await ask(`Categories, comma separated (${CATEGORY_NAMES.join(', ')})`, guess.join(', '));
     const url = await ask('Link for details', c.sources?.[0]?.url);
     try {
