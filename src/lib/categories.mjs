@@ -22,7 +22,7 @@ const PAGES = {
 };
 
 // With fewer events a page is too thin to offer a search engine. It still exists, so its address never breaks.
-export const MIN_INDEXED_EVENTS = 5;
+export const MIN_INDEXED_EVENTS = 3;
 
 export const categoryPath = (name) => (PAGES[name] ? `/category/${slug(name)}/` : null);
 
