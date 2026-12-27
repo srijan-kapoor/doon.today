@@ -7,7 +7,7 @@ const PAGES = {
   Comedy: ['Comedy shows in Dehradun', 'Stand-up shows and open mics in and around Dehradun.'],
   Music: ['Live music and gigs in Dehradun', 'Concerts, gigs, DJ nights and listening sessions in and around Dehradun.'],
   Books: ['Book events in Dehradun', 'Readings, book clubs, book fairs and poetry in Dehradun.'],
-  Outdoors: ['Treks, walks and rides in Dehradun', 'Hikes, treks, trails, walks and rides in and from Dehradun.'],
+  Outdoors: ['Treks, walks and rides from Dehradun', 'Hikes, treks, trails, walks and rides in and from Dehradun.'],
   Fitness: ['Runs and fitness events in Dehradun', 'Runs, marathons, workouts and fitness sessions in Dehradun.'],
   Games: ['Game nights and quizzes in Dehradun', 'Board games, quizzes and other games to play together in Dehradun.'],
   Art: ['Art events in Dehradun', 'Painting, pottery, exhibitions and other art in Dehradun.'],
