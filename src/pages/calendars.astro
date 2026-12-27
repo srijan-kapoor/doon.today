@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { events } from '../data/events';
+import FeedActions from '../components/FeedActions.astro';
 import { eventsForFeed, feedDefinitions, feedPath } from '../lib/feeds.mjs';
+import { categoryPath } from '../lib/categories.mjs';
 
 const feeds = feedDefinitions().map((feed) => ({ ...feed, count: eventsForFeed(feed, events).length, path: feedPath(feed.id) }));
 // The page offers the feeds people pick most; every feed in feedDefinitions keeps its URL for existing
@@ -32,10 +34,7 @@ const plural = (n: number) => `${n} event${n === 1 ? '' : 's'}`;
         {main.map((feed) => (
           <li id={feed.id}>
             <div><span class="feed-name">{feed.label}</span> <small>{plural(feed.count)}</small><p class="feed-note">{feed.description}</p></div>
-            <div class="feed-actions">
-              <a class="primary-link" href={`webcal://doon.today${feed.path}`}>Subscribe</a>
-              <button type="button" data-copy={`https://doon.today${feed.path}`}>Copy link</button>
-            </div>
+            <FeedActions path={feed.path} />
           </li>
         ))}
       </ul>
@@ -47,11 +46,8 @@ const plural = (n: number) => `${n} event${n === 1 ? '' : 's'}`;
       <ul class="feed-grid">
         {categories.map((feed) => (
           <li id={feed.id}>
-            <span class="feed-name">{feed.label}</span> <small>{plural(feed.count)}</small>
-            <div class="feed-actions">
-              <a class="primary-link" href={`webcal://doon.today${feed.path}`}>Subscribe</a>
-              <button type="button" data-copy={`https://doon.today${feed.path}`}>Copy link</button>
-            </div>
+            {categoryPath(feed.label) ? <a class="feed-name" href={categoryPath(feed.label)!}>{feed.label}</a> : <span class="feed-name">{feed.label}</span>} <small>{plural(feed.count)}</small>
+            <FeedActions path={feed.path} />
           </li>
         ))}
       </ul>
@@ -59,14 +55,4 @@ const plural = (n: number) => `${n} event${n === 1 ? '' : 's'}`;
     )}
 
   </section>
-  <script is:inline>
-    document.querySelectorAll('[data-copy]').forEach(function (button) {
-      button.addEventListener('click', function () {
-        var url = button.getAttribute('data-copy');
-        var done = function () { var old = button.textContent; button.textContent = 'Copied'; setTimeout(function () { button.textContent = old; }, 1500); };
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy this link', url); });
-        else window.prompt('Copy this link', url);
-      });
-    });
-  </script>
 </BaseLayout>

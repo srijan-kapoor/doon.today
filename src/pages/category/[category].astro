@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EventRow from '../../components/EventRow.astro';
+import FeedActions from '../../components/FeedActions.astro';
+import { events } from '../../data/events';
+import { istDay, eventDisplayDay } from '../../lib/dates.mjs';
+import { communityFirst } from '../../lib/community.mjs';
+import { categoryPages } from '../../lib/categories.mjs';
+import { feedPath } from '../../lib/feeds.mjs';
+
+export function getStaticPaths() {
+  const pages = categoryPages(events, istDay(new Date().toISOString()));
+  return pages.map((page) => ({ params: { category: page.slug }, props: { page, pages } }));
+}
+
+const { page, pages } = Astro.props as { page: ReturnType<typeof categoryPages>[number]; pages: ReturnType<typeof categoryPages> };
+const today = istDay(new Date().toISOString());
+const grouped = [...Map.groupBy(page.events, (event) => eventDisplayDay(event, today)!)].sort(([a], [b]) => a.localeCompare(b));
+const count = page.events.length;
+const dayFmt = new Intl.DateTimeFormat('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
+const pageUrl = new URL(page.path!, Astro.site).href;
+const itemList = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: page.title,
+  url: pageUrl,
+  itemListElement: page.events.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(`/events/${e.slug}/`, Astro.site).href, name: e.title }))
+};
+const others = pages.filter((other) => other.slug !== page.slug && other.events.length > 0);
+---
+<BaseLayout title={`${page.title} — doon.today`} description={`${page.intro} Upcoming events with times, venues and prices.`} jsonLd={itemList} noindex={!page.indexed}>
+  <section class="curated weekend-page category-page">
+    <h1>{page.title}</h1>
+    <p class="lede">{page.intro}</p>
+    <div class="category-subscribe">
+      <span class="weekend-span">{count === 1 ? '1 upcoming event' : `${count} upcoming events`}</span>
+      <FeedActions path={feedPath(page.feedId)} />
+    </div>
+    {grouped.map(([day, list]) => (
+      <section class="day-group" data-date={day}>
+        <h2>{dayFmt.format(new Date(`${day}T12:00:00+05:30`))}</h2>
+        {communityFirst(list).map((event) => <EventRow event={event} today={today} />)}
+      </section>
+    ))}
+    {count === 0 && <p>Nothing is listed here yet. Know of something? <a class="primary-link" href="/submit/">Submit an event</a>.</p>}
+    {others.length > 0 && (
+      <nav class="category-others" aria-label="Other categories">
+        {others.map((other) => <a class="primary-link" href={other.path!}>{other.name}</a>)}
+      </nav>
+    )}
+    <p class="weekend-more"><a class="primary-link" href="/">See all upcoming events</a> · <a class="primary-link" href="/submit/">Submit an event</a></p>
+  </section>
+  <script is:inline>
+    // The page is rebuilt twice a day, so between builds an event can end: hide it, and any day left empty.
+    (function () {
+      var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
+      document.querySelectorAll('.category-page .day-group').forEach(function (group) {
+        var left = 0;
+        group.querySelectorAll('.event-row').forEach(function (row) { if (row.dataset.endDate < today) row.hidden = true; else left++; });
+        if (!left) group.hidden = true;
+      });
+    })();
+  </script>
+</BaseLayout>
