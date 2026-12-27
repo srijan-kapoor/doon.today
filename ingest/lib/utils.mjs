@@ -245,7 +245,7 @@ export function eventPassesGeo(e, { venues = [] } = {}) {
 const CATEGORY_RULES = [
   ['Comedy', ['comedy','stand up','standup','stand-up','open mic']],
   ['Music', ['music','musical','concert','gig','live band','band','rock night','rock band','rock show','rock music','rock concert','classic rock','live rock','dj','unplugged','sufi','qawwali','karaoke']],
-  ['Books', ['books','book fair','book club','book launch','book reading','book discussion','book swap','book lover','literature','literary','poetry','reading','author']],
+  ['Books', ['books','book fair','book club','book launch','book reading','book discussion','book swap','book lover','book hangout','book meetup','literature','literary','poetry','reading','author']],
   ['Outdoors', ['walking','walk','hike','hiking','trek','trekking','trail','trails','trail run','ultra','bird','birding','camping','cycling','cyclothon','nature trail','stargazing']],
   ['Fitness', ['run','running','marathon','half marathon','5k','10k','fitness class','fitness session','fitness challenge','workout','functional training','crossfit','hiit','pickleball','calisthenics']],
   ['Games', ['board game','board games','boardgame','boardgames','game night','games night','quiz','trivia','murder mystery','mystery games','tabletop','chess','dungeons and dragons','dnd','blood on the clocktower']],
@@ -284,8 +284,10 @@ export function withCurrentLinks(event) {
 // was saved with, and gains one of these when the rules find it; "Other" goes once it has a real one.
 const ADDED_CATEGORIES = ['Fitness', 'Games', 'Parties'];
 export function withAddedCategories(categories = [], text = '', title = '') {
-  const added = categoryFromText(text, title).filter((c) => ADDED_CATEGORIES.includes(c));
   const saved = currentCategories(categories);
+  // A saved outing or run is not also a party.
+  const outing = saved.includes('Outdoors') || saved.includes('Fitness');
+  const added = categoryFromText(text, title).filter((c) => ADDED_CATEGORIES.includes(c) && !(outing && c === 'Parties'));
   // At most one is added, and none to an event that already has two real categories.
   const real = saved.filter((c) => c !== 'Other');
   const all = real.length >= 2 ? saved : [...new Set([...saved, ...added.slice(0, 1)])];

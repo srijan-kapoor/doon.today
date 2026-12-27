@@ -60,8 +60,8 @@ test('a structured city that names somewhere else wins over loose text',()=>{
 });
 
 test('current events keep their reviewed categories, and few fall into Other',()=>{
-  for(const e of fixture) assert.deepEqual(categoryFromText(textOf(e)),e.expected,e.title);
-  const other=fixture.filter(e=>categoryFromText(textOf(e))[0]==='Other').length;
+  for(const e of fixture) assert.deepEqual(categoryFromText(textOf(e),e.title),e.expected,e.title);
+  const other=fixture.filter(e=>categoryFromText(textOf(e),e.title)[0]==='Other').length;
   assert.ok(other/fixture.length<0.25,`${other} of ${fixture.length} events are in Other`);
 });
 
@@ -97,4 +97,10 @@ test('a word in passing does not tag an event, and a party is known by its title
   assert.deepEqual(of('Street food walk'), ['Outdoors', 'Food']);
   assert.deepEqual(of('Book fair'), ['Books']);
   assert.deepEqual(of('Katha Ek Kans Ki', 'The play explores Kansa.'), ['Culture']);
+});
+
+test('a saved outing or run does not become a party, and a book hangout is about books', () => {
+  assert.deepEqual(withAddedCategories(['Outdoors'], 'NYE Bonfire Night', 'NYE Bonfire Night'), ['Outdoors']);
+  assert.deepEqual(withAddedCategories(['Fitness'], 'New Year Zumba Party', 'New Year Zumba Party'), ['Fitness']);
+  assert.ok(categoryFromText('Book hangout with Secret Santa').includes('Books'));
 });
