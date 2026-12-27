@@ -343,6 +343,47 @@
     "lastCheckedAt": "2026-12-24T09:21:23.548Z"
   },
   {
+    "id": "c90d90d4f70582d0",
+    "slug": "the-pot-luck-breakfast-700th-walk-milestone",
+    "title": "The Pot Luck Breakfast - 700th Walk Milestone",
+    "description": "🎂 Hi all! End of the year and the completion of our 700 walks...all calls for a unique celebration. Join us this Sunday morning, December 27, 2026, at 9 am as we gather to revisit the gatherings of Doon!\n🍲We meet for a pot luck breakfast gathering where all of us carry any one dish :)\n🍽️ What you need to carry? - your plates, spoons, cups and any one dish. We take care of your tea. You can RSVP on 09760699359 and confirm your presence and coordinate your dish :)\n\n🏠 Venue: Lychee Bagh, New Cantt Road\n\n⌚ Time: 9 am onwards, December 27, 2026, Sunday. See you for this beautiful celebration 🎊\n\n(RSVP is mandatory)\n\nOrganized by @btdt_official. How to join: RSVP mandatory on 09760699359",
+    "startAt": "2026-12-27T09:00:00+05:30",
+    "venue": {
+      "name": "Lychee Bagh, New Cantt Road",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Meetups",
+      "Food"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhXgVVchqM3",
+        "checkedAt": "2026-12-27T05:27:25.997Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhXgVVchqM3",
+        "checkedAt": "2026-12-27T05:10:03.594Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-27T05:27:25.997Z",
+    "lastSeenAt": "2026-12-27T05:27:25.997Z",
+    "lastCheckedAt": "2026-12-27T05:27:25.997Z"
+  },
+  {
     "id": "3ae319e7c4a8d2a0",
     "slug": "resin-art-jewelry-making-workshop",
     "title": "Resin Art Jewelry Making Workshop",
