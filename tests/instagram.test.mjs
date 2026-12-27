@@ -183,6 +183,11 @@ test('fetchInstagram starts jobs, collects them on a later run, and keeps its le
       assert.deepEqual(client3.calls.download, [], 'a snapshot already collected is not read again');
       assert.equal(reads.length, 2);
 
+      // Run 4: a day after the first job started, though it was read only 16 hours ago.
+      const client4 = fakeClient();
+      await fetchInstagram({ client: client4, reader, getImage, now: NOW + 24 * 3_600_000 });
+      assert.equal(client4.calls.trigger.length, 1);
+
       const state = JSON.parse(await fs.readFile('data/instagram-state.json', 'utf8'));
       assert.ok(!JSON.stringify(state.accounts).includes('example.club'), 'accounts are keyed by hash');
     });
@@ -202,6 +207,30 @@ test('fetchInstagram picks up a finished job whose id was never saved', async ()
       assert.deepEqual(client.calls.download, ['sd_lost']);
       assert.equal(r.reviewCandidates.length, 1);
       assert.deepEqual(client.calls.trigger, [], 'just fetched, so no new job');
+      const state = JSON.parse(await fs.readFile('data/instagram-state.json', 'utf8'));
+      assert.equal(state.accounts[accountKey('example.club')].lastFetchedAt, new Date(NOW - 3_600_000).toISOString(), 'counted from the job, not from reading it');
+    });
+  } finally {
+    if (old === undefined) delete process.env.INSTAGRAM_HANDLES; else process.env.INSTAGRAM_HANDLES = old;
+  }
+});
+
+test('an older job found late does not move the last fetch back', async () => {
+  const old = process.env.INSTAGRAM_HANDLES;
+  process.env.INSTAGRAM_HANDLES = 'example.club';
+  try {
+    await inTempDir(async () => {
+      const reader = async () => ({ reading: reading(), usage: { input_tokens: 1, output_tokens: 1 } });
+      const getImage = async () => null;
+      await fetchInstagram({ client: fakeClient(), reader, getImage, now: NOW });
+      const client = fakeClient({
+        ready: new Set(['sd_1']), records: { sd_1: [record], sd_old: [record] },
+        listed: [{ id: 'sd_old', status: 'ready', created: new Date(NOW - 3_600_000).toISOString() }]
+      });
+      await fetchInstagram({ client, reader, getImage, now: NOW + 8 * 3_600_000 });
+      assert.deepEqual(client.calls.download, ['sd_1', 'sd_old']);
+      const state = JSON.parse(await fs.readFile('data/instagram-state.json', 'utf8'));
+      assert.equal(state.accounts[accountKey('example.club')].lastFetchedAt, CHECKED);
     });
   } finally {
     if (old === undefined) delete process.env.INSTAGRAM_HANDLES; else process.env.INSTAGRAM_HANDLES = old;

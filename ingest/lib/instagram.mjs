@@ -16,7 +16,7 @@ export const STATE_PATH = 'data/instagram-state.json';
 export const PROFILES_DATASET = 'gd_l1vikfch901nx3by4';
 
 const HOUR = 3_600_000;
-// Fetch each account about once a day; refreshes run every 8 hours, so 20 leaves room for late starts.
+// Fetch each account about once a day; refreshes run about every 12 hours, so 20 leaves room for late starts.
 export const REFETCH_HOURS = 20;
 // A job still running after this long is given up and started again.
 const GIVE_UP_HOURS = 12;
