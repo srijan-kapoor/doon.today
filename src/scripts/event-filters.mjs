@@ -1,5 +1,6 @@
 import { istDay } from '../lib/dates.mjs';
 import { festivalGroups, sessionLabel } from '../lib/festivals.mjs';
+import { regroupByDay } from './regroup.mjs';
 import { activeFilterCount, categoryCounts, emptyFilters, filterDraft, matchesEvent, parseFilters, withFilters } from '../lib/filters.mjs';
 
 /** Shared applied state for List and Month. The dialog edits a separate draft. */
@@ -23,34 +24,8 @@ export function initEventFilters(document, window) {
     community: el.dataset.community === 'yes',
   }));
   const dateFormat = new Intl.DateTimeFormat('en-IN', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
-  const untilFormat = new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
-  const at = (day) => new Date(`${day}T12:00:00+05:30`);
-  const groups = new Map();
-  // A saved build may be days old. Regroup ongoing and recurring events for the reader's IST day.
-  for (const item of items) {
-    const { start, end, days } = item.range;
-    const day = days ? days.find((d) => d >= today) : end < today ? undefined : start < today ? today : start;
-    if (!day) { item.el.remove(); continue; }
-    if (!groups.has(day)) {
-      const group = document.createElement('section');
-      group.className = 'day-group';
-      group.dataset.date = day;
-      const heading = document.createElement('h3');
-      heading.textContent = dateFormat.format(at(day));
-      group.append(heading);
-      groups.set(day, group);
-    }
-    const time = item.el.querySelector('.event-time');
-    time.textContent = !days && start < today ? `Until ${untilFormat.format(at(end))}` : time.dataset.startTime;
-    groups.get(day).append(item.el);
-  }
-  document.querySelectorAll('.day-group').forEach((group) => group.remove());
-  const dayGroups = [...groups.values()].sort((a, b) => a.dataset.date.localeCompare(b.dataset.date));
-  dayGroups.forEach((group) => {
-    const groupRows = [...group.querySelectorAll('.event-row')];
-    [...groupRows.filter((r) => r.dataset.community), ...groupRows.filter((r) => !r.dataset.community)].forEach((row) => group.append(row));
-    $('.curated').append(group);
-  });
+  const dayGroups = regroupByDay(document, items.map((item) => item.el), today, { headingTag: 'h3', dateFormat });
+  dayGroups.forEach((group) => $('.curated').append(group));
   const festivals = dayGroups.flatMap(groupFestivals);
 
   // A festival's sessions on one day fold into one row that opens to list them. The session rows stay

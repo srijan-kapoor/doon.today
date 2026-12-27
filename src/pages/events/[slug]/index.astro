@@ -1,4 +1,5 @@
 ---
+import { categoryPath } from '../../../lib/categories.mjs';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { events, pastEvents } from '../../../data/events';
 import { ingestStatus } from '../../../data/status';
@@ -66,7 +67,7 @@ const detailsLabel = detailsLinkLabel(primarySource);
 >
   <article class="detail">
     <a class="back" href="/">← Events</a>
-    <p class="eyebrow">{event.categories.join(' · ')}</p>
+    <p class="eyebrow">{event.categories.map((name, i) => <>{i > 0 && ' · '}{categoryPath(name) ? <a href={categoryPath(name)!}>{name}</a> : name}</>)}</p>
     <h1>{event.title}</h1>
     {ended && (
       <div class="notice event-ended">
