@@ -1,5 +1,98 @@
 [
   {
+    "id": "2be40eb63c73de54",
+    "slug": "north-east-students-party",
+    "title": "North East Students Party",
+    "description": "",
+    "startAt": "2026-12-26T20:00:00+05:30",
+    "endAt": "2026-12-27T01:00:00+05:30",
+    "venue": {
+      "name": "Phoenix Dehradun",
+      "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.34557,
+        "lng": 77.93821
+      }
+    },
+    "categories": [
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 150,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/event/north-east-students-party-dec-26-2026",
+        "externalId": "6b21611f3955e427ccd00ffa",
+        "checkedAt": "2026-12-26T18:58:51.406Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Phoenix Dehradun",
+          "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
+          "geo": {
+            "lat": 30.34557,
+            "lng": 77.93821
+          }
+        }
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-15T21:52:13.303Z",
+    "lastSeenAt": "2026-12-26T18:58:51.406Z",
+    "lastCheckedAt": "2026-12-26T18:58:51.406Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
+  },
+  {
+    "id": "a2ad6ec0c7a35048",
+    "slug": "vvvv-india-tour-dehradun",
+    "title": "VVVV India Tour | Dehradun",
+    "description": "Dehradun, Vichaar is bringing the VVVV energy your way. The home-base rapper has carved out his own lane in Indian hip-hop with quicksilver flows, crisp vocals and bars that reward a closer listen. From the breakout track “3 DRAGS” to VVVV VOL. 2, his sound keeps evolving while staying unmistakably his. Catch Vichaar live in his (and your own) very city for a set packed with sharp writing, bold production and the tracks that have been building his following. Bring your crew and come ready for the bars.",
+    "startAt": "2026-12-26T13:30:00.000Z",
+    "endAt": "2026-12-26T17:30:00.000Z",
+    "venue": {
+      "name": "Playboy Beer Garden",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3624,
+        "lng": 78.0685
+      }
+    },
+    "categories": [
+      "Live shows"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 599,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
+        "checkedAt": "2026-12-23T00:10:52.146Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-11-12T00:09:45.383Z",
+    "lastSeenAt": "2026-12-23T00:10:52.146Z",
+    "lastCheckedAt": "2026-12-23T00:10:52.146Z"
+  },
+  {
     "id": "ef5ad51d53f2e323",
     "slug": "alien-pottery-2026-12-26",
     "title": "Alien Pottery",

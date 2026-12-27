@@ -124,154 +124,6 @@
     "lastCheckedAt": "2026-12-26T02:34:57.759Z"
   },
   {
-    "id": "a35d34d56d2762b8",
-    "slug": "the-magic-table-menu-at-cafe-delhi-heights-dehradun",
-    "title": "The Magic Table Menu at Cafe Delhi Heights | Dehradun",
-    "description": "Winter, the CDH way! This festive season, Cafe Delhi Heights is serving up all things warm, gooey and wonderfully indulgent. Dive into spicy Jhol Momos, get dipping with bubbling cheese and chocolate fondues, and cosy up with warming winter sips, golden lattes and hearty pumpkin soup. Finish on a sweet note with Dilli Ki Malai Kulfi. A limited-edition winter menu made for Christmas cheer, New Year celebrations and everything delicious in between.",
-    "startAt": "2026-12-26T05:30:00.000Z",
-    "endAt": "2027-01-10T16:30:00.000Z",
-    "venue": {
-      "name": "Cafe Delhi Heights",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.3662,
-        "lng": 78.0708
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 500,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/the-magic-table-menu-at-cafe-delhi-heights-dehradun-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.366Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-12-26T00:10:46.366Z",
-    "lastSeenAt": "2026-12-26T00:10:46.366Z",
-    "lastCheckedAt": "2026-12-26T00:10:46.366Z",
-    "occurrences": [
-      "2026-12-26T05:30:00.000Z",
-      "2026-12-26T06:30:00.000Z",
-      "2026-12-26T07:30:00.000Z",
-      "2026-12-26T08:30:00.000Z",
-      "2026-12-26T09:30:00.000Z",
-      "2027-01-10T15:30:00.000Z"
-    ]
-  },
-  {
-    "id": "a2ad6ec0c7a35048",
-    "slug": "vvvv-india-tour-dehradun",
-    "title": "VVVV India Tour | Dehradun",
-    "description": "Dehradun, Vichaar is bringing the VVVV energy your way. The home-base rapper has carved out his own lane in Indian hip-hop with quicksilver flows, crisp vocals and bars that reward a closer listen. From the breakout track “3 DRAGS” to VVVV VOL. 2, his sound keeps evolving while staying unmistakably his. Catch Vichaar live in his (and your own) very city for a set packed with sharp writing, bold production and the tracks that have been building his following. Bring your crew and come ready for the bars.",
-    "startAt": "2026-12-26T13:30:00.000Z",
-    "endAt": "2026-12-26T17:30:00.000Z",
-    "venue": {
-      "name": "Playboy Beer Garden",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "area": "Jakhan",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.3624,
-        "lng": 78.0685
-      }
-    },
-    "categories": [
-      "Live shows"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 599,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/vvvv-india-tour-dehradun-nov26-2026-buy-tickets",
-        "checkedAt": "2026-12-23T00:10:52.146Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-11-12T00:09:45.383Z",
-    "lastSeenAt": "2026-12-23T00:10:52.146Z",
-    "lastCheckedAt": "2026-12-23T00:10:52.146Z"
-  },
-  {
-    "id": "2be40eb63c73de54",
-    "slug": "north-east-students-party",
-    "title": "North East Students Party",
-    "description": "",
-    "startAt": "2026-12-26T20:00:00+05:30",
-    "endAt": "2026-12-27T01:00:00+05:30",
-    "venue": {
-      "name": "Phoenix Dehradun",
-      "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
-      "city": "Dehradun",
-      "area": "Sudhowala",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.34557,
-        "lng": 77.93821
-      }
-    },
-    "categories": [
-      "Food"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 150,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/event/north-east-students-party-dec-26-2026",
-        "externalId": "6b21611f3955e427ccd00ffa",
-        "checkedAt": "2026-12-26T18:58:51.406Z",
-        "confidence": 0.85,
-        "venuePage": {
-          "name": "Phoenix Dehradun",
-          "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
-          "geo": {
-            "lat": 30.34557,
-            "lng": 77.93821
-          }
-        }
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-12-15T21:52:13.303Z",
-    "lastSeenAt": "2026-12-26T18:58:51.406Z",
-    "lastCheckedAt": "2026-12-26T18:58:51.406Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-26T08:50:22.941Z"
-  },
-  {
     "id": "12ea8f52981fca91",
     "slug": "the-last-hike-of-2026-sunday-adventure-hike",
     "title": "The Last Hike of 2026 - Sunday Adventure Hike",
@@ -535,6 +387,59 @@
     "firstSeenAt": "2026-12-05T02:38:45.711Z",
     "lastSeenAt": "2026-12-05T02:38:45.711Z",
     "lastCheckedAt": "2026-12-05T02:38:45.711Z"
+  },
+  {
+    "id": "a35d34d56d2762b8",
+    "slug": "the-magic-table-menu-at-cafe-delhi-heights-dehradun",
+    "title": "The Magic Table Menu at Cafe Delhi Heights | Dehradun",
+    "description": "Winter, the CDH way!\n\nThis festive season, Cafe Delhi Heights is serving up all things warm, gooey and wonderfully indulgent. Dive into spicy Jhol Momos, get dipping with bubbling cheese and chocolate fondues, and cosy up with warming winter sips, golden lattes and hearty pumpkin soup. Finish on a sweet note with Dilli Ki Malai Kulfi.\n\nA limited-edition winter menu made for Christmas cheer, New Year celebrations and everything delicious in between.",
+    "startAt": "2026-12-27T05:30:00.000Z",
+    "endAt": "2027-01-10T16:30:00.000Z",
+    "venue": {
+      "name": "Cafe Delhi Heights",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.3662,
+        "lng": 78.0708
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 500,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/the-magic-table-menu-at-cafe-delhi-heights-dehradun-dec25-2026-buy-tickets",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-26T00:10:46.366Z",
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z",
+    "occurrences": [
+      "2026-12-27T05:30:00.000Z",
+      "2026-12-27T06:30:00.000Z",
+      "2026-12-27T07:30:00.000Z",
+      "2026-12-27T08:30:00.000Z",
+      "2026-12-27T09:30:00.000Z",
+      "2027-01-10T15:30:00.000Z"
+    ],
+    "sequence": 1,
+    "modifiedAt": "2026-12-27T00:10:59.981Z"
   },
   {
     "id": "ea5acb535a6460f0",
@@ -1217,7 +1122,7 @@
     "id": "1c68bfda3485317d",
     "slug": "never-have-i-ever-new-years-eve-party-dehradun-social",
     "title": "Never Have I Ever New Years Eve Party | Dehradun SOCIAL",
-    "description": "NEVER HAVE I EVER NEW YEAR PARTY! LET THE FINAL COUNTDOWN TAKE OVER. ✨2026 flew by, but was there time for risks, dares and a few unexpected plot twists? The NEVER HAVE I EVER NYE Party by SOCIAL is here to make sure the year goes out with a bang! Let loose, step out of comfort zones and welcome the unexpected. Even the menu took a risky leap, with unexpected food combos and cocktails that are as bold and unpredictable as the night itself. And what's an NYE party without a little game? The NEVER HAVE I EVER card game by SOCIAL gives everyone a chance to spill secrets, brag about their conquests and take on a few last-minute dares before the year ends. Leave worries and inhibitions at the door, cause the night is all about making memories, taking chances and doing it all for the plot.",
+    "description": "NEVER HAVE I EVER NEW YEAR PARTY! LET THE FINAL COUNTDOWN TAKE OVER. ✨2026 flew by, but was there time for risks, dares and a few unexpected plot twists?\n\nThe NEVER HAVE I EVER NYE Party by SOCIAL is here to make sure the year goes out with a bang! Let loose, step out of comfort zones and welcome the unexpected.\n\nEven the menu took a risky leap, with unexpected food combos and cocktails that are as bold and unpredictable as the night itself. And what's an NYE party without a little game? The NEVER HAVE I EVER card game by SOCIAL gives everyone a chance to spill secrets, brag about their conquests and take on a few last-minute dares before the year ends.\n\nLeave worries and inhibitions at the door, cause the night is all about making memories, taking chances and doing it all for the plot.",
     "startAt": "2026-12-31T13:30:00.000Z",
     "endAt": "2026-12-31T19:00:00.000Z",
     "venue": {
@@ -1243,7 +1148,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/never-have-i-ever-new-years-eve-party-dehradun-social-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.365Z",
+        "checkedAt": "2026-12-27T00:10:55.155Z",
         "confidence": 0.95
       },
       {
@@ -1259,23 +1164,23 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastSeenAt": "2026-12-26T18:56:21.313Z",
-    "lastCheckedAt": "2026-12-26T18:56:21.313Z",
+    "lastSeenAt": "2026-12-27T00:10:55.155Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.155Z",
     "sequence": 2,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
   {
     "id": "2f5a047309a18b6c",
     "slug": "new-year-party-in-dehradun",
-    "title": "New Year Party in Dehradun",
-    "description": "This New Year’s Eve, don’t just celebrate — dominate the night. Because NEW YEAR BASH 2026 isn’t a regular party; it’s the final blast of 2025 and the first powerful roar of 2026 ⚡🔥 A night specially crafted for those who crave loud music, glowing lights, flowing drinks and non-stop energy. From the very first beat to the final countdown, the vibe stays electric, the lights stay blazing, and the dance floor never sleeps! 💃🍾✨ Lose yourself in a high-voltage celebration where every moment feels larger than life and every beat pulls you deeper into the madness. This is where memories are made, friendships are toasted, and the new year begins with unmatched energy. 🎵 Electrifying DJ Beats — feel the bass, lose control, dance without limits 🥂 NYE Drinks & Bites — sip, bite, repeat… tonight rules don’t apply 😉 📸 2026 Photo Booth — capture bold poses & unforgettable moments 🎉 Epic Dance Floor Madness — enter excited, leave legendary 💥💥 There is a cover charges (fully redeemable at venue): 💸 ₹1500– Single | 💑 ₹2500 – Couple(Men & Women) This amount will be charged at the venue.(It`s a compulsory for everyone) 🔥 When the clock hits 12, the night explodes into celebration! Join NEW YEAR BASH 2026 — where the spark turns into a storm and the year begins in true party style! 🎆🥂🔥",
-    "startAt": "2026-12-31T19:00:00+05:30",
-    "endAt": "2027-01-01T01:00:00+05:30",
+    "title": "New Year's Eve | Rumours | Dehradun",
+    "description": "Step into a dazzling night of glamour, music, and high-energy celebration as we present New Year’s Eve 2026.\n\nGet ready for an electrifying countdown where immersive visuals, pulsating beats, and spectacular performances come together to welcome the New Year in unforgettable style.\n\nDance the night away to a virtual DJ set and multiple artist DJs playing back-to-back, keeping the energy soaring till midnight and beyond. As the clock strikes twelve, witness a thrilling countdown celebration amplified by surprise acts and a breathtaking fire show that lights up the night.\n\nWith an opulent ambience, vibrant crowd, and non-stop entertainment, this is not just a party—it’s a statement celebration. Ring in 2026, where every moment sparkles and every beat counts.",
+    "startAt": "2026-12-31T13:30:00.000Z",
+    "endAt": "2026-12-31T19:30:00.000Z",
     "venue": {
-      "name": "Rumours",
-      "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "name": "Rumours | Jakhan, Dehradun",
+      "address": "Dehradun",
       "city": "Dehradun",
-      "area": "Rajpur",
+      "area": "Jakhan",
       "areaFrom": "text",
       "geo": {
         "lat": 30.3673,
@@ -1288,10 +1193,15 @@
     "pricing": {
       "type": "paid",
       "minPrice": 299,
-      "maxPrice": 999,
       "currency": "INR"
     },
     "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/new-years-eve-rumours-dec31-2025-buy-tickets",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
+        "confidence": 0.95
+      },
       {
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/new-year-party-in-dehradun/ET00474194",
@@ -1312,14 +1222,16 @@
         "confidence": 0.75
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
       "score": 8
     },
     "firstSeenAt": "2026-12-15T21:50:13.380Z",
-    "lastSeenAt": "2026-12-26T18:58:11.375Z",
-    "lastCheckedAt": "2026-12-26T18:58:11.375Z"
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-27T00:10:59.980Z"
   },
   {
     "id": "5e2e8843418db53b",
@@ -1691,7 +1603,7 @@
     "id": "3f97e4b93efd580f",
     "slug": "a-new-year-s-eve-mehfil-at-ministry-of-sound",
     "title": "A New Year's Eve Mehfil at Ministry of Sound",
-    "description": "Bid farewell to 2026 in an evening of soulful melodies, royal vibes and high-energy celebration. Sufiyana brings Dehradun's biggest New Year celebration to Ministry of Sound this 31st December. Immerse yourself in Saaz-e-Mehfil featuring Rahul Rana, as Sufi music sets the mood under glowing lanterns. Then keep the party going with DJ Akki and DJ Anshul on deck duty as we count down to 2027. So gather your favourite people, dress in your festive best and step into the new year in style. Dress code: Top-notch smart casuals.",
+    "description": "Bid farewell to 2026 in an evening of soulful melodies, royal vibes and high-energy celebration. Sufiyana brings Dehradun's biggest New Year celebration to Ministry of Sound this 31st December.\n\nImmerse yourself in Saaz-e-Mehfil featuring Rahul Rana, as Sufi music sets the mood under glowing lanterns. Then keep the party going with DJ Akki and DJ Anshul on deck duty as we count down to 2027.\n\nSo gather your favourite people, dress in your festive best and step into the new year in style.\n\nDress code: Top-notch smart casuals.",
     "startAt": "2026-12-31T14:30:00.000Z",
     "endAt": "2026-12-31T18:29:00.000Z",
     "venue": {
@@ -1711,14 +1623,14 @@
     ],
     "pricing": {
       "type": "paid",
-      "minPrice": 6000,
+      "minPrice": 3000,
       "currency": "INR"
     },
     "sources": [
       {
         "provider": "district",
         "url": "https://www.district.in/events/a-new-years-eve-mehfil-at-ministry-of-sound-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.366Z",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
         "confidence": 0.95
       },
       {
@@ -1734,8 +1646,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T08:21:47.932Z",
-    "lastSeenAt": "2026-12-26T18:56:21.312Z",
-    "lastCheckedAt": "2026-12-26T18:56:21.312Z",
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z",
     "sequence": 1,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -1797,7 +1709,7 @@
     "id": "6380a41371178c90",
     "slug": "new-year-party-bollywood-dj-night",
     "title": "New Year Party | Bollywood DJ Night",
-    "description": "New Year 2027 Eve: Bollywood DJ Night at Bollywood Bar and Lounge Step into the midnight spotlight at Bollywood Bar and Lounge as we ring in 2027 with a high-voltage DJ Night built for dancing till dawn. Expect velvet-lounge luxury, warm golden spotlights, crafted pours, and non-stop Bollywood, commercial, and remix sets that keep the energy peaking from the first drop to the countdown toast. Event Highlights Live DJ Sets:High-energy Bollywood anthems, club edits, and late-night remixes. Midnight Countdown & Sparklers. Raise a coupe glass as the clock strikes 2027.",
+    "description": "New Year 2027 Eve: Bollywood DJ Night at Bollywood Bar and Lounge Step into the midnight spotlight at Bollywood Bar and Lounge as we ring in 2027 with a high-voltage DJ Night built for dancing till dawn. Expect velvet-lounge luxury, warm golden spotlights, crafted pours, and non-stop Bollywood, commercial, and remix sets that keep the energy peaking from the first drop to the countdown toast. Event Highlights Live DJ Sets:High-energy Bollywood anthems, club edits, and late-night remixes.\n\nMidnight Countdown & Sparklers.\n\nRaise a coupe glass as the clock strikes 2027.",
     "startAt": "2026-12-31T14:30:00.000Z",
     "endAt": "2026-12-31T18:30:00.000Z",
     "venue": {
@@ -1823,7 +1735,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-year-party-bollywood-dj-night-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.365Z",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
         "confidence": 0.95
       }
     ],
@@ -1833,8 +1745,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-25T00:10:52.911Z",
-    "lastSeenAt": "2026-12-26T00:10:46.365Z",
-    "lastCheckedAt": "2026-12-26T00:10:46.365Z"
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z"
   },
   {
     "id": "699546689fdbd8d0",
@@ -1901,14 +1813,14 @@
     ],
     "pricing": {
       "type": "paid",
-      "minPrice": 9999,
+      "minPrice": 1499,
       "currency": "INR"
     },
     "sources": [
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-year-eve-mr-singh-dj-night-live-dhol-grand-fireworks-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.366Z",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
         "confidence": 0.95
       }
     ],
@@ -1918,8 +1830,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-26T00:10:46.366Z",
-    "lastSeenAt": "2026-12-26T00:10:46.366Z",
-    "lastCheckedAt": "2026-12-26T00:10:46.366Z"
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z"
   },
   {
     "id": "98dbb6dd4fa65ee5",
@@ -2116,7 +2028,7 @@
     "id": "9ec97d4349348362",
     "slug": "the-deli-s-year-end-affair-dehradun",
     "title": "The Deli's Year-End Affair | Dehradun",
-    "description": "As the year comes to a close, it's time to gather your favourite people, raise a toast to the memories made, and welcome everything that lies ahead. Join us at Smoke House Deli for an evening of good food, great company, and celebrations that carry on into the new year. Whether you're catching up with old friends, planning a much-needed evening out, or simply looking for a reason to celebrate, expect an experience filled with delicious food, easy conversations, laughter, and moments worth remembering. Settle in, enjoy the company around your table, share stories from the year gone by, and make room for new memories. From intimate dinners to lively get-togethers, it's all about celebrating the little things that make an evening special. Because the best celebrations don't always need an occasion. Sometimes, all you need is good food, your favourite people, and the right atmosphere. So bring your gang, come hungry, and get ready to toast to new beginnings, familiar faces, and many more reasons to celebrate. Here's to good times, great conversations, and a year that deserves one last celebration!",
+    "description": "As the year comes to a close, it's time to gather your favourite people, raise a toast to the memories made, and welcome everything that lies ahead.\n\nJoin us at Smoke House Deli for an evening of good food, great company, and celebrations that carry on into the new year.\n\nWhether you're catching up with old friends, planning a much-needed evening out, or simply looking for a reason to celebrate, expect an experience filled with delicious food, easy conversations, laughter, and moments worth remembering.\n\nSettle in, enjoy the company around your table, share stories from the year gone by, and make room for new memories. From intimate dinners to lively get-togethers, it's all about celebrating the little things that make an evening special.\n\nBecause the best celebrations don't always need an occasion. Sometimes, all you need is good food, your favourite people, and the right atmosphere.\n\nSo bring your gang, come hungry, and get ready to toast to new beginnings, familiar faces, and many more reasons to celebrate.\n\nHere's to good times, great conversations, and a year that deserves one last celebration!",
     "startAt": "2026-12-31T15:30:00.000Z",
     "endAt": "2026-12-31T18:30:00.000Z",
     "venue": {
@@ -2142,7 +2054,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-delis-yearend-affair-dehradun-copy-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.365Z",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
         "confidence": 0.95
       },
       {
@@ -2158,8 +2070,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T00:10:55.213Z",
-    "lastSeenAt": "2026-12-26T18:56:21.314Z",
-    "lastCheckedAt": "2026-12-26T18:56:21.314Z",
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T22:10:03.033Z"
   },
@@ -2686,49 +2598,6 @@
   {
     "id": "baf8a5ad18abef4c",
     "slug": "200-hour-yoga-teacher-training-in-dehradun-india-january-2027",
-    "title": "200 Hour Yoga Teacher Training in Dehradun, India | January 2027",
-    "description": "",
-    "startAt": "2027-01-05",
-    "endAt": "2027-01-29",
-    "venue": {
-      "name": "Kunwar Yoga Classes | Yoga Classes in Dehradun | Yoga Course in Dehradun | Yoga Teacher Training in Dehradun",
-      "address": "Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand, India. 248001 Dehradun",
-      "city": "Dehradun",
-      "area": "Dharampur",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.30215,
-        "lng": 78.0499
-      }
-    },
-    "categories": [
-      "Workshop",
-      "Wellness"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
-        "checkedAt": "2026-12-26T18:56:21.317Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-26T08:46:50.622Z",
-    "lastSeenAt": "2026-12-26T18:56:21.317Z",
-    "lastCheckedAt": "2026-12-26T18:56:21.317Z"
-  },
-  {
-    "id": "34aca6cf77b91209",
-    "slug": "100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga",
     "title": "200 Hour Yoga Teacher Training Course in Dehradun, India – Kunwar Yoga 2027",
     "description": "Join Kunwar Yoga’s 200 Hour Yoga Teacher Training in Dehradun from 5–20 January 2027. Learn Hatha, Ashtanga, meditation and pranayama. About this Event Begin your journey towards becoming a yoga teacher with the , India , organised by Kunwar Yoga, a Yoga Alliance registered school (RYS 200). This comprehensive programme is designed for beginners, intermediate practitioners and aspiring yoga instructors. Develop your personal practice, explore traditional yogic wisdom and gain practical teaching skills under experienced instructors in the peaceful Himalayan surroundings of Dehradun. Event Highlights: Traditional Hatha and Ashtanga Yoga Yoga postures, alignment and adjustments Meditation and pranayama Yoga philosophy, anatomy and physiology Teaching methodology and practical training Ayurveda and yogic lifestyle Aerial yoga session Residential and non-residential packages Sattvic meals with residential packages 200 Hour Yoga Teacher Training completion certificate Event Details: Organiser: Kunwar Yoga Start Date: 5 January 2027 End Date: 29 January 2027 Location: Dehradun, Uttarakhand, India Course Fee: Starting from ₹17,500 WhatsApp: +91 79062 13478 Email: a3Vud2FyICEgYWppdGVzaCB8IGdtYWlsICEgY29t Deepen your yoga knowledge, develop your teaching confidence and embrace a balanced yogic lifestyle. For registration and complete course information, visit 200 Hour Yoga Teacher Training in Dehradun.",
     "startAt": "2027-01-05T10:00:00+05:30",
@@ -2757,6 +2626,12 @@
     "sources": [
       {
         "provider": "allevents",
+        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
+        "checkedAt": "2026-12-26T05:33:47.894Z",
+        "confidence": 0.75
+      },
+      {
+        "provider": "allevents",
         "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga-tickets/80002325146994",
         "checkedAt": "2026-12-26T18:56:21.315Z",
         "confidence": 0.75
@@ -2765,12 +2640,6 @@
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-course-in-dehradun-india-kunwar-yoga-2027-tickets/80003782657300",
         "checkedAt": "2026-12-26T18:56:21.317Z",
-        "confidence": 0.75
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
-        "checkedAt": "2026-12-26T05:33:47.894Z",
         "confidence": 0.75
       }
     ],
@@ -2913,7 +2782,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/katha-ek-kans-ki-jan9-2027-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.365Z",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
         "confidence": 0.95
       }
     ],
@@ -2923,8 +2792,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-25T00:10:52.912Z",
-    "lastSeenAt": "2026-12-26T00:10:46.365Z",
-    "lastCheckedAt": "2026-12-26T00:10:46.365Z"
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z"
   },
   {
     "id": "0a5a5297bdd99d9e",
@@ -3058,7 +2927,7 @@
     "id": "9c081429074b7ca3",
     "slug": "lohri-vibes-bhangra-night",
     "title": "Lohri Vibes Bhangra Night",
-    "description": "Bhangra Night: Punjabi Swag All NightGet Ready to turn the volume up and the vibe desi as we bring you a night full of high-energy beats, nonstop dancing & pure Punjabi madness! This is not just a party- its a Bhangra explosion where every step hits hard and every beat makes your heart race! Live Punjabi & Bhangra Beats 🎧👨🎤🎶From classic Punjabi Bangers to the latest Bhangra hits, our DJ will keep the energy soaring and the dance floor jumping all night long. One song and you won't stop- Gabru Mode ON!Bhangra & Gidda Vibes 🥁 🕺Bring out your killer Bhangra moves, spin into Gidda beats, and dance like a true Punjabi superstar. High jumps, loud claps & unstoppable swag guaranteed! Desi Drinks & Tandoori Bites 🍢🍖 🥂🍻Sip on desi-style drinks and enjoy mouth-watering snacks that perfectly match the Punjabi mood- bold, spicy & full of flavor! Dance Till Late 💃🕺The beats won't stop, the floor won't be cool down, and the energy will stay sky-high till late night. Bring your squad, bring your swag & let's go full Punjabi! Lohri Celebration 🔥Bonfire With Gajjak & Rebri",
+    "description": "Bhangra Night: Punjabi Swag All NightGet Ready to turn the volume up and the vibe desi as we bring you a night full of high-energy beats, nonstop dancing & pure Punjabi madness!\n\nThis is not just a party- its a Bhangra explosion where every step hits hard and every beat makes your heart race!\n\nLive Punjabi & Bhangra Beats 🎧👨🎤🎶From classic Punjabi Bangers to the latest Bhangra hits, our DJ will keep the energy soaring and the dance floor jumping all night long. One song and you won't stop- Gabru Mode ON!Bhangra & Gidda Vibes 🥁 🕺Bring out your killer Bhangra moves, spin into Gidda beats, and dance like a true Punjabi superstar. High jumps, loud claps & unstoppable swag guaranteed!\n\nDesi Drinks & Tandoori Bites 🍢🍖 🥂🍻Sip on desi-style drinks and enjoy mouth-watering snacks that perfectly match the Punjabi mood- bold, spicy & full of flavor!\n\nDance Till Late 💃🕺The beats won't stop, the floor won't be cool down, and the energy will stay sky-high till late night. Bring your squad, bring your swag & let's go full Punjabi!\n\nLohri Celebration 🔥Bonfire With Gajjak & Rebri",
     "startAt": "2027-01-13T13:30:00.000Z",
     "endAt": "2027-01-13T17:30:00.000Z",
     "venue": {
@@ -3084,7 +2953,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.366Z",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
         "confidence": 0.95
       },
       {
@@ -3100,8 +2969,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-26T18:56:21.314Z",
-    "lastCheckedAt": "2026-12-26T18:56:21.314Z",
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -3109,7 +2978,7 @@
     "id": "7375042e471850ac",
     "slug": "man-i-love-frappe-tour-dehradun-frappe-ash",
     "title": "Man I Love Frappe Tour | Dehradun | Frappe Ash",
-    "description": "Frappe Ash brings the MILF Tour (Man I Love Frappe) to Dehradun and this one's going to be extra special. Coming back to the hills with the Ghati Boys, expect a night that brings together fresh music, hometown energy and a whole lot of madness. Fresh off the release of Late Night in April and his latest album MILF in October, Frappe is ready to bring his newest sounds to the stage. From the infectious “Chinta Nahi” featuring Bollywood legend Kumar Sanu, and the new-age disco sounds of “Dil Dooba” featuring Calm, to his viral hit “Sharmeeli” and the entire Ice Cream Frappe catalogue, expect a set packed with new music and fan favourites. And making this Dehradun stop even more special, Ghati Boys join Frappe Ash on stage for a Devbhoomi link-up! Hills, are you ready? Man I Love Frappe. Come show some love.",
+    "description": "Frappe Ash brings the MILF Tour (Man I Love Frappe) to Dehradun and this one's going to be extra special. Coming back to the hills with the Ghati Boys, expect a night that brings together fresh music, hometown energy and a whole lot of madness.\n\nFresh off the release of Late Night in April and his latest album MILF in October, Frappe is ready to bring his newest sounds to the stage. From the infectious “Chinta Nahi” featuring Bollywood legend Kumar Sanu, and the new-age disco sounds of “Dil Dooba” featuring Calm, to his viral hit “Sharmeeli” and the entire Ice Cream Frappe catalogue, expect a set packed with new music and fan favourites.\n\nAnd making this Dehradun stop even more special, Ghati Boys join Frappe Ash on stage for a Devbhoomi link-up!\n\nHills, are you ready? Man I Love Frappe. Come show some love.",
     "startAt": "2027-01-15T01:30:00.000Z",
     "endAt": "2027-01-15T18:29:00.000Z",
     "venue": {
@@ -3135,7 +3004,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.366Z",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
         "confidence": 0.95
       }
     ],
@@ -3145,8 +3014,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-26T00:10:46.366Z",
-    "lastCheckedAt": "2026-12-26T00:10:46.366Z",
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -3285,7 +3154,7 @@
     "id": "e442ae3cea1757d1",
     "slug": "healthon-half-marathon-dehradun",
     "title": "Healthon Half Marathon Dehradun",
-    "description": "Healthon is more than just a race; it's a vibrant initiative dedicated to promoting a healthy, fit, and active lifestyle. We believe every run is a journey to discover your strength, push your limits, and embrace the joy of movement. Join a community of passionate runners in an adventure that combines scenic routes with a festive, carnival-like atmosphere. Create memories and milestones that last a lifetime.",
+    "description": "Healthon is more than just a race; it's a vibrant initiative dedicated to promoting a healthy, fit, and active lifestyle. We believe every run is a journey to discover your strength, push your limits, and embrace the joy of movement.\n\nJoin a community of passionate runners in an adventure that combines scenic routes with a festive, carnival-like atmosphere. Create memories and milestones that last a lifetime.",
     "startAt": "2027-01-17T00:00:00.000Z",
     "endAt": "2027-01-17T06:00:00.000Z",
     "venue": {
@@ -3311,7 +3180,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.362Z",
+        "checkedAt": "2026-12-27T00:10:55.152Z",
         "confidence": 0.95
       },
       {
@@ -3327,8 +3196,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-26T18:56:21.314Z",
-    "lastCheckedAt": "2026-12-26T18:56:21.314Z",
+    "lastSeenAt": "2026-12-27T00:10:55.152Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.152Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -3719,7 +3588,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-26T00:10:46.365Z",
+        "checkedAt": "2026-12-27T00:10:55.156Z",
         "confidence": 0.95
       }
     ],
@@ -3729,8 +3598,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-26T00:10:46.365Z",
-    "lastCheckedAt": "2026-12-26T00:10:46.365Z"
+    "lastSeenAt": "2026-12-27T00:10:55.156Z",
+    "lastCheckedAt": "2026-12-27T00:10:55.156Z"
   },
   {
     "id": "4adc16d3d6234306",
