@@ -889,19 +889,14 @@
     "startAt": "2026-12-30T13:00:00+05:30",
     "endAt": "2027-01-01T11:00:00+05:30",
     "venue": {
-      "name": "3,KM FROM RAJPUR, OLD MUSSOORIE ROAD, Dehra Dun, Uttarakhand, India",
-      "address": "3 Jakhan Rajpur Road, Kishanpur, Dehradun 248195, India Dehradun",
+      "name": "The Shahanshahi Resort",
+      "address": "Old Mussoorie Road, Rajpur, Dehradun",
       "city": "Dehradun",
       "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.36902,
-        "lng": 78.07458
-      }
+      "areaFrom": "text"
     },
     "categories": [
-      "Music",
-      "Food"
+      "Music"
     ],
     "pricing": {
       "type": "unknown",
@@ -909,20 +904,28 @@
     },
     "sources": [
       {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/new-year-party/200031324733444",
+        "checkedAt": "2026-12-27T05:30:00.000Z",
+        "confidence": 1
+      },
+      {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-party/200031324733444",
         "checkedAt": "2026-12-26T18:56:21.312Z",
         "confidence": 0.75
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
       "score": 4
     },
     "firstSeenAt": "2026-12-19T18:33:13.736Z",
     "lastSeenAt": "2026-12-26T18:56:21.312Z",
-    "lastCheckedAt": "2026-12-26T18:56:21.312Z"
+    "lastCheckedAt": "2026-12-26T18:56:21.312Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-27T04:47:15.040Z"
   },
   {
     "id": "c53a0727f282ab7c",

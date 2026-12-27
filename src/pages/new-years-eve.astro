@@ -11,7 +11,9 @@ import { newYearsEveEvents } from '../lib/newyear.mjs';
 const today = istDay(new Date().toISOString());
 const year = today.slice(0, 4);
 const night = `${year}-12-31`;
-const list = communityFirst(newYearsEveEvents(events, year).sort(compareEventStarts));
+// Parties starting that night first, then the stays and runs already going by then.
+const found = newYearsEveEvents(events, year).sort(compareEventStarts);
+const list = [true, false].flatMap((thatDay) => communityFirst(found.filter((e) => (istDay(e.startAt) === night) === thatDay)));
 const count = list.length;
 const nightDate = new Intl.DateTimeFormat('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' })
   .format(new Date(`${night}T12:00:00+05:30`));
@@ -34,7 +36,7 @@ const itemList = {
       <>
         <p class="weekend-span">{nightDate} · {count === 1 ? '1 listing' : `${count} listings`}. Check with the venue before you go: times and prices can change.</p>
         <section class="day-group" data-date={night}>
-          {list.map((event) => <EventRow event={event} today={today} />)}
+          {list.map((event) => <EventRow event={event} today={today} day={night} />)}
         </section>
       </>
     ) : (

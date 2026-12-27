@@ -4,15 +4,17 @@ import { toInstant, eventDayRange, DATE_ONLY, istTime, istDayMonth } from '../li
 import { priceLabel } from '../lib/sources.mjs';
 import { isCommunityEvent, communityHandle } from '../lib/community.mjs';
 import { festivalName } from '../lib/festivals.mjs';
-const { event, today } = Astro.props as { event: EventRecord; today: string };
+// `day` is the date a list is for: an event already running then says when it began, not a time of day.
+const { event, today, day } = Astro.props as { event: EventRecord; today: string; day?: string };
 const range = eventDayRange(event);
 const dateOnly = DATE_ONLY.test(event.startAt);
 const start = toInstant(event.startAt);
 const time = dateOnly
   ? 'Time TBA'
   : istTime.format(start);
-const displayTime = !range.days && range.start < today && range.end >= today
-  ? `Until ${istDayMonth.format(new Date(`${range.end}T12:00:00+05:30`))}` : time;
+const dayMonth = (value: string) => istDayMonth.format(new Date(`${value}T12:00:00+05:30`));
+const displayTime = day && range.start < day ? `From ${dayMonth(range.start)}`
+  : !range.days && range.start < today && range.end >= today ? `Until ${dayMonth(range.end)}` : time;
 const price = priceLabel(event.pricing, 'short');
 const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const community = isCommunityEvent(event);
