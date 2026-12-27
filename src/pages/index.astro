@@ -19,7 +19,8 @@ const dateFmt = new Intl.DateTimeFormat('en-IN', { weekday: 'short', day: 'numer
 const stale = staleSources().filter((s) => s.ageHours >= VISITOR_BANNER_HOURS);
 const tally = (values: string[]) => [...values.reduce((m, v) => m.set(v, (m.get(v) ?? 0) + 1), new Map<string, number>())]
   .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-const categoryOptions = tally(published.flatMap((e) => e.categories));
+// "Other" says nothing, so it goes last however many events it has (as categoryCounts keeps it once filtering).
+const categoryOptions = tally(published.flatMap((e) => e.categories)).sort((a, b) => Number(a[0] === 'Other') - Number(b[0] === 'Other'));
 const areaOptions = tally(published.flatMap((e) => (e.venue.area ? [e.venue.area] : [])));
 const communityCount = published.filter(isCommunityEvent).length;
 const season = currentSeason(published, today);

@@ -245,18 +245,20 @@ export function eventPassesGeo(e, { venues = [] } = {}) {
 const CATEGORY_RULES = [
   ['Comedy', ['comedy','stand up','standup','stand-up','open mic']],
   ['Music', ['music','musical','concert','gig','live band','band','rock night','rock band','rock show','rock music','rock concert','classic rock','live rock','dj','unplugged','sufi','qawwali','karaoke']],
-  ['Books', ['book','literature','poetry','reading','author']],
-  ['Outdoors', ['walking','walk','hike','hiking','trek','trekking','trail','trails','trail run','ultra','bird','birding','cycling','cyclothon','nature trail','stargazing']],
+  ['Books', ['books','book fair','book club','book launch','book reading','book discussion','book swap','book lover','book hangout','book meetup','literature','literary','poetry','reading','author']],
+  ['Outdoors', ['walking','walk','hike','hiking','trek','trekking','trail','trails','trail run','ultra','bird','birding','camping','cycling','cyclothon','nature trail','stargazing']],
   ['Fitness', ['run','running','marathon','half marathon','5k','10k','fitness class','fitness session','fitness challenge','workout','functional training','crossfit','hiit','pickleball','calisthenics']],
   ['Games', ['board game','board games','boardgame','boardgames','game night','games night','quiz','trivia','murder mystery','mystery games','tabletop','chess','dungeons and dragons','dnd','blood on the clocktower']],
-  ['Art', ['art','paint','painting','exhibition','gallery']],
+  ['Art', ['art','paint','painting','pottery','exhibition','gallery']],
   ['Workshop', ['workshop','masterclass','training','ttc','bootcamp']],
   ['Wellness', ['yoga','zumba','meditation','retreat']],
   ['Film', ['film','cinema','screening']],
-  ['Culture', ['dandiya','garba','rass','navratri','heritage','culture','folk','festival']],
-  ['Food', ['food','feast','brunch','tasting','cuisine','all you can eat']],
-  ['Meetups', ['meetup','community','social club','hangout']]
-].map(([category, terms]) => [category, wordMatcher(terms)]);
+  ['Culture', ['dandiya','garba','rass','navratri','heritage','culture','folk','festival','theatre','theater','natak','the play']],
+  ['Food', ['food festival','food fest','food expo','food carnival','food walk','food tasting','street food','supper club','feast','brunch','tasting','cuisine','all you can eat'], ['food','menu']],
+  ['Meetups', ['meetup','community','social club','hangout','builder connect']],
+  // A party says so in its title; descriptions mention parties and the new year in passing.
+  ['Parties', [], ['party','parties','nye','new year','dj night','club night','afterparty']]
+].map(([category, terms, titleTerms]) => [category, terms.length ? wordMatcher(terms) : null, titleTerms && wordMatcher(titleTerms)]);
 
 export const CATEGORY_NAMES = [...CATEGORY_RULES.map(([category]) => category), 'Live shows', 'Other'];
 
@@ -280,10 +282,12 @@ export function withCurrentLinks(event) {
 
 // Categories added after events were already checked by hand. A hand-checked event keeps the categories it
 // was saved with, and gains one of these when the rules find it; "Other" goes once it has a real one.
-const ADDED_CATEGORIES = ['Fitness', 'Games'];
-export function withAddedCategories(categories = [], text = '') {
-  const added = categoryFromText(text).filter((c) => ADDED_CATEGORIES.includes(c));
+const ADDED_CATEGORIES = ['Fitness', 'Games', 'Parties'];
+export function withAddedCategories(categories = [], text = '', title = '') {
   const saved = currentCategories(categories);
+  // A saved outing or run is not also a party.
+  const outing = saved.includes('Outdoors') || saved.includes('Fitness');
+  const added = categoryFromText(text, title).filter((c) => ADDED_CATEGORIES.includes(c) && !(outing && c === 'Parties'));
   // At most one is added, and none to an event that already has two real categories.
   const real = saved.filter((c) => c !== 'Other');
   const all = real.length >= 2 ? saved : [...new Set([...saved, ...added.slice(0, 1)])];
@@ -292,10 +296,16 @@ export function withAddedCategories(categories = [], text = '') {
 
 const LIVE_RE = new RegExp(`(?<![a-z0-9])live(?![a-z0-9])|(?<!walking |heritage |city |food |bus |temple |village )(?<![a-z0-9])tours?(?![a-z0-9])`, 'i');
 
-export function categoryFromText(text='') {
+/** Categories for an event's text; some words count only when the title has them. */
+export function categoryFromText(text='', title='') {
   // Descriptions keep their line breaks; a phrase split over two lines still counts.
   text = String(text).replace(/\s+/g, ' ');
-  const out = CATEGORY_RULES.filter(([, re]) => re.test(text)).map(([category]) => category);
+  // "The art of teaching" is not an art event.
+  const plain = text.replace(/\bart of\b/gi, ' ');
+  const heading = String(title).replace(/\bart of\b/gi, ' ');
+  let out = CATEGORY_RULES.filter(([, re, titleRe]) => re?.test(plain) || titleRe?.test(heading)).map(([category]) => category);
+  // A "New Year trek" or run is the outing, not a party.
+  if (out.includes('Outdoors') || out.includes('Fitness')) out = out.filter((c) => c !== 'Parties');
   if (out.length === 0 && LIVE_RE.test(text)) out.push('Live shows');
   return out.length ? out : ['Other'];
 }

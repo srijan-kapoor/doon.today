@@ -75,7 +75,7 @@ export function buildCuratedEvent(candidate, details, now = new Date().toISOStri
     startAt,
     ...(endAt ? { endAt } : {}),
     venue: { name: venueName, ...(details.address ? { address: String(details.address).trim() } : {}), city: 'Dehradun' },
-    categories: details.categories?.length ? details.categories : categoryFromText(`${title} ${candidate.description || ''}`),
+    categories: details.categories?.length ? details.categories : categoryFromText(`${title} ${candidate.description || ''}`, title),
     pricing,
     // The hand-check comes first; the post stays as provenance.
     sources: [

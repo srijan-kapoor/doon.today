@@ -60,8 +60,8 @@ test('a structured city that names somewhere else wins over loose text',()=>{
 });
 
 test('current events keep their reviewed categories, and few fall into Other',()=>{
-  for(const e of fixture) assert.deepEqual(categoryFromText(textOf(e)),e.expected,e.title);
-  const other=fixture.filter(e=>categoryFromText(textOf(e))[0]==='Other').length;
+  for(const e of fixture) assert.deepEqual(categoryFromText(textOf(e),e.title),e.expected,e.title);
+  const other=fixture.filter(e=>categoryFromText(textOf(e),e.title)[0]==='Other').length;
   assert.ok(other/fixture.length<0.25,`${other} of ${fixture.length} events are in Other`);
 });
 
@@ -84,4 +84,23 @@ test('Mussoorie and Landour count as in the area for a venue, not in a trip ad',
   assert.equal(isLikelyDehradunEvent({ title: 'Mussoorie Ultra', venueName: 'The Fern Brentwood Resort Mussoorie' }), true);
   assert.equal(isLikelyDehradunEvent({ title: 'Book reading', venueName: 'Char Dukan', address: 'Landour' }), true);
   assert.equal(isLikelyDehradunEvent({ title: 'Delhi to Mussoorie weekend trip', venueName: 'Venue TBA' }), false);
+});
+
+test('a word in passing does not tag an event, and a party is known by its title', () => {
+  const of = (title, description = '') => categoryFromText(`${title} ${description}`, title);
+  assert.deepEqual(of('Kedarkantha Winter Trek', 'Book your seat. Mountain food. How to book.'), ['Outdoors']);
+  assert.deepEqual(of('New Year Eve', 'Food & Beverages and a party till late.'), ['Parties']);
+  assert.deepEqual(of('Pottery', 'Redeemable as a food coupon.'), ['Art']);
+  assert.deepEqual(of('Master the Art of Yogic Teaching'), ['Other']);
+  assert.deepEqual(of('New Year Camping Trek'), ['Outdoors'], 'a new year outing is the outing');
+  assert.deepEqual(of('The Magic Table Menu'), ['Food']);
+  assert.deepEqual(of('Street food walk'), ['Outdoors', 'Food']);
+  assert.deepEqual(of('Book fair'), ['Books']);
+  assert.deepEqual(of('Katha Ek Kans Ki', 'The play explores Kansa.'), ['Culture']);
+});
+
+test('a saved outing or run does not become a party, and a book hangout is about books', () => {
+  assert.deepEqual(withAddedCategories(['Outdoors'], 'NYE Bonfire Night', 'NYE Bonfire Night'), ['Outdoors']);
+  assert.deepEqual(withAddedCategories(['Fitness'], 'New Year Zumba Party', 'New Year Zumba Party'), ['Fitness']);
+  assert.ok(categoryFromText('Book hangout with Secret Santa').includes('Books'));
 });

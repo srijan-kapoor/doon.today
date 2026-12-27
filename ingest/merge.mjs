@@ -496,7 +496,7 @@ export async function mergeAndWrite(sourceResults, { checkPage } = {}) {
     .map(e => withKnownVenue(e, venues))
     .map(withArea)
     .map(withOrderedVenue)
-    .map(e => ({...e, categories: isHandChecked(e) ? withAddedCategories(e.categories, `${e.title} ${e.description || ''}`) : currentCategories(e.categories)}))
+    .map(e => ({...e, categories: isHandChecked(e) ? withAddedCategories(e.categories, `${e.title} ${e.description || ''}`, e.title) : currentCategories(e.categories)}))
     .sort(compareForOutput);
   withUniqueSlugs(out, await readJson(PAST_PATH,[]));
 

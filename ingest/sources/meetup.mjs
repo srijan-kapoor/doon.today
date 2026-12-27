@@ -25,7 +25,7 @@ export function parseMeetupDiscovery(html,checkedAt=nowIso()) {
       description:htmlToText(item.description||'Meetup event in Dehradun. Check the organizer page for the latest details.'),
       startAt,...(item.endDate && !Number.isNaN(Date.parse(item.endDate)) ? {endAt:item.endDate} : {}),
       venue:{name:stripHtml(location.name||'Venue TBA'),address:stripHtml(address.streetAddress||''),city:'Dehradun'},
-      categories:categoryFromText(title+' '+(item.description||'')),pricing:{type:'unknown',currency:'INR'},
+      categories:categoryFromText(title+' '+(item.description||''),title),pricing:{type:'unknown',currency:'INR'},
       sources:[{provider:'meetup',url:url.href,externalId:url.pathname.match(/\/events\/(\d+)/)?.[1],checkedAt,confidence:.9}],
       verificationStatus:'verified',curation:{status:'published',score:6},
       firstSeenAt:checkedAt,lastSeenAt:checkedAt,lastCheckedAt:checkedAt

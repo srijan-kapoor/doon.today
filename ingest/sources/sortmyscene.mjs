@@ -39,7 +39,7 @@ export function toEvent(e) {
   const title = stripHtml(e.event_name);
   const venue = stripHtml(e.club || '').replace(/\s*-\s*dehradun$/i, '') || 'Venue TBA';
   const genres = (e.event_category || []).map(String);
-  const found = categoryFromText(`${title} ${genres.join(' ')} ${venue}`);
+  const found = categoryFromText(`${title} ${genres.join(' ')} ${venue}`, title);
   // The genre tags are music styles (Bollywood, House, Techno), so a party the rules can't place is a music night.
   const categories = found.length === 1 && found[0] === 'Other' && genres.length ? ['Music'] : found;
   const checkedAt = nowIso();

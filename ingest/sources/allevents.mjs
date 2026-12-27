@@ -57,7 +57,7 @@ function toEvent(o, url = LIST) {
     startAt: start,
     endAt: o.endDate || o.end_at,
     venue: { name: venueName, address: stripHtml(addr || ''), city: 'Dehradun', ...(geo && { geo }) },
-    categories: categoryFromText(text),
+    categories: categoryFromText(text, title),
     pricing: priceFromOffers(o.offers) || priceFromText(`${title} ${description}`),
     sources: [{ provider: 'allevents', url: o.url || url, externalId: String(o.id || '') || undefined, checkedAt, confidence: 0.75 }],
     verificationStatus: 'review',
@@ -138,7 +138,7 @@ export function applyEventDetails(e, details) {
   if (!e.endAt && pageEnd) e.endAt = pageEnd;
   if (details.description.length > (e.description || '').length) {
     e.description = details.description;
-    e.categories = categoryFromText([e.title, e.description, e.venue.name, e.venue.address].filter(Boolean).join(' '));
+    e.categories = categoryFromText([e.title, e.description, e.venue.name, e.venue.address].filter(Boolean).join(' '), e.title);
     if (e.pricing.type === 'unknown') e.pricing = priceFromText(`${e.title} ${e.description}`);
   }
   return added;
