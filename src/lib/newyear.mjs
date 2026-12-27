@@ -58,6 +58,11 @@ const stillOn = (event, night) => {
  * The published events on the night of 31 December of `year` that are New Year's Eve plans, not ordinary listings:
  * those starting that day, then those already running. One that began earlier has to say New Year in its title, as
  * a long listing can mention it in passing.
+ *
+ * @template {{ startAt: string }} T
+ * @param {T[]} events
+ * @param {string} year
+ * @returns {T[]}
  */
 export function newYearsEveEvents(events, year) {
   const night = `${year}-12-31`;
