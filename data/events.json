@@ -2848,7 +2848,8 @@
     "description": "We checked the time all weekend. Here is every clock. ⏱️ 10:23 Torque Tales. 13:38 that view. 16:35 the river. 17:10 football. 18:36 fire. 19:45 one very big pot. Sunday 15:52, home. Echoes of Chamba, 19-20 Dec, REV Moto Club, Dehradun. Tag the one who made us leave late. 👇 Next clock starts Sun 10 Jan: Lambi Dehar. revmc.in (link in bio)\n\nOrganized by @rev_motoclub. How to join: revmc.in (link in bio)",
     "startAt": "2027-01-10",
     "venue": {
-      "name": "Lambi Dehar",
+      "name": "Torque Tales Moto Cafe",
+      "address": "Kothal Gate, Mussoorie Road (near DIT), Dehradun",
       "city": "Dehradun"
     },
     "categories": [
@@ -2879,7 +2880,9 @@
     },
     "firstSeenAt": "2026-12-24T09:20:34.035Z",
     "lastSeenAt": "2026-12-24T09:20:34.035Z",
-    "lastCheckedAt": "2026-12-24T09:20:34.035Z"
+    "lastCheckedAt": "2026-12-24T09:20:34.035Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-27T04:00:00.000Z"
   },
   {
     "id": "ef854a091576de89",
@@ -3665,8 +3668,11 @@
     "description": "Thrill Zone running event in Dehradun. Check the organizer for route, venue and registration details.",
     "startAt": "2027-09-26T05:30:00+05:30",
     "venue": {
-      "name": "Venue TBA",
-      "city": "Dehradun"
+      "name": "Maharana Pratap Sports College",
+      "address": "Raipur, Dehradun, Uttarakhand",
+      "city": "Dehradun",
+      "area": "Raipur",
+      "areaFrom": "text"
     },
     "categories": [
       "Outdoors"
@@ -3691,6 +3697,8 @@
     },
     "firstSeenAt": "2026-11-08T09:08:48.927Z",
     "lastSeenAt": "2026-12-26T18:56:46.043Z",
-    "lastCheckedAt": "2026-12-26T18:56:46.043Z"
+    "lastCheckedAt": "2026-12-26T18:56:46.043Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-27T04:00:00.000Z"
   }
 ]
