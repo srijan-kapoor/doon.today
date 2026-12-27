@@ -64,14 +64,17 @@ export async function fetchInstagram({ client, reader, getImage = imageBlock, no
   }
 
   // Images are downloaded right away: Instagram's image links are signed and stop working within days.
-  async function processSnapshot(snapshotId) {
+  // lastFetchedAt is when the job started, not when it is read: a run or two later, which would push each
+  // next fetch back by that long.
+  async function processSnapshot(snapshotId, startedAt = checkedAt) {
     const records = await bd.download(snapshotId);
     for (const record of Array.isArray(records) ? records : [records]) {
       const { handle, error, posts } = profilePosts(record);
       if (!wanted.has(handle)) continue;
       const account = accountOf(handle);
       const previousFetch = account.lastFetchedAt;
-      account.lastFetchedAt = checkedAt;
+      // Never moved back: an older job found late by listing would otherwise set off an extra fetch.
+      if (!(account.lastFetchedAt >= startedAt)) account.lastFetchedAt = startedAt;
       if (error) { account.lastError = publicError(error); d.failedAccounts.push(accountKey(handle)); continue; }
       account.lastError = '';
       const unseen = unseenPosts(posts, account.seen, now);
@@ -100,7 +103,7 @@ export async function fetchInstagram({ client, reader, getImage = imageBlock, no
       const status = await bd.status(account.snapshot.id);
       if (status === 'ready') {
         // Cleared only once read: a failed download is retried next run instead of starting a new job.
-        await processSnapshot(account.snapshot.id);
+        await processSnapshot(account.snapshot.id, account.snapshot.startedAt);
         account.snapshot = null;
       } else if (status === 'failed' || status === 'canceled' || isAbandoned(account.snapshot, now)) {
         account.lastError = `job ${account.snapshot.id} ${status === 'failed' || status === 'canceled' ? status : 'abandoned'}`;
@@ -119,7 +122,7 @@ export async function fetchInstagram({ client, reader, getImage = imageBlock, no
   const since = new Date(now - 24 * 3_600_000).toISOString();
   for (const s of recent) {
     if (s.status !== 'ready' || s.created < since || known.has(s.id)) continue;
-    try { await processSnapshot(s.id); } catch { d.recoverErrors++; }
+    try { await processSnapshot(s.id, s.created); } catch { d.recoverErrors++; }
   }
 
   // 3. New jobs, one per account so a stalled account doesn't hold back the rest.
