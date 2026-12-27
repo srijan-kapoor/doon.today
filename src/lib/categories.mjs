@@ -29,14 +29,14 @@ export const categoryPath = (name) => (PAGES[name] ? `/category/${slug(name)}/` 
 /**
  * Every category page with what it lists: the events of the category's calendar feed that aren't over yet.
  *
- * @template {{ startAt: string }} T
- * @param {T[]} events
+ * @typedef {import('../types/event').EventRecord} EventRecord
+ * @param {EventRecord[]} events
  * @param {string} today
  */
 export function categoryPages(events, today) {
   return feedDefinitions().filter((feed) => feed.kind === 'category' && PAGES[feed.label]).map((feed) => {
     const [title, intro] = PAGES[feed.label];
-    const list = /** @type {T[]} */ (eventsForFeed(feed, events)).filter((e) => eventDisplayDay(e, today) !== null).sort(compareEventStarts);
+    const list = /** @type {EventRecord[]} */ (eventsForFeed(feed, events)).filter((e) => eventDisplayDay(e, today) !== null).sort(compareEventStarts);
     return { name: feed.label, slug: slug(feed.label), path: categoryPath(feed.label), feedId: feed.id, title, intro, events: list, indexed: list.length >= MIN_INDEXED_EVENTS };
   });
 }
