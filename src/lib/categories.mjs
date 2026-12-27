@@ -26,11 +26,17 @@ export const MIN_INDEXED_EVENTS = 5;
 
 export const categoryPath = (name) => (PAGES[name] ? `/category/${slug(name)}/` : null);
 
-/** Every category page with what it lists: the events of the category's calendar feed that aren't over yet. */
+/**
+ * Every category page with what it lists: the events of the category's calendar feed that aren't over yet.
+ *
+ * @template {{ startAt: string }} T
+ * @param {T[]} events
+ * @param {string} today
+ */
 export function categoryPages(events, today) {
   return feedDefinitions().filter((feed) => feed.kind === 'category' && PAGES[feed.label]).map((feed) => {
     const [title, intro] = PAGES[feed.label];
-    const list = eventsForFeed(feed, events).filter((e) => eventDisplayDay(e, today) !== null).sort(compareEventStarts);
+    const list = /** @type {T[]} */ (eventsForFeed(feed, events)).filter((e) => eventDisplayDay(e, today) !== null).sort(compareEventStarts);
     return { name: feed.label, slug: slug(feed.label), path: categoryPath(feed.label), feedId: feed.id, title, intro, events: list, indexed: list.length >= MIN_INDEXED_EVENTS };
   });
 }
