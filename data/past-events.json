@@ -1,5 +1,58 @@
 [
   {
+    "id": "60786599b48e33fb",
+    "slug": "sound-sunsets",
+    "title": "SOUND SUNSETS",
+    "description": "",
+    "startAt": "2026-12-27T19:30:00+05:30",
+    "endAt": "2026-12-28T01:00:00+05:30",
+    "venue": {
+      "name": "Berlin Dehradun",
+      "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.37301,
+        "lng": 78.079
+      }
+    },
+    "categories": [
+      "Music",
+      "Culture"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/event/sound-sunsets-dec-27-2026",
+        "externalId": "6b2ce28148fbef4ee2a977b3",
+        "checkedAt": "2026-12-27T18:57:23.772Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Berlin Dehradun",
+          "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+          "geo": {
+            "lat": 30.37301,
+            "lng": 78.079
+          }
+        }
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-24T20:05:23.009Z",
+    "lastSeenAt": "2026-12-27T18:57:23.772Z",
+    "lastCheckedAt": "2026-12-27T18:57:23.772Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-26T08:50:22.941Z"
+  },
+  {
     "id": "13b5b96165b9acb9",
     "slug": "bookmafiya-s-dream-book-fair-dehradun-24th-27th-dec-2026",
     "title": "BookMafiya's Dream Book Fair - DEHRADUN | 24th - 27th Dec, 2026",
@@ -8293,43 +8346,5 @@
     "firstSeenAt": "2026-11-24T03:52:00.488Z",
     "lastSeenAt": "2026-11-24T03:52:00.488Z",
     "lastCheckedAt": "2026-11-24T03:52:00.488Z"
-  },
-  {
-    "id": "4fb2a311f1bdbd26",
-    "slug": "grand-theft-party",
-    "title": "Grand Theft Party",
-    "description": "",
-    "startAt": "2026-11-27T20:00:00+05:30",
-    "endAt": "2026-11-28T01:30:00+05:30",
-    "venue": {
-      "name": "Romeo Lane",
-      "address": "",
-      "city": "Dehradun",
-      "area": "Malsi"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/event/grand-theft-party-nov-27-2026",
-        "externalId": "6b05b2de860567267511d6f5",
-        "checkedAt": "2026-11-27T14:27:05.116Z",
-        "confidence": 0.85
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-11-24T23:32:57.661Z",
-    "lastSeenAt": "2026-11-27T14:27:05.116Z",
-    "lastCheckedAt": "2026-11-27T14:27:05.116Z"
   }
 ]
