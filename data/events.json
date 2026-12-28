@@ -26,7 +26,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/event/christmas-new-year-celebration-2026-27-dec-24-2026",
         "externalId": "6b17aca8a6300175abc33ac5",
-        "checkedAt": "2026-12-27T18:57:23.772Z",
+        "checkedAt": "2026-12-28T09:59:16.295Z",
         "confidence": 0.85
       }
     ],
@@ -36,8 +36,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-09T00:52:28.776Z",
-    "lastSeenAt": "2026-12-27T18:57:23.772Z",
-    "lastCheckedAt": "2026-12-27T18:57:23.772Z"
+    "lastSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastCheckedAt": "2026-12-28T09:59:16.295Z"
   },
   {
     "id": "49d94cab272b9cf2",
@@ -134,6 +134,59 @@
     "modifiedAt": "2026-12-28T00:11:02.994Z"
   },
   {
+    "id": "83438d479f2b42a7",
+    "slug": "sound-sunsets-2026-12-28",
+    "title": "SOUND SUNSETS",
+    "description": "",
+    "startAt": "2026-12-28T19:30:00+05:30",
+    "endAt": "2026-12-29T01:00:00+05:30",
+    "venue": {
+      "name": "Berlin Dehradun",
+      "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.37301,
+        "lng": 78.079
+      }
+    },
+    "categories": [
+      "Music",
+      "Culture"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/event/sound-sunsets-dec-28-2026",
+        "externalId": "6b318066054df70943f4fafa",
+        "checkedAt": "2026-12-28T09:59:16.295Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Berlin Dehradun",
+          "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+          "geo": {
+            "lat": 30.37301,
+            "lng": 78.079
+          }
+        }
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastCheckedAt": "2026-12-28T09:59:16.295Z"
+  },
+  {
     "id": "ba97e62f1de060d2",
     "slug": "new-year-party",
     "title": "New Year Party",
@@ -175,8 +228,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-19T18:33:13.736Z",
-    "lastSeenAt": "2026-12-27T18:56:23.158Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.158Z",
+    "lastSeenAt": "2026-12-28T09:56:44.633Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.633Z",
     "sequence": 1,
     "modifiedAt": "2026-12-27T04:47:15.040Z"
   },
@@ -261,7 +314,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-2027/3900030973684426",
-        "checkedAt": "2026-12-27T18:56:23.160Z",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
         "confidence": 0.75
       }
     ],
@@ -271,8 +324,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-02T09:30:21.827Z",
-    "lastSeenAt": "2026-12-27T18:56:23.160Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.160Z"
+    "lastSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.635Z"
   },
   {
     "id": "33c98bf727f12334",
@@ -307,7 +360,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/event/under-the-sky-nye2027-dec-31-2026",
         "externalId": "6b2e42beebcd760954ba8bd9",
-        "checkedAt": "2026-12-27T18:57:23.772Z",
+        "checkedAt": "2026-12-28T09:59:16.295Z",
         "confidence": 0.85,
         "venuePage": {
           "name": "Tapri",
@@ -321,7 +374,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/under-the-sky-newyear-party-2027-tickets/80001005459392",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -331,8 +384,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-12-25T13:20:49.366Z",
-    "lastSeenAt": "2026-12-27T18:57:23.772Z",
-    "lastCheckedAt": "2026-12-27T18:57:23.772Z",
+    "lastSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastCheckedAt": "2026-12-28T09:59:16.295Z",
     "sequence": 1,
     "modifiedAt": "2026-12-26T05:37:42.262Z"
   },
@@ -372,7 +425,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/never-have-i-ever-new-years-eve-party/4100031341382243",
-        "checkedAt": "2026-12-27T18:56:23.158Z",
+        "checkedAt": "2026-12-28T09:56:44.634Z",
         "confidence": 0.75
       }
     ],
@@ -382,8 +435,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z",
+    "lastSeenAt": "2026-12-28T09:56:44.634Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.634Z",
     "sequence": 2,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -424,19 +477,19 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/new-year-party-in-dehradun/ET00474194",
         "externalId": "ET00474194",
-        "checkedAt": "2026-12-27T05:09:46.469Z",
+        "checkedAt": "2026-12-28T09:59:04.600Z",
         "confidence": 0.95
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-party-in-dehradun/3900031076503438",
-        "checkedAt": "2026-12-27T18:56:23.158Z",
+        "checkedAt": "2026-12-28T09:56:44.634Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve/4100031054343037",
-        "checkedAt": "2026-12-27T18:56:23.158Z",
+        "checkedAt": "2026-12-28T09:56:44.634Z",
         "confidence": 0.75
       }
     ],
@@ -446,8 +499,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-15T21:50:13.380Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z",
+    "lastSeenAt": "2026-12-28T09:59:04.600Z",
+    "lastCheckedAt": "2026-12-28T09:59:04.600Z",
     "sequence": 2,
     "modifiedAt": "2026-12-27T09:00:46.364Z"
   },
@@ -482,7 +535,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/event/new-year-celebration-dec-31-2026",
         "externalId": "6b1918c730456843fad69a45",
-        "checkedAt": "2026-12-27T18:57:23.772Z",
+        "checkedAt": "2026-12-28T09:59:16.295Z",
         "confidence": 0.85,
         "venuePage": {
           "name": "Phoenix Dehradun",
@@ -496,7 +549,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-celebration-dehradun-tickets/80001271077884",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -506,8 +559,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-09T15:04:09.490Z",
-    "lastSeenAt": "2026-12-27T18:57:23.772Z",
-    "lastCheckedAt": "2026-12-27T18:57:23.772Z",
+    "lastSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastCheckedAt": "2026-12-28T09:59:16.295Z",
     "sequence": 2,
     "modifiedAt": "2026-12-26T08:50:22.941Z"
   },
@@ -548,7 +601,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/celebration-by-the-hills/3900031310839600",
-        "checkedAt": "2026-12-27T18:56:23.154Z",
+        "checkedAt": "2026-12-28T09:56:44.630Z",
         "confidence": 0.75
       }
     ],
@@ -558,8 +611,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-10T16:58:18.164Z",
-    "lastSeenAt": "2026-12-27T18:56:23.154Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.154Z",
+    "lastSeenAt": "2026-12-28T09:56:44.630Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.630Z",
     "sequence": 1,
     "modifiedAt": "2026-12-17T19:08:33.940Z"
   },
@@ -595,7 +648,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/event/dubai-to-doon-the-grand-nye-affair-dec-31-2026",
         "externalId": "6b126eadd13d6d026dc0e980",
-        "checkedAt": "2026-12-27T18:57:23.772Z",
+        "checkedAt": "2026-12-28T09:59:16.295Z",
         "confidence": 0.85,
         "venuePage": {
           "name": "Kytes Kitchen, Airbar",
@@ -613,8 +666,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-26T18:58:51.406Z",
-    "lastSeenAt": "2026-12-27T18:57:23.772Z",
-    "lastCheckedAt": "2026-12-27T18:57:23.772Z"
+    "lastSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastCheckedAt": "2026-12-28T09:59:16.295Z"
   },
   {
     "id": "612017ec985698f8",
@@ -660,7 +713,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-party-2027-dehradun-nye-eve-maya-farm/3900031000482049",
-        "checkedAt": "2026-12-27T18:56:23.158Z",
+        "checkedAt": "2026-12-28T09:56:44.634Z",
         "confidence": 0.75
       }
     ],
@@ -670,8 +723,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-01T00:08:41.223Z",
-    "lastSeenAt": "2026-12-27T18:56:23.158Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.158Z",
+    "lastSeenAt": "2026-12-28T09:56:44.634Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.634Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.851Z"
   },
@@ -705,7 +758,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/gitz-and-glam-new-year-gala/3900031310836339",
-        "checkedAt": "2026-12-27T18:56:23.160Z",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
         "confidence": 0.75
       }
     ],
@@ -715,8 +768,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-17T19:06:35.616Z",
-    "lastSeenAt": "2026-12-27T18:56:23.160Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.160Z"
+    "lastSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.635Z"
   },
   {
     "id": "8626df95eaa400fb",
@@ -788,7 +841,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve-2027-the-ultimate-celebration/3900031290027159",
-        "checkedAt": "2026-12-27T18:56:23.160Z",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
         "confidence": 0.75
       }
     ],
@@ -798,8 +851,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-12-15T21:50:13.381Z",
-    "lastSeenAt": "2026-12-27T18:56:23.160Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.160Z",
+    "lastSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.635Z",
     "sequence": 2,
     "modifiedAt": "2026-12-26T05:08:37.310Z"
   },
@@ -835,7 +888,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/event/naya-daur-3-0-nye-2027-dec-31-2026",
         "externalId": "6b0efd677088fe12cd389263",
-        "checkedAt": "2026-12-27T18:57:23.772Z",
+        "checkedAt": "2026-12-28T09:59:16.295Z",
         "confidence": 0.85,
         "venuePage": {
           "name": "Vishram resort",
@@ -849,7 +902,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/naya-daur-30-nye-2027/3900031199139447",
-        "checkedAt": "2026-12-27T18:56:23.158Z",
+        "checkedAt": "2026-12-28T09:56:44.634Z",
         "confidence": 0.75
       }
     ],
@@ -859,8 +912,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-02T12:34:38.022Z",
-    "lastSeenAt": "2026-12-27T18:57:23.772Z",
-    "lastCheckedAt": "2026-12-27T18:57:23.772Z",
+    "lastSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastCheckedAt": "2026-12-28T09:59:16.295Z",
     "sequence": 2,
     "modifiedAt": "2026-12-26T08:50:22.940Z"
   },
@@ -900,7 +953,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/a-new-years-eve-mehfil-at-ministry-of-sound/3900031326663201",
-        "checkedAt": "2026-12-27T18:56:23.158Z",
+        "checkedAt": "2026-12-28T09:56:44.634Z",
         "confidence": 0.75
       }
     ],
@@ -910,8 +963,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T08:21:47.932Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z",
+    "lastSeenAt": "2026-12-28T09:56:44.634Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.634Z",
     "sequence": 1,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -946,7 +999,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/event/new-year-package-dec-31-2026",
         "externalId": "6b224681da875638dbadda35",
-        "checkedAt": "2026-12-27T18:57:23.772Z",
+        "checkedAt": "2026-12-28T09:59:16.295Z",
         "confidence": 0.85,
         "venuePage": {
           "name": "Granny's Den Resort",
@@ -964,8 +1017,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-16T13:35:56.216Z",
-    "lastSeenAt": "2026-12-27T18:57:23.772Z",
-    "lastCheckedAt": "2026-12-27T18:57:23.772Z",
+    "lastSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastCheckedAt": "2026-12-28T09:59:16.295Z",
     "sequence": 1,
     "modifiedAt": "2026-12-26T08:50:22.941Z"
   },
@@ -1016,45 +1069,62 @@
   {
     "id": "699546689fdbd8d0",
     "slug": "grand-new-year-celebration-ft-ikka",
-    "title": "Grand New Year Celebration Ft. Ikka",
+    "title": "New Year Celebration ( Phase 2 Ticket)",
     "description": "Get ready Dehradun Bid farewell to 2026 and welcome 2027 at the biggest New Year Eve celebration in the city\n\nGRAND NEW YEAR CELEBRATION WITH IKKA LIVE at Regal Manor, Dehradun Celebrate under the stars with an unforgettable night of music, entertainment and luxury hospitality.",
     "startAt": "2026-12-31T20:00:00+05:30",
-    "endAt": "2027-01-01T00:00:00+05:30",
+    "endAt": "2027-01-01T01:30:00+05:30",
     "venue": {
-      "name": "Regal Manor by Grand Dream: Dehradun",
-      "address": "Diversion Road, Malsi, Mussoorie, Dehradun, Uttarakhand 248009, India Dehradun",
+      "name": "Phoenix Dehradun",
+      "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
       "city": "Dehradun",
-      "area": "Malsi",
-      "areaFrom": "text",
+      "area": "Sudhowala",
+      "areaFrom": "table",
       "geo": {
-        "lat": 30.3812,
-        "lng": 78.0753
+        "lat": 30.34557,
+        "lng": 77.93821
       }
     },
     "categories": [
-      "Music",
       "Parties"
     ],
     "pricing": {
-      "type": "unknown",
+      "type": "paid",
+      "minPrice": 190,
       "currency": "INR"
     },
     "sources": [
       {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/event/new-year-celebration-phase-2-ticket-dec-31-2026",
+        "externalId": "6b31ff71954a7b09a1e2257e",
+        "checkedAt": "2026-12-28T09:59:16.295Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Phoenix Dehradun",
+          "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
+          "geo": {
+            "lat": 30.34557,
+            "lng": 77.93821
+          }
+        }
+      },
+      {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/grand-new-year-celebration-ft-ikka/3900031345119609",
-        "checkedAt": "2026-12-27T18:56:23.156Z",
+        "checkedAt": "2026-12-28T09:56:44.633Z",
         "confidence": 0.75
       }
     ],
     "verificationStatus": "review",
     "curation": {
       "status": "published",
-      "score": 4
+      "score": 6
     },
     "firstSeenAt": "2026-12-22T09:08:04.440Z",
-    "lastSeenAt": "2026-12-27T18:56:23.156Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.156Z"
+    "lastSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastCheckedAt": "2026-12-28T09:59:16.295Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-28T09:59:27.737Z"
   },
   {
     "id": "968e4510fb6fa763",
@@ -1126,7 +1196,7 @@
     ],
     "pricing": {
       "type": "paid",
-      "minPrice": 2849,
+      "minPrice": 2850,
       "currency": "INR"
     },
     "sources": [
@@ -1134,7 +1204,7 @@
         "provider": "sortmyscene",
         "url": "https://sortmyscene.com/event/new-year-eve-2027-party-sizzle-in-the-drizzle-dec-31-2026",
         "externalId": "6b2a5c9bef27733033bcb194",
-        "checkedAt": "2026-12-27T18:57:23.772Z",
+        "checkedAt": "2026-12-28T09:59:16.295Z",
         "confidence": 0.85,
         "venuePage": {
           "name": "The Solitaire Farms, Malsi",
@@ -1148,7 +1218,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-eve-2027-sizzle-in-the-drizzle/3900031346775917",
-        "checkedAt": "2026-12-27T18:56:23.158Z",
+        "checkedAt": "2026-12-28T09:56:44.633Z",
         "confidence": 0.75
       }
     ],
@@ -1158,8 +1228,8 @@
       "score": 6
     },
     "firstSeenAt": "2026-12-22T09:08:04.440Z",
-    "lastSeenAt": "2026-12-27T18:57:23.772Z",
-    "lastCheckedAt": "2026-12-27T18:57:23.772Z",
+    "lastSeenAt": "2026-12-28T09:59:16.295Z",
+    "lastCheckedAt": "2026-12-28T09:59:16.295Z",
     "sequence": 3,
     "modifiedAt": "2026-12-27T18:57:30.729Z"
   },
@@ -1193,7 +1263,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/meet-me-at-midnight-new-years-eve-party-2027/3900031346774256",
-        "checkedAt": "2026-12-27T18:56:23.158Z",
+        "checkedAt": "2026-12-28T09:56:44.632Z",
         "confidence": 0.75
       }
     ],
@@ -1203,8 +1273,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-22T09:08:04.439Z",
-    "lastSeenAt": "2026-12-27T18:56:23.158Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.158Z"
+    "lastSeenAt": "2026-12-28T09:56:44.632Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.632Z"
   },
   {
     "id": "f508695448fd68be",
@@ -1236,7 +1306,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/the-bonfire-social-by-latentx-new-years-eve-at-the-farmhouse-dj-nights-bonfire-and-mussoorie-vibes-t/80002888591136",
-        "checkedAt": "2026-12-27T18:56:23.159Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -1246,8 +1316,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-27T18:56:23.159Z",
-    "lastSeenAt": "2026-12-27T18:56:23.159Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.159Z"
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z"
   },
   {
     "id": "028621dde680720a",
@@ -1279,7 +1349,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-years-eve-2027-ft-dj-tara/3900031314251448",
-        "checkedAt": "2026-12-27T18:56:23.157Z",
+        "checkedAt": "2026-12-28T09:56:44.633Z",
         "confidence": 0.75
       }
     ],
@@ -1289,8 +1359,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-17T19:06:35.615Z",
-    "lastSeenAt": "2026-12-27T18:56:23.157Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.157Z"
+    "lastSeenAt": "2026-12-28T09:56:44.633Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.633Z"
   },
   {
     "id": "66a37e6093725d11",
@@ -1323,7 +1393,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/new-year-fiesta-at-the-needam/3900031354296112",
-        "checkedAt": "2026-12-27T18:56:23.160Z",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
         "confidence": 0.75
       }
     ],
@@ -1333,8 +1403,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-22T20:27:33.977Z",
-    "lastSeenAt": "2026-12-27T18:56:23.160Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.160Z"
+    "lastSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.635Z"
   },
   {
     "id": "9ec97d4349348362",
@@ -1372,7 +1442,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/the-delis-year-end-affair/4100031343479214",
-        "checkedAt": "2026-12-27T18:56:23.160Z",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
         "confidence": 0.75
       }
     ],
@@ -1382,8 +1452,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T00:10:55.213Z",
-    "lastSeenAt": "2026-12-28T00:10:56.801Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.801Z",
+    "lastSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.635Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T22:10:03.033Z"
   },
@@ -1416,7 +1486,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/doons-biggest-new-year-takeover-ft-gabru-boys/3900031246618002",
-        "checkedAt": "2026-12-27T18:56:23.158Z",
+        "checkedAt": "2026-12-28T09:56:44.634Z",
         "confidence": 0.75
       }
     ],
@@ -1426,8 +1496,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-09T00:49:44.940Z",
-    "lastSeenAt": "2026-12-27T18:56:23.158Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.158Z"
+    "lastSeenAt": "2026-12-28T09:56:44.634Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.634Z"
   },
   {
     "id": "77160a42cf7f1165",
@@ -1461,7 +1531,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/11-59-run/3900031259790005",
-        "checkedAt": "2026-12-27T18:56:23.160Z",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
         "confidence": 0.75
       }
     ],
@@ -1471,8 +1541,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-10T16:58:18.168Z",
-    "lastSeenAt": "2026-12-27T18:56:23.160Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.160Z",
+    "lastSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.635Z",
     "sequence": 1,
     "modifiedAt": "2026-12-13T16:13:17.624Z"
   },
@@ -1506,7 +1576,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/gulabi-kantha-trek-2027-5-day-snow-trek-from-dehradun-tickets/80001266109330",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -1516,8 +1586,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-25T09:10:44.394Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z",
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z",
     "sequence": 1,
     "modifiedAt": "2026-12-25T19:58:06.536Z"
   },
@@ -1551,7 +1621,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/nag-tibba-trek-2027-2-day-weekend-trek-from-dehradun-tickets/80003488610260",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -1561,8 +1631,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-25T09:10:44.392Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z"
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z"
   },
   {
     "id": "f10196226db0eefd",
@@ -1603,7 +1673,7 @@
     "lastCheckedAt": "2026-12-27T09:00:46.366Z",
     "sequence": 1,
     "modifiedAt": "2026-12-22T20:31:22.262Z",
-    "missedRuns": 1
+    "missedRuns": 2
   },
   {
     "id": "59fc4c76501afc8e",
@@ -1645,7 +1715,7 @@
     "lastCheckedAt": "2026-12-22T20:27:33.977Z",
     "sequence": 2,
     "modifiedAt": "2026-12-27T05:14:36.666Z",
-    "missedRuns": 4
+    "missedRuns": 5
   },
   {
     "id": "c7122615e0988593",
@@ -1687,7 +1757,7 @@
     "endAt": "2027-03-27T18:30:00+05:30",
     "sequence": 2,
     "modifiedAt": "2026-12-27T05:14:36.666Z",
-    "missedRuns": 1
+    "missedRuns": 2
   },
   {
     "id": "1cc9aff6565fd514",
@@ -1735,6 +1805,139 @@
     "lastCheckedAt": "2026-12-27T09:00:37.475Z"
   },
   {
+    "id": "3cf9bb79fe7ed977",
+    "slug": "japanese-kintsugi-2027-01-02",
+    "title": "Japanese Kintsugi",
+    "description": "✨ Japanese Kintsugi Art – Embrace the Beauty of Broken Things 🥣💛 Relax and reconnect through the ancient Japanese art of Kintsugi—the mindful practice of mending broken pottery with gold. Discover how flaws can become beauty, and cracks can tell a story. We’ll provide everything you need—you just come as you are and enjoy this soulful, creative journey. It’s a calming and meaningful activity for everyone—kids, adults, couples, or anyone looking to try something unique and reflective. 🌿 Mindful & artistic | 🌟 No prior experience needed | 🍽️ Includes redeemable food coupon Note: Customers are required to pay an additional ₹400 Per Person at the venue, which will be redeemable as a food coupon on their order.",
+    "startAt": "2027-01-02T13:15:00+05:30",
+    "endAt": "2027-01-02T15:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "text",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/japanese-kintsugi-art/ET00450480",
+        "externalId": "ET00450480",
+        "checkedAt": "2026-12-28T09:59:11.264Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-28T09:59:11.264Z",
+    "lastSeenAt": "2026-12-28T09:59:11.264Z",
+    "lastCheckedAt": "2026-12-28T09:59:11.264Z"
+  },
+  {
+    "id": "f62210ae83c1c7f2",
+    "slug": "pottery-2027-01-02",
+    "title": "Pottery",
+    "description": "A Hands-On Pottery Experience Take a break from the usual and get your hands dirty at Play With Clay -a relaxed and creative event where you can explore pottery your way. It`s perfect for anyone, whether you`re a total beginner or just want to play with clay in a fun, no-pressure space. What to Expect: Do-Your-Own-Thing Pottery: No instructions, no rules- just you and the clay. Shape, mold, and build whatever comes to mind using your hands, tools, and brushes. It`s all about experimenting and letting your imagination take the lead. Everything`s Provided: We`ve got you covered with all the materials-top-quality clay, sculpting tools, and brushes. Just bring your creativity and curiosity! A Fun, Relaxing Escape: Whether you`re trying something new, need a break from your routine, or just want a peaceful day of creating, Clay Play Day is the perfect way to unplug and enjoy some hands-on fun. Note: This isn`t a wheel pottery class-it`s all hand- building. \"WHEEL POTTERY IS NOT INCLUDED\" \"Customers are required to pay an additional ₹500 Per Person at the venue, which will be redeemable as a food coupon on their order.\"",
+    "startAt": "2027-01-02T13:15:00+05:30",
+    "endAt": "2027-01-02T15:15:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "text",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 549,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/pottery-workshop/ET00450040",
+        "externalId": "ET00450040",
+        "checkedAt": "2026-12-28T09:58:17.140Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-28T09:58:17.140Z",
+    "lastSeenAt": "2026-12-28T09:58:17.140Z",
+    "lastCheckedAt": "2026-12-28T09:58:17.140Z"
+  },
+  {
+    "id": "8015a5ad6c23664c",
+    "slug": "bottle-garden-workshop",
+    "title": "Bottle Garden Workshop",
+    "description": "",
+    "startAt": "2027-01-02T14:00:00+05:30",
+    "endAt": "2027-01-02T15:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "text",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art",
+      "Workshop"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 899,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/bottle-garden-workshop/ET00512611",
+        "externalId": "ET00512611",
+        "checkedAt": "2026-12-28T09:59:09.782Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-28T09:59:09.782Z",
+    "lastSeenAt": "2026-12-28T09:59:09.782Z",
+    "lastCheckedAt": "2026-12-28T09:59:09.782Z"
+  },
+  {
     "id": "0dd332874c70dff0",
     "slug": "husband-material-by-badal-sharma",
     "title": "Husband Material By Badal Sharma",
@@ -1761,7 +1964,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/husband-material-by-badal-sharma/3900031254395150",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.636Z",
         "confidence": 0.75
       }
     ],
@@ -1771,51 +1974,10 @@
       "score": 5
     },
     "firstSeenAt": "2026-12-10T16:58:18.168Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z",
+    "lastSeenAt": "2026-12-28T09:56:44.636Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.636Z",
     "sequence": 2,
     "modifiedAt": "2026-12-26T05:10:53.823Z"
-  },
-  {
-    "id": "0434e8f12f8f1cfc",
-    "slug": "master-the-art-of-yogic-teaching-300-hour-advanced-yoga-teacher-training-in-dehradun-india",
-    "title": "Master the Art of Yogic Teaching – 300 Hour Advanced Yoga Teacher Training in Dehradun, India",
-    "description": "",
-    "startAt": "2027-01-04",
-    "endAt": "2027-02-02",
-    "venue": {
-      "name": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur",
-      "address": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur Dehradun",
-      "city": "Dehradun",
-      "area": "Dharampur",
-      "areaFrom": "text"
-    },
-    "categories": [
-      "Art",
-      "Workshop",
-      "Wellness"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/master-the-art-of-yogic-teaching-300-hour-advanced-yoga-teacher-training-in-dehradun-india-tickets/80001379801563",
-        "checkedAt": "2026-12-21T22:07:48.720Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-21T09:07:54.459Z",
-    "lastSeenAt": "2026-12-21T22:07:48.720Z",
-    "lastCheckedAt": "2026-12-27T09:00:46.366Z",
-    "missedRuns": 1
   },
   {
     "id": "e2af44b5b53dad04",
@@ -1847,7 +2009,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/yoga-teacher-training-in-dehradun-india-tickets/80006820379596",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.636Z",
         "confidence": 0.75
       }
     ],
@@ -1857,20 +2019,20 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-26T05:33:47.894Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z",
+    "lastSeenAt": "2026-12-28T09:56:44.636Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.636Z",
     "sequence": 1,
     "modifiedAt": "2026-12-26T18:59:05.645Z"
   },
   {
-    "id": "f20bccfb2aab3136",
-    "slug": "awaken-your-inner-teacher-200-hour-yoga-teacher-training-in-dehradun-india",
-    "title": "Awaken Your Inner Teacher – 200 Hour Yoga Teacher Training in Dehradun, India",
-    "description": "",
-    "startAt": "2027-01-04",
-    "endAt": "2027-01-28",
+    "id": "0434e8f12f8f1cfc",
+    "slug": "master-the-art-of-yogic-teaching-300-hour-advanced-yoga-teacher-training-in-dehradun-india",
+    "title": "Master the Art of Yogic Teaching – 300 Hour Advanced Yoga Teacher Training in Dehradun, India",
+    "description": "Take your yoga practice and teaching expertise to the next level with the 300 Hour Advanced Yoga Teacher Training Course at Kunwar Yoga in Dehradun, Uttarakhand, India.\n\nThis intensive training programme is designed for experienced yoga practitioners and yoga instructors seeking to expand their knowledge, refine their teaching techniques and develop a deeper connection with traditional Indian yoga.\n\nThe programme combines advanced physical practices, philosophical studies, mindful breathing, meditation and professional teaching methodology to encourage personal and professional transformation.\n\nCourse Highlights:\n\n• Advanced Hatha Yoga and Ashtanga Yoga practices\n• Vinyasa Flow and advanced asana sequencing\n• Pranayama and conscious breathing techniques\n• Meditation and mindfulness practices\n• Advanced yoga philosophy\n• Yoga anatomy and physiology\n• Posture alignment and adjustment techniques\n• Professional teaching methodology\n• Advanced class planning and sequencing\n• Yogic discipline and holistic living\n• Personal and spiritual development\nThrough dedicated practice and experienced guidance, participants can enhance their teaching abilities, strengthen their understanding of yoga and develop a more confident and authentic teaching approach.\n\nImmerse yourself in an enriching learning environment where traditional yogic wisdom meets modern teaching techniques. Discover new possibilities in your yoga career while cultivating inner awareness, discipline and balance.\n\nJoin Kunwar Yoga and transform your passion for yoga into a deeper commitment to learning, teaching and inspiring others.\n\nOrganised by: Kunwar Yoga – Ajitesh Kunwar\n\nLocation: Dehradun, Uttarakhand, India\n\nWebsite: https://www.ajiteshkunwar.com/\n\nVisit our official website for upcoming course dates, eligibility, fees and registration details.",
+    "startAt": "2027-01-04T10:00:00+05:30",
+    "endAt": "2027-02-02T16:15:00+05:30",
     "venue": {
-      "name": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand, India. 248001",
+      "name": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur",
       "address": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur Dehradun",
       "city": "Dehradun",
       "area": "Dharampur",
@@ -1881,14 +2043,14 @@
       "Wellness"
     ],
     "pricing": {
-      "type": "unknown",
+      "type": "free",
       "currency": "INR"
     },
     "sources": [
       {
         "provider": "allevents",
-        "url": "https://allevents.in/dehradun/awaken-your-inner-teacher-200-hour-yoga-teacher-training-in-dehradun-india-tickets/80003600862002",
-        "checkedAt": "2026-12-25T09:10:44.394Z",
+        "url": "https://allevents.in/dehradun/master-the-art-of-yogic-teaching-300-hour-advanced-yoga-teacher-training-in-dehradun-india-tickets/80001379801563",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -1897,10 +2059,11 @@
       "status": "published",
       "score": 4
     },
-    "firstSeenAt": "2026-12-25T09:10:44.394Z",
-    "lastSeenAt": "2026-12-25T09:10:44.394Z",
-    "lastCheckedAt": "2026-12-27T09:00:46.366Z",
-    "missedRuns": 1
+    "firstSeenAt": "2026-12-21T09:07:54.459Z",
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-28T09:59:27.738Z"
   },
   {
     "id": "2fab1e61d2c41de7",
@@ -1932,7 +2095,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-begin-your-journey-to-mindful/100002007059246234",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -1942,18 +2105,98 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-17T19:06:35.618Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z",
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T09:10:36.702Z"
   },
   {
-    "id": "baf8a5ad18abef4c",
-    "slug": "200-hour-yoga-teacher-training-in-dehradun-india-january-2027",
+    "id": "920f274b84fd8ea0",
+    "slug": "discover-the-art-of-yoga-100-hour-yoga-teacher-training-in-india",
+    "title": "Discover the Art of Yoga – 100 Hour Yoga Teacher Training in India",
+    "description": "Embark on a transformative journey of physical, mental and spiritual development with the 100 Hour Yoga Teacher Training programme offered by Kunwar Yoga in Dehradun, India.\n\nThis immersive programme introduces participants to traditional yoga practices, Hatha Yoga, Ashtanga Yoga, pranayama, meditation, yoga philosophy, anatomy and posture alignment.\n\nDesigned for beginners and passionate yoga practitioners, the course encourages self-discovery, mindful living and a deeper understanding of yogic principles through structured learning and practical sessions.\n\nExperience authentic Indian yoga traditions under professional guidance and establish a strong foundation for your future yoga journey.\n\nOrganised by: Kunwar Yoga\n\nLocation: Dehradun, Uttarakhand, India\n\nWebsite: https://www.ajiteshkunwar.com/",
+    "startAt": "2027-01-04T10:00:00+05:30",
+    "endAt": "2027-01-15T15:45:00+05:30",
+    "venue": {
+      "name": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand, India. 248001",
+      "address": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur Dehradun",
+      "city": "Dehradun",
+      "area": "Dharampur",
+      "areaFrom": "text"
+    },
+    "categories": [
+      "Workshop",
+      "Wellness"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/discover-the-art-of-yoga-100-hour-yoga-teacher-training-in-india-tickets/80002500666770",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z"
+  },
+  {
+    "id": "f20bccfb2aab3136",
+    "slug": "awaken-your-inner-teacher-200-hour-yoga-teacher-training-in-dehradun-india",
+    "title": "Awaken Your Inner Teacher – 200 Hour Yoga Teacher Training in Dehradun, India",
+    "description": "Take the next step in your yoga journey with the 200 Hour Yoga Teacher Training Course at Kunwar Yoga in Dehradun, Uttarakhand, India.\n\nThis comprehensive yoga training programme is designed for aspiring yoga instructors, dedicated practitioners and wellness enthusiasts who wish to deepen their understanding of traditional yoga and develop professional teaching skills.\n\nUnder experienced guidance, participants can explore the physical, mental and spiritual dimensions of yoga through structured theoretical learning and practical training.\n\nCourse Highlights:\n\n• Traditional Hatha Yoga and Ashtanga Yoga\n• Vinyasa Flow and asana practice\n• Pranayama and breathing techniques\n• Meditation and mindfulness\n• Yoga philosophy and yogic lifestyle\n• Human anatomy and physiology\n• Posture alignment and adjustments\n• Yoga teaching methodology\n• Class sequencing and practical teaching\n• Personal growth and self-discovery\nThe programme provides a supportive learning environment where students can strengthen their personal practice, develop teaching confidence and discover the transformative power of authentic Indian yoga.\n\nWhether you dream of becoming a professional yoga instructor or simply want to enhance your knowledge, Kunwar Yoga offers an opportunity to build a meaningful foundation for lifelong yogic learning.\n\nBegin your transformation and discover a healthier, more balanced and purposeful way of living.\n\nOrganised by: Kunwar Yoga – Ajitesh Kunwar\n\nLocation: Dehradun, Uttarakhand, India\n\nWebsite: https://www.ajiteshkunwar.com/\n\nVisit our official website for course dates, fees, registration and further information.",
+    "startAt": "2027-01-04T10:00:00+05:30",
+    "endAt": "2027-01-28T16:00:00+05:30",
+    "venue": {
+      "name": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand, India. 248001",
+      "address": "Kunwar Yoga- Mahadev Residency, Old Nehru Colony, Dharampur Dehradun",
+      "city": "Dehradun",
+      "area": "Dharampur",
+      "areaFrom": "text"
+    },
+    "categories": [
+      "Workshop",
+      "Wellness"
+    ],
+    "pricing": {
+      "type": "free",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/awaken-your-inner-teacher-200-hour-yoga-teacher-training-in-dehradun-india-tickets/80003600862002",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-25T09:10:44.394Z",
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-28T09:59:27.738Z"
+  },
+  {
+    "id": "34aca6cf77b91209",
+    "slug": "100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga",
     "title": "200 Hour Yoga Teacher Training Course in Dehradun, India – Kunwar Yoga 2027",
-    "description": "Join Kunwar Yoga’s 200 Hour Yoga Teacher Training in Dehradun from 5–20 January 2027. Learn Hatha, Ashtanga, meditation and pranayama. About this Event Begin your journey towards becoming a yoga teacher with the , India , organised by Kunwar Yoga, a Yoga Alliance registered school (RYS 200). This comprehensive programme is designed for beginners, intermediate practitioners and aspiring yoga instructors. Develop your personal practice, explore traditional yogic wisdom and gain practical teaching skills under experienced instructors in the peaceful Himalayan surroundings of Dehradun. Event Highlights: Traditional Hatha and Ashtanga Yoga Yoga postures, alignment and adjustments Meditation and pranayama Yoga philosophy, anatomy and physiology Teaching methodology and practical training Ayurveda and yogic lifestyle Aerial yoga session Residential and non-residential packages Sattvic meals with residential packages 200 Hour Yoga Teacher Training completion certificate Event Details: Organiser: Kunwar Yoga Start Date: 5 January 2027 End Date: 29 January 2027 Location: Dehradun, Uttarakhand, India Course Fee: Starting from ₹17,500 WhatsApp: +91 79062 13478 Email: a3Vud2FyICEgYWppdGVzaCB8IGdtYWlsICEgY29t Deepen your yoga knowledge, develop your teaching confidence and embrace a balanced yogic lifestyle. For registration and complete course information, visit 200 Hour Yoga Teacher Training in Dehradun.",
-    "startAt": "2027-01-05T10:00:00+05:30",
-    "endAt": "2027-01-29T12:00:00+05:30",
+    "description": "",
+    "startAt": "2027-01-05",
+    "endAt": "2027-01-29",
     "venue": {
       "name": "Kunwar Yoga Classes | Yoga Classes in Dehradun | Yoga Course in Dehradun | Yoga Teacher Training in Dehradun",
       "address": "Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand 248001, India Dehradun",
@@ -1970,6 +2213,55 @@
       "Wellness"
     ],
     "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga-tickets/80002325146994",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
+        "confidence": 0.75
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-course-in-dehradun-india-kunwar-yoga-2027-tickets/80003782657300",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z"
+  },
+  {
+    "id": "baf8a5ad18abef4c",
+    "slug": "200-hour-yoga-teacher-training-in-dehradun-india-january-2027",
+    "title": "200 Hour Yoga Teacher Training in Dehradun, India | January 2027",
+    "description": "Join Kunwar Yoga’s 200 Hour Yoga Teacher Training in Dehradun from 5–20 January 2027. Learn Hatha, Ashtanga, meditation and pranayama. About this Event Begin your journey towards becoming a yoga teacher with the , India , organised by Kunwar Yoga, a Yoga Alliance registered school (RYS 200). This comprehensive programme is designed for beginners, intermediate practitioners and aspiring yoga instructors. Develop your personal practice, explore traditional yogic wisdom and gain practical teaching skills under experienced instructors in the peaceful Himalayan surroundings of Dehradun. Event Highlights: Traditional Hatha and Ashtanga Yoga Yoga postures, alignment and adjustments Meditation and pranayama Yoga philosophy, anatomy and physiology Teaching methodology and practical training Ayurveda and yogic lifestyle Aerial yoga session Residential and non-residential packages Sattvic meals with residential packages 200 Hour Yoga Teacher Training completion certificate Event Details: Organiser: Kunwar Yoga Start Date: 5 January 2027 End Date: 29 January 2027 Location: Dehradun, Uttarakhand, India Course Fee: Starting from ₹17,500 WhatsApp: +91 79062 13478 Email: a3Vud2FyICEgYWppdGVzaCB8IGdtYWlsICEgY29t Deepen your yoga knowledge, develop your teaching confidence and embrace a balanced yogic lifestyle. For registration and complete course information, visit 200 Hour Yoga Teacher Training in Dehradun.",
+    "startAt": "2027-01-05T10:00:00+05:30",
+    "endAt": "2027-01-29T12:00:00+05:30",
+    "venue": {
+      "name": "Kunwar Yoga Classes | Yoga Classes in Dehradun | Yoga Course in Dehradun | Yoga Teacher Training in Dehradun",
+      "address": "Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand, India. 248001 Dehradun",
+      "city": "Dehradun",
+      "area": "Dharampur",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.30215,
+        "lng": 78.0499
+      }
+    },
+    "categories": [
+      "Workshop",
+      "Wellness"
+    ],
+    "pricing": {
       "type": "paid",
       "minPrice": 8999,
       "currency": "INR",
@@ -1979,7 +2271,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
-        "checkedAt": "2026-12-27T05:08:37.395Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       },
       {
@@ -2001,10 +2293,10 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-06T10:32:12.801Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z",
-    "sequence": 13,
-    "modifiedAt": "2026-12-27T09:00:46.365Z"
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z",
+    "sequence": 14,
+    "modifiedAt": "2026-12-28T09:59:27.738Z"
   },
   {
     "id": "7c19e6950837d412",
@@ -2089,7 +2381,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/chikka-on-roll/3900030703853405",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -2099,8 +2391,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z",
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.866Z"
   },
@@ -2314,7 +2606,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lohri-vibes-bhangra-night/4100031140981507",
-        "checkedAt": "2026-12-27T18:56:23.160Z",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
         "confidence": 0.75
       }
     ],
@@ -2324,8 +2616,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z",
+    "lastSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.635Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -2400,7 +2692,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dayara-bugyal-trek-2027-6-day-snow-trek-from-dehradun-tickets/80001885382051",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -2410,8 +2702,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-17T19:06:35.618Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z"
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z"
   },
   {
     "id": "4e90e288934b77c1",
@@ -2451,7 +2743,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/lakhwinder-wadali-india-tour-dehradun/3900030624689839",
-        "checkedAt": "2026-12-27T18:56:23.160Z",
+        "checkedAt": "2026-12-28T09:56:44.634Z",
         "confidence": 0.75
       }
     ],
@@ -2461,8 +2753,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-10-26T15:15:28.891Z",
-    "lastSeenAt": "2026-12-27T18:56:23.160Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.160Z",
+    "lastSeenAt": "2026-12-28T09:56:44.634Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.634Z",
     "sequence": 1,
     "modifiedAt": "2026-11-02T09:30:37.863Z"
   },
@@ -2492,7 +2784,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/wedding-and-food-expo-2027/200031315350811",
-        "checkedAt": "2026-12-27T08:58:33.061Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -2502,9 +2794,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-26T18:56:21.317Z",
-    "lastSeenAt": "2026-12-27T08:58:33.061Z",
-    "lastCheckedAt": "2026-12-27T08:58:33.061Z",
-    "missedRuns": 1
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z"
   },
   {
     "id": "e442ae3cea1757d1",
@@ -2542,7 +2833,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/healthon-half-marathon-dehradun/3900031055362652",
-        "checkedAt": "2026-12-27T18:56:23.160Z",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
         "confidence": 0.75
       }
     ],
@@ -2552,8 +2843,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-28T00:10:56.798Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.798Z",
+    "lastSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.635Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -2590,7 +2881,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dam-4-dehradun-artist-meet/3900031183987140",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.636Z",
         "confidence": 0.75
       }
     ],
@@ -2600,8 +2891,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-02T12:32:05.523Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z"
+    "lastSeenAt": "2026-12-28T09:56:44.636Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.636Z"
   },
   {
     "id": "af17933bd81b8204",
@@ -2648,8 +2939,8 @@
       "score": 5
     },
     "firstSeenAt": "2026-12-19T08:04:35.464Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z",
+    "lastSeenAt": "2026-12-28T09:56:44.637Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.637Z",
     "sequence": 1,
     "modifiedAt": "2026-12-19T09:25:52.316Z"
   },
@@ -2766,7 +3057,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/sarmang-republic-day-run-dehradun-2027/200031210223424",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.636Z",
         "confidence": 0.75
       }
     ],
@@ -2776,8 +3067,8 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-20T08:21:47.936Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z"
+    "lastSeenAt": "2026-12-28T09:56:44.636Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.636Z"
   },
   {
     "id": "16729a1d52d4f8dc",
@@ -2802,7 +3093,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/khan-saab-roohdari-india-tour/3900031263287737",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.635Z",
         "confidence": 0.75
       }
     ],
@@ -2812,15 +3103,15 @@
       "score": 4
     },
     "firstSeenAt": "2026-12-11T18:21:59.659Z",
-    "lastSeenAt": "2026-12-27T18:56:23.161Z",
-    "lastCheckedAt": "2026-12-27T18:56:23.161Z",
+    "lastSeenAt": "2026-12-28T09:56:44.635Z",
+    "lastCheckedAt": "2026-12-28T09:56:44.635Z",
     "sequence": 1,
     "modifiedAt": "2026-12-17T19:08:33.941Z"
   },
   {
     "id": "d4476297cd8bda1f",
     "slug": "straight-outta-himachal-tour-2026-2027",
-    "title": "Straight Outta ! Himachal",
+    "title": "Straight Outta ! Himachal ( Tour 2027 )",
     "description": "Vishal Sharma, a talented Himachali stand-up comedian, brings his unique brand of humor to the stage with a solo performance, delivering his set entirely in Kangri, the traditional dialect of the Kangra region. Known for his sharp wit and relatable observations, Vishal dives into the hilarious ups and downs of daily life, drawing from his own experiences. His comedic take on everything from his funny family to the everyday quirks of living with parents resonates deeply with audiences, especially those familiar with the middle class. His charming storytelling and mastery of Kangri add an authentic, local flavor to his humor, making his performance both entertaining and deeply rooted in his heritage.",
     "startAt": "2027-02-14T18:00:00+05:30",
     "endAt": "2027-02-14T19:15:00+05:30",
@@ -2836,7 +3127,8 @@
       }
     },
     "categories": [
-      "Comedy"
+      "Comedy",
+      "Culture"
     ],
     "pricing": {
       "type": "paid",
@@ -2849,7 +3141,7 @@
         "provider": "bookmyshow",
         "url": "https://in.bookmyshow.com/events/vishal-sharma-live-trial-show/ET00494985",
         "externalId": "ET00494985",
-        "checkedAt": "2026-12-26T08:49:51.250Z",
+        "checkedAt": "2026-12-28T09:59:06.425Z",
         "confidence": 0.95
       }
     ],
@@ -2859,10 +3151,10 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-23T08:56:05.730Z",
-    "lastSeenAt": "2026-12-26T08:49:51.250Z",
-    "lastCheckedAt": "2026-12-26T08:49:51.250Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-26T08:50:22.941Z"
+    "lastSeenAt": "2026-12-28T09:59:06.425Z",
+    "lastCheckedAt": "2026-12-28T09:59:06.425Z",
+    "sequence": 2,
+    "modifiedAt": "2026-12-28T09:59:27.738Z"
   },
   {
     "id": "64e33c993e4def3d",
@@ -2987,19 +3279,19 @@
       {
         "provider": "thrillzone",
         "url": "https://www.sportifiindia.com/events/ddn-ultra-run",
-        "checkedAt": "2026-12-27T18:56:47.669Z",
+        "checkedAt": "2026-12-28T09:57:07.867Z",
         "confidence": 0.9
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dehradun-ultra-run-2027-4th-edition-tickets/80001080698758",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dehradun-ultra-run-2027-4th-edition/200031158547850",
-        "checkedAt": "2026-12-27T18:56:23.161Z",
+        "checkedAt": "2026-12-28T09:56:44.637Z",
         "confidence": 0.75
       }
     ],
@@ -3009,8 +3301,8 @@
       "score": 7
     },
     "firstSeenAt": "2026-10-18T03:32:24.114Z",
-    "lastSeenAt": "2026-12-27T18:56:47.669Z",
-    "lastCheckedAt": "2026-12-27T18:56:47.669Z",
+    "lastSeenAt": "2026-12-28T09:57:07.867Z",
+    "lastCheckedAt": "2026-12-28T09:57:07.867Z",
     "sequence": 7,
     "modifiedAt": "2026-12-26T18:59:05.645Z"
   },
@@ -3039,7 +3331,7 @@
       {
         "provider": "thrillzone",
         "url": "https://sportifiindia.com/events/dhm-2027",
-        "checkedAt": "2026-12-27T18:56:47.669Z",
+        "checkedAt": "2026-12-28T09:57:07.867Z",
         "confidence": 0.9
       }
     ],
@@ -3049,8 +3341,8 @@
       "score": 7
     },
     "firstSeenAt": "2026-11-08T09:08:48.927Z",
-    "lastSeenAt": "2026-12-27T18:56:47.669Z",
-    "lastCheckedAt": "2026-12-27T18:56:47.669Z",
+    "lastSeenAt": "2026-12-28T09:57:07.867Z",
+    "lastCheckedAt": "2026-12-28T09:57:07.867Z",
     "sequence": 1,
     "modifiedAt": "2026-12-27T04:00:00.000Z"
   }

@@ -1,7 +1,15 @@
 {
-  "ranAt": "2026-12-28T00:10:55.735Z",
+  "ranAt": "2026-12-28T09:56:44.431Z",
   "ran": [
-    "district"
+    "allevents",
+    "virasat",
+    "thrillzone",
+    "literaturefestival",
+    "meetup",
+    "gdg",
+    "bookmyshow",
+    "sortmyscene",
+    "instagram"
   ],
   "sources": {
     "district": {
@@ -26,17 +34,17 @@
     "allevents": {
       "status": "ok",
       "events": 45,
-      "review": 6,
+      "review": 4,
       "diagnostics": {
         "candidates": 45,
-        "flaggedForReview": 6,
+        "flaggedForReview": 4,
         "eventPagesFetched": 30,
-        "pricesFound": 1,
-        "timesFound": 24,
+        "pricesFound": 5,
+        "timesFound": 28,
         "eventPagesFailed": 0
       },
-      "lastAttemptAt": "2026-12-27T18:56:22.930Z",
-      "lastSuccessAt": "2026-12-27T18:56:22.930Z",
+      "lastAttemptAt": "2026-12-28T09:56:44.431Z",
+      "lastSuccessAt": "2026-12-28T09:56:44.431Z",
       "consecutiveFailures": 0
     },
     "virasat": {
@@ -48,8 +56,8 @@
         "headlineCandidates": 0,
         "offSeason": "festival over"
       },
-      "lastAttemptAt": "2026-12-27T18:56:22.930Z",
-      "lastSuccessAt": "2026-12-27T18:56:22.930Z",
+      "lastAttemptAt": "2026-12-28T09:56:44.431Z",
+      "lastSuccessAt": "2026-12-28T09:56:44.431Z",
       "consecutiveFailures": 0
     },
     "thrillzone": {
@@ -60,8 +68,8 @@
         "cards": 12,
         "eventsParsed": 2
       },
-      "lastAttemptAt": "2026-12-27T18:56:22.930Z",
-      "lastSuccessAt": "2026-12-27T18:56:22.930Z",
+      "lastAttemptAt": "2026-12-28T09:56:44.431Z",
+      "lastSuccessAt": "2026-12-28T09:56:44.431Z",
       "consecutiveFailures": 0
     },
     "literaturefestival": {
@@ -72,20 +80,20 @@
         "festivalDates": "2026-11-27/2026-11-29",
         "sessionsParsed": 0
       },
-      "lastAttemptAt": "2026-12-27T18:56:22.930Z",
-      "lastSuccessAt": "2026-12-27T18:56:22.930Z",
+      "lastAttemptAt": "2026-12-28T09:56:44.431Z",
+      "lastSuccessAt": "2026-12-28T09:56:44.431Z",
       "consecutiveFailures": 0
     },
     "meetup": {
       "status": "ok",
-      "events": 2,
+      "events": 0,
       "review": 0,
       "diagnostics": {
-        "candidates": 4,
-        "eventsParsed": 2
+        "candidates": 3,
+        "eventsParsed": 0
       },
-      "lastAttemptAt": "2026-12-27T18:56:22.930Z",
-      "lastSuccessAt": "2026-12-27T18:56:22.930Z",
+      "lastAttemptAt": "2026-12-28T09:56:44.431Z",
+      "lastSuccessAt": "2026-12-28T09:56:44.431Z",
       "consecutiveFailures": 0
     },
     "gdg": {
@@ -97,8 +105,8 @@
         "listed": 0,
         "eventsParsed": 0
       },
-      "lastAttemptAt": "2026-12-27T18:56:22.930Z",
-      "lastSuccessAt": "2026-12-27T18:56:22.930Z",
+      "lastAttemptAt": "2026-12-28T09:56:44.431Z",
+      "lastSuccessAt": "2026-12-28T09:56:44.431Z",
       "consecutiveFailures": 0
     },
     "instagram": {
@@ -108,7 +116,7 @@
       "diagnostics": {
         "handles": 19,
         "collected": 0,
-        "started": 0,
+        "started": 19,
         "abandoned": 0,
         "read": 0,
         "announcements": 0,
@@ -123,43 +131,45 @@
           "model": "claude-haiku-5-5"
         }
       },
-      "lastAttemptAt": "2026-12-27T18:56:22.930Z",
-      "lastSuccessAt": "2026-12-27T18:56:22.930Z",
+      "lastAttemptAt": "2026-12-28T09:56:44.431Z",
+      "lastSuccessAt": "2026-12-28T09:56:44.431Z",
       "consecutiveFailures": 0
     },
     "bookmyshow": {
-      "status": "failed",
-      "error": "Error: Web Unlocker 200 for https://in.bookmyshow.com/explore/events-dehradun?cat=CT: response body doesn't include required text: onwards\n    at file:///home/runner/work/doon.today/doon.today/ingest/sources/bookmyshow.mjs:109:44\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchBookMyShow (file:///home/runner/work/doon.today/doon.today/ingest/sources/bookmyshow.mjs:121:30)\n    at async file:///home/runner/work/doon.today/doon.today/ingest/run.mjs:38:13",
+      "status": "ok",
+      "events": 5,
+      "review": 0,
       "diagnostics": {
-        "listingTries": [
-          "Web Unlocker 200 for https://in.bookmyshow.com/explore/events-dehradun?cat=CT: response status was rejected: 403 Forbidden",
-          "Web Unlocker 200 for https://in.bookmyshow.com/explore/events-dehradun?cat=CT: response body doesn't include required text: onwards"
-        ]
+        "cards": 31,
+        "dehradunLinks": 12,
+        "eventPagesFailed": 0,
+        "eventPagesSkipped": 0,
+        "eventsParsed": 5
       },
-      "lastAttemptAt": "2026-12-27T18:56:22.930Z",
-      "lastSuccessAt": "2026-12-27T08:58:32.865Z",
-      "consecutiveFailures": 1
+      "lastAttemptAt": "2026-12-28T09:56:44.431Z",
+      "lastSuccessAt": "2026-12-28T09:56:44.431Z",
+      "consecutiveFailures": 0
     },
     "sortmyscene": {
       "status": "ok",
-      "events": 8,
+      "events": 9,
       "review": 0,
       "diagnostics": {
         "pages": 1,
-        "listed": 8,
-        "eventsParsed": 8,
-        "eventPagesFetched": 8,
+        "listed": 9,
+        "eventsParsed": 9,
+        "eventPagesFetched": 9,
         "eventPagesFailed": 1,
-        "addressesFound": 7,
+        "addressesFound": 8,
         "eventPageError": "403 Forbidden from https://sortmyscene.com/event/christmas-new-year-celebration-2026-27-dec-24-2026"
       },
-      "lastAttemptAt": "2026-12-27T18:56:22.930Z",
-      "lastSuccessAt": "2026-12-27T18:56:22.930Z",
+      "lastAttemptAt": "2026-12-28T09:56:44.431Z",
+      "lastSuccessAt": "2026-12-28T09:56:44.431Z",
       "consecutiveFailures": 0
     }
   },
   "output": {
-    "published": 65,
+    "published": 71,
     "review": 0,
     "dropped": 0
   },
@@ -173,7 +183,7 @@
   "primarySources": {
     "district": {
       "lastSuccessAt": "2026-12-28T00:10:55.735Z",
-      "ageHours": 0,
+      "ageHours": 9.8,
       "fresh": true
     }
   }
