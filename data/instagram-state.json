@@ -1,7 +1,7 @@
 {
   "accounts": {
     "0ebeddf3e523": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4059855792722322231",
@@ -26,13 +26,10 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": {
-        "id": "sd_my73v59t2hugx5d4p6",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "3494a3d5e69d": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4059272991895930375",
@@ -70,15 +67,13 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": {
-        "id": "sd_my73v5e91x7sfdhqmk",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "e040d23c04b2": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
+        "4061184248227642840",
         "4055504048735225270",
         "4050316860665113840",
         "4046789056058577026",
@@ -94,13 +89,10 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": {
-        "id": "sd_my73v5kb1omlil07wk",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "1bdf78e536a6": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4058604810319438888",
@@ -147,13 +139,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": {
-        "id": "sd_my73v5os15ou78ynwl",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "d86fbe036a59": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4051103279009970933",
@@ -161,13 +150,10 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": {
-        "id": "sd_my73v5svowmkr94mz",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "43d40805e62b": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4059718445382094045",
@@ -190,15 +176,15 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": {
-        "id": "sd_my73v5woqu2vblz6u",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "e1613347e983": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
+        "4061781340489054241",
+        "4061429637177567106",
+        "4061931223983967697",
         "4056870203277265156",
         "4060810403273132445",
         "4060360390749572094",
@@ -255,20 +241,18 @@
         "4031333660384574650",
         "4031764528701985114",
         "4031720700066884040",
-        "4031067384579949395",
-        "4030971382306942361",
-        "4030369626755728823",
-        "4029946025942594151"
+        "4031067384579949395"
       ],
-      "snapshot": {
-        "id": "sd_my73v607qoe5hgyz1",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "20ae9c76aa25": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
+        "4061512532958453181",
+        "4061035757052814538",
+        "4061477078976595966",
+        "4061828023679714880",
         "4059631737578801200",
         "4059245419162077920",
         "4059665556277153629",
@@ -313,13 +297,10 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": {
-        "id": "sd_my73v651g2yp92nn1",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "7173ecff1e8a": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4058256220317971141",
@@ -333,13 +314,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": {
-        "id": "sd_my73v69e2rl456tqw8",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "5e87e463fb91": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4050219486798938999",
@@ -375,15 +353,13 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": {
-        "id": "sd_my73v6dw1292h66h3b",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "29511b8ce420": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
+        "4061390217873586936",
         "4057670401064211473",
         "4049614816616225563",
         "4047640322316330837",
@@ -405,13 +381,10 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": {
-        "id": "sd_my73v6i04tj3kp3my",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "e1953a317e5d": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4059302147106842616",
@@ -455,13 +428,10 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": {
-        "id": "sd_my73v6lxnu08ruwsn",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "06ad4fb7617a": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4060778186861394181",
@@ -519,31 +489,23 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": {
-        "id": "sd_my73v6qr253u9sdx09",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "63e26dcd561c": {
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": {
-        "id": "sd_my73v6vi25hqsemme5",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      }
+      "snapshot": null
     },
     "cc84aaf7bef0": {
-      "snapshot": {
-        "id": "sd_my73v6zi1fd9p7ougq",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      },
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
+        "4061470535476608664",
         "4059779903111808018",
         "4059720671591716279",
         "4058369331028577525",
@@ -602,18 +564,16 @@
         "4011133701982146182",
         "4006038087343757582",
         "4004664494884963063",
-        "4004563133238074206",
-        "4004601244286730486"
+        "4004563133238074206"
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": {
-        "id": "sd_my73v74j1tgui2upf3",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      },
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
+        "4061421079775543805",
+        "4061134196527398428",
         "4060696284267630174",
         "4060409417877449072",
         "4059971530573272304",
@@ -660,13 +620,11 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": {
-        "id": "sd_my73v7951uq7zj6dar",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      },
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
+        "4061633537157736187",
         "4060642856193657995",
         "4057706448519217474",
         "4057592706776667584",
@@ -680,13 +638,11 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": {
-        "id": "sd_my73v7czku1j5z06a",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      },
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
+        "4061097339724613007",
         "4057679984672761353",
         "4056918162804067347",
         "4056374909612992248",
@@ -715,11 +671,8 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": {
-        "id": "sd_my73v7h82oigvmuke7",
-        "startedAt": "2026-12-28T09:59:24.405Z"
-      },
-      "lastFetchedAt": "2026-12-27T05:10:03.594Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-28T09:59:24.405Z",
       "lastError": "",
       "seen": [
         "4059930157835328672",
@@ -741,158 +694,6 @@
     }
   },
   "collected": [
-    {
-      "id": "sd_my0k6njq18zcfoezpu",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6nsf2barwa8wx7",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6nxigss3tb1oz",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6o1wz3yydwtj9",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6o6921c6zgbk7t",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6oi21dcgt4n2tf",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6omz3ar2c88o",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6orv29b5xc231q",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6ow82pqrgumfrc",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6p042iy966dbrb",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6p4kjqot1z1nf",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6payux7waxlr6",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6pfz1d6hva0n51",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6pkn2jphi0i7ge",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6pqw2bed2ov7su",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6puwnhmr8p3oq",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6pzeqarvfu4a7",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6q591026il5gen",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my0k6qb11gnaie1q6r",
-      "at": "2026-12-24T09:01:02.440Z"
-    },
-    {
-      "id": "sd_my2ruciq21plgsfn5x",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2ruco2vyid7hihr",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rucspf5qm3ivwu",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rucxfklmrgfuwk",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rud2hxx5guzuc4",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rud7p2o5wfxlzye",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rudcw16hzv1deav",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rudhp13d490s5ll",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rudmo1ewtd4whb",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rudrm1v4mxcqk8z",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rudw7t0x6hqeyp",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rue1d1fi699qcqr",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rue6kl2vlsas52",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2ruebr12fsiq16h7",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2ruegp4a3gmkhf2",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2ruemdomkymdjgg",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2rues321nrye7bgd",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2ruey720qfvl0y3s",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
-    {
-      "id": "sd_my2ruf3429l4yjmeow",
-      "at": "2026-12-25T19:57:43.645Z"
-    },
     {
       "id": "sd_my4s9ecygbanzric6",
       "at": "2026-12-27T05:10:03.594Z"
@@ -968,6 +769,82 @@
     {
       "id": "sd_my4s9h3a2nk719kwly",
       "at": "2026-12-27T05:10:03.594Z"
+    },
+    {
+      "id": "sd_my73v59t2hugx5d4p6",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v5e91x7sfdhqmk",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v5kb1omlil07wk",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v5os15ou78ynwl",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v5svowmkr94mz",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v5woqu2vblz6u",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v607qoe5hgyz1",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v651g2yp92nn1",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v69e2rl456tqw8",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v6dw1292h66h3b",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v6i04tj3kp3my",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v6lxnu08ruwsn",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v6qr253u9sdx09",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v6vi25hqsemme5",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v6zi1fd9p7ougq",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v74j1tgui2upf3",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v7951uq7zj6dar",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v7czku1j5z06a",
+      "at": "2026-12-28T23:55:14.235Z"
+    },
+    {
+      "id": "sd_my73v7h82oigvmuke7",
+      "at": "2026-12-28T23:55:14.235Z"
     }
   ],
   "candidates": [
@@ -1035,7 +912,8 @@
       "organizer": "rev_motoclub",
       "posts": [
         "https://www.instagram.com/p/DhSxIpjwYxK",
-        "https://www.instagram.com/p/DhZeNpDPGlw"
+        "https://www.instagram.com/p/DhZeNpDPGlw",
+        "https://www.instagram.com/p/DhcDAjxNP4c"
       ],
       "reading": {
         "detailsFrom": "caption",
@@ -1055,8 +933,8 @@
         "score": 3
       },
       "firstSeenAt": "2026-12-24T09:01:02.440Z",
-      "lastSeenAt": "2026-12-27T05:10:03.594Z",
-      "lastCheckedAt": "2026-12-27T05:10:03.594Z"
+      "lastSeenAt": "2026-12-28T23:55:14.235Z",
+      "lastCheckedAt": "2026-12-28T23:55:14.235Z"
     },
     {
       "id": "2dc1e598de1384cb",
@@ -1100,6 +978,50 @@
       "firstSeenAt": "2026-12-25T19:57:43.645Z",
       "lastSeenAt": "2026-12-25T19:57:43.645Z",
       "lastCheckedAt": "2026-12-25T19:57:43.645Z"
+    },
+    {
+      "id": "0d7855ac8850eec9",
+      "slug": "the-secret-trail-of-sahastradhara",
+      "title": "The Secret Trail of Sahastradhara",
+      "description": "🏔️ DOON WALKERS — CHAPTER 47\nTHE SECRET TRAIL OF SAHASTRADHARA\n\nThere’s more to Sahastradhara than what meets the eye. 🌿\n\nThis 3 January, let’s explore the hidden side of Doon — through rocky paths, off-road trails, mountain views and a little adventure.\n\nA 4–5 KM moderate trail, a ropeway ride to Khatu Shyam Mandir, our own Maggi session and some fun team games. A morning away from the usual, with the Doon Walkers community.\n\n3 January 2027 | Sunday\n📍 Meeting Point: Pacific Golf Estate\n⏰ Reporting: 7:00 AM\n🥾 Trail: Approx. 4–5 KM (To & Fro)\n⛰️ Difficulty: Moderate\n🚡 Ropeway: Khatu Shyam Mandir (opens at 9:30 AM)\n🚙 Own vehicle mandatory\n🍜 Bring your own Maggi!\n\n📝 REGISTRATIONS ARE NOW OPEN!\nRegister through the link in our Instagram bio.\n\nCome for the trail. Stay for the conversati",
+      "startAt": "2027-01-03T07:00:00+05:30",
+      "venue": {
+        "name": "Sahastradhara, Dehradun (meeting point: Pacific Golf Estate)",
+        "city": "Dehradun"
+      },
+      "categories": [
+        "Outdoors",
+        "Meetups"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "currency": "INR"
+      },
+      "howToJoin": "Registration link in Instagram bio",
+      "organizer": "doon_walkers",
+      "posts": [
+        "https://www.instagram.com/p/DhdQ-J7yof-"
+      ],
+      "reading": {
+        "detailsFrom": "both",
+        "confidence": "high"
+      },
+      "sources": [
+        {
+          "provider": "instagram",
+          "url": "https://www.instagram.com/p/DhdQ-J7yof-",
+          "checkedAt": "2026-12-28T23:55:14.235Z",
+          "confidence": 0.5
+        }
+      ],
+      "verificationStatus": "community-reported",
+      "curation": {
+        "status": "review",
+        "score": 3
+      },
+      "firstSeenAt": "2026-12-28T23:55:14.235Z",
+      "lastSeenAt": "2026-12-28T23:55:14.235Z",
+      "lastCheckedAt": "2026-12-28T23:55:14.235Z"
     }
   ]
 }
