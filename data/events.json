@@ -44,7 +44,7 @@
     "slug": "the-magic-table-menu-at-cafe-delhi-heights-dehradun",
     "title": "The Magic Table Menu at Cafe Delhi Heights | Dehradun",
     "description": "Winter, the CDH way!\n\nThis festive season, Cafe Delhi Heights is serving up all things warm, gooey and wonderfully indulgent. Dive into spicy Jhol Momos, get dipping with bubbling cheese and chocolate fondues, and cosy up with warming winter sips, golden lattes and hearty pumpkin soup. Finish on a sweet note with Dilli Ki Malai Kulfi.\n\nA limited-edition winter menu made for Christmas cheer, New Year celebrations and everything delicious in between.",
-    "startAt": "2026-12-28T05:30:00.000Z",
+    "startAt": "2026-12-29T05:30:00.000Z",
     "endAt": "2027-01-10T16:30:00.000Z",
     "venue": {
       "name": "Cafe Delhi Heights",
@@ -69,7 +69,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-magic-table-menu-at-cafe-delhi-heights-dehradun-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.802Z",
+        "checkedAt": "2026-12-29T00:10:48.165Z",
         "confidence": 0.95
       }
     ],
@@ -79,18 +79,18 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-26T00:10:46.366Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z",
+    "lastSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.165Z",
     "occurrences": [
-      "2026-12-28T05:30:00.000Z",
-      "2026-12-28T06:30:00.000Z",
-      "2026-12-28T07:30:00.000Z",
-      "2026-12-28T08:30:00.000Z",
-      "2026-12-28T09:30:00.000Z",
+      "2026-12-29T05:30:00.000Z",
+      "2026-12-29T06:30:00.000Z",
+      "2026-12-29T07:30:00.000Z",
+      "2026-12-29T08:30:00.000Z",
+      "2026-12-29T09:30:00.000Z",
       "2027-01-10T15:30:00.000Z"
     ],
-    "sequence": 2,
-    "modifiedAt": "2026-12-28T00:11:02.994Z"
+    "sequence": 3,
+    "modifiedAt": "2026-12-29T00:10:54.489Z"
   },
   {
     "id": "5263beab33180658",
@@ -378,7 +378,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/never-have-i-ever-new-years-eve-party-dehradun-social-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.802Z",
+        "checkedAt": "2026-12-29T00:10:48.163Z",
         "confidence": 0.95
       },
       {
@@ -394,8 +394,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastSeenAt": "2026-12-28T23:51:42.968Z",
-    "lastCheckedAt": "2026-12-28T23:51:42.968Z",
+    "lastSeenAt": "2026-12-29T00:10:48.163Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.163Z",
     "sequence": 2,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -629,6 +629,47 @@
     "lastCheckedAt": "2026-12-28T23:55:05.996Z"
   },
   {
+    "id": "4a13a4ca47ecb474",
+    "slug": "new-year-eve-2027-ft-vistarum-tonic",
+    "title": "New Year Eve 2027 ft. Vistarum | Tonic",
+    "description": "Live music, great vibes, and the ultimate New Year’s countdown! 🎤🎧Vistarum takes the stage live at Tonic, followed by DJ Aman this New Year’s Eve!",
+    "startAt": "2026-12-31T14:00:00.000Z",
+    "endAt": "2026-12-31T18:29:00.000Z",
+    "venue": {
+      "name": "Tonic",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3339,
+        "lng": 78.0204
+      }
+    },
+    "categories": [
+      "Parties"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 3150,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/new-year-eve-2027_-featuring-vistarum-tonic-dec31-2026-buy-tickets",
+        "checkedAt": "2026-12-29T00:10:48.165Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.165Z"
+  },
+  {
     "id": "612017ec985698f8",
     "slug": "new-year-eve",
     "title": "New Year Eve",
@@ -760,7 +801,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-year-bash-2027non-alcoholic-pure-veg-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.802Z",
+        "checkedAt": "2026-12-29T00:10:48.165Z",
         "confidence": 0.95
       }
     ],
@@ -770,8 +811,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z"
+    "lastSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.165Z"
   },
   {
     "id": "0f7ae43c220e00cf",
@@ -906,7 +947,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/a-new-years-eve-mehfil-at-ministry-of-sound-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.802Z",
+        "checkedAt": "2026-12-29T00:10:48.164Z",
         "confidence": 0.95
       },
       {
@@ -922,8 +963,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T08:21:47.932Z",
-    "lastSeenAt": "2026-12-28T23:51:42.967Z",
-    "lastCheckedAt": "2026-12-28T23:51:42.967Z",
+    "lastSeenAt": "2026-12-29T00:10:48.164Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.164Z",
     "sequence": 1,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -1012,7 +1053,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-year-party-bollywood-dj-night-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.802Z",
+        "checkedAt": "2026-12-29T00:10:48.165Z",
         "confidence": 0.95
       }
     ],
@@ -1022,8 +1063,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-25T00:10:52.911Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z"
+    "lastSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.165Z"
   },
   {
     "id": "699546689fdbd8d0",
@@ -1128,7 +1169,7 @@
     "firstSeenAt": "2026-12-26T00:10:46.366Z",
     "lastSeenAt": "2026-12-27T05:12:49.981Z",
     "lastCheckedAt": "2026-12-27T05:12:49.981Z",
-    "missedRuns": 1
+    "missedRuns": 2
   },
   {
     "id": "98dbb6dd4fa65ee5",
@@ -1279,6 +1320,48 @@
     "lastCheckedAt": "2026-12-28T23:51:42.968Z"
   },
   {
+    "id": "f6993d8f06b38f91",
+    "slug": "new-year-live-music-at-cure-the-culinary-bar",
+    "title": "New Year Live Music at Cure - The Culinary Bar",
+    "description": "Ring in 2027 with good music, great food, and even better company!✨🎶Join us at Cure for an unforgettable New Year Live Music Night featuring four live performers, fine dining, and the perfect atmosphere to count down to midnight.",
+    "startAt": "2026-12-31T14:30:00.000Z",
+    "endAt": "2026-12-31T18:29:00.000Z",
+    "venue": {
+      "name": "Cure, The Culinary Bar",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3596,
+        "lng": 78.0707
+      }
+    },
+    "categories": [
+      "Music",
+      "Parties"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 500,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/new-year-live-music-at-cure-the-culinary-bar-dec28-2026-buy-tickets",
+        "checkedAt": "2026-12-29T00:10:48.165Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.165Z"
+  },
+  {
     "id": "028621dde680720a",
     "slug": "new-year-s-eve-2027-ft-dj-tara",
     "title": "New Year's Eve 2027 ft. DJ Tara",
@@ -1395,7 +1478,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-delis-yearend-affair-dehradun-copy-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.801Z",
+        "checkedAt": "2026-12-29T00:10:48.165Z",
         "confidence": 0.95
       },
       {
@@ -1411,8 +1494,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T00:10:55.213Z",
-    "lastSeenAt": "2026-12-28T23:51:42.970Z",
-    "lastCheckedAt": "2026-12-28T23:51:42.970Z",
+    "lastSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.165Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T22:10:03.033Z"
   },
@@ -2194,55 +2277,6 @@
   {
     "id": "34aca6cf77b91209",
     "slug": "100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga",
-    "title": "200 Hour Yoga Teacher Training Course in Dehradun, India – Kunwar Yoga 2027",
-    "description": "",
-    "startAt": "2027-01-05",
-    "endAt": "2027-01-29",
-    "venue": {
-      "name": "Kunwar Yoga Classes | Yoga Classes in Dehradun | Yoga Course in Dehradun | Yoga Teacher Training in Dehradun",
-      "address": "Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Dharampur",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.30182,
-        "lng": 78.04977
-      }
-    },
-    "categories": [
-      "Workshop",
-      "Wellness"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga-tickets/80002325146994",
-        "checkedAt": "2026-12-28T23:51:42.970Z",
-        "confidence": 0.75
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-course-in-dehradun-india-kunwar-yoga-2027-tickets/80003782657300",
-        "checkedAt": "2026-12-28T23:51:42.970Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-28T09:56:44.635Z",
-    "lastSeenAt": "2026-12-28T23:51:42.970Z",
-    "lastCheckedAt": "2026-12-28T23:51:42.970Z"
-  },
-  {
-    "id": "baf8a5ad18abef4c",
-    "slug": "200-hour-yoga-teacher-training-in-dehradun-india-january-2027",
     "title": "200 Hour Yoga Teacher Training in Dehradun, India | January 2027",
     "description": "Join Kunwar Yoga’s 200 Hour Yoga Teacher Training in Dehradun from 5–20 January 2027. Learn Hatha, Ashtanga, meditation and pranayama. About this Event Begin your journey towards becoming a yoga teacher with the , India , organised by Kunwar Yoga, a Yoga Alliance registered school (RYS 200). This comprehensive programme is designed for beginners, intermediate practitioners and aspiring yoga instructors. Develop your personal practice, explore traditional yogic wisdom and gain practical teaching skills under experienced instructors in the peaceful Himalayan surroundings of Dehradun. Event Highlights: Traditional Hatha and Ashtanga Yoga Yoga postures, alignment and adjustments Meditation and pranayama Yoga philosophy, anatomy and physiology Teaching methodology and practical training Ayurveda and yogic lifestyle Aerial yoga session Residential and non-residential packages Sattvic meals with residential packages 200 Hour Yoga Teacher Training completion certificate Event Details: Organiser: Kunwar Yoga Start Date: 5 January 2027 End Date: 29 January 2027 Location: Dehradun, Uttarakhand, India Course Fee: Starting from ₹17,500 WhatsApp: +91 79062 13478 Email: a3Vud2FyICEgYWppdGVzaCB8IGdtYWlsICEgY29t Deepen your yoga knowledge, develop your teaching confidence and embrace a balanced yogic lifestyle. For registration and complete course information, visit 200 Hour Yoga Teacher Training in Dehradun.",
     "startAt": "2027-01-05T10:00:00+05:30",
@@ -2271,12 +2305,6 @@
     "sources": [
       {
         "provider": "allevents",
-        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
-        "checkedAt": "2026-12-28T23:51:42.971Z",
-        "confidence": 0.75
-      },
-      {
-        "provider": "allevents",
         "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga-tickets/80002325146994",
         "checkedAt": "2026-12-27T18:56:23.160Z",
         "confidence": 0.75
@@ -2285,6 +2313,12 @@
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-course-in-dehradun-india-kunwar-yoga-2027-tickets/80003782657300",
         "checkedAt": "2026-12-27T18:56:23.161Z",
+        "confidence": 0.75
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
+        "checkedAt": "2026-12-28T23:51:42.971Z",
         "confidence": 0.75
       }
     ],
@@ -2427,7 +2461,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/katha-ek-kans-ki-jan9-2027-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.802Z",
+        "checkedAt": "2026-12-29T00:10:48.165Z",
         "confidence": 0.95
       }
     ],
@@ -2437,8 +2471,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-25T00:10:52.912Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z"
+    "lastSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.165Z"
   },
   {
     "id": "0a5a5297bdd99d9e",
@@ -2652,7 +2686,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.802Z",
+        "checkedAt": "2026-12-29T00:10:48.165Z",
         "confidence": 0.95
       }
     ],
@@ -2662,8 +2696,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z",
+    "lastSeenAt": "2026-12-29T00:10:48.165Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.165Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2828,7 +2862,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.798Z",
+        "checkedAt": "2026-12-29T00:10:48.164Z",
         "confidence": 0.95
       },
       {
@@ -2844,8 +2878,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-28T23:51:42.970Z",
-    "lastCheckedAt": "2026-12-28T23:51:42.970Z",
+    "lastSeenAt": "2026-12-29T00:10:48.164Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.164Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -3237,7 +3271,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.802Z",
+        "checkedAt": "2026-12-29T00:10:48.160Z",
         "confidence": 0.95
       }
     ],
@@ -3247,8 +3281,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastCheckedAt": "2026-12-28T00:10:56.802Z"
+    "lastSeenAt": "2026-12-29T00:10:48.160Z",
+    "lastCheckedAt": "2026-12-29T00:10:48.160Z"
   },
   {
     "id": "4adc16d3d6234306",
