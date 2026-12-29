@@ -3620,5 +3620,46 @@
     "firstSeenAt": "2026-12-27T05:27:25.997Z",
     "lastSeenAt": "2026-12-27T05:27:25.997Z",
     "lastCheckedAt": "2026-12-27T05:27:25.997Z"
+  },
+  {
+    "id": "196fe9ff0655495e",
+    "slug": "the-secret-trail-of-sahastradhara",
+    "title": "The Secret Trail of Sahastradhara",
+    "description": "🏔️ DOON WALKERS — CHAPTER 47\nTHE SECRET TRAIL OF SAHASTRADHARA\n\nThere’s more to Sahastradhara than what meets the eye. 🌿\n\nThis 3 January, let’s explore the hidden side of Doon — through rocky paths, off-road trails, mountain views and a little adventure.\n\nA 4–5 KM moderate trail, a ropeway ride to Khatu Shyam Mandir, our own Maggi session and some fun team games. A morning away from the usual, with the Doon Walkers community.\n\n3 January 2027 | Sunday\n📍 Meeting Point: Pacific Golf Estate\n⏰ Reporting: 7:00 AM\n🥾 Trail: Approx. 4–5 KM (To & Fro)\n⛰️ Difficulty: Moderate\n🚡 Ropeway: Khatu Shyam Mandir (opens at 9:30 AM)\n🚙 Own vehicle mandatory\n🍜 Bring your own Maggi!\n\n📝 REGISTRATIONS ARE NOW OPEN!\nRegister through the link in our Instagram bio.\n\nCome for the trail. Stay for the conversati\n\nOrganized by @doon_walkers. How to join: Registration link in Instagram bio",
+    "startAt": "2027-01-03T07:00:00+05:30",
+    "venue": {
+      "name": "Sahastradhara, Dehradun (meeting point: Pacific Golf Estate)",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhdQ-J7yof-",
+        "checkedAt": "2026-12-29T02:32:55.902Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhdQ-J7yof-",
+        "checkedAt": "2026-12-28T23:55:14.235Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-29T02:32:55.902Z",
+    "lastSeenAt": "2026-12-29T02:32:55.902Z",
+    "lastCheckedAt": "2026-12-29T02:32:55.902Z"
   }
 ]

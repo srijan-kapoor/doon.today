@@ -6840,46 +6840,5 @@
     "firstSeenAt": "2026-11-27T02:30:56.484Z",
     "lastSeenAt": "2026-11-29T02:30:00.683Z",
     "lastCheckedAt": "2026-11-29T02:30:00.683Z"
-  },
-  {
-    "id": "63c2f6d91258d50b",
-    "slug": "gyanada-marathon-2026",
-    "title": "Gyanada Marathon 2026",
-    "description": "GYANADA MARATHON 2026 - RUN FOR FIT INDIA The Gyanada International School presents Gyanada Marathon 2026, a community fitness event bringing together children, parents, students, fitness enthusiasts and runners from across Dehradun. This is more than just a marathon. It is an initiative to encourage an active lifestyle, promote outdoor activities and inspire children and adults to make fitness a part of everyday life. Join us as we run together for a healthier community and a fitter India. CHOOSE YOUR RUN CATEGORY: 5 KM - Open Category 10 KM - Experienced Runners EVENT DETAILS: Date: 29 November 2026 (Sunday) Reporting Time: 5:30 AM Venue: The Gyanada International School, Arcadia Grant, Badowala, Shimla Bypass, Dehradun - 248007 Landmark: Behind Bhandari Wedding Point REGISTRATION FEES: General Participants: Rs. 99 Gyanada Students: FREE Gyanada Parents: FREE Children Below 14 Years: FREE OPTIONAL PARTICIPATION KIT: Rs. 199 Participants can optionally purchase a kit that includes: Finisher Medal Participation Certificate WHO CAN PARTICIPATE? This event is open to all age groups. Whether you are a beginner, a regular runner, a parent, a student or a fitness enthusiast, there is a place for you at Gyanada Marathon 2026. Bring your family, friends, neighbours and colleagues. Encourage your children to step outdoors, stay active and experience the joy of running.",
-    "startAt": "2026-11-29T05:00:00+05:30",
-    "endAt": "2026-11-29T06:30:00+05:30",
-    "venue": {
-      "name": "Gyanada International School, Badowala: Dehradun",
-      "address": "Prakash Lok Colony, Arcadia Grant, Bandowala, Dehradun, Uttarakhand 248007, India Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.3077,
-        "lng": 77.9596
-      }
-    },
-    "categories": [
-      "Fitness"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 99,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/gyanada-marathon-2026/3900031133010955",
-        "checkedAt": "2026-11-29T02:28:14.609Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-11-26T02:27:21.204Z",
-    "lastSeenAt": "2026-11-29T02:28:14.609Z",
-    "lastCheckedAt": "2026-11-29T02:28:14.609Z"
   }
 ]
