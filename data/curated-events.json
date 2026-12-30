@@ -3825,5 +3825,46 @@
     "firstSeenAt": "2026-12-30T09:52:38.737Z",
     "lastSeenAt": "2026-12-30T09:52:38.737Z",
     "lastCheckedAt": "2026-12-30T09:52:38.737Z"
+  },
+  {
+    "id": "4f5d1b0d7d7c777d",
+    "slug": "build-a-tiny-world-in-resin",
+    "title": "Build A Tiny World In Resin",
+    "description": "What if you could create an entire little world and preserve it inside resin?\n\nWelcome to Build A Tiny World In Resin, a hands on art experience where your imagination takes centre stage. Create a miniature scene filled with tiny details, playful elements, and beautiful colours, then bring everything together in a glossy resin creation that feels like a little world of its own.\n\nDream up a tiny garden, a dreamy underwater scene, a miniature landscape, or a whimsical world inspired by your favourite stories. Arrange your elements, experiment with colours and textures, and decide how your little universe should look. Every detail is an opportunity to make something personal and completely different from everyone else's creation.\n\nYou do not need any previous resin art experience. This workshop is all about exploring ideas, experimenting with miniature compositions, and enjoying the process of building something from scratch.\n\nWhether you love miniatures, DIY crafts, or simply enjoy creat",
+    "startAt": "2027-01-02",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
+      "city": "Dehradun",
+      "area": "Rajpur"
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/build-a-tiny-world-in-resin/3900031406673925",
+        "checkedAt": "2026-12-30T23:30:52.315Z",
+        "confidence": 1
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/build-a-tiny-world-in-resin/3900031406673925",
+        "checkedAt": "2026-12-30T20:48:58.473Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-30T23:30:52.315Z",
+    "lastSeenAt": "2026-12-30T23:30:52.315Z",
+    "lastCheckedAt": "2026-12-30T23:30:52.315Z"
   }
 ]

@@ -1,45 +1,5 @@
 [
   {
-    "id": "702a769888a2ee19",
-    "slug": "build-a-tiny-world-in-resin",
-    "title": "Build A Tiny World In Resin",
-    "description": "",
-    "startAt": "2027-01-02",
-    "endAt": "2027-01-03",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/build-a-tiny-world-in-resin/3900031406673925",
-        "checkedAt": "2026-12-30T20:48:58.473Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "review",
-      "score": 2
-    },
-    "firstSeenAt": "2026-12-30T20:48:58.473Z",
-    "lastSeenAt": "2026-12-30T20:48:58.473Z",
-    "lastCheckedAt": "2026-12-30T20:48:58.473Z"
-  },
-  {
     "id": "e0713d27aca94064",
     "slug": "celebrate-new-year-with-us-picnic-games-short-hike",
     "title": "Celebrate New Year with us! Picnic, Games, Short Hike",
