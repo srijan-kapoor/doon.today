@@ -2085,15 +2085,13 @@
     "id": "0714548973e99147",
     "slug": "make-your-own-vision-board",
     "title": "Make Your Own Vision Board",
-    "description": "",
+    "description": "Turn your dreams, goals and aspirations into a visual reminder of the life you want to create!\n\nJoin this creative and reflective Vision Board Workshop, where you get to bring your ideas, ambitions and inspirations together on one personalised board.\n\nBegin by exploring what matters most to you, the experiences you wish to have, the goals you want to work towards and the person you aspire to become. Browse through a collection of images, words, quotes and illustrations, and select the ones that resonate with your vision.\n\nArrange, layer, cut and paste your chosen elements to create a board that reflects your dreams and intentions. From career ambitions and travel plans to personal growth, relationships, creativity and everyday happiness, let your imagination shape your visual story.\n\nThis is more than just a collage-making activity. It is an opportunity to pause, reflect, get inspired and give your thoughts a creative form.\n\nNo prior art experience is needed. All materials, including t",
     "startAt": "2027-01-02",
-    "endAt": "2027-01-02",
     "venue": {
       "name": "Third Wave Coffee, Rajpur Road: Dehradun",
       "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "area": "Rajpur",
-      "areaFrom": "text",
       "geo": {
         "lat": 30.3711,
         "lng": 78.0764
@@ -2108,20 +2106,28 @@
     },
     "sources": [
       {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/make-your-own-vision-board/3900031404453614",
+        "checkedAt": "2026-12-30T09:52:38.737Z",
+        "confidence": 1
+      },
+      {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/make-your-own-vision-board/3900031404453614",
         "checkedAt": "2026-12-30T09:31:25.777Z",
         "confidence": 0.75
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
-      "score": 4
+      "score": 5
     },
     "firstSeenAt": "2026-12-30T09:31:25.777Z",
-    "lastSeenAt": "2026-12-30T09:31:25.777Z",
-    "lastCheckedAt": "2026-12-30T09:31:25.777Z"
+    "lastSeenAt": "2026-12-30T09:52:38.737Z",
+    "lastCheckedAt": "2026-12-30T09:52:38.737Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-30T09:52:38.795Z"
   },
   {
     "id": "1cc9aff6565fd514",

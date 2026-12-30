@@ -1,45 +1,5 @@
 [
   {
-    "id": "0714548973e99147",
-    "slug": "make-your-own-vision-board",
-    "title": "Make Your Own Vision Board",
-    "description": "",
-    "startAt": "2027-01-02",
-    "endAt": "2027-01-02",
-    "venue": {
-      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/make-your-own-vision-board/3900031404453614",
-        "checkedAt": "2026-12-30T09:31:25.777Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "review",
-      "score": 2
-    },
-    "firstSeenAt": "2026-12-30T09:31:25.777Z",
-    "lastSeenAt": "2026-12-30T09:31:25.777Z",
-    "lastCheckedAt": "2026-12-30T09:31:25.777Z"
-  },
-  {
     "id": "fb34b524a07b1df3",
     "slug": "admission-open-in-european-universities-2027",
     "title": "Admission open in European Universities--2027",
