@@ -1,5 +1,56 @@
 [
   {
+    "id": "e73e6d36acb50805",
+    "slug": "sound-sunsets-2026-12-30",
+    "title": "SOUND SUNSETS",
+    "description": "",
+    "startAt": "2026-12-30T19:30:00+05:30",
+    "endAt": "2026-12-31T01:00:00+05:30",
+    "venue": {
+      "name": "Berlin Dehradun",
+      "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.37301,
+        "lng": 78.079
+      }
+    },
+    "categories": [
+      "Music",
+      "Culture"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/event/sound-sunsets-dec-30-2026",
+        "externalId": "6b3422da8dd8674c18439b49",
+        "checkedAt": "2026-12-30T09:35:46.547Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Berlin Dehradun",
+          "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+          "geo": {
+            "lat": 30.37301,
+            "lng": 78.079
+          }
+        }
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2026-12-29T21:21:27.686Z",
+    "lastSeenAt": "2026-12-30T09:35:46.547Z",
+    "lastCheckedAt": "2026-12-30T09:35:46.547Z"
+  },
+  {
     "id": "5263beab33180658",
     "slug": "sound-sunsets-2026-12-29",
     "title": "SOUND SUNSETS",
@@ -6244,91 +6295,5 @@
     "firstSeenAt": "2026-11-27T08:49:28.468Z",
     "lastSeenAt": "2026-11-27T08:49:28.468Z",
     "lastCheckedAt": "2026-11-27T08:49:28.468Z"
-  },
-  {
-    "id": "18c10e36589b0118",
-    "slug": "global-study-abroad-expo",
-    "title": "Global Study Abroad Expo",
-    "description": "✨ Join us for the Global Study Abroad Expo, where dreams take flight! ✨ This is your chance to dive into a world of opportunities, explore study options beyond borders, and connect with experts who",
-    "startAt": "2026-11-30T10:00:00.000Z",
-    "endAt": "2026-11-30T13:00:00.000Z",
-    "venue": {
-      "name": "The IELTS Avenue - Study Abroad Consultants | Visa Services, General Mahadev Singh Road, Engineers Enclave, Tri Junction, Dehradun, Uttarakhand, India",
-      "address": "The IELTS Avenue - Study Abroad Consultants | Visa Services, General Mahadev Singh Road, Engineers Enclave, Tri Junction, Dehradun, Uttarakhand, India Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.31649,
-        "lng": 78.03219
-      }
-    },
-    "categories": [
-      "Other"
-    ],
-    "pricing": {
-      "type": "free",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/global-study-abroad-expo-tickets/80002701049698",
-        "checkedAt": "2026-11-30T14:26:20.822Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-11-30T14:26:20.822Z",
-    "lastCheckedAt": "2026-11-30T14:26:20.822Z",
-    "sequence": 1,
-    "modifiedAt": "2026-11-30T14:28:56.999Z"
-  },
-  {
-    "id": "e293ea217540b15a",
-    "slug": "cloud-unplugged-2026",
-    "title": "Cloud Unplugged 2026",
-    "description": "Meetup event in Dehradun. Check the organizer page for the latest details.",
-    "startAt": "2026-11-30T05:30:00.000Z",
-    "endAt": "2026-11-30T11:30:00.000Z",
-    "venue": {
-      "name": "Graphic Era Deemed to be University",
-      "address": "566/6, Bell Road, Society Area, Clement Town, Dehradun, Uttarakhand 248002, India, Dehradun, UK",
-      "city": "Dehradun",
-      "area": "Clement Town",
-      "geo": {
-        "lat": 30.26802,
-        "lng": 77.99612
-      },
-      "geoFrom": "table"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "meetup",
-        "url": "https://www.meetup.com/aws-sbg-at-graphic-era-deemed-to-be-university/events/317578439/",
-        "externalId": "317578439",
-        "checkedAt": "2026-11-29T02:28:45.139Z",
-        "confidence": 0.9
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-11-26T14:25:06.587Z",
-    "lastSeenAt": "2026-11-29T02:28:45.139Z",
-    "lastCheckedAt": "2026-11-29T02:28:45.139Z",
-    "missedRuns": 2
   }
 ]
