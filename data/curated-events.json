@@ -3743,5 +3743,46 @@
     "firstSeenAt": "2026-12-30T00:44:36.836Z",
     "lastSeenAt": "2026-12-30T00:44:36.836Z",
     "lastCheckedAt": "2026-12-30T00:44:36.836Z"
+  },
+  {
+    "id": "5127884e97212881",
+    "slug": "trek-to-bhadraj-temple",
+    "title": "Trek to Bhadraj Temple",
+    "description": "New year, new goals, new adventures! 🌿⛰️\nStart 2027 by stepping out of your comfort zone and joining us for the Bhadraj Temple Trek with Dehradun Hangout! Meet new people, explore beautiful forest trails, enjoy breathtaking mountain views and make memories along the way. Let’s welcome the new year with adventure, good vibes and new friendships!\n\n📍 Bhadraj Temple, Mussoorie\n📅 Sunday, 3 January 2027\n⏰ 8 AM\n💬 Comment “TREK” to get all the details and registration information!\n\nKeywords: Bhadraj Temple Trek, Dehradun Trekking, Mussoorie Trek, January Trek 2027, Hiking Near Dehradun, Weekend Adventure, Dehradun Hangout, Group Trekking Uttarakhand, Meet New People Dehradun.\n\nOrganized by @dehradun_hangouts. How to join: Comment \"TREK\" on the post for details and registration",
+    "startAt": "2027-01-03T08:00:00+05:30",
+    "venue": {
+      "name": "Bhadraj Temple, Mussoorie",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dhfw8xzBC7X",
+        "checkedAt": "2026-12-30T00:45:14.446Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dhfw8xzBC7X",
+        "checkedAt": "2026-12-29T21:21:37.351Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-30T00:45:14.446Z",
+    "lastSeenAt": "2026-12-30T00:45:14.446Z",
+    "lastCheckedAt": "2026-12-30T00:45:14.446Z"
   }
 ]
