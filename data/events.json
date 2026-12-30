@@ -2265,6 +2265,47 @@
     "lastCheckedAt": "2026-12-29T09:45:47.153Z"
   },
   {
+    "id": "edd24b3d247b6016",
+    "slug": "1st-annual-classical-music-concert-of-himalayan-sitar-gurukul",
+    "title": "1st Annual Classical Music Concert of Himalayan Sitar Gurukul",
+    "description": "Dear all, music lovers and admirers of Dehradun, we would love to see you there soon ♥️🙏 Count down begins.. 5 days remain\n\nYou all are cordially invited to the Himalayan Sitar Gurukul's 1st annual Classical Music Concert at Lychee Bagh, Dehradun. This special musical evening celebrates the sublime beauty of Indian Classical Music, the Guru–Shishya Parampara and our collective endeavour to preserve, promote and nurture India's rich musical heritage.\n\nYour gracious presence and encouragement would mean a great deal to our Gurukul, our young disciples and the entire musical fraternity.\n\nWe warmly look forward to welcoming you for an evening of melody, tradition and musical harmony.\n\nDate: Saturday, 2nd January 2027\nTime: 3:00 PM – 8:00 PM\nVenue: Lychee Bagh, Dehradun, Uttarakhand\n\n* Inaugur\n\nOrganized by @btdt_official.",
+    "startAt": "2027-01-02T15:00:00+05:30",
+    "endAt": "2027-01-02T20:00:00+05:30",
+    "venue": {
+      "name": "Lychee Bagh, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dhe-rfWkdj8",
+        "checkedAt": "2026-12-30T00:44:01.255Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dhe-rfWkdj8",
+        "checkedAt": "2026-12-29T21:21:37.351Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-30T00:44:01.255Z",
+    "lastSeenAt": "2026-12-30T00:44:01.255Z",
+    "lastCheckedAt": "2026-12-30T00:44:01.255Z"
+  },
+  {
     "id": "0dd332874c70dff0",
     "slug": "husband-material-by-badal-sharma",
     "title": "Husband Material By Badal Sharma",
