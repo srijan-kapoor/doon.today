@@ -27,7 +27,10 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwnkg2k6xlqp84u",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "3494a3d5e69d": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -68,7 +71,10 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwnpn2nbea6vjjp",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "e040d23c04b2": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -90,7 +96,10 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwnur2qteg9618n",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "1bdf78e536a6": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -142,7 +151,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwo0n2am9c87yj5",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "d86fbe036a59": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -153,7 +165,10 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwo5h1g0g8ifhpx",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "43d40805e62b": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -179,7 +194,10 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwoaq23134cci8k",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "e1613347e983": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -246,7 +264,10 @@
         "4031764528701985114",
         "4031720700066884040"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwofw221f3rb85q",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "20ae9c76aa25": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -300,7 +321,10 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwokzureqgxuv2",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "7173ecff1e8a": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -317,7 +341,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwoq41se95s24sv",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "5e87e463fb91": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -356,7 +383,10 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwovqupyawg0r",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "29511b8ce420": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -385,7 +415,10 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwp0n1t67t4ssv5",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "e1953a317e5d": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -434,7 +467,10 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwp5p22k8wwl3tc",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "06ad4fb7617a": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -496,7 +532,10 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwpaxgnibyaswl",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "63e26dcd561c": {
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
@@ -505,10 +544,16 @@
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": null
+      "snapshot": {
+        "id": "sd_my9xwpg0hgo2rxju2",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      }
     },
     "cc84aaf7bef0": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_my9xwpmp2g44q6j4ur",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      },
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
       "lastError": "",
       "seen": [
@@ -575,7 +620,10 @@
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_my9xwpt01rd1sxywjb",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      },
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
       "lastError": "",
       "seen": [
@@ -628,7 +676,10 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_my9xwpyzu5hnxb3cz",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      },
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
       "lastError": "",
       "seen": [
@@ -646,7 +697,10 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_my9xwq4a2hhgzrkqjm",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      },
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
       "lastError": "",
       "seen": [
@@ -679,7 +733,10 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": null,
+      "snapshot": {
+        "id": "sd_my9xwq881turw8mlwx",
+        "startedAt": "2026-12-30T09:35:55.284Z"
+      },
       "lastFetchedAt": "2026-12-29T09:46:07.418Z",
       "lastError": "",
       "seen": [
