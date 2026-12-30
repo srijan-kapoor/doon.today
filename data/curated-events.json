@@ -3702,5 +3702,46 @@
     "firstSeenAt": "2026-12-30T00:44:01.255Z",
     "lastSeenAt": "2026-12-30T00:44:01.255Z",
     "lastCheckedAt": "2026-12-30T00:44:01.255Z"
+  },
+  {
+    "id": "36f98704e9daa53d",
+    "slug": "virtual-session-with-srishti-chaudhary",
+    "title": "Virtual session with Srishti Chaudhary",
+    "description": "Mega bestseller Penguin author Srishti Chaudhary is meeting members of All We Read for a scintillating conversation on India, nostalgia and the craft of producing multiple bestsellers. ❤️🙈Her novels are a visual spectacle in storytelling, expertly capturing snapshot of frames frozen in time of India’s bygone era. Srishti’s work shines brilliantly in the current Indian literature landscape.\n\nMeet her virtually on 10th of January, 2027 from 3 pm to 4 pm IST.\n\nHosted by @literally.eetika\n\nDM to register if you are not a member of All We Read.\n\nSee you all there!\n.\n.\n.\n.\n.\n.\n.\nSrishti Chaudhary, Srishti Chaudhary books, A Shimla Affair, Lallan Sweets, Once Upon a Curfew, virtual author session, author live session, meet the author online, online author talk, book club India, online book club,\n\nOrganized by @allwereaddehradun. How to join: DM to register (non-members of All We Read)",
+    "startAt": "2027-01-10T15:00:00+05:30",
+    "endAt": "2027-01-10T16:00:00+05:30",
+    "venue": {
+      "name": "Online",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Books"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhfgX5Ak8u3",
+        "checkedAt": "2026-12-30T00:44:36.836Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhfgX5Ak8u3",
+        "checkedAt": "2026-12-29T21:21:37.351Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-30T00:44:36.836Z",
+    "lastSeenAt": "2026-12-30T00:44:36.836Z",
+    "lastCheckedAt": "2026-12-30T00:44:36.836Z"
   }
 ]
