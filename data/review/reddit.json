@@ -38,48 +38,5 @@
     "firstSeenAt": "2026-12-31T20:57:21.422Z",
     "lastSeenAt": "2026-12-31T20:57:21.422Z",
     "lastCheckedAt": "2026-12-31T20:57:21.422Z"
-  },
-  {
-    "id": "9fdc7e31619e13e9",
-    "slug": "the-riders-of-doon",
-    "title": "The Riders of Doon",
-    "description": "Our night camera caught something in the Doon valley. 👀\n\nIt hunts at night. It never hunts alone. It runs on petrol.\n\nREV Geographic presents The Riders of Doon: a wildlife documentary. About bikers.\n\nSaturday 2 January, 8 PM, on YouTube.\n\nRides: revmc.in",
-    "startAt": "2027-01-02T20:00:00+05:30",
-    "venue": {
-      "name": "YouTube",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Film"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "howToJoin": "Watch on YouTube",
-    "organizer": "rev_motoclub",
-    "posts": [
-      "https://www.instagram.com/p/Dhk5fTZSYai"
-    ],
-    "reading": {
-      "detailsFrom": "caption",
-      "confidence": "high"
-    },
-    "sources": [
-      {
-        "provider": "instagram",
-        "url": "https://www.instagram.com/p/Dhk5fTZSYai",
-        "checkedAt": "2026-12-31T20:59:16.355Z",
-        "confidence": 0.5
-      }
-    ],
-    "verificationStatus": "community-reported",
-    "curation": {
-      "status": "review",
-      "score": 3
-    },
-    "firstSeenAt": "2026-12-31T20:59:16.355Z",
-    "lastSeenAt": "2026-12-31T20:59:16.355Z",
-    "lastCheckedAt": "2026-12-31T20:59:16.355Z"
   }
 ]

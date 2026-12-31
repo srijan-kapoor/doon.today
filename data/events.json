@@ -278,379 +278,6 @@
     "missedRuns": 1
   },
   {
-    "id": "81c06c8be79df00d",
-    "slug": "new-year-celebration-dehradun",
-    "title": "New Year Celebration",
-    "description": "🔥 DEHRADUN, GET READY FOR AN EPIC NIGHT! 🥂\n\nWelcome 2027 with the BIGGEST 31ST CELEBRATION at Phoenix Club, Suddhowala! 🎉\n\n🎧 Electrifying Music | Amazing Vibes | Unforgettable Memories!\n\n📍 Phoenix Club, Suddhowala, Dehradun 📞 Bookings & Enquiries: 7818017495\n\n✨ Let's make this New Year's Eve LEGENDARY! 🔥",
-    "startAt": "2026-12-31T19:00:00+05:30",
-    "endAt": "2027-01-01T02:30:00+05:30",
-    "venue": {
-      "name": "Phoenix Dehradun",
-      "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
-      "city": "Dehradun",
-      "area": "Sudhowala",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.34557,
-        "lng": 77.93821
-      }
-    },
-    "categories": [
-      "Music",
-      "Parties"
-    ],
-    "pricing": {
-      "type": "free",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/event/new-year-celebration-dec-31-2026",
-        "externalId": "6b1918c730456843fad69a45",
-        "checkedAt": "2026-12-31T20:59:13.304Z",
-        "confidence": 0.85,
-        "venuePage": {
-          "name": "Phoenix Dehradun",
-          "address": "Sai tower, 2nd floor,suddowala, Dehradun, Sudhowala, Uttarakhand 248015, India",
-          "geo": {
-            "lat": 30.34557,
-            "lng": 77.93821
-          }
-        }
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/new-year-celebration-dehradun-tickets/80001271077884",
-        "checkedAt": "2026-12-31T09:34:55.410Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-12-30T09:31:25.776Z",
-    "lastSeenAt": "2026-12-31T20:59:13.304Z",
-    "lastCheckedAt": "2026-12-31T20:59:13.304Z"
-  },
-  {
-    "id": "d0e9151f89d131b9",
-    "slug": "the-last-night-2026",
-    "title": "The Last Night 2026",
-    "description": "",
-    "startAt": "2026-12-31T19:30:00+05:30",
-    "endAt": "2027-01-01T04:00:00+05:30",
-    "venue": {
-      "name": "Revealed after ticket purchase",
-      "address": "",
-      "city": "Dehradun"
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 299,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/event/the-last-night-2026-dec-31-2026",
-        "externalId": "6b33856fcdb2591ee00595c5",
-        "checkedAt": "2026-12-31T20:59:13.304Z",
-        "confidence": 0.85
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-12-29T21:21:27.686Z",
-    "lastSeenAt": "2026-12-31T20:59:13.304Z",
-    "lastCheckedAt": "2026-12-31T20:59:13.304Z"
-  },
-  {
-    "id": "e80126144ddd0680",
-    "slug": "meet-me-at-midnight-new-years-eve-party-2027",
-    "title": "Meet Me at Midnight - New Years Eve Party 2027",
-    "description": "Ring in 2027 at Neelansh Restro Pub & Bar , Dehradun!\n\nJoin us on 31 December 2026 for Meet Me at Midnight, a New Year's Eve party with great music, delicious food, refreshing drinks and a grand countdown to midnight.\n\nDance to Bollywood hits and EDM beats, celebrate with friends and family, and welcome the new year in style at one of Dehradun's favourite spots.\n\nVenue : Neelansh Restro Pub & Bar, Rajpur Road, Jakhan, Dehradun\n\nPlease drink responsibly.\n\nSay goodbye to 2026 and welcome 2027 with an unforgettable night!",
-    "startAt": "2026-12-31T20:00:00+05:30",
-    "endAt": "2027-01-01T03:00:00+05:30",
-    "venue": {
-      "name": "Neelansh Restro Pub And Bar: Dehradun",
-      "address": "Rajpur Road, Jakhan, Dehradun, Uttarakhand 248009, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3691,
-        "lng": 78.0749
-      }
-    },
-    "categories": [
-      "Parties"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/meet-me-at-midnight-new-years-eve-party-2027/3900031346774256",
-        "checkedAt": "2026-12-31T09:34:55.405Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-22T09:08:04.439Z",
-    "lastSeenAt": "2026-12-31T09:34:55.405Z",
-    "lastCheckedAt": "2026-12-31T09:34:55.405Z",
-    "missedRuns": 1
-  },
-  {
-    "id": "feeaf1672e84cc68",
-    "slug": "the-final-countdown",
-    "title": "THE FINAL COUNTDOWN",
-    "description": "",
-    "startAt": "2026-12-31T20:00:00+05:30",
-    "endAt": "2027-01-01T02:30:00+05:30",
-    "venue": {
-      "name": "Berlin Dehradun",
-      "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.37301,
-        "lng": 78.079
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 39999,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "sortmyscene",
-        "url": "https://sortmyscene.com/event/the-final-countdown-berlin-dehradun-dehradun-dec-31-2026",
-        "externalId": "6b33f004e0d5844c23a5a5a6",
-        "checkedAt": "2026-12-31T20:59:13.304Z",
-        "confidence": 0.85,
-        "venuePage": {
-          "name": "Berlin Dehradun",
-          "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
-          "geo": {
-            "lat": 30.37301,
-            "lng": 78.079
-          }
-        }
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 6
-    },
-    "firstSeenAt": "2026-12-29T21:21:27.686Z",
-    "lastSeenAt": "2026-12-31T20:59:13.304Z",
-    "lastCheckedAt": "2026-12-31T20:59:13.304Z"
-  },
-  {
-    "id": "028621dde680720a",
-    "slug": "new-year-s-eve-2027-ft-dj-tara",
-    "title": "New Year's Eve 2027 ft. DJ Tara",
-    "description": "Get ready to welcome 2027 with an electrifying New Years Eve celebration as Studio XO Dehradun presents NYE 2027 featuring DJ Tara.\n\nStep into a night filled with high energy beats, infectious music and an unforgettable party atmosphere. Featuring DJ Tara, get ready to dance, celebrate and count down to the new year with music that keeps the energy alive all night.\n\nWith a vibrant setting and the excitement of New Years Eve, this is your chance to leave the old year behind and welcome new beginnings with your favourite people.\n\nJoin us on Thursday, 31 December 2026, from 8:00 PM onwards at Studio XO Dehradun for a spectacular New Years Eve celebration.\n\nGather your friends, hit the dance floor and make your final night of 2026 one to remember!",
-    "startAt": "2026-12-31T20:30:00+05:30",
-    "endAt": "2027-01-01T00:00:00+05:30",
-    "venue": {
-      "name": "Studio XO Bar: Dehradun",
-      "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3722,
-        "lng": 78.0787
-      }
-    },
-    "categories": [
-      "Music",
-      "Parties"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/new-years-eve-2027-ft-dj-tara/3900031314251448",
-        "checkedAt": "2026-12-31T09:34:55.407Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-17T19:06:35.615Z",
-    "lastSeenAt": "2026-12-31T09:34:55.407Z",
-    "lastCheckedAt": "2026-12-31T09:34:55.407Z",
-    "missedRuns": 1
-  },
-  {
-    "id": "66a37e6093725d11",
-    "slug": "new-year-fiesta-at-the-needam",
-    "title": "New Year Fiesta at The Needam",
-    "description": "NEW YEAR FIESTA 2027\n\nThe Needam Resort, Maldevta, Dehradun\n\nCelebrate the arrival of 2027 amidst the beautiful surroundings of Maldevta at The Needam Resort`s most awaited New Year`s Eve celebration.\n\nWHAT AWAITS YOU\n\nLavish Snacks and Soft Drinks\n\nGrand Gala Dinner\n\nDJ Party and Dance\n\nBonfire Evening\n\nExciting Games and Prizes\n\nCake Cutting and Fireworks\n\nWHY THE NEEDAM\n\nThe Most Family Centric New Year Party in Town\n\nA Perfect Celebration for Families and Couples\n\nMusic, Dance, Food and Togetherness\n\nCelebrate, Relax and Create Wonderful Memories\n\nENTRY AND TICKET DETAILS\n\nExclusive Couple Entry\n\nOne Ticket for Two\n\nTicket Price INR 3500 Per Couple\n\nADDITIONAL FACILITIES\n\nFree Parking\n\nFree Wi-Fi\n\nVENUE\n\nThe Needam Resort\n\nVillage Bharwakatal, Maldevta, Dehradun\n\nBook your couple entry now. Limited entries available.",
-    "startAt": "2026-12-31T21:00:00+05:30",
-    "endAt": "2027-01-01T01:15:00+05:30",
-    "venue": {
-      "name": "The Needam Resort: Dehradun",
-      "address": "Village Bharwa Katal, Tehsil, Dhanolti, Near Maldevta, Dehradun, Uttarakhand 248008, India Dehradun",
-      "city": "Dehradun",
-      "area": "Maldevta",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3398,
-        "lng": 78.1393
-      }
-    },
-    "categories": [
-      "Parties"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 3500,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/new-year-fiesta-at-the-needam/3900031354296112",
-        "checkedAt": "2026-12-31T09:34:55.408Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-22T20:27:33.977Z",
-    "lastSeenAt": "2026-12-31T09:34:55.408Z",
-    "lastCheckedAt": "2026-12-31T09:34:55.408Z",
-    "missedRuns": 1
-  },
-  {
-    "id": "9ec97d4349348362",
-    "slug": "the-deli-s-year-end-affair-dehradun",
-    "title": "The Deli's Year-End Affair | Dehradun",
-    "description": "As the year comes to a close, it's time to gather your favourite people, raise a toast to the memories made, and welcome everything that lies ahead.\n\nJoin us at Smoke House Deli for an evening of good food, great company, and celebrations that carry on into the new year.\n\nWhether you're catching up with old friends, planning a much-needed evening out, or simply looking for a reason to celebrate, expect an experience filled with delicious food, easy conversations, laughter, and moments worth remembering.\n\nSettle in, enjoy the company around your table, share stories from the year gone by, and make room for new memories. From intimate dinners to lively get-togethers, it's all about celebrating the little things that make an evening special.\n\nBecause the best celebrations don't always need an occasion. Sometimes, all you need is good food, your favourite people, and the right atmosphere.\n\nSo bring your gang, come hungry, and get ready to toast to new beginnings, familiar faces, and many more reasons to celebrate.\n\nHere's to good times, great conversations, and a year that deserves one last celebration!",
-    "startAt": "2026-12-31T15:30:00.000Z",
-    "endAt": "2026-12-31T18:30:00.000Z",
-    "venue": {
-      "name": "Smoke House Deli | Hathibarkala Salwala, Dehradun",
-      "address": "Hathibarkala Salwala, Dehradun Dehradun",
-      "city": "Dehradun",
-      "area": "Hathibarkala",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3431,
-        "lng": 78.0482
-      }
-    },
-    "categories": [
-      "Food"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 1000,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/the-delis-yearend-affair-dehradun-copy-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-31T00:10:50.010Z",
-        "confidence": 0.95
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/the-delis-year-end-affair/4100031343479214",
-        "checkedAt": "2026-12-31T09:34:55.409Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-12-20T00:10:55.213Z",
-    "lastSeenAt": "2026-12-31T09:34:55.409Z",
-    "lastCheckedAt": "2026-12-31T09:34:55.409Z",
-    "sequence": 1,
-    "modifiedAt": "2026-12-21T22:10:03.033Z"
-  },
-  {
-    "id": "ea8c502be46fb1f2",
-    "slug": "doon-s-biggest-new-year-takeover-ft-gabru-boys",
-    "title": "Doon's Biggest New Year Takeover ft. Gabru Boys",
-    "description": "One last night of 2026. One massive celebration. One unforgettable countdown.\nStep into 2027 with Doon's Biggest New Year Takeover at CHICA, featuring the city's favourite Punjabi duo, Gabru Boys.\nExperience electrifying Punjabi beats, high-energy performances, a buzzing dance floor and an extraordinary festive atmosphere. Gather your favourite people and get ready to end the year on the highest note possible.\nFrom the first beat to the midnight countdown, this is where Dehradun celebrates.\n\nDate: Thursday, 31 December 2026\nTime: 9 PM onwards\nVenue: CHICA, 210 Pranav Tower, Opp. GRD, Rajpur Road, Dehradun\nArtist: Gabru Boys\nSecure your tickets and make your first memory of 2027 an unforgettable one!",
-    "startAt": "2026-12-31T21:00:00+05:30",
-    "endAt": "2027-01-01T00:00:00+05:30",
-    "venue": {
-      "name": "Chica: Dehradun",
-      "address": "Pranav Tower, 210, Rajpur Road, Opposite GRD, IAS Officers Colony, Rajpur, Dehradun, Uttarakhand 248009, India Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "text",
-      "geo": {
-        "lat": 30.3855,
-        "lng": 78.0905
-      }
-    },
-    "categories": [
-      "Parties"
-    ],
-    "pricing": {
-      "type": "unknown",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/doons-biggest-new-year-takeover-ft-gabru-boys/3900031246618002",
-        "checkedAt": "2026-12-31T09:34:55.408Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-09T00:49:44.940Z",
-    "lastSeenAt": "2026-12-31T09:34:55.408Z",
-    "lastCheckedAt": "2026-12-31T09:34:55.408Z",
-    "missedRuns": 1
-  },
-  {
     "id": "77160a42cf7f1165",
     "slug": "11-59-run",
     "title": "11:59 Run",
@@ -1984,6 +1611,47 @@
     "lastCheckedAt": "2026-12-31T20:57:21.419Z"
   },
   {
+    "id": "d9fc9c36a17d070a",
+    "slug": "the-riders-of-doon",
+    "title": "The Riders of Doon",
+    "description": "Our night camera caught something in the Doon valley. 👀\n\nIt hunts at night. It never hunts alone. It runs on petrol.\n\nREV Geographic presents The Riders of Doon: a wildlife documentary. About bikers.\n\nSaturday 2 January, 8 PM, on YouTube.\n\nRides: revmc.in\n\nOrganized by @rev_motoclub. How to join: Watch on YouTube",
+    "startAt": "2027-01-02T20:00:00+05:30",
+    "venue": {
+      "name": "YouTube",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Film",
+      "Fitness"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/Dhk5fTZSYai",
+        "checkedAt": "2026-12-31T23:39:49.166Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dhk5fTZSYai",
+        "checkedAt": "2026-12-31T20:59:16.355Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-31T23:39:49.166Z",
+    "lastSeenAt": "2026-12-31T23:39:49.166Z",
+    "lastCheckedAt": "2026-12-31T23:39:49.166Z"
+  },
+  {
     "id": "bbe6c0b203a98434",
     "slug": "celebrate-new-year-with-us-picnic-games-short-hike",
     "title": "Celebrate New Year with us! Picnic, Games, Short Hike",
@@ -2460,57 +2128,6 @@
   {
     "id": "34aca6cf77b91209",
     "slug": "100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga",
-    "title": "200 Hour Yoga Teacher Training Course in Dehradun, India – Kunwar Yoga 2027",
-    "description": "Embark on a rewarding journey of self-discovery, personal growth and professional development with Kunwar Yoga’s 200 Hour Yoga Teacher Training in Dehradun, India , scheduled from 5 January to 20 January 2027.\nThis comprehensive yoga teacher training programme is designed for beginners, intermediate practitioners and aspiring yoga teachers who wish to deepen their understanding of traditional yoga and develop effective teaching skills.\nLocated in the peaceful Himalayan surroundings of Dehradun, Kunwar Yoga provides a supportive environment for learning, practising and experiencing an authentic yogic lifestyle.\n\nCourse Curriculum:\n\n• Traditional Hatha and Ashtanga Yoga\n• Yoga asanas, posture alignment and adjustments\n• Pranayama and breathing techniques\n• Meditation and mindfulness practices\n• Yoga philosophy and traditional yogic principles\n• Yoga anatomy and physiology\n• Teaching methodology and class sequencing\n• Ayurveda and yogic lifestyle\n• Aerial yoga practice\n• Practical teaching sessions\n\nCourse Highlights:\n\n• Training under experienced yoga instructors\n• Personalised guidance and practical learning\n• Peaceful and supportive learning environment\n• Residential and non-residential course packages\n• Comfortable accommodation and nutritious sattvic meals with residential packages\n• 200 Hour Yoga Teacher Training completion certificate\n\nEvent Information:\n\n• Organiser: Kunwar Yoga\n• Start Date: 5 January 2027\n• End Date: 29 January 2027\n• Location: Dehradun, Uttarakhand, India\n• Course Fee: Starting from ₹17,500\n• Contact Number: +91 79062 13478\n• Email: kunwar.ajitesh@gmail.com\n\nWhether you want to pursue a career as a yoga instructor or enhance your personal practice, this programme provides an opportunity to build confidence, develop your skills and experience the traditional teachings of yoga.\nFor complete course information, admission and registration, visit https://www.ajiteshkunwar.com/200-hour-yoga-ttc-in-dehradun.html",
-    "startAt": "2027-01-05T06:00:00+05:30",
-    "endAt": "2027-01-29T18:15:00+05:30",
-    "venue": {
-      "name": "Kunwar Yoga Classes | Yoga Classes in Dehradun | Yoga Course in Dehradun | Yoga Teacher Training in Dehradun",
-      "address": "Mahadev Residency, Old Nehru Colony, Dharampur, Dehradun, Uttarakhand 248001, India Dehradun",
-      "city": "Dehradun",
-      "area": "Dharampur",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.30182,
-        "lng": 78.04977
-      }
-    },
-    "categories": [
-      "Workshop",
-      "Wellness"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 8999,
-      "currency": "INR",
-      "maxPrice": 17500
-    },
-    "sources": [
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga-tickets/80002325146994",
-        "checkedAt": "2026-12-31T20:57:21.420Z",
-        "confidence": 0.75
-      },
-      {
-        "provider": "allevents",
-        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-course-in-dehradun-india-kunwar-yoga-2027-tickets/80003782657300",
-        "checkedAt": "2026-12-31T20:57:21.422Z",
-        "confidence": 0.75
-      }
-    ],
-    "verificationStatus": "review",
-    "curation": {
-      "status": "published",
-      "score": 4
-    },
-    "firstSeenAt": "2026-12-31T20:57:21.420Z",
-    "lastSeenAt": "2026-12-31T20:57:21.422Z",
-    "lastCheckedAt": "2026-12-31T20:57:21.422Z"
-  },
-  {
-    "id": "baf8a5ad18abef4c",
-    "slug": "200-hour-yoga-teacher-training-in-dehradun-india-january-2027",
     "title": "200 Hour Yoga Teacher Training in Dehradun, India | January 2027",
     "description": "Join Kunwar Yoga’s 200 Hour Yoga Teacher Training in Dehradun from 5–20 January 2027. Learn Hatha, Ashtanga, meditation and pranayama.\n\nAbout this Event\n\nBegin your journey towards becoming a yoga teacher with the , India , organised by Kunwar Yoga, a Yoga Alliance registered school (RYS 200).\n\nThis comprehensive programme is designed for beginners, intermediate practitioners and aspiring yoga instructors. Develop your personal practice, explore traditional yogic wisdom and gain practical teaching skills under experienced instructors in the peaceful Himalayan surroundings of Dehradun.\n\nEvent Highlights:\n\n• Traditional Hatha and Ashtanga Yoga\n• Yoga postures, alignment and adjustments\n• Meditation and pranayama\n• Yoga philosophy, anatomy and physiology\n• Teaching methodology and practical training\n• Ayurveda and yogic lifestyle\n• Aerial yoga session\n• Residential and non-residential packages\n• Sattvic meals with residential packages\n• 200 Hour Yoga Teacher Training completion certificate\nEvent Details:\n\n• Organiser: Kunwar Yoga\n• Start Date: 5 January 2027\n• End Date: 29 January 2027\n• Location: Dehradun, Uttarakhand, India\n• Course Fee: Starting from ₹17,500\n• WhatsApp: +91 79062 13478\n• Email: a3Vud2FyICEgYWppdGVzaCB8IGdtYWlsICEgY29t\nDeepen your yoga knowledge, develop your teaching confidence and embrace a balanced yogic lifestyle.\n\nFor registration and complete course information, visit 200 Hour Yoga Teacher Training in Dehradun.",
     "startAt": "2027-01-05T10:00:00+05:30",
@@ -2538,12 +2155,6 @@
     "sources": [
       {
         "provider": "allevents",
-        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
-        "checkedAt": "2026-12-31T20:57:21.422Z",
-        "confidence": 0.75
-      },
-      {
-        "provider": "allevents",
         "url": "https://allevents.in/dehradun/100-hour-yoga-teacher-training-in-dehradun-india-kunwar-yoga-tickets/80002325146994",
         "checkedAt": "2026-12-31T09:34:55.409Z",
         "confidence": 0.75
@@ -2552,6 +2163,12 @@
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-course-in-dehradun-india-kunwar-yoga-2027-tickets/80003782657300",
         "checkedAt": "2026-12-30T09:31:25.777Z",
+        "confidence": 0.75
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/200-hour-yoga-teacher-training-in-dehradun-india-january-2027/100002006001332987",
+        "checkedAt": "2026-12-31T20:57:21.422Z",
         "confidence": 0.75
       }
     ],
