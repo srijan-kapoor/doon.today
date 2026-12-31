@@ -2754,6 +2754,47 @@
     "modifiedAt": "2026-12-26T05:10:53.823Z"
   },
   {
+    "id": "bbe6c0b203a98434",
+    "slug": "celebrate-new-year-with-us-picnic-games-short-hike",
+    "title": "Celebrate New Year with us! Picnic, Games, Short Hike",
+    "description": "Organized by @the5amclub.in. How to join: WhatsApp 9997876010",
+    "startAt": "2027-01-03",
+    "venue": {
+      "name": "TBD",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Outdoors",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhkNdoTzX3v",
+        "checkedAt": "2026-12-31T03:37:20.563Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhkNdoTzX3v",
+        "checkedAt": "2026-12-30T20:50:46.915Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2026-12-31T03:37:20.563Z",
+    "lastSeenAt": "2026-12-31T03:37:20.563Z",
+    "lastCheckedAt": "2026-12-31T03:37:20.563Z"
+  },
+  {
     "id": "196fe9ff0655495e",
     "slug": "the-secret-trail-of-sahastradhara",
     "title": "The Secret Trail of Sahastradhara",
