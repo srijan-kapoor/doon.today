@@ -91,7 +91,7 @@
     ],
     "sequence": 3,
     "modifiedAt": "2026-12-29T00:10:54.489Z",
-    "missedRuns": 1
+    "missedRuns": 2
   },
   {
     "id": "ba97e62f1de060d2",
@@ -497,14 +497,14 @@
     ],
     "pricing": {
       "type": "paid",
-      "minPrice": 2000,
+      "minPrice": 5000,
       "currency": "INR"
     },
     "sources": [
       {
         "provider": "district",
         "url": "https://www.district.in/events/never-have-i-ever-new-years-eve-party-dehradun-social-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.557Z",
+        "checkedAt": "2026-12-31T00:10:50.010Z",
         "confidence": 0.95
       },
       {
@@ -520,8 +520,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-19T00:10:45.882Z",
-    "lastSeenAt": "2026-12-30T20:48:58.471Z",
-    "lastCheckedAt": "2026-12-30T20:48:58.471Z",
+    "lastSeenAt": "2026-12-31T00:10:50.010Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.010Z",
     "sequence": 2,
     "modifiedAt": "2026-12-23T00:11:01.003Z"
   },
@@ -781,7 +781,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-year-eve-2027_-featuring-vistarum-tonic-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.555Z",
+        "checkedAt": "2026-12-31T00:10:50.010Z",
         "confidence": 0.95
       }
     ],
@@ -791,8 +791,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-29T00:10:48.165Z",
-    "lastSeenAt": "2026-12-30T00:10:48.555Z",
-    "lastCheckedAt": "2026-12-30T00:10:48.555Z"
+    "lastSeenAt": "2026-12-31T00:10:50.010Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.010Z"
   },
   {
     "id": "612017ec985698f8",
@@ -972,7 +972,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-year-bash-2027non-alcoholic-pure-veg-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.558Z",
+        "checkedAt": "2026-12-31T00:10:50.010Z",
         "confidence": 0.95
       },
       {
@@ -988,8 +988,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-28T00:10:56.802Z",
-    "lastSeenAt": "2026-12-30T20:48:58.471Z",
-    "lastCheckedAt": "2026-12-30T20:48:58.471Z",
+    "lastSeenAt": "2026-12-31T00:10:50.010Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.010Z",
     "sequence": 1,
     "modifiedAt": "2026-12-30T20:51:10.053Z"
   },
@@ -1232,7 +1232,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-year-party-bollywood-dj-night-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.558Z",
+        "checkedAt": "2026-12-31T00:10:50.011Z",
         "confidence": 0.95
       }
     ],
@@ -1242,8 +1242,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-25T00:10:52.911Z",
-    "lastSeenAt": "2026-12-30T00:10:48.558Z",
-    "lastCheckedAt": "2026-12-30T00:10:48.558Z"
+    "lastSeenAt": "2026-12-31T00:10:50.011Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.011Z"
   },
   {
     "id": "699546689fdbd8d0",
@@ -1304,6 +1304,48 @@
     "lastCheckedAt": "2026-12-30T20:48:58.469Z",
     "sequence": 1,
     "modifiedAt": "2026-12-28T09:59:27.737Z"
+  },
+  {
+    "id": "7cfed2a00b953da6",
+    "slug": "grand-finale-2026-dj-night-fusion-buffet-rooftop-vibe",
+    "title": "Grand Finale 2026 | DJ Night | Fusion Buffet | Rooftop Vibe",
+    "description": "Ready to send off 2026 in style? ✨ Join us at Boho Leaf – Sky View Cafe for The Grand Finale of 2026! 🥂 Celebrate New Year’s Eve under the stars with Dehradun’s best rooftop vibes, great music, exquisite food, and signature drinks. 🎧 DJ Night | 🍽️ Fusion Buffet | 🍸 Signature Drinks | 🌃 Rooftop Vibes",
+    "startAt": "2026-12-31T14:30:00.000Z",
+    "endAt": "2026-12-31T18:15:00.000Z",
+    "venue": {
+      "name": "Boho Leaf by House of Nuttmeeg",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3287,
+        "lng": 78.0466
+      }
+    },
+    "categories": [
+      "Music",
+      "Parties"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 1299,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/grand-finale-2026_-dj-night-fusion-buffet-rooftop-vibe-dec31-2026-buy-tickets",
+        "checkedAt": "2026-12-31T00:10:50.010Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-31T00:10:50.010Z",
+    "lastSeenAt": "2026-12-31T00:10:50.010Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.010Z"
   },
   {
     "id": "968e4510fb6fa763",
@@ -1447,7 +1489,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/2027-above-the-valley-saxonica-live-at-gaia-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.559Z",
+        "checkedAt": "2026-12-31T00:10:50.011Z",
         "confidence": 0.95
       }
     ],
@@ -1457,8 +1499,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-30T00:10:48.559Z",
-    "lastSeenAt": "2026-12-30T00:10:48.559Z",
-    "lastCheckedAt": "2026-12-30T00:10:48.559Z"
+    "lastSeenAt": "2026-12-31T00:10:50.011Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.011Z"
   },
   {
     "id": "e80126144ddd0680",
@@ -1575,7 +1617,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/new-year-live-music-at-cure-the-culinary-bar-dec28-2026-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.559Z",
+        "checkedAt": "2026-12-31T00:10:50.010Z",
         "confidence": 0.95
       }
     ],
@@ -1585,8 +1627,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-29T00:10:48.165Z",
-    "lastSeenAt": "2026-12-30T00:10:48.559Z",
-    "lastCheckedAt": "2026-12-30T00:10:48.559Z"
+    "lastSeenAt": "2026-12-31T00:10:50.010Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.010Z"
   },
   {
     "id": "feeaf1672e84cc68",
@@ -1757,7 +1799,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-delis-yearend-affair-dehradun-copy-dec31-2026-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.559Z",
+        "checkedAt": "2026-12-31T00:10:50.010Z",
         "confidence": 0.95
       },
       {
@@ -1773,8 +1815,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-20T00:10:55.213Z",
-    "lastSeenAt": "2026-12-30T20:48:58.472Z",
-    "lastCheckedAt": "2026-12-30T20:48:58.472Z",
+    "lastSeenAt": "2026-12-31T00:10:50.010Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.010Z",
     "sequence": 1,
     "modifiedAt": "2026-12-21T22:10:03.033Z"
   },
@@ -3247,7 +3289,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/katha-ek-kans-ki-jan9-2027-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.559Z",
+        "checkedAt": "2026-12-31T00:10:50.010Z",
         "confidence": 0.95
       }
     ],
@@ -3257,8 +3299,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-25T00:10:52.912Z",
-    "lastSeenAt": "2026-12-30T00:10:48.559Z",
-    "lastCheckedAt": "2026-12-30T00:10:48.559Z"
+    "lastSeenAt": "2026-12-31T00:10:50.010Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.010Z"
   },
   {
     "id": "0a5a5297bdd99d9e",
@@ -3552,7 +3594,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.559Z",
+        "checkedAt": "2026-12-31T00:10:50.011Z",
         "confidence": 0.95
       }
     ],
@@ -3562,8 +3604,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-30T00:10:48.559Z",
-    "lastCheckedAt": "2026-12-30T00:10:48.559Z",
+    "lastSeenAt": "2026-12-31T00:10:50.011Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.011Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -3730,7 +3772,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.558Z",
+        "checkedAt": "2026-12-31T00:10:50.007Z",
         "confidence": 0.95
       },
       {
@@ -3746,8 +3788,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-30T20:48:58.471Z",
-    "lastCheckedAt": "2026-12-30T20:48:58.471Z",
+    "lastSeenAt": "2026-12-31T00:10:50.007Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.007Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -4138,7 +4180,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-30T00:10:48.558Z",
+        "checkedAt": "2026-12-31T00:10:50.009Z",
         "confidence": 0.95
       }
     ],
@@ -4148,8 +4190,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-30T00:10:48.558Z",
-    "lastCheckedAt": "2026-12-30T00:10:48.558Z"
+    "lastSeenAt": "2026-12-31T00:10:50.009Z",
+    "lastCheckedAt": "2026-12-31T00:10:50.009Z"
   },
   {
     "id": "4adc16d3d6234306",
