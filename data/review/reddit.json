@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "ee983956f22f2b37",
+    "slug": "tiny-terrariums",
+    "title": "Tiny Terrariums",
+    "description": "",
+    "startAt": "2026-12-31",
+    "endAt": "2026-12-31",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Other"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/tiny-terrariums/3900031405346847",
+        "checkedAt": "2026-12-31T09:34:55.410Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "review",
+      "score": 2
+    },
+    "firstSeenAt": "2026-12-31T09:34:55.410Z",
+    "lastSeenAt": "2026-12-31T09:34:55.410Z",
+    "lastCheckedAt": "2026-12-31T09:34:55.410Z"
+  }
+]

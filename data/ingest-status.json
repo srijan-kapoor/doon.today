@@ -1,7 +1,15 @@
 {
-  "ranAt": "2026-12-31T00:10:48.869Z",
+  "ranAt": "2026-12-31T09:34:54.988Z",
   "ran": [
-    "district"
+    "allevents",
+    "virasat",
+    "thrillzone",
+    "literaturefestival",
+    "meetup",
+    "gdg",
+    "bookmyshow",
+    "sortmyscene",
+    "instagram"
   ],
   "sources": {
     "district": {
@@ -26,17 +34,17 @@
     "allevents": {
       "status": "ok",
       "events": 45,
-      "review": 6,
+      "review": 4,
       "diagnostics": {
         "candidates": 45,
-        "flaggedForReview": 6,
+        "flaggedForReview": 4,
         "eventPagesFetched": 30,
         "pricesFound": 1,
-        "timesFound": 29,
+        "timesFound": 26,
         "eventPagesFailed": 0
       },
-      "lastAttemptAt": "2026-12-30T20:48:58.169Z",
-      "lastSuccessAt": "2026-12-30T20:48:58.169Z",
+      "lastAttemptAt": "2026-12-31T09:34:54.988Z",
+      "lastSuccessAt": "2026-12-31T09:34:54.988Z",
       "consecutiveFailures": 0
     },
     "virasat": {
@@ -48,8 +56,8 @@
         "headlineCandidates": 0,
         "offSeason": "festival over"
       },
-      "lastAttemptAt": "2026-12-30T20:48:58.169Z",
-      "lastSuccessAt": "2026-12-30T20:48:58.169Z",
+      "lastAttemptAt": "2026-12-31T09:34:54.988Z",
+      "lastSuccessAt": "2026-12-31T09:34:54.988Z",
       "consecutiveFailures": 0
     },
     "thrillzone": {
@@ -60,8 +68,8 @@
         "cards": 12,
         "eventsParsed": 2
       },
-      "lastAttemptAt": "2026-12-30T20:48:58.169Z",
-      "lastSuccessAt": "2026-12-30T20:48:58.169Z",
+      "lastAttemptAt": "2026-12-31T09:34:54.988Z",
+      "lastSuccessAt": "2026-12-31T09:34:54.988Z",
       "consecutiveFailures": 0
     },
     "literaturefestival": {
@@ -72,8 +80,8 @@
         "festivalDates": "2026-11-27/2026-11-29",
         "sessionsParsed": 0
       },
-      "lastAttemptAt": "2026-12-30T20:48:58.169Z",
-      "lastSuccessAt": "2026-12-30T20:48:58.169Z",
+      "lastAttemptAt": "2026-12-31T09:34:54.988Z",
+      "lastSuccessAt": "2026-12-31T09:34:54.988Z",
       "consecutiveFailures": 0
     },
     "meetup": {
@@ -81,11 +89,11 @@
       "events": 1,
       "review": 0,
       "diagnostics": {
-        "candidates": 3,
+        "candidates": 4,
         "eventsParsed": 1
       },
-      "lastAttemptAt": "2026-12-30T20:48:58.169Z",
-      "lastSuccessAt": "2026-12-30T20:48:58.169Z",
+      "lastAttemptAt": "2026-12-31T09:34:54.988Z",
+      "lastSuccessAt": "2026-12-31T09:34:54.988Z",
       "consecutiveFailures": 0
     },
     "gdg": {
@@ -97,8 +105,8 @@
         "listed": 0,
         "eventsParsed": 0
       },
-      "lastAttemptAt": "2026-12-30T20:48:58.169Z",
-      "lastSuccessAt": "2026-12-30T20:48:58.169Z",
+      "lastAttemptAt": "2026-12-31T09:34:54.988Z",
+      "lastSuccessAt": "2026-12-31T09:34:54.988Z",
       "consecutiveFailures": 0
     },
     "instagram": {
@@ -107,61 +115,61 @@
       "review": 8,
       "diagnostics": {
         "handles": 19,
-        "collected": 19,
-        "started": 0,
+        "collected": 0,
+        "started": 19,
         "abandoned": 0,
-        "read": 8,
-        "announcements": 2,
+        "read": 0,
+        "announcements": 0,
         "alreadyListed": 0,
         "readErrors": 0,
         "recoverErrors": 0,
         "skippedForBudget": 0,
         "failedAccounts": [],
         "tokens": {
-          "input": 16804,
-          "output": 1537,
+          "input": 0,
+          "output": 0,
           "model": "claude-haiku-5-5"
         }
       },
-      "lastAttemptAt": "2026-12-30T20:48:58.169Z",
-      "lastSuccessAt": "2026-12-30T20:48:58.169Z",
+      "lastAttemptAt": "2026-12-31T09:34:54.988Z",
+      "lastSuccessAt": "2026-12-31T09:34:54.988Z",
       "consecutiveFailures": 0
     },
     "bookmyshow": {
       "status": "ok",
-      "events": 3,
+      "events": 11,
       "review": 0,
       "diagnostics": {
         "cards": 31,
         "dehradunLinks": 13,
         "eventPagesFailed": 0,
         "eventPagesSkipped": 0,
-        "eventsParsed": 3
+        "eventsParsed": 11
       },
-      "lastAttemptAt": "2026-12-30T20:48:58.169Z",
-      "lastSuccessAt": "2026-12-30T20:48:58.169Z",
+      "lastAttemptAt": "2026-12-31T09:34:54.988Z",
+      "lastSuccessAt": "2026-12-31T09:34:54.988Z",
       "consecutiveFailures": 0
     },
     "sortmyscene": {
       "status": "ok",
-      "events": 10,
+      "events": 11,
       "review": 0,
       "diagnostics": {
         "pages": 1,
-        "listed": 10,
-        "eventsParsed": 10,
-        "eventPagesFetched": 9,
+        "listed": 11,
+        "eventsParsed": 11,
+        "eventPagesFetched": 10,
         "eventPagesFailed": 1,
-        "addressesFound": 8,
+        "addressesFound": 9,
         "eventPageError": "403 Forbidden from https://sortmyscene.com/event/christmas-new-year-celebration-2026-27-dec-24-2026"
       },
-      "lastAttemptAt": "2026-12-30T20:48:58.169Z",
-      "lastSuccessAt": "2026-12-30T20:48:58.169Z",
+      "lastAttemptAt": "2026-12-31T09:34:54.988Z",
+      "lastSuccessAt": "2026-12-31T09:34:54.988Z",
       "consecutiveFailures": 0
     }
   },
   "output": {
-    "published": 92,
+    "published": 102,
     "review": 1,
     "dropped": 0
   },
@@ -175,7 +183,7 @@
   "primarySources": {
     "district": {
       "lastSuccessAt": "2026-12-31T00:10:48.869Z",
-      "ageHours": 0,
+      "ageHours": 9.4,
       "fresh": true
     }
   }
