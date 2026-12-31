@@ -1,7 +1,7 @@
 {
   "accounts": {
     "0ebeddf3e523": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4061959581420607740",
@@ -27,13 +27,10 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": {
-        "id": "sd_mybddv7spdb8pnq2j",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "3494a3d5e69d": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4062803027298704103",
@@ -72,13 +69,10 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": {
-        "id": "sd_mybddvdimlduequ6c",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "e040d23c04b2": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4061184248227642840",
@@ -97,13 +91,10 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": {
-        "id": "sd_mybddvhtfpjhykskq",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "1bdf78e536a6": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4062832273320157860",
@@ -153,13 +144,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": {
-        "id": "sd_mybddvlw2me0e4mvmj",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "d86fbe036a59": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4051103279009970933",
@@ -167,13 +155,10 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": {
-        "id": "sd_mybddvqdzaoxp7u0h",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "43d40805e62b": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4059718445382094045",
@@ -196,13 +181,10 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": {
-        "id": "sd_mybddvvf1uluqc7dnk",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "e1613347e983": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4063431974546406895",
@@ -266,15 +248,13 @@
         "4031333660384574650",
         "4031764528701985114"
       ],
-      "snapshot": {
-        "id": "sd_mybddw1028227aj1h8",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "20ae9c76aa25": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
+        "4063568598957452217",
         "4062825090684366230",
         "4063424831319320126",
         "4061512532958453181",
@@ -325,13 +305,10 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": {
-        "id": "sd_mybddw6029r3jqvgnj",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "7173ecff1e8a": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4058256220317971141",
@@ -345,13 +322,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": {
-        "id": "sd_mybddwbx6v0895r37",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "5e87e463fb91": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4050219486798938999",
@@ -387,13 +361,10 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": {
-        "id": "sd_mybddwh57vjciodlf",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "29511b8ce420": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4062907627335793597",
@@ -420,15 +391,14 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": {
-        "id": "sd_mybddwndu1xm6bejf",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "e1953a317e5d": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
+        "4063318291170182136",
+        "4063844362808092365",
         "4062895937545615139",
         "4062068484394595106",
         "4062262861603150938",
@@ -473,15 +443,13 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": {
-        "id": "sd_mybddwr817szccn3cc",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "06ad4fb7617a": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
+        "4064028700532163093",
         "4062180671781875415",
         "4060778186861394181",
         "4058967208062548007",
@@ -538,31 +506,23 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": {
-        "id": "sd_mybddwwk22lw448t62",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "63e26dcd561c": {
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": {
-        "id": "sd_mybddx0qwo2w3d7pz",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      }
+      "snapshot": null
     },
     "cc84aaf7bef0": {
-      "snapshot": {
-        "id": "sd_mybddx6qzcgcwxaqn",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      },
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
+        "4064076295304975976",
         "4061470535476608664",
         "4059779903111808018",
         "4059720671591716279",
@@ -621,18 +581,16 @@
         "4011334777694389510",
         "4011133701982146182",
         "4006038087343757582",
-        "4004664494884963063",
-        "4004563133238074206"
+        "4004664494884963063"
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": {
-        "id": "sd_mybddxaq1518bqnnww",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      },
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
+        "4064033290724938482",
+        "4063625603575285410",
         "4062870633984717067",
         "4062145866962906941",
         "4061421079775543805",
@@ -683,13 +641,11 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": {
-        "id": "sd_mybddxf71zy68hlcxx",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      },
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
+        "4063559540769130415",
         "4061633537157736187",
         "4060642856193657995",
         "4057706448519217474",
@@ -704,11 +660,8 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": {
-        "id": "sd_mybddxk51ti6p1y3j3",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      },
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4061097339724613007",
@@ -740,11 +693,8 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": {
-        "id": "sd_mybddxps8vrvmynj",
-        "startedAt": "2026-12-31T09:36:58.882Z"
-      },
-      "lastFetchedAt": "2026-12-30T09:35:55.284Z",
+      "snapshot": null,
+      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
       "lastError": "",
       "seen": [
         "4059930157835328672",
@@ -993,6 +943,82 @@
     {
       "id": "sd_my9xwq881turw8mlwx",
       "at": "2026-12-30T20:50:46.915Z"
+    },
+    {
+      "id": "sd_mybddv7spdb8pnq2j",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddvdimlduequ6c",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddvhtfpjhykskq",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddvlw2me0e4mvmj",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddvqdzaoxp7u0h",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddvvf1uluqc7dnk",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddw1028227aj1h8",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddw6029r3jqvgnj",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddwbx6v0895r37",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddwh57vjciodlf",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddwndu1xm6bejf",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddwr817szccn3cc",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddwwk22lw448t62",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddx0qwo2w3d7pz",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddx6qzcgcwxaqn",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddxaq1518bqnnww",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddxf71zy68hlcxx",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddxk51ti6p1y3j3",
+      "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_mybddxps8vrvmynj",
+      "at": "2026-12-31T20:59:16.355Z"
     }
   ],
   "candidates": [
@@ -1062,7 +1088,8 @@
         "https://www.instagram.com/p/DhSxIpjwYxK",
         "https://www.instagram.com/p/DhZeNpDPGlw",
         "https://www.instagram.com/p/DhcDAjxNP4c",
-        "https://www.instagram.com/p/DhiN1DLBnEL"
+        "https://www.instagram.com/p/DhiN1DLBnEL",
+        "https://www.instagram.com/p/DhmWL7pBZLy"
       ],
       "reading": {
         "detailsFrom": "caption",
@@ -1082,51 +1109,8 @@
         "score": 3
       },
       "firstSeenAt": "2026-12-24T09:01:02.440Z",
-      "lastSeenAt": "2026-12-30T20:50:46.915Z",
-      "lastCheckedAt": "2026-12-30T20:50:46.915Z"
-    },
-    {
-      "id": "2dc1e598de1384cb",
-      "slug": "new-year-camping-under-a-million-stars",
-      "title": "New Year Camping Under a Million Stars",
-      "description": "",
-      "startAt": "2026-12-31",
-      "venue": {
-        "name": "George Everest",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Outdoors"
-      ],
-      "pricing": {
-        "type": "unknown",
-        "currency": "INR"
-      },
-      "howToJoin": "Call 9997876010 for details",
-      "organizer": "the5amclub.in",
-      "posts": [
-        "https://www.instagram.com/p/DhWyGOAqgVF"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "medium"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/DhWyGOAqgVF",
-          "checkedAt": "2026-12-25T19:57:43.645Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-25T19:57:43.645Z",
-      "lastSeenAt": "2026-12-25T19:57:43.645Z",
-      "lastCheckedAt": "2026-12-25T19:57:43.645Z"
+      "lastSeenAt": "2026-12-31T20:59:16.355Z",
+      "lastCheckedAt": "2026-12-31T20:59:16.355Z"
     },
     {
       "id": "0d7855ac8850eec9",
@@ -1347,6 +1331,49 @@
       "firstSeenAt": "2026-12-30T20:50:46.915Z",
       "lastSeenAt": "2026-12-30T20:50:46.915Z",
       "lastCheckedAt": "2026-12-30T20:50:46.915Z"
+    },
+    {
+      "id": "9fdc7e31619e13e9",
+      "slug": "the-riders-of-doon",
+      "title": "The Riders of Doon",
+      "description": "Our night camera caught something in the Doon valley. 👀\n\nIt hunts at night. It never hunts alone. It runs on petrol.\n\nREV Geographic presents The Riders of Doon: a wildlife documentary. About bikers.\n\nSaturday 2 January, 8 PM, on YouTube.\n\nRides: revmc.in",
+      "startAt": "2027-01-02T20:00:00+05:30",
+      "venue": {
+        "name": "YouTube",
+        "city": "Dehradun"
+      },
+      "categories": [
+        "Film"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "currency": "INR"
+      },
+      "howToJoin": "Watch on YouTube",
+      "organizer": "rev_motoclub",
+      "posts": [
+        "https://www.instagram.com/p/Dhk5fTZSYai"
+      ],
+      "reading": {
+        "detailsFrom": "caption",
+        "confidence": "high"
+      },
+      "sources": [
+        {
+          "provider": "instagram",
+          "url": "https://www.instagram.com/p/Dhk5fTZSYai",
+          "checkedAt": "2026-12-31T20:59:16.355Z",
+          "confidence": 0.5
+        }
+      ],
+      "verificationStatus": "community-reported",
+      "curation": {
+        "status": "review",
+        "score": 3
+      },
+      "firstSeenAt": "2026-12-31T20:59:16.355Z",
+      "lastSeenAt": "2026-12-31T20:59:16.355Z",
+      "lastCheckedAt": "2026-12-31T20:59:16.355Z"
     }
   ]
 }

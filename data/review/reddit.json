@@ -1,18 +1,18 @@
 [
   {
-    "id": "ee983956f22f2b37",
-    "slug": "tiny-terrariums",
-    "title": "Tiny Terrariums",
+    "id": "d75cd638ec1a211e",
+    "slug": "chai-with-chandan",
+    "title": "Chai with Chandan",
     "description": "",
-    "startAt": "2026-12-31",
-    "endAt": "2026-12-31",
+    "startAt": "2027-01-31",
+    "endAt": "2027-01-31",
     "venue": {
-      "name": "Third Wave Coffee, Rajpur Road: Dehradun",
-      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India Dehradun",
+      "name": "Centrio Mall: Dehradun",
+      "address": "108/84, Rabindra Nath Tagore Marg,Vijay Colony,Shakti Colony,Dehradun, Uttarakhand 248001, India Dehradun",
       "city": "Dehradun",
       "geo": {
-        "lat": 30.3711,
-        "lng": 78.0764
+        "lat": 30.3433,
+        "lng": 78.0482
       }
     },
     "categories": [
@@ -25,8 +25,8 @@
     "sources": [
       {
         "provider": "allevents",
-        "url": "https://allevents.in/dehradun/tiny-terrariums/3900031405346847",
-        "checkedAt": "2026-12-31T09:34:55.410Z",
+        "url": "https://allevents.in/dehradun/chai-with-chandan/3900031413428916",
+        "checkedAt": "2026-12-31T20:57:21.422Z",
         "confidence": 0.75
       }
     ],
@@ -35,8 +35,51 @@
       "status": "review",
       "score": 2
     },
-    "firstSeenAt": "2026-12-31T09:34:55.410Z",
-    "lastSeenAt": "2026-12-31T09:34:55.410Z",
-    "lastCheckedAt": "2026-12-31T09:34:55.410Z"
+    "firstSeenAt": "2026-12-31T20:57:21.422Z",
+    "lastSeenAt": "2026-12-31T20:57:21.422Z",
+    "lastCheckedAt": "2026-12-31T20:57:21.422Z"
+  },
+  {
+    "id": "9fdc7e31619e13e9",
+    "slug": "the-riders-of-doon",
+    "title": "The Riders of Doon",
+    "description": "Our night camera caught something in the Doon valley. 👀\n\nIt hunts at night. It never hunts alone. It runs on petrol.\n\nREV Geographic presents The Riders of Doon: a wildlife documentary. About bikers.\n\nSaturday 2 January, 8 PM, on YouTube.\n\nRides: revmc.in",
+    "startAt": "2027-01-02T20:00:00+05:30",
+    "venue": {
+      "name": "YouTube",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Film"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "howToJoin": "Watch on YouTube",
+    "organizer": "rev_motoclub",
+    "posts": [
+      "https://www.instagram.com/p/Dhk5fTZSYai"
+    ],
+    "reading": {
+      "detailsFrom": "caption",
+      "confidence": "high"
+    },
+    "sources": [
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/Dhk5fTZSYai",
+        "checkedAt": "2026-12-31T20:59:16.355Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "community-reported",
+    "curation": {
+      "status": "review",
+      "score": 3
+    },
+    "firstSeenAt": "2026-12-31T20:59:16.355Z",
+    "lastSeenAt": "2026-12-31T20:59:16.355Z",
+    "lastCheckedAt": "2026-12-31T20:59:16.355Z"
   }
 ]
