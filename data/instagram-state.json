@@ -1,7 +1,7 @@
 {
   "accounts": {
     "0ebeddf3e523": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4061959581420607740",
@@ -27,15 +27,13 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": {
-        "id": "sd_myctlpdq2l5ope321s",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "3494a3d5e69d": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
+        "4064275133547038729",
         "4062803027298704103",
         "4059272991895930375",
         "4058493311936777380",
@@ -72,13 +70,10 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": {
-        "id": "sd_myctlpka2ih7n1z53k",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "e040d23c04b2": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4061184248227642840",
@@ -97,15 +92,13 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": {
-        "id": "sd_myctlppr1ipd6klt21",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "1bdf78e536a6": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
+        "4064275265919517295",
         "4062832273320157860",
         "4062106469716047129",
         "4062613148341857677",
@@ -153,13 +146,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": {
-        "id": "sd_myctlpwgq3j0u11yx",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "d86fbe036a59": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4051103279009970933",
@@ -167,13 +157,10 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": {
-        "id": "sd_myctlq2a2g2jemmc2m",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "43d40805e62b": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4059718445382094045",
@@ -196,15 +183,15 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": {
-        "id": "sd_myctlq80hiwwk4qnu",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "e1613347e983": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
+        "4064373444529364570",
+        "4064489900722198074",
+        "4064867406639413379",
         "4063431974546406895",
         "4062541571217270411",
         "4061781340489054241",
@@ -261,18 +248,12 @@
         "4033716263435662795",
         "4033954529573370756",
         "4033547737055939695",
-        "4032144058115197518",
-        "4031430963839487154",
-        "4031333660384574650",
-        "4031764528701985114"
+        "4032144058115197518"
       ],
-      "snapshot": {
-        "id": "sd_myctlqdfrnw1ong2i",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "20ae9c76aa25": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4063568598957452217",
@@ -326,13 +307,10 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": {
-        "id": "sd_myctlqiw1hkyol84q4",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "7173ecff1e8a": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4058256220317971141",
@@ -346,13 +324,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": {
-        "id": "sd_myctlqoeszx252wrp",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "5e87e463fb91": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4050219486798938999",
@@ -388,13 +363,10 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": {
-        "id": "sd_myctlqvp2jr6mzgp0w",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "29511b8ce420": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4062907627335793597",
@@ -421,15 +393,13 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": {
-        "id": "sd_myctlr1de16xjxv37",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "e1953a317e5d": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
+        "4064313763801613171",
         "4063318291170182136",
         "4063844362808092365",
         "4062895937545615139",
@@ -476,15 +446,13 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": {
-        "id": "sd_myctlr7011ibxwyq9n",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "06ad4fb7617a": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
+        "4064294785037177012",
         "4064028700532163093",
         "4062180671781875415",
         "4060778186861394181",
@@ -542,29 +510,20 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": {
-        "id": "sd_myctlri526qxphxscw",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "63e26dcd561c": {
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": {
-        "id": "sd_myctlrpn254hym02ui",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      }
+      "snapshot": null
     },
     "cc84aaf7bef0": {
-      "snapshot": {
-        "id": "sd_myctlrv71izk5nxe3q",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      },
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4064076295304975976",
@@ -630,13 +589,11 @@
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": {
-        "id": "sd_myctls18ao7qkg36c",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      },
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
+        "4064758076534160662",
         "4064033290724938482",
         "4063625603575285410",
         "4062870633984717067",
@@ -689,11 +646,8 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": {
-        "id": "sd_myctls73a0k4hk8lq",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      },
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4063559540769130415",
@@ -711,11 +665,8 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": {
-        "id": "sd_myctlsby140vjddf0w",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      },
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4061097339724613007",
@@ -747,11 +698,8 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": {
-        "id": "sd_myctlslsf9qbo3ojk",
-        "startedAt": "2027-01-01T09:58:44.437Z"
-      },
-      "lastFetchedAt": "2026-12-31T09:36:58.882Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
       "lastError": "",
       "seen": [
         "4059930157835328672",
@@ -773,158 +721,6 @@
     }
   },
   "collected": [
-    {
-      "id": "sd_my73v59t2hugx5d4p6",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v5e91x7sfdhqmk",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v5kb1omlil07wk",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v5os15ou78ynwl",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v5svowmkr94mz",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v5woqu2vblz6u",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v607qoe5hgyz1",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v651g2yp92nn1",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v69e2rl456tqw8",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v6dw1292h66h3b",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v6i04tj3kp3my",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v6lxnu08ruwsn",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v6qr253u9sdx09",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v6vi25hqsemme5",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v6zi1fd9p7ougq",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v74j1tgui2upf3",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v7951uq7zj6dar",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v7czku1j5z06a",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my73v7h82oigvmuke7",
-      "at": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "sd_my8itxaj1p8n016uxa",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itxgb16plyqo136",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itxnc4psgs2mld",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itxt5t5xpr3016",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itxzr1dl7hhxz7w",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8ity4n2itx3z7g2k",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itya919b2ec95v8",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8ityf91z4eran7oe",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8ityl91b0zno96wv",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itypupexyzkxy",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8ityxo23v16vwxl6",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itz3d1rg66c20og",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itz93281vwaxva2",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itzdn2gui8cp94d",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itzkc1odndbrxo8",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itzpd2qt6nlzth1",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8itzvi19hvraq6e0",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8iu01l2kphp9z8hp",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
-    {
-      "id": "sd_my8iu08j40xzfmcwt",
-      "at": "2026-12-29T21:21:37.351Z"
-    },
     {
       "id": "sd_my9xwnkg2k6xlqp84u",
       "at": "2026-12-30T20:50:46.915Z"
@@ -1076,6 +872,82 @@
     {
       "id": "sd_mybddxps8vrvmynj",
       "at": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "sd_myctlpdq2l5ope321s",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlpka2ih7n1z53k",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlppr1ipd6klt21",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlpwgq3j0u11yx",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlq2a2g2jemmc2m",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlq80hiwwk4qnu",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlqdfrnw1ong2i",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlqiw1hkyol84q4",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlqoeszx252wrp",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlqvp2jr6mzgp0w",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlr1de16xjxv37",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlr7011ibxwyq9n",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlri526qxphxscw",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlrpn254hym02ui",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlrv71izk5nxe3q",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctls18ao7qkg36c",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctls73a0k4hk8lq",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlsby140vjddf0w",
+      "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_myctlslsf9qbo3ojk",
+      "at": "2027-01-01T21:25:26.783Z"
     }
   ],
   "candidates": [
@@ -1146,7 +1018,8 @@
         "https://www.instagram.com/p/DhZeNpDPGlw",
         "https://www.instagram.com/p/DhcDAjxNP4c",
         "https://www.instagram.com/p/DhiN1DLBnEL",
-        "https://www.instagram.com/p/DhmWL7pBZLy"
+        "https://www.instagram.com/p/DhmWL7pBZLy",
+        "https://www.instagram.com/p/Dho6-9Bt_0W"
       ],
       "reading": {
         "detailsFrom": "caption",
@@ -1166,8 +1039,8 @@
         "score": 3
       },
       "firstSeenAt": "2026-12-24T09:01:02.440Z",
-      "lastSeenAt": "2026-12-31T20:59:16.355Z",
-      "lastCheckedAt": "2026-12-31T20:59:16.355Z"
+      "lastSeenAt": "2027-01-01T21:25:26.783Z",
+      "lastCheckedAt": "2027-01-01T21:25:26.783Z"
     },
     {
       "id": "0d7855ac8850eec9",
@@ -1431,6 +1304,50 @@
       "firstSeenAt": "2026-12-31T20:59:16.355Z",
       "lastSeenAt": "2026-12-31T20:59:16.355Z",
       "lastCheckedAt": "2026-12-31T20:59:16.355Z"
+    },
+    {
+      "id": "9a6892038783d385",
+      "slug": "run-for-the-needful",
+      "title": "Run for the needful!",
+      "description": "Some runs are for pace. This one is for people. ❤️\n\nRun for the needful! 🏃‍♂️\n\nThis Sunday, we run with Zen for a reason beyond the finish line and then we do what we do best: Run, Coffee and Chill. ☕\n\nBring your gently used clothes, shoes or blankets, because what you no longer need could be someone’s warmth, comfort and hope this winter.\n\n📍 Blue Tokai, EC Road\n🗓️ Sunday, 3 January 2027\n⏰ 7:00 a.m.\n🏃 3 / 5 / 10 km — pick your distance\n\nFirst run of the year. Let’s start 2027 by giving. 🤍\n\nTag who you’re bringing. 👇\n\n (giveback newyearrun)",
+      "startAt": "2027-01-03T07:00:00+05:30",
+      "venue": {
+        "name": "Blue Tokai, EC Road",
+        "city": "Dehradun"
+      },
+      "categories": [
+        "Fitness",
+        "Outdoors"
+      ],
+      "pricing": {
+        "type": "unknown",
+        "currency": "INR"
+      },
+      "howToJoin": "Bring gently used clothes, shoes or blankets to donate; pick 3, 5 or 10 km run",
+      "organizer": "zen_runclub",
+      "posts": [
+        "https://www.instagram.com/p/DhnNLNUhkgJ"
+      ],
+      "reading": {
+        "detailsFrom": "both",
+        "confidence": "high"
+      },
+      "sources": [
+        {
+          "provider": "instagram",
+          "url": "https://www.instagram.com/p/DhnNLNUhkgJ",
+          "checkedAt": "2027-01-01T21:25:26.783Z",
+          "confidence": 0.5
+        }
+      ],
+      "verificationStatus": "community-reported",
+      "curation": {
+        "status": "review",
+        "score": 3
+      },
+      "firstSeenAt": "2027-01-01T21:25:26.783Z",
+      "lastSeenAt": "2027-01-01T21:25:26.783Z",
+      "lastCheckedAt": "2027-01-01T21:25:26.783Z"
     }
   ]
 }

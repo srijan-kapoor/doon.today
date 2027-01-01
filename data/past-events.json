@@ -1,5 +1,191 @@
 [
   {
+    "id": "00fd95e1e9cd443c",
+    "slug": "new-year-party-in-dehradun-2027-01-01",
+    "title": "New Year Party in Dehradun",
+    "description": "This New Year’s Eve, don’t just celebrate — dominate the night. Because NEW YEAR BASH 2026 isn’t a regular party; it’s the final blast of 2025 and the first powerful roar of 2026 ⚡🔥 A night specially crafted for those who crave loud music, glowing lights, flowing drinks and non-stop energy. From the very first beat to the final countdown, the vibe stays electric, the lights stay blazing, and the dance floor never sleeps! 💃🍾✨ Lose yourself in a high-voltage celebration where every moment feels larger than life and every beat pulls you deeper into the madness. This is where memories are made, friendships are toasted, and the new year begins with unmatched energy. 🎵 Electrifying DJ Beats — feel the bass, lose control, dance without limits 🥂 NYE Drinks & Bites — sip, bite, repeat… tonight rules don’t apply 😉 📸 2026 Photo Booth — capture bold poses & unforgettable moments 🎉 Epic Dance Floor Madness — enter excited, leave legendary 💥💥 There is a cover charges (fully redeemable at venue): 💸 ₹1500– Single | 💑 ₹2500 – Couple(Men & Women) This amount will be charged at the venue.(It`s a compulsory for everyone) 🔥 When the clock hits 12, the night explodes into celebration! Join NEW YEAR BASH 2026 — where the spark turns into a storm and the year begins in true party style! 🎆🥂🔥",
+    "startAt": "2027-01-01T19:00:00+05:30",
+    "endAt": "2027-01-02T01:00:00+05:30",
+    "venue": {
+      "name": "Rumours",
+      "address": "5th Floor, Euphoria shopping complex, 158, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3673,
+        "lng": 78.0718
+      }
+    },
+    "categories": [
+      "Music",
+      "Parties"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 299,
+      "maxPrice": 899,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/new-year-party-in-dehradun/ET00474194",
+        "externalId": "ET00474194",
+        "checkedAt": "2027-01-01T09:55:59.327Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2027-01-01T09:55:59.327Z",
+    "lastSeenAt": "2027-01-01T09:55:59.327Z",
+    "lastCheckedAt": "2027-01-01T09:55:59.327Z"
+  },
+  {
+    "id": "34047fb1b60d1d44",
+    "slug": "sound-sunsets-2027-01-01",
+    "title": "SOUND SUNSETS",
+    "description": "",
+    "startAt": "2027-01-01T19:30:00+05:30",
+    "endAt": "2027-01-02T01:00:00+05:30",
+    "venue": {
+      "name": "Berlin Dehradun",
+      "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.37301,
+        "lng": 78.079
+      }
+    },
+    "categories": [
+      "Music",
+      "Culture"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 399,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "sortmyscene",
+        "url": "https://sortmyscene.com/event/sound-sunsets-jan-01-2027",
+        "externalId": "6b36c5e34f454e047a2176c7",
+        "checkedAt": "2027-01-01T09:58:42.352Z",
+        "confidence": 0.85,
+        "venuePage": {
+          "name": "Berlin Dehradun",
+          "address": "5th Floor, No. 599/1/175/8, Prop, Pargana Kendriya Doon, Rajpur Rd, Mauza, Kishanpur, Dehradun, Uttarakhand 248009, India",
+          "geo": {
+            "lat": 30.37301,
+            "lng": 78.079
+          }
+        }
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 6
+    },
+    "firstSeenAt": "2027-01-01T09:58:42.352Z",
+    "lastSeenAt": "2027-01-01T09:58:42.352Z",
+    "lastCheckedAt": "2027-01-01T09:58:42.352Z"
+  },
+  {
+    "id": "23075c4df4534233",
+    "slug": "kintsugi-love-repair",
+    "title": "Kintsugi Love Repair",
+    "description": "",
+    "startAt": "2027-01-01T14:00:00+05:30",
+    "endAt": "2027-01-01T15:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Art"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 999,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/kintsugi-love-repair/ET00519966",
+        "externalId": "ET00519966",
+        "checkedAt": "2026-12-31T20:59:01.945Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-31T09:36:16.840Z",
+    "lastSeenAt": "2026-12-31T20:59:01.945Z",
+    "lastCheckedAt": "2026-12-31T20:59:01.945Z"
+  },
+  {
+    "id": "96fbc085af8dcb7f",
+    "slug": "sushi-world",
+    "title": "Sushi World",
+    "description": "Japanese Sushi Making:- Learn to make real sushi with fresh ingredients laid out on bamboo mats. You`ll work alongside others, figuring out how to roll maki and shape nigiri. Some attempts will be perfect, others will fall apart - that`s part of the fun. Try classic rolls, then experiment with your own combinations. Share tips with others and laugh when things don`t go as planned. By the end, you`ll have a plate full of sushi you made yourself. Come ready to get your hands messy and learn something new with friendly people who are just as curious as you are.",
+    "startAt": "2027-01-01T14:00:00+05:30",
+    "endAt": "2027-01-01T15:00:00+05:30",
+    "venue": {
+      "name": "Third Wave Coffee, Rajpur Road",
+      "address": "Ground Floor, Rajpur Road, Jakhan, Dehradun, Uttarakhand 248001, India",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3711,
+        "lng": 78.0764
+      }
+    },
+    "categories": [
+      "Workshop",
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 899,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "bookmyshow",
+        "url": "https://in.bookmyshow.com/events/sushi-world/ET00464494",
+        "externalId": "ET00464494",
+        "checkedAt": "2026-12-31T20:59:09.606Z",
+        "confidence": 0.95
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/sushi-world/3900031413586618",
+        "checkedAt": "2027-01-01T09:54:56.018Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-31T09:36:48.600Z",
+    "lastSeenAt": "2027-01-01T09:54:56.018Z",
+    "lastCheckedAt": "2027-01-01T09:54:56.018Z"
+  },
+  {
     "id": "ba97e62f1de060d2",
     "slug": "new-year-party",
     "title": "New Year Party",
@@ -7993,45 +8179,5 @@
     "firstSeenAt": "2026-12-02T00:08:52.368Z",
     "lastSeenAt": "2026-12-04T00:08:40.565Z",
     "lastCheckedAt": "2026-12-04T00:08:40.565Z"
-  },
-  {
-    "id": "32d9e0263b76be68",
-    "slug": "mehul-ki-mehfil-bollywood-sufi-dinner-show",
-    "title": "Mehul ki Mehfil: Bollywood Sufi Dinner Show",
-    "description": "Step into an evening of music, magic and fine dining at Ministry of Sound, Dehradun! Mehul ki Mehfil brings you the Bollywood Sufi Dinner Show, a live performance of soulful Sufi and your favourite Bollywood classics. Savour a delicious dinner as the music sets the mood for a perfect night out with family and friends.",
-    "startAt": "2026-12-02T14:30:00.000Z",
-    "endAt": "2026-12-02T18:29:00.000Z",
-    "venue": {
-      "name": "Ministry of Sound Dehradun",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "geo": {
-        "lat": 30.3437,
-        "lng": 78.048
-      }
-    },
-    "categories": [
-      "Music"
-    ],
-    "pricing": {
-      "type": "paid",
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/mehul-ki-mehfil-bollywood-sufi-dinner-show-dec2-2026-buy-tickets",
-        "checkedAt": "2026-12-02T00:08:52.368Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastSeenAt": "2026-12-02T00:08:52.368Z",
-    "lastCheckedAt": "2026-12-02T00:08:52.368Z"
   }
 ]
