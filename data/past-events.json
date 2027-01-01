@@ -1,5 +1,56 @@
 [
   {
+    "id": "ba97e62f1de060d2",
+    "slug": "new-year-party",
+    "title": "New Year Party",
+    "description": "� NEW YEAR CELEBRATION 2027 | THE SHAHANSHAHI RESORT �\n� Dehradun, Uttarakhand\n\n30th & 31st December – Event Inclusions\n\n� Beautiful Pahadi Mountain Views\n� Luxurious Stay & Hospitality\n� Swimming Pool Access\n� Snooker & Billiards\n� Mini Golf & Open Lawns\n\nTraditional Pahadi Welcome\n\n* Traditional Pahadi Tikka\n* Refreshing Buransh Juice & Aam Panna\n* Special Pahadon Ki Chai\n\nFood & Beverages\n\n* Delicious Hi-Tea & Snacks\n* Veg & Non-Veg Starters\n* Unlimited Buffet Spread\n* Drinks at the Bar\n\nEntertainment & Activities\n\n* Soulful Sufi Night 30th Dec\n* � Live Singing Performance (31st December)\n* DJ Night & Dance\n* Bonfire\n* Grand New Year Cake Cutting\n* Midnight Countdown to 2027\n* ⁠Unlimited � Drinks\n\n� Reservations & Enquiries: +91 7088500053/54/55\n\nLimited Bookings Available. Reserve your celebration in advance!",
+    "startAt": "2026-12-30T13:00:00+05:30",
+    "endAt": "2027-01-01T11:00:00+05:30",
+    "venue": {
+      "name": "The Shahanshahi Resort",
+      "address": "Old Mussoorie Road, Rajpur, Dehradun",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Music",
+      "Parties"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://allevents.in/dehradun/new-year-party/200031324733444",
+        "checkedAt": "2026-12-27T05:30:00.000Z",
+        "confidence": 1
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/new-year-party/200031324733444",
+        "checkedAt": "2026-12-26T18:56:21.312Z",
+        "confidence": 0.75
+      },
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/new-year-stay-and-party-2027/200031334548419",
+        "checkedAt": "2026-12-30T20:48:58.472Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-19T18:33:13.736Z",
+    "lastSeenAt": "2026-12-30T20:48:58.472Z",
+    "lastCheckedAt": "2026-12-30T20:48:58.472Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-27T04:47:15.040Z"
+  },
+  {
     "id": "d0e9151f89d131b9",
     "slug": "the-last-night-2026",
     "title": "The Last Night 2026",
@@ -724,6 +775,51 @@
     "lastCheckedAt": "2026-12-31T09:36:49.542Z",
     "sequence": 1,
     "modifiedAt": "2026-12-26T05:37:42.262Z"
+  },
+  {
+    "id": "77160a42cf7f1165",
+    "slug": "11-59-run",
+    "title": "11:59 Run",
+    "description": "11:59 RUN\n\nRun into a new year. Literally.\n\nEveryone is planning where to party this New Year's Eve. But what if we did something completely different?\n\nImagine meeting a bunch of strangers on the last night of the year, tying your shoelaces and running together into 2027.\n\nWelcome to 11:59 Run, a New Year's Eve fun run that is less about fitness and more about making memories, meeting new people and starting the year on a completely different note.\n\nNo medals to chase. No personal records to break. No competition. Just a bunch of people coming together to move, laugh, have conversations and welcome the new year.\n\nRun, jog or walk at a comfortable pace. Meet someone new along the way, talk about the year that went by, share your plans for the year ahead or simply enjoy the excitement of being part of something different.\n\nAnd when the clock strikes midnight, celebrate the beginning of 2027 with people who were strangers just a little while ago.\n\nWHY 11:59 RUN?\n\nBecause not every New Year's Eve needs a party.\n\nBecause you do not need to wait until January 1 to start something new.\n\nBecause meeting new people should be as simple as showing up.\n\nAnd because running into a new year with a bunch of strangers sounds like a pretty good story to tell.\n\nYou do not need to be a runner to join us. Come solo, bring your friends or make it an unconventional New Year's Eve date. Wear comfortable running shoes, carry your water bottle and come ready to enjoy the moment.\n\nThis is a casual community fun run, not a competitive marathon or a professionally timed race. The focus is on movement, human connection and celebrating together.\n\nYour first memory of 2027 could be with someone you have not even met yet.\n\nEnd the year with strangers. Begin the new one with new connections.\n\nSee you at 11:59!",
+    "startAt": "2026-12-31T23:59:00+05:30",
+    "endAt": "2027-01-01T00:59:00+05:30",
+    "venue": {
+      "name": "Race Course Road: Dehradun",
+      "address": "106, Race Course Road, Chander Nagar, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3091,
+        "lng": 78.0428
+      }
+    },
+    "categories": [
+      "Outdoors",
+      "Fitness",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/11-59-run/3900031259790005",
+        "checkedAt": "2026-12-31T09:34:55.408Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-10T16:58:18.168Z",
+    "lastSeenAt": "2026-12-31T09:34:55.408Z",
+    "lastCheckedAt": "2026-12-31T09:34:55.408Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-13T16:13:17.624Z",
+    "missedRuns": 1
   },
   {
     "id": "548b45bce3be102a",
