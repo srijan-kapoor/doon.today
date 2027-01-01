@@ -40,60 +40,6 @@
     "lastCheckedAt": "2026-12-31T20:59:13.303Z"
   },
   {
-    "id": "a35d34d56d2762b8",
-    "slug": "the-magic-table-menu-at-cafe-delhi-heights-dehradun",
-    "title": "The Magic Table Menu at Cafe Delhi Heights | Dehradun",
-    "description": "Winter, the CDH way!\n\nThis festive season, Cafe Delhi Heights is serving up all things warm, gooey and wonderfully indulgent. Dive into spicy Jhol Momos, get dipping with bubbling cheese and chocolate fondues, and cosy up with warming winter sips, golden lattes and hearty pumpkin soup. Finish on a sweet note with Dilli Ki Malai Kulfi.\n\nA limited-edition winter menu made for Christmas cheer, New Year celebrations and everything delicious in between.",
-    "startAt": "2026-12-29T05:30:00.000Z",
-    "endAt": "2027-01-10T16:30:00.000Z",
-    "venue": {
-      "name": "Cafe Delhi Heights",
-      "address": "Dehradun",
-      "city": "Dehradun",
-      "area": "Rajpur",
-      "areaFrom": "table",
-      "geo": {
-        "lat": 30.3662,
-        "lng": 78.0708
-      }
-    },
-    "categories": [
-      "Food"
-    ],
-    "pricing": {
-      "type": "paid",
-      "minPrice": 500,
-      "currency": "INR"
-    },
-    "sources": [
-      {
-        "provider": "district",
-        "url": "https://www.district.in/events/the-magic-table-menu-at-cafe-delhi-heights-dehradun-dec25-2026-buy-tickets",
-        "checkedAt": "2026-12-29T00:10:48.165Z",
-        "confidence": 0.95
-      }
-    ],
-    "verificationStatus": "verified",
-    "curation": {
-      "status": "published",
-      "score": 8
-    },
-    "firstSeenAt": "2026-12-26T00:10:46.366Z",
-    "lastSeenAt": "2026-12-29T00:10:48.165Z",
-    "lastCheckedAt": "2026-12-29T00:10:48.165Z",
-    "occurrences": [
-      "2026-12-29T05:30:00.000Z",
-      "2026-12-29T06:30:00.000Z",
-      "2026-12-29T07:30:00.000Z",
-      "2026-12-29T08:30:00.000Z",
-      "2026-12-29T09:30:00.000Z",
-      "2027-01-10T15:30:00.000Z"
-    ],
-    "sequence": 3,
-    "modifiedAt": "2026-12-29T00:10:54.489Z",
-    "missedRuns": 2
-  },
-  {
     "id": "ba97e62f1de060d2",
     "slug": "new-year-party",
     "title": "New Year Party",
@@ -447,6 +393,59 @@
     "sequence": 2,
     "modifiedAt": "2026-12-31T20:59:38.754Z",
     "endAt": "2027-03-27T07:30:00+05:30"
+  },
+  {
+    "id": "a35d34d56d2762b8",
+    "slug": "the-magic-table-menu-at-cafe-delhi-heights-dehradun",
+    "title": "The Magic Table Menu at Cafe Delhi Heights | Dehradun",
+    "description": "Winter, the CDH way!\n\nThis festive season, Cafe Delhi Heights is serving up all things warm, gooey and wonderfully indulgent. Dive into spicy Jhol Momos, get dipping with bubbling cheese and chocolate fondues, and cosy up with warming winter sips, golden lattes and hearty pumpkin soup. Finish on a sweet note with Dilli Ki Malai Kulfi.\n\nA limited-edition winter menu made for Christmas cheer, New Year celebrations and everything delicious in between.",
+    "startAt": "2027-01-01T05:30:00.000Z",
+    "endAt": "2027-01-10T16:30:00.000Z",
+    "venue": {
+      "name": "Cafe Delhi Heights",
+      "address": "Dehradun",
+      "city": "Dehradun",
+      "area": "Rajpur",
+      "areaFrom": "table",
+      "geo": {
+        "lat": 30.3662,
+        "lng": 78.0708
+      }
+    },
+    "categories": [
+      "Food"
+    ],
+    "pricing": {
+      "type": "paid",
+      "minPrice": 500,
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/the-magic-table-menu-at-cafe-delhi-heights-dehradun-dec25-2026-buy-tickets",
+        "checkedAt": "2027-01-01T00:10:45.618Z",
+        "confidence": 0.95
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 8
+    },
+    "firstSeenAt": "2026-12-26T00:10:46.366Z",
+    "lastSeenAt": "2027-01-01T00:10:45.618Z",
+    "lastCheckedAt": "2027-01-01T00:10:45.618Z",
+    "occurrences": [
+      "2027-01-01T05:30:00.000Z",
+      "2027-01-01T06:30:00.000Z",
+      "2027-01-01T07:30:00.000Z",
+      "2027-01-01T08:30:00.000Z",
+      "2027-01-01T09:30:00.000Z",
+      "2027-01-10T15:30:00.000Z"
+    ],
+    "sequence": 4,
+    "modifiedAt": "2027-01-01T00:10:49.429Z"
   },
   {
     "id": "23075c4df4534233",
@@ -1571,29 +1570,36 @@
   {
     "id": "40eab6de6f9468d4",
     "slug": "dj-ibiza-live-saturday-night",
-    "title": "DJ IBIZA Live - Saturday Night",
+    "title": "DJ IBIZA Live | Saturday Night",
     "description": "Get ready for a night of electrifying beats and vibrant party vibes as Studio XO Dehradun presents DJ Ibiza.\n\nFeaturing DJ Ibiza, this Saturday night promises an exciting musical experience filled with energetic mixes, infectious rhythms and music that keeps the dance floor alive. Get ready to let loose, groove to the beats and enjoy an evening packed with great music and lively energy.\n\nWith a vibrant atmosphere and an exciting nightlife setting, this is the perfect opportunity to gather your friends and make your weekend memorable.\n\nJoin us on Saturday, 2 January, from 8:00 PM onwards at Studio XO Dehradun for a night of music, celebration and unforgettable moments.\n\nBring your crew and get ready to experience the Ibiza vibes!",
-    "startAt": "2027-01-02T20:00:00+05:30",
-    "endAt": "2027-01-02T22:00:00+05:30",
+    "startAt": "2027-01-02T14:30:00.000Z",
+    "endAt": "2027-01-02T16:30:00.000Z",
     "venue": {
-      "name": "Studio XO Bar: Dehradun",
+      "name": "Studio XO | Rajpur, Dehradun",
       "address": "Universal Trade Tower, 140/174/281 Rajpur road, Chowk, Mussoorie Diversion Crossing, Kishanpur, Dehradun, Uttarakhand 248009, India Dehradun",
       "city": "Dehradun",
       "area": "Rajpur",
       "areaFrom": "text",
       "geo": {
-        "lat": 30.3722,
-        "lng": 78.0787
+        "lat": 30.3724,
+        "lng": 78.0786
       }
     },
     "categories": [
       "Music"
     ],
     "pricing": {
-      "type": "unknown",
+      "type": "paid",
+      "minPrice": 299,
       "currency": "INR"
     },
     "sources": [
+      {
+        "provider": "district",
+        "url": "https://www.district.in/events/dj-ibiza-live-saturday-night-jan2-2027-buy-tickets",
+        "checkedAt": "2027-01-01T00:10:45.618Z",
+        "confidence": 0.95
+      },
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/dj-ibiza-live-saturday-night/3900031413441934",
@@ -1601,14 +1607,16 @@
         "confidence": 0.75
       }
     ],
-    "verificationStatus": "review",
+    "verificationStatus": "verified",
     "curation": {
       "status": "published",
-      "score": 4
+      "score": 8
     },
     "firstSeenAt": "2026-12-31T20:57:21.419Z",
-    "lastSeenAt": "2026-12-31T20:57:21.419Z",
-    "lastCheckedAt": "2026-12-31T20:57:21.419Z"
+    "lastSeenAt": "2027-01-01T00:10:45.618Z",
+    "lastCheckedAt": "2027-01-01T00:10:45.618Z",
+    "sequence": 1,
+    "modifiedAt": "2027-01-01T00:10:49.429Z"
   },
   {
     "id": "d9fc9c36a17d070a",
@@ -2311,7 +2319,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/katha-ek-kans-ki-jan9-2027-buy-tickets",
-        "checkedAt": "2026-12-31T00:10:50.010Z",
+        "checkedAt": "2027-01-01T00:10:45.618Z",
         "confidence": 0.95
       },
       {
@@ -2327,8 +2335,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-25T00:10:52.912Z",
-    "lastSeenAt": "2026-12-31T20:57:21.422Z",
-    "lastCheckedAt": "2026-12-31T20:57:21.422Z",
+    "lastSeenAt": "2027-01-01T00:10:45.618Z",
+    "lastCheckedAt": "2027-01-01T00:10:45.618Z",
     "sequence": 1,
     "modifiedAt": "2026-12-31T20:59:38.753Z"
   },
@@ -2573,7 +2581,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/lohri-vibes-bhangra-night-jan13-2026-buy-tickets",
-        "checkedAt": "2026-12-28T00:10:56.802Z",
+        "checkedAt": "2027-01-01T00:10:45.618Z",
         "confidence": 0.95
       },
       {
@@ -2589,8 +2597,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-25T00:08:39.773Z",
-    "lastSeenAt": "2026-12-31T20:57:21.418Z",
-    "lastCheckedAt": "2026-12-31T20:57:21.418Z",
+    "lastSeenAt": "2027-01-01T00:10:45.618Z",
+    "lastCheckedAt": "2027-01-01T00:10:45.618Z",
     "sequence": 1,
     "modifiedAt": "2026-12-01T07:50:22.852Z"
   },
@@ -2624,7 +2632,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/milf-tour-dehradun-frappe-ash-nov29-2026-buy-tickets",
-        "checkedAt": "2026-12-31T00:10:50.011Z",
+        "checkedAt": "2027-01-01T00:10:45.616Z",
         "confidence": 0.95
       }
     ],
@@ -2634,8 +2642,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-26T00:08:58.842Z",
-    "lastSeenAt": "2026-12-31T00:10:50.011Z",
-    "lastCheckedAt": "2026-12-31T00:10:50.011Z",
+    "lastSeenAt": "2027-01-01T00:10:45.616Z",
+    "lastCheckedAt": "2027-01-01T00:10:45.616Z",
     "sequence": 1,
     "modifiedAt": "2026-11-29T00:09:19.487Z"
   },
@@ -2800,7 +2808,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/healthon-half-marathon-dehradun-jan10-2027-buy-tickets",
-        "checkedAt": "2026-12-31T00:10:50.007Z",
+        "checkedAt": "2027-01-01T00:10:45.613Z",
         "confidence": 0.95
       },
       {
@@ -2816,8 +2824,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-11-16T23:26:09.553Z",
-    "lastSeenAt": "2026-12-31T20:57:21.419Z",
-    "lastCheckedAt": "2026-12-31T20:57:21.419Z",
+    "lastSeenAt": "2027-01-01T00:10:45.613Z",
+    "lastCheckedAt": "2027-01-01T00:10:45.613Z",
     "sequence": 1,
     "modifiedAt": "2026-11-27T00:08:42.092Z"
   },
@@ -3331,7 +3339,7 @@
       {
         "provider": "district",
         "url": "https://www.district.in/events/the-philosophy-of-resonance-satinder-sartaaj-live-in-dehradun-2027-buy-tickets",
-        "checkedAt": "2026-12-31T00:10:50.009Z",
+        "checkedAt": "2027-01-01T00:10:45.618Z",
         "confidence": 0.95
       }
     ],
@@ -3341,8 +3349,8 @@
       "score": 8
     },
     "firstSeenAt": "2026-12-09T00:07:43.517Z",
-    "lastSeenAt": "2026-12-31T00:10:50.009Z",
-    "lastCheckedAt": "2026-12-31T00:10:50.009Z"
+    "lastSeenAt": "2027-01-01T00:10:45.618Z",
+    "lastCheckedAt": "2027-01-01T00:10:45.618Z"
   },
   {
     "id": "4adc16d3d6234306",
