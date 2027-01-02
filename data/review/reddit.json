@@ -26,7 +26,7 @@
       {
         "provider": "allevents",
         "url": "https://allevents.in/dehradun/chai-with-chandan/3900031413428916",
-        "checkedAt": "2027-01-02T09:19:20.140Z",
+        "checkedAt": "2027-01-02T19:30:19.516Z",
         "confidence": 0.75
       }
     ],
@@ -35,8 +35,8 @@
       "status": "review",
       "score": 2
     },
-    "firstSeenAt": "2027-01-02T09:19:20.140Z",
-    "lastSeenAt": "2027-01-02T09:19:20.140Z",
-    "lastCheckedAt": "2027-01-02T09:19:20.140Z"
+    "firstSeenAt": "2027-01-02T19:30:19.516Z",
+    "lastSeenAt": "2027-01-02T19:30:19.516Z",
+    "lastCheckedAt": "2027-01-02T19:30:19.516Z"
   }
 ]

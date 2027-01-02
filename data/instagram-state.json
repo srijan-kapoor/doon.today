@@ -1,9 +1,10 @@
 {
   "accounts": {
     "0ebeddf3e523": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
+        "4065537497533266414",
         "4061959581420607740",
         "4059855792722322231",
         "4056078166736877291",
@@ -27,13 +28,10 @@
         "3998210265553340240",
         "3998926697487619260"
       ],
-      "snapshot": {
-        "id": "sd_mye7phyo4skoe939w",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "3494a3d5e69d": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4064275133547038729",
@@ -73,13 +71,10 @@
         "4008276136951109215",
         "4004867788108833761"
       ],
-      "snapshot": {
-        "id": "sd_mye7pi4b6z9ylinvd",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "e040d23c04b2": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4061184248227642840",
@@ -98,13 +93,10 @@
         "4017155109572766949",
         "4012702140158958957"
       ],
-      "snapshot": {
-        "id": "sd_mye7pibh2melre4so0",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "1bdf78e536a6": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4064275265919517295",
@@ -155,13 +147,10 @@
         "4006106049285377892",
         "4002794212897512779"
       ],
-      "snapshot": {
-        "id": "sd_mye7pihs1kzl06zjdb",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "d86fbe036a59": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4051103279009970933",
@@ -169,13 +158,10 @@
         "4031481865668912302",
         "4028089610901567062"
       ],
-      "snapshot": {
-        "id": "sd_mye7pip42pwuyaaehz",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "43d40805e62b": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4059718445382094045",
@@ -198,15 +184,13 @@
         "4017213960423850036",
         "4001961559027028906"
       ],
-      "snapshot": {
-        "id": "sd_mye7piv6r5rm9nikf",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "e1613347e983": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
+        "4065097007703356154",
         "4064373444529364570",
         "4064489900722198074",
         "4064867406639413379",
@@ -265,18 +249,15 @@
         "4033261087524628311",
         "4033716263435662795",
         "4033954529573370756",
-        "4033547737055939695",
-        "4032144058115197518"
+        "4033547737055939695"
       ],
-      "snapshot": {
-        "id": "sd_mye7pj0k4b8itj6kd",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "20ae9c76aa25": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
+        "4065053398822101434",
         "4063568598957452217",
         "4062825090684366230",
         "4063424831319320126",
@@ -328,13 +309,10 @@
         "4005292787528535746",
         "4006162202390518856"
       ],
-      "snapshot": {
-        "id": "sd_mye7pj5j28uyzifjt7",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "7173ecff1e8a": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4058256220317971141",
@@ -348,13 +326,10 @@
         "4013460574721184476",
         "3998388348556710966"
       ],
-      "snapshot": {
-        "id": "sd_mye7pjb9qaf6z9i06",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "5e87e463fb91": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4050219486798938999",
@@ -390,13 +365,10 @@
         "4008269356792781090",
         "4007572742819804022"
       ],
-      "snapshot": {
-        "id": "sd_mye7pjh222hki1mu7b",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "29511b8ce420": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4062907627335793597",
@@ -423,13 +395,10 @@
         "4002056298543579712",
         "4001306640154135780"
       ],
-      "snapshot": {
-        "id": "sd_mye7pjn72k0k9948c",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "e1953a317e5d": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4064313763801613171",
@@ -479,15 +448,13 @@
         "4007908763218142920",
         "4004829109993314082"
       ],
-      "snapshot": {
-        "id": "sd_mye7pjtrto9cusav",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "06ad4fb7617a": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
+        "4065152622783834590",
         "4064294785037177012",
         "4064028700532163093",
         "4062180671781875415",
@@ -546,31 +513,25 @@
         "4011420457628869200",
         "4012178999653751396"
       ],
-      "snapshot": {
-        "id": "sd_mye7pk06jnjvht0tm",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "63e26dcd561c": {
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "3997599074325735897",
         "3997403390649061657"
       ],
-      "snapshot": {
-        "id": "sd_mye7pk5wtr34czx35",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      }
+      "snapshot": null
     },
     "cc84aaf7bef0": {
-      "snapshot": {
-        "id": "sd_mye7pkb8bikof6hf",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      },
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
+        "4065510107002280511",
+        "4065575515237380668",
+        "4065007917288439176",
         "4064076295304975976",
         "4061470535476608664",
         "4059779903111808018",
@@ -627,20 +588,15 @@
         "4014758925903451772",
         "4008267610302877825",
         "4006837451775389322",
-        "4011334777694389510",
-        "4011133701982146182",
-        "4006038087343757582",
-        "4004664494884963063"
+        "4011334777694389510"
       ]
     },
     "8d2f75fd9e08": {
-      "snapshot": {
-        "id": "sd_mye7pkg71cqg7lmnc2",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      },
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
+        "4065482863695867907",
         "4064758076534160662",
         "4064033290724938482",
         "4063625603575285410",
@@ -694,11 +650,8 @@
       ]
     },
     "c0891813dfeb": {
-      "snapshot": {
-        "id": "sd_mye7pkll20hwugu1jc",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      },
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4063559540769130415",
@@ -716,11 +669,8 @@
       ]
     },
     "a08dff1b1a6d": {
-      "snapshot": {
-        "id": "sd_mye7pkrg2er7wtqomp",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      },
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4061097339724613007",
@@ -752,11 +702,8 @@
       ]
     },
     "944180da5cc0": {
-      "snapshot": {
-        "id": "sd_mye7pkz22bdag1hm2q",
-        "startedAt": "2027-01-02T09:21:22.351Z"
-      },
-      "lastFetchedAt": "2027-01-01T09:58:44.437Z",
+      "snapshot": null,
+      "lastFetchedAt": "2027-01-02T09:21:22.351Z",
       "lastError": "",
       "seen": [
         "4059930157835328672",
@@ -1005,6 +952,82 @@
     {
       "id": "sd_myctlslsf9qbo3ojk",
       "at": "2027-01-01T21:25:26.783Z"
+    },
+    {
+      "id": "sd_mye7phyo4skoe939w",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pi4b6z9ylinvd",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pibh2melre4so0",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pihs1kzl06zjdb",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pip42pwuyaaehz",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7piv6r5rm9nikf",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pj0k4b8itj6kd",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pj5j28uyzifjt7",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pjb9qaf6z9i06",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pjh222hki1mu7b",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pjn72k0k9948c",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pjtrto9cusav",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pk06jnjvht0tm",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pk5wtr34czx35",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pkb8bikof6hf",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pkg71cqg7lmnc2",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pkll20hwugu1jc",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pkrg2er7wtqomp",
+      "at": "2027-01-02T19:32:06.481Z"
+    },
+    {
+      "id": "sd_mye7pkz22bdag1hm2q",
+      "at": "2027-01-02T19:32:06.481Z"
     }
   ],
   "candidates": [
@@ -1076,7 +1099,8 @@
         "https://www.instagram.com/p/DhcDAjxNP4c",
         "https://www.instagram.com/p/DhiN1DLBnEL",
         "https://www.instagram.com/p/DhmWL7pBZLy",
-        "https://www.instagram.com/p/Dho6-9Bt_0W"
+        "https://www.instagram.com/p/Dho6-9Bt_0W",
+        "https://www.instagram.com/p/Dhrfx_rB7AD"
       ],
       "reading": {
         "detailsFrom": "caption",
@@ -1096,8 +1120,8 @@
         "score": 3
       },
       "firstSeenAt": "2026-12-24T09:01:02.440Z",
-      "lastSeenAt": "2027-01-01T21:25:26.783Z",
-      "lastCheckedAt": "2027-01-01T21:25:26.783Z"
+      "lastSeenAt": "2027-01-02T19:32:06.481Z",
+      "lastCheckedAt": "2027-01-02T19:32:06.481Z"
     },
     {
       "id": "0d7855ac8850eec9",
@@ -1142,50 +1166,6 @@
       "firstSeenAt": "2026-12-28T23:55:14.235Z",
       "lastSeenAt": "2026-12-28T23:55:14.235Z",
       "lastCheckedAt": "2026-12-28T23:55:14.235Z"
-    },
-    {
-      "id": "2b1ea5818fc37b48",
-      "slug": "1st-annual-classical-music-concert-of-himalayan-sitar-gurukul",
-      "title": "1st Annual Classical Music Concert of Himalayan Sitar Gurukul",
-      "description": "Dear all, music lovers and admirers of Dehradun, we would love to see you there soon ♥️🙏 Count down begins.. 5 days remain\n\nYou all are cordially invited to the Himalayan Sitar Gurukul's 1st annual Classical Music Concert at Lychee Bagh, Dehradun. This special musical evening celebrates the sublime beauty of Indian Classical Music, the Guru–Shishya Parampara and our collective endeavour to preserve, promote and nurture India's rich musical heritage.\n\nYour gracious presence and encouragement would mean a great deal to our Gurukul, our young disciples and the entire musical fraternity.\n\nWe warmly look forward to welcoming you for an evening of melody, tradition and musical harmony.\n\nDate: Saturday, 2nd January 2027\nTime: 3:00 PM – 8:00 PM\nVenue: Lychee Bagh, Dehradun, Uttarakhand\n\n* Inaugur",
-      "startAt": "2027-01-02T15:00:00+05:30",
-      "endAt": "2027-01-02T20:00:00+05:30",
-      "venue": {
-        "name": "Lychee Bagh, Dehradun",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Music"
-      ],
-      "pricing": {
-        "type": "unknown",
-        "currency": "INR"
-      },
-      "howToJoin": "",
-      "organizer": "btdt_official",
-      "posts": [
-        "https://www.instagram.com/p/Dhe-rfWkdj8"
-      ],
-      "reading": {
-        "detailsFrom": "both",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/Dhe-rfWkdj8",
-          "checkedAt": "2026-12-29T21:21:37.351Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-29T21:21:37.351Z",
-      "lastSeenAt": "2026-12-29T21:21:37.351Z",
-      "lastCheckedAt": "2026-12-29T21:21:37.351Z"
     },
     {
       "id": "1f48d9f3f00ffdfb",
@@ -1318,49 +1298,6 @@
       "firstSeenAt": "2026-12-30T20:50:46.915Z",
       "lastSeenAt": "2026-12-30T20:50:46.915Z",
       "lastCheckedAt": "2026-12-30T20:50:46.915Z"
-    },
-    {
-      "id": "9fdc7e31619e13e9",
-      "slug": "the-riders-of-doon",
-      "title": "The Riders of Doon",
-      "description": "Our night camera caught something in the Doon valley. 👀\n\nIt hunts at night. It never hunts alone. It runs on petrol.\n\nREV Geographic presents The Riders of Doon: a wildlife documentary. About bikers.\n\nSaturday 2 January, 8 PM, on YouTube.\n\nRides: revmc.in",
-      "startAt": "2027-01-02T20:00:00+05:30",
-      "venue": {
-        "name": "YouTube",
-        "city": "Dehradun"
-      },
-      "categories": [
-        "Film"
-      ],
-      "pricing": {
-        "type": "unknown",
-        "currency": "INR"
-      },
-      "howToJoin": "Watch on YouTube",
-      "organizer": "rev_motoclub",
-      "posts": [
-        "https://www.instagram.com/p/Dhk5fTZSYai"
-      ],
-      "reading": {
-        "detailsFrom": "caption",
-        "confidence": "high"
-      },
-      "sources": [
-        {
-          "provider": "instagram",
-          "url": "https://www.instagram.com/p/Dhk5fTZSYai",
-          "checkedAt": "2026-12-31T20:59:16.355Z",
-          "confidence": 0.5
-        }
-      ],
-      "verificationStatus": "community-reported",
-      "curation": {
-        "status": "review",
-        "score": 3
-      },
-      "firstSeenAt": "2026-12-31T20:59:16.355Z",
-      "lastSeenAt": "2026-12-31T20:59:16.355Z",
-      "lastCheckedAt": "2026-12-31T20:59:16.355Z"
     },
     {
       "id": "9a6892038783d385",
