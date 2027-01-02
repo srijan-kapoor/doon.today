@@ -3947,5 +3947,46 @@
     "firstSeenAt": "2026-12-31T23:39:49.166Z",
     "lastSeenAt": "2026-12-31T23:39:49.166Z",
     "lastCheckedAt": "2026-12-31T23:39:49.166Z"
+  },
+  {
+    "id": "bfc2f24bbbc1ecc9",
+    "slug": "run-for-the-needful",
+    "title": "Run for the needful!",
+    "description": "Some runs are for pace. This one is for people. ❤️\n\nRun for the needful! 🏃♂️\n\nThis Sunday, we run with Zen for a reason beyond the finish line and then we do what we do best: Run, Coffee and Chill. ☕\n\nBring your gently used clothes, shoes or blankets, because what you no longer need could be someone’s warmth, comfort and hope this winter.\n\n📍 Blue Tokai, EC Road\n🗓️ Sunday, 3 January 2027\n⏰ 7:00 a.m.\n🏃 3 / 5 / 10 km — pick your distance\n\nFirst run of the year. Let’s start 2027 by giving. 🤍\n\nTag who you’re bringing. 👇\n\n(giveback newyearrun)\n\nOrganized by @zen_runclub. How to join: Bring gently used clothes, shoes or blankets to donate; pick 3, 5 or 10 km run",
+    "startAt": "2027-01-03T07:00:00+05:30",
+    "venue": {
+      "name": "Blue Tokai, EC Road",
+      "city": "Dehradun"
+    },
+    "categories": [
+      "Fitness",
+      "Outdoors"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "manual",
+        "url": "https://www.instagram.com/p/DhnNLNUhkgJ",
+        "checkedAt": "2027-01-02T12:44:05.951Z",
+        "confidence": 1
+      },
+      {
+        "provider": "instagram",
+        "url": "https://www.instagram.com/p/DhnNLNUhkgJ",
+        "checkedAt": "2027-01-01T21:25:26.783Z",
+        "confidence": 0.5
+      }
+    ],
+    "verificationStatus": "verified",
+    "curation": {
+      "status": "published",
+      "score": 5
+    },
+    "firstSeenAt": "2027-01-02T12:44:05.951Z",
+    "lastSeenAt": "2027-01-02T12:44:05.951Z",
+    "lastCheckedAt": "2027-01-02T12:44:05.951Z"
   }
 ]
