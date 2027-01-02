@@ -1,5 +1,48 @@
 [
   {
+    "id": "15a60849c8783257",
+    "slug": "run-club",
+    "title": "Run Club",
+    "description": "Running is better when you have people to share the miles with.\n\nJoin our Run Club for a refreshing start to your day, good company, and the simple joy of moving together. Whether you are a regular runner, just getting started, or someone who has been waiting for the right reason to put on those running shoes, this is your space to show up at your own pace.\n\nMeet fellow running enthusiasts, find your rhythm, exchange stories, and discover how a simple run can turn strangers into familiar faces. There is no pressure to be the fastest or cover the longest distance. Just bring your energy, enjoy the route, and let the miles happen one step at a time.\n\nCome for the run and stay for the conversations, the community, and the feeling of having done something good for you\nrself.",
+    "startAt": "2027-01-02T07:00:00+05:30",
+    "endAt": "2027-01-02T08:00:00+05:30",
+    "venue": {
+      "name": "Town Hall: Dehradun",
+      "address": "Opposite Doon Hospital, Nardev Shastri Marg, Race Course, Dehradun, Uttarakhand 248001, India Dehradun",
+      "city": "Dehradun",
+      "geo": {
+        "lat": 30.3203,
+        "lng": 78.043
+      }
+    },
+    "categories": [
+      "Fitness",
+      "Meetups"
+    ],
+    "pricing": {
+      "type": "unknown",
+      "currency": "INR"
+    },
+    "sources": [
+      {
+        "provider": "allevents",
+        "url": "https://allevents.in/dehradun/run-club/3900031407456741",
+        "checkedAt": "2027-01-01T21:23:09.989Z",
+        "confidence": 0.75
+      }
+    ],
+    "verificationStatus": "review",
+    "curation": {
+      "status": "published",
+      "score": 4
+    },
+    "firstSeenAt": "2026-12-31T09:34:55.410Z",
+    "lastSeenAt": "2027-01-01T21:23:09.989Z",
+    "lastCheckedAt": "2027-01-01T21:23:09.989Z",
+    "sequence": 1,
+    "modifiedAt": "2026-12-31T20:59:38.753Z"
+  },
+  {
     "id": "00fd95e1e9cd443c",
     "slug": "new-year-party-in-dehradun-2027-01-01",
     "title": "New Year Party in Dehradun",
