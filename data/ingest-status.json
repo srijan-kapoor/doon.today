@@ -1,35 +1,24 @@
 {
-  "ranAt": "2027-01-01T21:23:09.724Z",
+  "ranAt": "2027-01-02T00:10:43.412Z",
   "ran": [
-    "allevents",
-    "virasat",
-    "thrillzone",
-    "literaturefestival",
-    "meetup",
-    "gdg",
-    "bookmyshow",
-    "sortmyscene",
-    "instagram"
+    "district"
   ],
   "sources": {
     "district": {
-      "status": "ok",
-      "events": 7,
-      "review": 0,
+      "status": "failed",
+      "error": "Error: 403 Forbidden from https://www.district.in/events/upcoming-events-in-dehradun\n    at fetchText (file:///home/user/doon.today/ingest/lib/http.mjs:25:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async fetchDistrict (file:///home/user/doon.today/ingest/sources/district.mjs:84:14)\n    at async file:///home/user/doon.today/ingest/run.mjs:38:13",
       "diagnostics": {
-        "listingBytes": 208093,
-        "candidates": 12,
-        "eventsParsed": 7,
-        "sessionPages": 1,
-        "sessionPagesFailed": 0,
-        "withOccurrences": 1,
-        "descriptionPages": 7,
-        "descriptionPagesFailed": 0,
-        "withDescriptions": 7
+        "status": 403,
+        "requestedUrl": "https://www.district.in/events/upcoming-events-in-dehradun",
+        "finalUrl": "https://www.district.in/events/upcoming-events-in-dehradun",
+        "contentType": "text/html",
+        "server": null,
+        "cacheStatus": null,
+        "retryAfter": null
       },
-      "lastAttemptAt": "2027-01-01T00:10:44.453Z",
+      "lastAttemptAt": "2027-01-02T00:10:43.412Z",
       "lastSuccessAt": "2027-01-01T00:10:44.453Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     "allevents": {
       "status": "ok",
@@ -169,7 +158,7 @@
     }
   },
   "output": {
-    "published": 76,
+    "published": 75,
     "review": 2,
     "dropped": 0
   },
@@ -183,7 +172,7 @@
   "primarySources": {
     "district": {
       "lastSuccessAt": "2027-01-01T00:10:44.453Z",
-      "ageHours": 21.2,
+      "ageHours": 24,
       "fresh": true
     }
   }
